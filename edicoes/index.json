@@ -1,0 +1,54 @@
+{
+ "atualizado": "2026-11-27",
+ "edicoes": [
+  {
+   "id": "2026-11-27",
+   "numero": 1,
+   "data": "2026-11-27",
+   "titulo": "Edição nº 1",
+   "chamada": "Parciais no alongamento, métodos avançados e o papel do carboidrato na hipertrofia",
+   "dica": "Como ler o tamanho de efeito e o intervalo",
+   "artigos": [
+    {
+     "id": "2026-11-27-parciais-alongamento",
+     "area": "biomecanica",
+     "titulo": "Amplitude parcial, ganho completo? 8 semanas de treino com amplitude parcial em músculo alongado na hipertrofia e na força dos flexores do cotovelo em pessoas treinadas",
+     "umaLinha": "Treinar só a metade alongada da rosca deu hipertrofia parecida com a amplitude completa, com vantagem pequena na região mais distal do braço.",
+     "nota": "Moderada",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "European Journal of Sport Science",
+     "ano": 2025,
+     "doi": "10.1002/ejsc.70087",
+     "tipo": "Ensaio randomizado intra-sujeito (um braço em cada condição)"
+    },
+    {
+     "id": "2026-11-27-metodos-avancados",
+     "area": "fisiologia",
+     "titulo": "Efeitos dos métodos avançados de prescrição do treino de força na força, na potência, na hipertrofia e no desempenho de adultos saudáveis: revisão sistemática e meta-análise em rede bayesiana",
+     "umaLinha": "Drop-set, cluster, bi-set, excêntrica acentuada e afins não superaram o treino tradicional em força, potência ou hipertrofia; o flywheel se destacou só no salto.",
+     "nota": "Moderada a alta",
+     "nivel": 3,
+     "minutos": 15,
+     "revista": "Sports Medicine",
+     "ano": 2026,
+     "doi": "10.1007/s40279-026-02428-1",
+     "tipo": "Revisão sistemática com meta-análise em rede bayesiana"
+    },
+    {
+     "id": "2026-11-27-carboidrato-hipertrofia",
+     "area": "bioquimica",
+     "titulo": "O efeito da ingestão de carboidrato na hipertrofia muscular: revisão sistemática e meta-análise",
+     "umaLinha": "Com proteína igual entre os grupos, comer mais carboidrato não aumentou a hipertrofia de forma significativa. O que parece pesar é o total de calorias.",
+     "nota": "Moderada (certeza da evidência baixa)",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "Sports Medicine",
+     "ano": 2026,
+     "doi": "10.1007/s40279-025-02341-z",
+     "tipo": "Revisão sistemática com meta-análise de ensaios randomizados"
+    }
+   ]
+  }
+ ]
+}

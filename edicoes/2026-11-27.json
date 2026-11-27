@@ -1,0 +1,350 @@
+{
+  "id": "2026-11-27",
+  "numero": 1,
+  "data": "2026-11-27",
+  "titulo": "Edição nº 1",
+  "chamada": "Parciais no alongamento, métodos avançados e o papel do carboidrato na hipertrofia",
+  "dica": {
+    "titulo": "Como ler o tamanho de efeito e o intervalo",
+    "texto": [
+      "O valor de p só diz se uma diferença provavelmente não é acaso. Ele não diz se a diferença é grande. Para isso existe o <b>tamanho de efeito</b>, que nos três artigos desta semana aparece como <b>DMP</b> (diferença média padronizada, também chamada de <i>d</i> de Cohen).",
+      "Régua prática para treino de força: perto de <b>0,2</b> é pequeno, perto de <b>0,5</b> é moderado e acima de <b>0,8</b> é grande. Abaixo de 0,1 é praticamente nada.",
+      "Sempre olhe o <b>intervalo</b> entre colchetes, por exemplo 0,15 [−0,10 a 0,40]. Ele mostra a faixa de valores compatíveis com os dados. Se o intervalo cruza o zero, o efeito pode ser nulo. Se o intervalo é muito largo, o estudo foi impreciso, e a conclusão precisa ser mais cautelosa.",
+      "Exercício desta semana: em cada artigo, procure o tamanho de efeito principal e o intervalo dele antes de ler a conclusão dos autores."
+    ]
+  },
+  "artigos": [
+    {
+      "id": "2026-11-27-parciais-alongamento",
+      "area": "biomecanica",
+      "titulo": "Amplitude parcial, ganho completo? 8 semanas de treino com amplitude parcial em músculo alongado na hipertrofia e na força dos flexores do cotovelo em pessoas treinadas",
+      "original": "Partial Range, Full Gains? The Effect of 8 Weeks of Partial Range of Motion Training at Long Muscle Lengths on Elbow Flexor Hypertrophy and Strength in Trained Individuals",
+      "autores": "Havers T, Wagner N, Held S, Geisler S, Wiewelhove T",
+      "revista": "European Journal of Sport Science",
+      "ano": 2025,
+      "ref": "25(12): e70087",
+      "doi": "10.1002/ejsc.70087",
+      "pmid": "41247250",
+      "pmc": "PMC12621570",
+      "acesso": "Texto completo grátis no PubMed Central",
+      "tipo": "Ensaio randomizado intra-sujeito (um braço em cada condição)",
+      "minutos": 12,
+      "nota": "Moderada",
+      "nivel": 2,
+      "umaLinha": "Treinar só a metade alongada da rosca deu hipertrofia parecida com a amplitude completa, com vantagem pequena na região mais distal do braço.",
+      "porque": "As “parciais no alongamento” viraram moda nas academias e nas redes. Este estudo testa a ideia em pessoas já treinadas, com registro prévio, avaliador cego e uma análise estatística cuidadosa. Ele ajuda a separar o que é promessa do que é dado.",
+      "ficha": [
+        ["Tipo de estudo", "Ensaio randomizado intra-sujeito: cada participante treinou um braço com amplitude parcial e o outro com amplitude completa. O sorteio do braço foi feito por um processo externo."],
+        ["Participantes", "13 pessoas treinadas (11 homens e 2 mulheres), com cerca de 6 anos de musculação e média de 4 a 5 treinos por semana."],
+        ["Duração", "8 semanas de treino, 2 sessões por semana (16 sessões)."],
+        ["Registro prévio", "✓ Registrado no Registro Alemão de Ensaios Clínicos (DRKS00035811)."],
+        ["Cálculo amostral", "✓ Feito antes do estudo: o desenho intra-sujeito pedia no mínimo 8 participantes."],
+        ["Cegamento", "✓ O técnico do ultrassom não sabia qual braço fazia cada condição."],
+        ["Confiabilidade das medidas", "✓ Excelente para espessura muscular (ICC acima de 0,99) e para 1RM (acima de 0,95). Mais fraca para a força isométrica a 40°."],
+        ["Financiamento e conflitos", "Sem financiamento específico e sem conflitos de interesse declarados."],
+        ["Estatística", "Modelos bayesianos com fator de Bayes e probabilidade posterior, em vez de só o valor de p."]
+      ],
+      "numeros": [
+        { "v": "+7,6%", "l": "espessura a 70% do braço com a parcial no alongamento" },
+        { "v": "+4,4%", "l": "espessura a 70% do braço com a amplitude completa" },
+        { "v": "0,10", "l": "DMP da diferença a 70%: efeito trivial a pequeno" },
+        { "v": "+28% × +22%", "l": "ganho de 1RM: completa × parcial" }
+      ],
+      "secoes": [
+        {
+          "t": "A pergunta",
+          "p": [
+            "A amplitude de movimento pode ser completa ou parcial. Uma parcial pode ficar no começo do movimento, com o músculo alongado (as chamadas parciais no alongamento), ou no fim, com o músculo encurtado.",
+            "Vários estudos já mostraram que a parcial no alongamento gera mais hipertrofia do que a parcial no encurtamento. A dúvida é se ela também supera a amplitude completa. Os resultados anteriores eram divergentes, e quase todos foram feitos com pessoas destreinadas.",
+            "Os autores queriam responder: em pessoas treinadas, a parcial no alongamento dos flexores do cotovelo gera mais hipertrofia do que a amplitude completa? A hipótese deles era que sim."
+          ]
+        },
+        {
+          "t": "Como fizeram (métodos)",
+          "p": [
+            "Cada participante fez rosca Scott unilateral numa máquina. Um braço treinou entre 0° e 70° de flexão do cotovelo (0° é o cotovelo estendido, ou seja, a metade em que o bíceps está mais alongado). O outro braço treinou a amplitude completa, de 0° a cerca de 140°. Uma trava no peso da máquina marcava o limite de 70°.",
+            "O treino foi de 5 séries por braço até a falha concentrada, entre 10 e 15 repetições, começando com 65% do 1RM. A carga era ajustada pelo número de repetições para manter todos dentro da faixa. A cadência foi de cerca de 2 segundos na descida e 1 segundo na subida, com 2 minutos de intervalo entre as séries.",
+            "Os participantes mantiveram o treino normal dos outros músculos, mas não podiam fazer treino isolado de bíceps. Foram orientados a comer cerca de 1,6 g de proteína por kg por dia.",
+            "Antes e depois, os pesquisadores mediram a espessura dos flexores do cotovelo por ultrassom em dois pontos do braço: a 50% e a 70% da distância entre o acrômio e a fossa cubital (o ponto de 70% fica mais perto do cotovelo, na região distal). Também mediram a força isométrica máxima com o cotovelo a 40° e a 100° e o 1RM na própria máquina."
+          ]
+        },
+        {
+          "t": "O que encontraram (resultados)",
+          "p": [
+            "<b>Hipertrofia:</b> os dois braços cresceram. No ponto de 50%, a espessura subiu cerca de 2,9% com a amplitude completa e 5,1% com a parcial, uma diferença considerada sem importância (fator de Bayes 2,66, evidência fraca).",
+            "No ponto de 70%, a região distal, a amplitude completa ganhou cerca de 4,4% e a parcial 7,6%. A diferença estimada foi de 0,10 cm, com intervalo de −0,10 a 0,31 cm e 83% de probabilidade de ser a favor da parcial (fator de Bayes 4,87, evidência moderada). Em tamanho de efeito, porém, a vantagem é trivial a pequena (DMP 0,10).",
+            "<b>Força:</b> o 1RM subiu mais com a amplitude completa (cerca de 28% contra 22%), o que combina com o princípio da especificidade: quem treina o movimento inteiro melhora mais no teste do movimento inteiro. A força isométrica a 100° subiu um pouco mais com a parcial (6,5% contra 3,8%). A força a 40° caiu levemente nos dois braços, mas essa medida teve a pior confiabilidade do estudo.",
+            "<b>Volume de carga:</b> o braço da parcial levantou mais carga total ao longo das semanas, porque a amplitude menor permite usar mais peso."
+          ]
+        },
+        {
+          "t": "O que os autores discutem",
+          "p": [
+            "Para os autores, o ponto central não é a amplitude em si, mas o tempo que o músculo passa sob tensão na posição alongada. Na amplitude completa, o bíceps fica alongado só em parte de cada repetição. Na parcial do começo, ele fica alongado a repetição inteira. Com o músculo alongado, a tensão passiva soma-se à ativa, e a tensão mecânica é o principal estímulo para a hipertrofia.",
+            "Eles lembram que o ganho maior de volume de carga na parcial pode explicar parte da vantagem. E que, em pessoas treinadas, a resposta tende a ser menor do que em iniciantes, o que pode explicar por que a vantagem aqui foi pequena e outros estudos com destreinados acharam diferenças maiores.",
+            "A ideia de que treinar alongado adiciona sarcômeros em série (sarcomerogênese) aparece na discussão, mas os próprios autores dizem que a evidência direta disso em humanos ainda é limitada."
+          ]
+        },
+        {
+          "t": "Conclusão",
+          "p": [
+            "As duas formas de treinar geraram hipertrofia e ganho de força. A parcial no alongamento deu uma vantagem pequena na região distal do braço, e a amplitude completa deu mais ganho de 1RM. As diferenças entre as condições foram pequenas, então as duas são opções válidas."
+          ]
+        }
+      ],
+      "limitacoes": [
+        "Amostra pequena (13 pessoas, só 2 mulheres), mesmo cumprindo o cálculo amostral. Diferenças pequenas ficam difíceis de detectar.",
+        "Apenas 8 semanas: em pessoas treinadas, o ganho de massa é lento, e parte da adaptação inicial pode ser neural.",
+        "O ultrassom mede a espessura do conjunto dos flexores do cotovelo e não separa bíceps braquial, braquial e braquiorradial.",
+        "Foi testado um único exercício (rosca Scott). Não dá para generalizar automaticamente para agachamento, supino ou outros músculos.",
+        "O braço da parcial acumulou mais volume de carga, o que mistura dois fatores na comparação.",
+        "Participantes que fizeram menos de 85% das sessões foram excluídos da análise, então o resultado vale para quem treinou com alta aderência."
+      ],
+      "aplicacao": [
+        "A parcial no alongamento é uma ferramenta válida para hipertrofia, não um atalho. Use quando fizer sentido: no fim da série, como variação, ou quando a amplitude final incomoda o aluno.",
+        "Se o objetivo inclui ganhar força no movimento completo (1RM), mantenha a amplitude completa como base. A especificidade apareceu aqui.",
+        "Para ênfase na região distal do bíceps, exercícios que carregam o músculo alongado (rosca Scott, rosca no banco inclinado) fazem sentido, com expectativa realista: a vantagem foi pequena.",
+        "Ao comparar métodos, repare no volume de carga. Uma técnica que deixa usar mais peso pode parecer melhor só por isso."
+      ],
+      "glossario": [
+        ["Amplitude de movimento (ADM)", "O quanto a articulação se move durante o exercício, medido em graus."],
+        ["Parcial no alongamento", "Repetições feitas só na parte do movimento em que o músculo está mais alongado. Em inglês, lengthened partials."],
+        ["Desenho intra-sujeito", "Cada pessoa recebe as duas condições (aqui, uma em cada braço). Reduz a influência das diferenças entre pessoas."],
+        ["Espessura muscular", "Distância entre a gordura e o osso medida no ultrassom. É um indicador indireto do tamanho do músculo."],
+        ["CVM (contração voluntária máxima)", "A maior força que a pessoa consegue fazer sem movimento articular, num ângulo fixo."],
+        ["1RM", "A maior carga levantada uma única vez com execução correta."],
+        ["Fator de Bayes", "Quantas vezes os dados são mais prováveis se houver diferença do que se não houver. Abaixo de 3 é evidência fraca, de 3 a 10 é moderada."],
+        ["Probabilidade posterior", "A probabilidade, depois de ver os dados, de que o efeito vá numa certa direção."],
+        ["Hipertrofia regional", "Crescimento diferente em regiões diferentes do mesmo músculo, por exemplo mais perto do cotovelo do que do ombro."],
+        ["Sarcomerogênese", "Adição de sarcômeros em série dentro da fibra muscular, o que aumenta o comprimento do fascículo."]
+      ],
+      "perguntas": [
+        "Por que o braço da parcial conseguiu usar mais carga, e como isso pode ter influenciado o resultado de hipertrofia?",
+        "Se você tivesse que escolher um exercício de bíceps para um aluno avançado com pouca evolução, como usaria este achado sem exagerar o que ele mostra?",
+        "Quais seriam as vantagens e os riscos de repetir este estudo num exercício multiarticular, como o agachamento?"
+      ]
+    },
+    {
+      "id": "2026-11-27-metodos-avancados",
+      "area": "fisiologia",
+      "titulo": "Efeitos dos métodos avançados de prescrição do treino de força na força, na potência, na hipertrofia e no desempenho de adultos saudáveis: revisão sistemática e meta-análise em rede bayesiana",
+      "original": "The Effects of Advanced Resistance Training Prescription Methods on Strength, Power, Hypertrophy, and Performance Adaptations in Healthy Adults: A Systematic Review and Bayesian Network Meta-analysis",
+      "autores": "Cowley N, Nicholson V, Timmins R, Munteanu G, Weakley J",
+      "revista": "Sports Medicine",
+      "ano": 2026,
+      "ref": "56(8): 1955–1977",
+      "doi": "10.1007/s40279-026-02428-1",
+      "pmid": "41951916",
+      "pmc": "PMC13457283",
+      "acesso": "Texto completo grátis no PubMed Central",
+      "tipo": "Revisão sistemática com meta-análise em rede bayesiana",
+      "minutos": 15,
+      "nota": "Moderada a alta",
+      "nivel": 3,
+      "umaLinha": "Drop-set, cluster, bi-set, excêntrica acentuada e afins não superaram o treino tradicional em força, potência ou hipertrofia; o flywheel se destacou só no salto.",
+      "porque": "É a comparação mais completa até agora entre os métodos que mais se usam na sala de musculação. Tem protocolo registrado, segue o padrão PRISMA para meta-análise em rede e avaliou o risco de viés de cada estudo. A resposta ajuda a decidir quando um método avançado vale a pena.",
+      "ficha": [
+        ["Tipo de estudo", "Revisão sistemática com meta-análise em rede bayesiana (compara vários métodos ao mesmo tempo, inclusive os que nunca foram comparados diretamente)."],
+        ["Estudos incluídos", "62 estudos: 54 com força, 18 com potência, 31 com salto, 17 com hipertrofia e 16 com sprint."],
+        ["Participantes", "Adultos saudáveis de 18 a 50 anos, com média de 1,9 ano de musculação: em geral, iniciantes a intermediários."],
+        ["Registro prévio", "✓ Protocolo registrado no Open Science Framework em 17/06/2024, antes da busca."],
+        ["Padrão de relato", "✓ PRISMA-NMA. Busca em 5 bases de dados, triagem e extração feitas por dois revisores."],
+        ["Risco de viés", "Avaliado com RoB 2 por dois revisores. Nenhum estudo teve risco baixo: na força, 43 com “algumas preocupações” e 11 com risco alto; na hipertrofia, 16 e 1."],
+        ["Critérios de inclusão", "Mínimo de 6 semanas, 2 sessões por semana, treino supervisionado e mesmas variáveis entre os grupos (mesmos exercícios, cargas e repetições)."],
+        ["Financiamento e conflitos", "Não consegui ler as declarações no texto disponível. Confira no fim do PDF original."]
+      ],
+      "numeros": [
+        { "v": "62", "l": "estudos incluídos" },
+        { "v": "8", "l": "formas de treinar comparadas (tradicional + 7 avançadas)" },
+        { "v": "13 de 17", "l": "estudos de hipertrofia sem diferença entre avançado e tradicional" },
+        { "v": "85,8%", "l": "probabilidade de o flywheel ser o melhor para o salto" }
+      ],
+      "secoes": [
+        {
+          "t": "A pergunta",
+          "p": [
+            "Métodos avançados são muito vendidos como superiores ao treino tradicional. Mas existe prova de que eles geram mais adaptação no longo prazo?",
+            "A revisão comparou o treino tradicional (carga constante, descanso fixo entre séries e todas as séries de um exercício antes do próximo) com 7 métodos: <b>resistência acomodativa</b> (elásticos ou correntes), <b>sobrecarga excêntrica acentuada</b>, <b>drop-sets</b>, <b>flywheel</b> (aparelho inercial), <b>complexos de potenciação</b> (exercício pesado seguido de um explosivo), <b>redistribuição do descanso</b> (cluster sets e descanso dentro da série) e <b>bi-sets</b> (dois exercícios seguidos).",
+            "O objetivo foi ver qual deles, se algum, rende mais em força, potência, hipertrofia, salto e sprint, e o que influencia essas respostas."
+          ]
+        },
+        {
+          "t": "Como fizeram (métodos)",
+          "p": [
+            "Os autores buscaram em 5 bases de dados em junho de 2024. De 6.262 estudos triados, 159 foram lidos por completo e 62 entraram. Para entrar, o estudo precisava comparar pelo menos duas das 8 formas de treino, durar no mínimo 6 semanas, ter pelo menos 2 sessões por semana, ser supervisionado e manter iguais as outras variáveis entre os grupos.",
+            "A meta-análise em rede bayesiana junta comparações diretas (A contra B num mesmo estudo) e indiretas (A contra C e B contra C para estimar A contra B). O resultado vem como diferença média padronizada com intervalo de credibilidade de 95%. Se esse intervalo cruza o zero, não há diferença convincente.",
+            "Eles também fizeram meta-regressões para testar se idade, sexo, experiência, duração, frequência, volume e treino até a falha mudam os resultados, além de testes de consistência da rede e análises de sensibilidade.",
+            "Para hipertrofia e sprint, os dados não eram suficientes para montar a rede, então esses desfechos foram analisados de forma descritiva (revisão sistemática)."
+          ]
+        },
+        {
+          "t": "O que encontraram (resultados)",
+          "p": [
+            "<b>Força e potência:</b> nenhum método foi melhor que o tradicional, nem melhor que os outros. Todos os intervalos cruzaram o zero, então o ranking entre eles deve ser lido com muita cautela.",
+            "<b>Diferença por sexo:</b> a meta-regressão mostrou que a redistribuição do descanso (cluster sets) rendeu mais força do que o tradicional quando os estudos tinham mais mulheres (DMP 0,38, intervalo de 0,02 a 0,74). Os autores ligam isso à maior resistência à fadiga das mulheres.",
+            "<b>Salto:</b> o flywheel foi o único destaque claro, com 85,8% de probabilidade de ser o melhor método, principalmente em intervenções mais curtas e com menos volume. A redistribuição do descanso superou o flywheel quando a frequência de treino era maior.",
+            "<b>Hipertrofia:</b> dos 17 estudos, 13 não acharam diferença entre o método avançado e o tradicional. Quatro acharam vantagem para um método avançado (2 com drop-set, 1 com flywheel, 1 com complexos de potenciação), sem um padrão consistente.",
+            "<b>Sprint:</b> nenhum método foi superior de forma consistente."
+          ]
+        },
+        {
+          "t": "O que os autores discutem",
+          "p": [
+            "Para iniciantes e intermediários, quase qualquer forma bem feita de treino gera adaptação parecida. Por isso, um método avançado dificilmente mostra vantagem nesse público. A média de experiência dos participantes foi de apenas 1,9 ano.",
+            "Os métodos avançados ainda podem ser úteis: economizar tempo (bi-set), manter a qualidade e a velocidade das repetições sob fadiga (cluster), dar variação ou um estímulo novo para quem já treina há muito tempo. A escolha deve considerar o aluno, a fase do treino e as outras variáveis.",
+            "Eles pedem estudos com pessoas mais treinadas, por exemplo com mais de 5 anos de treino ou agachando pelo menos duas vezes o peso do corpo."
+          ]
+        },
+        {
+          "t": "Conclusão",
+          "p": [
+            "Em pessoas destreinadas a moderadamente treinadas, não há benefício claro dos métodos avançados sobre o treino tradicional para desenvolver força, potência, hipertrofia e sprint. O flywheel parece vantajoso para o salto. Os métodos avançados continuam sendo ferramentas válidas, desde que usados com um motivo."
+          ]
+        }
+      ],
+      "limitacoes": [
+        "Os participantes eram, em média, pouco treinados (1,9 ano). O resultado pode ser diferente em atletas ou em quem treina há muitos anos.",
+        "Muitos estudos descrevem mal o nível de treino (termos vagos como “fisicamente ativo”).",
+        "Nenhum estudo incluído teve risco de viés baixo, o que limita a confiança no conjunto.",
+        "Hipertrofia e sprint não entraram na meta-análise em rede por falta de dados, então para esses desfechos a conclusão é descritiva.",
+        "Só entraram estudos em inglês.",
+        "Intervalos largos: “sem diferença” aqui significa que os dados não mostram diferença convincente, não que os métodos sejam idênticos."
+      ],
+      "aplicacao": [
+        "Para alunos iniciantes e intermediários, a base continua sendo treino tradicional bem feito: progressão de carga, volume suficiente e séries perto da falha.",
+        "Use bi-set quando o aluno tem pouco tempo: o resultado é parecido e a sessão fica mais curta.",
+        "Cluster sets servem para manter a qualidade e a velocidade das repetições com cargas altas, e podem ser uma boa escolha para mulheres que buscam força.",
+        "Para atletas que dependem de salto, o treino inercial (flywheel) tem a melhor evidência entre os métodos comparados.",
+        "Drop-set e outros métodos podem entrar como variação ou motivação, sem prometer ao aluno que eles “hipertrofiam mais”."
+      ],
+      "glossario": [
+        ["Meta-análise em rede", "Método que compara vários tratamentos ao mesmo tempo, usando comparações diretas e indiretas entre os estudos."],
+        ["Abordagem bayesiana", "Forma de análise que dá a probabilidade de cada resultado, em vez de só dizer se é “significativo”."],
+        ["Intervalo de credibilidade (ICr)", "Na análise bayesiana, a faixa onde o efeito verdadeiro provavelmente está. Se cruza o zero, o efeito pode ser nulo."],
+        ["Meta-regressão", "Análise que testa se uma característica dos estudos (sexo, idade, duração) muda o tamanho do efeito."],
+        ["Cluster set", "Série dividida em blocos com pausas curtas no meio, por exemplo 4 blocos de 3 repetições com 20 segundos entre eles."],
+        ["Flywheel (treino inercial)", "Aparelho com um disco que gira: a força feita na subida volta na descida, o que deixa a fase excêntrica mais exigente."],
+        ["Sobrecarga excêntrica acentuada", "Usar mais carga na descida do que na subida, com liberadores de peso, elásticos ou halteres."],
+        ["Complexo de potenciação", "Fazer um exercício pesado e, em seguida, um explosivo parecido, como agachamento pesado seguido de salto."],
+        ["RoB 2", "Ferramenta da Cochrane para avaliar o risco de viés de ensaios randomizados."],
+        ["PRISMA-NMA", "Lista de itens que uma meta-análise em rede deve relatar para ser transparente."]
+      ],
+      "perguntas": [
+        "Por que é mais difícil mostrar diferença entre métodos em iniciantes do que em pessoas muito treinadas?",
+        "Num aluno com 40 minutos por treino, quais métodos você usaria e por quê, com base nesta revisão?",
+        "O que significa, na prática, quando um ranking de métodos tem todos os intervalos cruzando o zero?"
+      ]
+    },
+    {
+      "id": "2026-11-27-carboidrato-hipertrofia",
+      "area": "bioquimica",
+      "titulo": "O efeito da ingestão de carboidrato na hipertrofia muscular: revisão sistemática e meta-análise",
+      "original": "The Effect of Carbohydrate Intake on Muscle Hypertrophy: A Systematic Review and Meta-analysis",
+      "autores": "Henselmans M, Vårvik FT, Izquierdo M",
+      "revista": "Sports Medicine",
+      "ano": 2026,
+      "ref": "56(3): 691–702",
+      "doi": "10.1007/s40279-025-02341-z",
+      "pmid": "41712097",
+      "pmc": "PMC13018098",
+      "acesso": "Texto completo grátis no PubMed Central",
+      "tipo": "Revisão sistemática com meta-análise de ensaios randomizados",
+      "minutos": 12,
+      "nota": "Moderada (certeza da evidência baixa)",
+      "nivel": 2,
+      "umaLinha": "Com proteína igual entre os grupos, comer mais carboidrato não aumentou a hipertrofia de forma significativa. O que parece pesar é o total de calorias.",
+      "porque": "Toca na bioquímica do dia a dia de quem prescreve dieta e treino: glicogênio, insulina e substrato energético. O método é transparente (PRISMA, PROSPERO, RoB 2, GRADE, teste de viés de publicação) e os autores dizem com clareza o quanto a evidência ainda é fraca.",
+      "ficha": [
+        ["Tipo de estudo", "Revisão sistemática com meta-análise de efeitos aleatórios. Só entraram ensaios randomizados."],
+        ["Estudos incluídos", "11 ensaios randomizados, com média de 21 participantes cada e 8,5 semanas de duração. A maioria com homens treinados."],
+        ["Controle principal", "✓ Só entraram estudos com a mesma ingestão de proteína entre os grupos e sem outros suplementos diferentes."],
+        ["Registro prévio", "✓ PROSPERO (CRD42024589461), registrado antes da triagem dos estudos."],
+        ["Risco de viés", "RoB 2: “algumas preocupações” no geral. Um estudo teve risco alto. Qualidade TESTEX de razoável a boa (média 9,8 de 15)."],
+        ["Certeza da evidência", "GRADE baixa (2 de 4), por imprecisão e risco de viés moderado."],
+        ["Viés de publicação", "✓ Não detectado (gráfico de funil e teste de Egger, p = 0,56)."],
+        ["Financiamento e conflitos", "Não consegui ler as declarações no texto disponível; confira no PDF. O primeiro autor também é educador e consultor conhecido no meio fitness, o que não invalida o estudo, mas vale saber."]
+      ],
+      "numeros": [
+        { "v": "0,15", "l": "DMP a favor de mais carboidrato, sem significância" },
+        { "v": "−0,10 a 0,40", "l": "intervalo de confiança de 95% (cruza o zero)" },
+        { "v": "I² = 0%", "l": "os estudos concordaram entre si" },
+        { "v": "≤ 40%", "l": "queda típica do glicogênio num treino de até 10 séries por músculo" }
+      ],
+      "secoes": [
+        {
+          "t": "A pergunta",
+          "p": [
+            "Dietas ricas em carboidrato costumam ser recomendadas para hipertrofia. Os argumentos são que o carboidrato melhora o desempenho no treino, permite mais volume e estimula insulina e IGF-1.",
+            "Do ponto de vista bioquímico, porém, há motivos para duvidar. Um treino de força comum (até cerca de 10 séries por músculo) reduz o glicogênio muscular em até cerca de 40%, abaixo do nível que costuma prejudicar a contração (cerca de 250 a 300 mmol/kg de peso seco). As fibras do tipo II esvaziam mais, mas raramente a ponto de travar o treino. E, com proteína alta, a própria proteína já estimula insulina suficiente, e o carboidrato extra não aumentou a síntese nem reduziu a quebra de proteína muscular nos estudos agudos.",
+            "A pergunta foi: com a proteína igual, comer mais carboidrato aumenta a hipertrofia gerada pelo treino de força?"
+          ]
+        },
+        {
+          "t": "Como fizeram (métodos)",
+          "p": [
+            "Os autores buscaram ensaios randomizados que comparassem mais e menos carboidrato, por dieta ou suplemento, durante pelo menos 6 semanas de treino de força, em adultos saudáveis de 18 a 65 anos. Era obrigatório ter a mesma ingestão de proteína entre os grupos e medir o tamanho do músculo: ultrassom, ressonância, tomografia ou massa livre de gordura por métodos como DXA, BodPod ou bioimpedância. Medidas com fita métrica ou adipômetro foram excluídas.",
+            "Dos 1.347 registros, 11 ensaios entraram. Eles compararam, por exemplo, dieta ocidental com 55% de carboidrato contra dieta cetogênica, ou shake de proteína com e sem 50 g de carboidrato. Só 2 estudos mediram o músculo diretamente por ultrassom. Os outros usaram a massa livre de gordura do corpo todo.",
+            "Os efeitos foram combinados em diferença média padronizada. Os autores testaram a heterogeneidade, retiraram um estudo de cada vez para ver se o resultado mudava, procuraram viés de publicação e separaram subgrupos: estudos com calorias iguais e estudos com medida direta do músculo."
+          ]
+        },
+        {
+          "t": "O que encontraram (resultados)",
+          "p": [
+            "<b>Resultado principal:</b> mais carboidrato não aumentou a hipertrofia de forma significativa (DMP 0,15, intervalo de −0,10 a 0,40, p = 0,23). Os estudos foram muito parecidos entre si (I² = 0%).",
+            "<b>Robustez:</b> retirando um estudo de cada vez, o efeito ficou entre 0,08 e 0,21, sempre sem significância. Não houve sinal de viés de publicação.",
+            "<b>Subgrupos:</b> nos estudos com calorias iguais, o efeito foi o mesmo (0,15, p = 0,60). Nos 2 estudos com ultrassom, a direção até se inverteu (−0,26), mas com dados insuficientes para conclusão.",
+            "<b>Gordura corporal:</b> numa análise extra, os grupos com menos carboidrato tenderam a perder mais gordura (DMP −0,23, p = 0,09), o que sugere que eles comeram menos calorias sem perceber.",
+            "<b>Leitura honesta:</b> pelo teste de equivalência, os dados são compatíveis com efeito nulo ou com um efeito positivo pequeno. Um efeito moderado parece descartado."
+          ]
+        },
+        {
+          "t": "O que os autores discutem",
+          "p": [
+            "O principal estímulo da hipertrofia é a tensão mecânica, não a disponibilidade de substrato. Como um treino comum não esvazia o glicogênio a ponto de limitar o desempenho, faz sentido que o carboidrato extra pouco mude o crescimento do músculo.",
+            "Há uma armadilha importante: cada grama de glicogênio é armazenada com água. Por isso, quem corta carboidrato perde “massa magra” na balança de bioimpedância ou no DXA sem perder músculo de verdade, e recupera quando volta a comer carboidrato. Num dos estudos, a massa livre de gordura subiu 4,8% em uma única semana de volta do carboidrato.",
+            "Outra armadilha: dietas pobres em carboidrato costumam reduzir a fome e as calorias de forma espontânea. Assim, parte da diferença que aparece em alguns estudos pode vir das calorias, e não do carboidrato em si.",
+            "Na prática, uma dieta com mais carboidrato pode ajudar quem precisa ficar em superávit calórico, porque facilita comer o suficiente."
+          ]
+        },
+        {
+          "t": "Conclusão",
+          "p": [
+            "Mais carboidrato, por si só, não parece aumentar a hipertrofia, desde que as calorias e a proteína estejam adequadas. A certeza da evidência é baixa, então a conclusão ainda pode mudar com estudos melhores."
+          ]
+        }
+      ],
+      "limitacoes": [
+        "Só 2 dos 11 estudos mediram o músculo diretamente. Os outros usaram massa livre de gordura, que sobe e desce com glicogênio e água.",
+        "O controle de calorias foi fraco em vários estudos, principalmente nos de dieta cetogênica à vontade.",
+        "Amostras pequenas (média de 21 pessoas), curta duração (8,5 semanas) e poucas mulheres.",
+        "As comparações foram bem diferentes entre si (suplemento após o treino, dieta cetogênica, dieta cíclica), juntas na mesma análise.",
+        "A avaliação de risco de viés (RoB 2) e a GRADE foram feitas só durante a revisão por pares, e os termos de busca partiram das publicações anteriores dos próprios autores.",
+        "Os treinos da maioria dos estudos não eram de volume muito alto. Em sessões muito longas ou em quem também faz endurance, o carboidrato pode pesar mais."
+      ],
+      "aplicacao": [
+        "Para hipertrofia, priorize as calorias totais e a proteína. A quantidade de carboidrato pode seguir a preferência, a aderência e o desempenho do aluno.",
+        "Ciclo de carboidrato e estratégias parecidas podem ajudar na aderência e no desempenho, mas não espere que aumentem a hipertrofia por si só.",
+        "Ao avaliar um aluno que cortou carboidrato, lembre que a queda de massa magra na bioimpedância pode ser glicogênio e água, não músculo perdido.",
+        "Em quem tem dificuldade de comer o suficiente para ganhar massa, mais carboidrato pode facilitar o superávit.",
+        "Em treinos de volume muito alto ou com muito aeróbio junto, o carboidrato continua importante para o desempenho, e esta revisão não testou esse cenário."
+      ],
+      "glossario": [
+        ["Glicogênio muscular", "A forma como o músculo guarda glicose. É o principal combustível das séries intensas."],
+        ["Fibras do tipo II", "Fibras rápidas, que produzem mais força e gastam mais glicogênio."],
+        ["Massa livre de gordura (MLG)", "Tudo que não é gordura: músculo, água, glicogênio, órgãos e ossos."],
+        ["Isocalórico", "Grupos comendo a mesma quantidade de calorias."],
+        ["Isonitrogenado", "Grupos comendo a mesma quantidade de proteína."],
+        ["Dieta cetogênica", "Dieta com tão pouco carboidrato (cerca de 5% das calorias) que o corpo passa a produzir corpos cetônicos."],
+        ["Heterogeneidade (I²)", "O quanto os resultados dos estudos diferem entre si. 0% significa que eles concordam."],
+        ["Intervalo de predição", "A faixa onde provavelmente cairia o resultado de um estudo novo. Aqui foi de −0,19 a 0,49."],
+        ["GRADE", "Sistema que classifica a certeza da evidência em alta, moderada, baixa ou muito baixa."],
+        ["Teste de Egger", "Teste estatístico que procura sinais de viés de publicação."]
+      ],
+      "perguntas": [
+        "Por que um treino de 10 séries por músculo dificilmente esvazia o glicogênio a ponto de prejudicar a hipertrofia?",
+        "Como o glicogênio e a água podem enganar a bioimpedância e o DXA na avaliação de um aluno?",
+        "Que tipo de aluno ainda se beneficiaria de mais carboidrato, mesmo com este resultado?"
+      ]
+    }
+  ]
+}
