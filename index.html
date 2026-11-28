@@ -426,11 +426,23 @@ async function estadoPush() {
   mostrarRegistro(sub, id);
 }
 function mostrarRegistro(sub, id) {
-  const corpo = JSON.stringify({ id, nome: nomeAparelho(), inscricao: sub.toJSON() });
-  const url = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent('Aparelho: ' + nomeAparelho())}&labels=aparelho&body=${encodeURIComponent('Registro automático de aparelho para os avisos. Não edite.\n\n```json\n' + corpo + '\n```')}`;
-  $('#botoesPush').innerHTML = `<a class="btn prim" href="${url}" target="_blank" rel="noopener">Registrar pelo GitHub</a><button class="btn line" id="copiar">Copiar código</button><button class="btn line" id="reconferir">Já registrei</button>`;
-  $('#codigoPush').innerHTML = `<ol class="passos"><li>Toque em <b>Registrar pelo GitHub</b> e depois em <b>Submit new issue</b> (precisa estar logado no GitHub como dono do repositório).</li><li>Em cerca de 1 minuto chega uma notificação de teste.</li></ol><p style="font-size:13.5px;color:var(--ink3);margin:8px 0 0">Sem acesso ao GitHub neste aparelho? Toque em <b>Copiar código</b> e cole numa conversa com o Claude pedindo para registrar o aparelho.</p><div class="code">${esc(corpo)}</div>`;
-  $('#copiar').onclick = async () => { try { await navigator.clipboard.writeText(corpo); toast('Código copiado'); } catch (e) { toast('Selecione o código abaixo e copie'); } };
+  // Monta o pedido de registro. O nome da pessoa ajuda a saber de quem é cada aparelho.
+  const montar = () => {
+    const quem = (($('#nomePush') || {}).value || EU.nome || '').trim().slice(0, 24);
+    const nome = quem ? `${quem} (${nomeAparelho()})` : nomeAparelho();
+    const corpo = JSON.stringify({ id, nome, inscricao: sub.toJSON() });
+    const url = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent('Aparelho: ' + nome)}&labels=aparelho&body=${encodeURIComponent('Registro automático de aparelho para os avisos. Não edite.\n\n```json\n' + corpo + '\n```')}`;
+    const msg = `Oi! Libera meu aparelho nos avisos da Leitura Científica? É só tocar no link e depois em "Create" (ou "Submit new issue"):\n\n${url}`;
+    return { corpo, url, msg };
+  };
+  const atualizar = () => { const m = montar(); $('#ghLink').href = m.url; $('#zapLink').href = 'https://wa.me/?text=' + encodeURIComponent(m.msg); };
+  if (!$('#nomePush')) $('#botoesPush').insertAdjacentHTML('beforebegin', `<label style="display:block;margin:10px 0 0;font-size:14.5px;color:var(--ink2)">Seu nome<input class="busca" id="nomePush" type="text" maxlength="24" autocomplete="given-name" placeholder="Ex.: João" value="${esc(EU.nome || '')}" style="margin-top:6px"></label>`);
+  $('#botoesPush').innerHTML = `<a class="btn prim" id="zapLink" href="#" target="_blank" rel="noopener" style="text-decoration:none">📩 Pedir liberação pelo WhatsApp</a><button class="btn line" id="copiar">Copiar pedido</button><button class="btn line" id="reconferir">Já foi liberado</button>`;
+  $('#codigoPush').innerHTML = `<ol class="passos"><li>Escreva seu nome e toque em <b>Pedir liberação pelo WhatsApp</b>. Mande a mensagem para o Matheus: ela já vai com um link pronto.</li><li>Quando ele liberar, chega uma notificação de teste em cerca de 1 minuto. Depois toque em <b>Já foi liberado</b>.</li></ol>
+    <p style="font-size:13.5px;color:var(--ink3);margin:8px 0 0">É o dono do repositório e está logado no GitHub neste aparelho? <a id="ghLink" href="#" target="_blank" rel="noopener">Registre direto pelo GitHub</a>.</p>`;
+  atualizar();
+  $('#nomePush').oninput = e => { EU.nome = e.target.value.trim().slice(0, 24); salvar(); atualizar(); };
+  $('#copiar').onclick = async () => { try { await navigator.clipboard.writeText(montar().msg); toast('Pedido copiado: cole no WhatsApp para o Matheus'); } catch (e) { toast('Não deu para copiar neste aparelho'); } };
   $('#reconferir').onclick = () => { estadoPush(); toast('Conferindo…'); };
 }
 async function ativarPush() {
