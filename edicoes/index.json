@@ -1,6 +1,55 @@
 {
- "atualizado": "2026-11-28",
+ "atualizado": "2026-11-29",
  "edicoes": [
+  {
+   "id": "2026-11-29",
+   "numero": 3,
+   "data": "2026-11-28",
+   "titulo": "Edição nº 3",
+   "chamada": "Cadeira extensora × leg press, treino guiado pelo ciclo menstrual e vitamina K2 na recuperação",
+   "dica": "Como ler um resultado “sem diferença”",
+   "artigos": [
+    {
+     "id": "2026-11-28-extensora-legpress",
+     "area": "cinesiologia",
+     "titulo": "Efeitos hipertróficos de exercício monoarticular e multiarticular: comparação direta entre cadeira extensora e leg press",
+     "umaLinha": "O leg press fez o quadríceps crescer tanto quanto a cadeira extensora e ainda trabalhou glúteo máximo e adutor magno, mas só a extensora fez o reto femoral crescer.",
+     "nota": "Moderada",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "Medicine and Science in Sports and Exercise",
+     "ano": 2026,
+     "doi": "10.1249/MSS.0000000000003957",
+     "tipo": "Ensaio intra-sujeito (uma perna em cada exercício)"
+    },
+    {
+     "id": "2026-11-28-ciclo-menstrual",
+     "area": "fisiologia",
+     "titulo": "A fase do ciclo menstrual não influencia a hipertrofia nem a força geradas pelo treino: ensaio randomizado",
+     "umaLinha": "Concentrar o volume de treino na fase folicular ou na lútea não deu mais hipertrofia nem mais força do que treinar igual o mês todo. O que pesou foi o volume total.",
+     "nota": "Moderada a alta",
+     "nivel": 3,
+     "minutos": 14,
+     "revista": "Medicine and Science in Sports and Exercise",
+     "ano": 2026,
+     "doi": "10.1249/MSS.0000000000004031",
+     "tipo": "Ensaio randomizado intra-sujeito (uma condição por perna)"
+    },
+    {
+     "id": "2026-11-28-vitamina-k2",
+     "area": "bioquimica",
+     "titulo": "Efeitos da vitamina K2 na recuperação após treino de força com dano muscular em jovens e idosos: o ensaio randomizado TAKEOVER",
+     "umaLinha": "12 semanas de vitamina K2 elevaram o nível da vitamina no sangue, mas não melhoraram a recuperação da força, a dor muscular nem a inflamação depois de um treino pesado.",
+     "nota": "Moderada",
+     "nivel": 2,
+     "minutos": 10,
+     "revista": "Medicine and Science in Sports and Exercise",
+     "ano": 2026,
+     "doi": "10.1249/MSS.0000000000003901",
+     "tipo": "Ensaio randomizado duplo-cego controlado por placebo"
+    }
+   ]
+  },
   {
    "id": "2026-11-28",
    "numero": 2,

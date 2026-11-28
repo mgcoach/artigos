@@ -1,0 +1,557 @@
+{
+  "id": "2026-11-29",
+  "numero": 3,
+  "data": "2026-11-28",
+  "titulo": "Edição nº 3",
+  "chamada": "Cadeira extensora × leg press, treino guiado pelo ciclo menstrual e vitamina K2 na recuperação",
+  "dica": {
+    "titulo": "Como ler um resultado “sem diferença”",
+    "texto": [
+      "Quando um estudo diz que “não houve diferença significativa”, isso <b>não</b> prova que as condições são iguais. Pode ser só que o estudo não teve precisão suficiente para enxergar uma diferença pequena. A frase clássica é: <i>ausência de evidência não é evidência de ausência</i>.",
+      "Para afirmar que duas coisas são <b>equivalentes</b>, o estudo precisa definir antes qual é a menor diferença que importaria na prática (o <b>SESOI</b>, menor tamanho de efeito de interesse) e mostrar que o intervalo de confiança inteiro ficou dentro dessa faixa. Isso se chama <b>teste de equivalência</b> (TOST).",
+      "Três leituras possíveis de um resultado nulo: (1) <b>equivalente</b>, quando o intervalo ficou todo dentro da faixa sem importância; (2) <b>inconclusivo</b>, quando o intervalo é largo e inclui tanto o zero quanto diferenças relevantes; (3) <b>diferente, mas pequeno</b>, quando o intervalo não cruza o zero, mas fica todo perto dele.",
+      "Exercício desta semana: o artigo do ciclo menstrual usa teste de equivalência e o da vitamina K2 não. Compare como cada um sustenta o “não fez diferença” e veja qual conclusão é mais forte."
+    ]
+  },
+  "artigos": [
+    {
+      "id": "2026-11-28-extensora-legpress",
+      "area": "cinesiologia",
+      "titulo": "Efeitos hipertróficos de exercício monoarticular e multiarticular: comparação direta entre cadeira extensora e leg press",
+      "original": "Hypertrophic Effects of Single- versus Multi-Joint Exercise: A Direct Comparison between Knee Extension and Leg Press",
+      "autores": "Kinoshita M, Maeo S, Kobayashi Y, Eihara Y, Nishizawa N, Kusagawa Y, Sugiyama T, Wakahara T, Kanehisa H, Isaka T",
+      "revista": "Medicine and Science in Sports and Exercise",
+      "ano": 2026,
+      "ref": "58(7): 1566–1580",
+      "doi": "10.1249/MSS.0000000000003957",
+      "pmid": "41630124",
+      "pmc": "PMC13215645",
+      "acesso": "Texto completo grátis no PubMed Central",
+      "tipo": "Ensaio intra-sujeito (uma perna em cada exercício)",
+      "minutos": 12,
+      "nota": "Moderada",
+      "nivel": 2,
+      "umaLinha": "O leg press fez o quadríceps crescer tanto quanto a cadeira extensora e ainda trabalhou glúteo máximo e adutor magno, mas só a extensora fez o reto femoral crescer.",
+      "porque": "É cinesiologia aplicada direto na escolha de exercícios: um músculo biarticular (o reto femoral) responde de forma diferente ao exercício monoarticular e ao multiarticular. O estudo mede 17 músculos por ressonância magnética, o padrão-ouro, durante 12 semanas, e confere com eletromiografia se a ativação explica o crescimento.",
+      "ficha": [
+        [
+          "Tipo de estudo",
+          "Ensaio intra-sujeito: cada participante treinou cadeira extensora com uma perna e leg press com a outra. A perna dominante e a não dominante foram alternadas entre os participantes (contrabalanceamento), mas o texto não descreve um sorteio formal."
+        ],
+        [
+          "Participantes",
+          "17 adultos destreinados (11 homens e 6 mulheres, cerca de 23 anos) no treino. Outro grupo de 11 homens fez só o teste de eletromiografia."
+        ],
+        [
+          "Duração",
+          "12 semanas, 2 sessões por semana (24 sessões). Todos completaram todas as sessões."
+        ],
+        [
+          "Registro prévio",
+          "✗ Não encontrei registro do protocolo no texto."
+        ],
+        [
+          "Cálculo amostral",
+          "✗ Não é relatado no texto."
+        ],
+        [
+          "Cegamento",
+          "✓ As imagens de ressonância foram anonimizadas e analisadas sem saber qual perna fez cada exercício."
+        ],
+        [
+          "Medida principal",
+          "✓ Volume muscular por ressonância magnética (3 T) em 17 músculos do quadril e da coxa, a medida mais precisa de tamanho muscular."
+        ],
+        [
+          "Financiamento e conflitos",
+          "Bolsa da Yamaha Motor Foundation for Sports. Os autores declaram não ter conflitos de interesse."
+        ],
+        [
+          "Estatística",
+          "Modelos lineares mistos, tamanho de efeito (g de Hedges), intervalos de confiança por bootstrap nos gráficos e correção para comparações múltiplas (Benjamini-Hochberg)."
+        ]
+      ],
+      "numeros": [
+        {
+          "v": "+13,2% × +1,1%",
+          "l": "volume do reto femoral: cadeira extensora × leg press"
+        },
+        {
+          "v": "+7,1% × +4,9%",
+          "l": "volume do quadríceps inteiro: extensora × leg press (sem diferença)"
+        },
+        {
+          "v": "+15,4%",
+          "l": "glúteo máximo com o leg press (a extensora não mudou nada)"
+        },
+        {
+          "v": "38% × 22%",
+          "l": "ativação do reto femoral (% do máximo): extensora × leg press"
+        }
+      ],
+      "secoes": [
+        {
+          "t": "A pergunta",
+          "p": [
+            "Para treinar o quadríceps femoral, o maior grupo muscular do corpo, as duas escolhas mais comuns são a cadeira extensora (monoarticular, só o joelho se move) e o leg press (multiarticular, joelho e quadril se movem juntos).",
+            "Uma meta-análise anterior achou hipertrofia parecida entre exercícios mono e multiarticulares, mas a maioria dos estudos era de membros superiores e usava medidas pouco precisas, como a circunferência do braço. Os estudos que compararam extensora com leg press ou agachamento duraram só 5 a 8 semanas e usaram ultrassom em poucos pontos.",
+            "Os autores queriam saber: qual dos dois exercícios faz crescer mais cada cabeça do quadríceps, e quais outros músculos da coxa e do quadril o leg press realmente treina? A hipótese era que a extensora daria mais hipertrofia no quadríceps (principalmente no reto femoral) e que o leg press faria crescer mais músculos no total."
+          ]
+        },
+        {
+          "t": "Como fizeram (métodos)",
+          "p": [
+            "Cada participante treinou unilateralmente, numa perna a cadeira extensora e na outra o leg press, em máquinas. Uma almofada nas costas deixou o quadril a 90° de flexão no início dos dois exercícios. O joelho se moveu de 90° até a extensão completa nos dois. No leg press, o quadril se moveu de 90° até 60°.",
+            "O treino foi de 5 séries de 10 repetições a 70% do 1RM, com 2 segundos na subida e 2 na descida (metrônomo) e 2 minutos de intervalo. Quando a pessoa completava todas as séries sem ajuda, a carga subia 5% do 1RM na sessão seguinte, o que levava as últimas séries perto da falha. Os participantes não podiam fazer outro treino de pernas.",
+            "Antes e depois, os pesquisadores mediram por ressonância magnética o volume de 17 músculos: as quatro cabeças do quadríceps, os três glúteos, os isquiotibiais, os adutores, o grácil, o sartório e o pectíneo. Também testaram o 1RM nos dois exercícios.",
+            "No experimento 2, outro grupo de 11 homens fez uma série de cada exercício com eletrodos de superfície no reto femoral, vasto lateral, vasto medial, glúteo máximo, bíceps femoral (cabeça longa) e semitendíneo. A ativação foi expressa como porcentagem da contração máxima de cada músculo."
+          ]
+        },
+        {
+          "t": "O que encontraram (resultados)",
+          "p": [
+            "<b>Reto femoral:</b> cresceu 13,2% com a cadeira extensora e só 1,1% com o leg press, uma diferença clara. Na eletromiografia, ele foi ativado a 38% do máximo na extensora e a 22% no leg press.",
+            "<b>Vastos e quadríceps inteiro:</b> o vasto lateral, o vasto medial e o vasto intermédio cresceram de forma parecida nos dois exercícios (cerca de 4% a 7%), e a ativação deles também foi igual. O quadríceps inteiro cresceu 7,1% com a extensora e 4,9% com o leg press, sem diferença estatística, porque os vastos formam cerca de 85% do volume do quadríceps.",
+            "<b>Outros músculos:</b> só o leg press fez crescer o glúteo máximo (+15,4%, g = 0,78) e o adutor magno (+6,2%). Na extensora, esses músculos praticamente não mudaram. O glúteo máximo foi ativado a 41% do máximo no leg press e a 9% na extensora. Os isquiotibiais cresceram pouco nos dois (de 1,5% a 5,3%).",
+            "<b>Volume total da perna:</b> cresceu mais com o leg press (+6,3% contra +2,8%).",
+            "<b>Força:</b> cada exercício melhorou mais o seu próprio teste. O 1RM na extensora subiu 22,4 kg na perna da extensora e 8,5 kg na do leg press; o 1RM no leg press subiu 69,7 kg na perna do leg press e 35,7 kg na da extensora."
+          ]
+        },
+        {
+          "t": "O que os autores discutem",
+          "p": [
+            "O reto femoral é <b>biarticular</b>: cruza o joelho e o quadril, estende o joelho e flexiona o quadril. No leg press, o quadril precisa estender ao mesmo tempo em que o joelho estende. Se o reto femoral se contraísse forte, ele puxaria o quadril para a flexão, contra o movimento. Por isso o sistema nervoso parece “poupar” esse músculo, e ele cresce pouco. O mesmo foi visto antes com agachamento, com remadores e ciclistas, e com a cabeça longa do tríceps braquial no supino.",
+            "Os vastos são <b>monoarticulares</b> (só cruzam o joelho), então são ativados igual nos dois exercícios. O glúteo máximo e o adutor magno trabalham como extensores do quadril, por isso só crescem quando o quadril estende sob carga.",
+            "Para os autores, o leg press é muito eficiente para quem tem pouco tempo e quer massa muscular geral nas pernas. Já a extensora é essencial quando o alvo é o reto femoral, por exemplo na prevenção de lesão (ele é a cabeça do quadríceps que mais sofre estiramento) ou na reabilitação depois da reconstrução do ligamento cruzado anterior.",
+            "Eles também notam que a eletromiografia de uma única sessão acompanhou bem o que cresceu depois de 12 semanas, mas pedem cautela ao usar só eletromiografia para escolher exercícios."
+          ]
+        },
+        {
+          "t": "Conclusão",
+          "p": [
+            "O leg press gerou hipertrofia parecida nos vastos e no quadríceps inteiro e ainda fez crescer o glúteo máximo e o adutor magno. A cadeira extensora foi necessária para fazer o reto femoral crescer. Os dois exercícios se complementam."
+          ]
+        }
+      ],
+      "limitacoes": [
+        "Participantes destreinados. Em pessoas treinadas, um estudo anterior com ultrassom achou o mesmo para o reto femoral, mas resultado diferente para o vasto lateral.",
+        "Amostra pequena (17 pessoas) e sem cálculo amostral relatado. O texto também não cita registro prévio do protocolo.",
+        "A distribuição das pernas foi contrabalanceada, mas não há descrição de sorteio formal.",
+        "O quadril ficou a 90° nos dois exercícios. Com o quadril mais estendido na extensora (reto femoral mais alongado) ou mais flexionado no leg press (glúteo mais alongado), os resultados poderiam mudar.",
+        "A eletromiografia foi feita em outro grupo, só com homens e com 50% do 1RM, carga menor que a do treino.",
+        "No desenho com uma perna em cada exercício pode haver um pouco de transferência de força para a outra perna (educação cruzada), embora isso não aconteça com a hipertrofia."
+      ],
+      "aplicacao": [
+        "Para massa muscular geral de membros inferiores com pouco tempo, o leg press é uma base eficiente: treina vastos, glúteo máximo e adutor magno de uma vez.",
+        "Se o objetivo inclui o reto femoral (estética da coxa anterior, prevenção de estiramento, retorno após cirurgia de joelho), inclua a cadeira extensora. O leg press e o agachamento não resolvem esse músculo.",
+        "O raciocínio vale para outros biarticulares: para a cabeça longa do tríceps, um exercício de extensão do cotovelo com o ombro flexionado complementa o supino.",
+        "Para o 1RM de cada exercício, a especificidade apareceu de novo: quem quer força no leg press precisa treinar o leg press."
+      ],
+      "glossario": [
+        [
+          "Exercício monoarticular",
+          "Movimento em uma só articulação, como a cadeira extensora (só o joelho)."
+        ],
+        [
+          "Exercício multiarticular",
+          "Movimento em várias articulações ao mesmo tempo, como o leg press (joelho e quadril)."
+        ],
+        [
+          "Músculo biarticular",
+          "Músculo que cruza duas articulações, como o reto femoral (quadril e joelho) e os isquiotibiais."
+        ],
+        [
+          "Reto femoral",
+          "A única cabeça do quadríceps que cruza o quadril. Estende o joelho e flexiona o quadril."
+        ],
+        [
+          "Vastos",
+          "Vasto lateral, vasto medial e vasto intermédio. Cabeças monoarticulares do quadríceps, só estendem o joelho."
+        ],
+        [
+          "Adutor magno",
+          "O maior dos adutores. Além de aduzir, funciona como extensor do quadril."
+        ],
+        [
+          "Volume muscular (ressonância)",
+          "Soma das áreas do músculo em vários cortes ao longo do comprimento. É a forma mais precisa de medir o tamanho do músculo."
+        ],
+        [
+          "Eletromiografia de superfície (EMG)",
+          "Registro da atividade elétrica do músculo por eletrodos na pele. Indica o quanto ele está sendo ativado."
+        ],
+        [
+          "%EMGmax",
+          "Ativação no exercício dividida pela ativação na contração máxima do mesmo músculo."
+        ],
+        [
+          "g de Hedges",
+          "Tamanho de efeito parecido com o d de Cohen, corrigido para amostras pequenas."
+        ]
+      ],
+      "perguntas": [
+        "Por que o reto femoral é “poupado” no leg press e no agachamento? Explique usando as ações dele no quadril e no joelho.",
+        "Como você montaria um treino de pernas de 45 minutos para um aluno que quer coxa e glúteo, usando este achado?",
+        "Que mudança na posição do quadril na cadeira extensora poderia aumentar o estímulo para o reto femoral, e por quê?"
+      ]
+    },
+    {
+      "id": "2026-11-28-ciclo-menstrual",
+      "area": "fisiologia",
+      "titulo": "A fase do ciclo menstrual não influencia a hipertrofia nem a força geradas pelo treino: ensaio randomizado",
+      "original": "Menstrual Cycle Phase Does Not Influence Training-Induced Muscle Hypertrophy or Strength: A Randomized Controlled Trial",
+      "autores": "D'Souza AC, Van Every DW, Bhinder A, Elango S, Lamont GAC, Lees MJ, Lim C, McKendry J, Newbold JP, Naphin C, Rebalka IA, Roxburgh L, Suthaharan A, Wilson BK, Phillips SM",
+      "revista": "Medicine and Science in Sports and Exercise",
+      "ano": 2026,
+      "ref": "58(10): 2255–2273",
+      "doi": "10.1249/MSS.0000000000004031",
+      "pmid": "42160459",
+      "pmc": "PMC13561106",
+      "acesso": "Texto completo grátis no PubMed Central",
+      "tipo": "Ensaio randomizado intra-sujeito (uma condição por perna)",
+      "minutos": 14,
+      "nota": "Moderada a alta",
+      "nivel": 3,
+      "umaLinha": "Concentrar o volume de treino na fase folicular ou na lútea não deu mais hipertrofia nem mais força do que treinar igual o mês todo. O que pesou foi o volume total.",
+      "porque": "O treino “guiado pelo ciclo menstrual” está em alta nas redes e chega às alunas como regra. Este é o estudo mais rigoroso até agora sobre o tema: confirmou o ciclo com dosagens hormonais e teste de ovulação, igualou o volume total entre as condições, registrou o protocolo e usou teste de equivalência para sustentar o resultado nulo.",
+      "ficha": [
+        [
+          "Tipo de estudo",
+          "Ensaio randomizado intra-sujeito: cada perna de cada participante foi sorteada por computador para uma de 4 condições, com o mesmo número de pernas direitas e esquerdas em cada uma."
+        ],
+        [
+          "Participantes",
+          "24 mulheres jovens (cerca de 21 anos), destreinadas ou recreacionalmente ativas, com ciclo regular e sem anticoncepcional hormonal nos 3 meses anteriores. Todas terminaram o estudo."
+        ],
+        [
+          "Verificação do ciclo",
+          "✓ Ciclo regular por calendário, pico de LH na urina e dosagens de estradiol e progesterona no sangue em três fases antes de começar. Durante o treino, as fases foram acompanhadas pelo teste de LH."
+        ],
+        [
+          "Duração",
+          "3 ciclos menstruais seguidos (cerca de 12 semanas). Adesão média de 96% das sessões."
+        ],
+        [
+          "Registro prévio",
+          "✓ ClinicalTrials.gov (NCT05936424). O código das análises está público no Open Science Framework."
+        ],
+        [
+          "Cálculo amostral",
+          "✓ Feito antes (12 pernas por condição), mas calculado para treino contra controle, não para a diferença entre as formas de treinar. Os autores reconhecem isso."
+        ],
+        [
+          "Cegamento",
+          "✓ Ultrassom e análises de biópsia feitos sem saber a condição. As participantes, claro, sabiam como treinavam."
+        ],
+        [
+          "Financiamento e conflitos",
+          "Financiado pelo NSERC (agência pública do Canadá). A proteína de ervilha foi doada pela FrieslandCampina. O autor sênior declara financiamento e honorários de várias empresas de nutrição, que ele detalha no artigo."
+        ],
+        [
+          "Estatística",
+          "Modelos lineares mistos por intenção de tratar, três análises de sensibilidade pré-definidas, teste de equivalência (TOST) e intervalos de confiança."
+        ]
+      ],
+      "numeros": [
+        {
+          "v": "24",
+          "l": "mulheres, com 4 condições sorteadas entre as pernas"
+        },
+        {
+          "v": "≈ 0,07 kg",
+          "l": "ganho de massa magra da coxa acima do controle, igual nas 3 formas de treino"
+        },
+        {
+          "v": "7 de 18",
+          "l": "comparações com equivalência confirmada (6 delas de massa magra)"
+        },
+        {
+          "v": "R² = 0,47",
+          "l": "quanto o volume total explicou do ganho de massa magra da coxa"
+        }
+      ],
+      "secoes": [
+        {
+          "t": "A pergunta",
+          "p": [
+            "Uma ideia popular diz que a fase folicular (do início da menstruação até a ovulação), com mais estrogênio, seria “anabólica”, e a fase lútea (depois da ovulação), com mais progesterona, seria “catabólica”. Por isso, valeria concentrar o treino pesado na primeira metade do ciclo.",
+            "Alguns estudos antigos acharam vantagem para o treino na fase folicular, mas tinham problemas sérios: identificavam a fase só pelo calendário ou pela temperatura do corpo, não igualavam o volume total entre as condições e às vezes misturavam mulheres que usavam anticoncepcional com mulheres sem.",
+            "A pergunta foi: em mulheres com ciclo regular confirmado por hormônios, concentrar o volume de treino em uma fase do ciclo gera mais hipertrofia ou força do que treinar de forma constante? A hipótese dos autores era que a fase folicular daria vantagem e a lútea, desvantagem."
+          ]
+        },
+        {
+          "t": "Como fizeram (métodos)",
+          "p": [
+            "Das 56 mulheres triadas, 24 entraram. Antes do treino, cada uma passou por um ciclo inteiro de acompanhamento com coletas de sangue no início da menstruação, perto da ovulação e no meio da fase lútea, para confirmar que o ciclo era ovulatório e normal.",
+            "Cada perna foi sorteada para uma condição: <b>controle</b> (sem treino), <b>constante</b> (3 séries por exercício o ciclo inteiro), <b>volume alto na folicular</b> (5 séries na folicular e 1 série na lútea) ou <b>volume alto na lútea</b> (o inverso). Os exercícios foram leg press inclinado e cadeira extensora unilaterais, 2 vezes por semana, todas as séries até a falha, entre 8 e 12 repetições. O total de séries por ciclo foi igual nas três condições de treino (cerca de 24).",
+            "Todas as sessões foram supervisionadas. Depois de cada treino, as participantes tomavam 30 g de proteína de ervilha.",
+            "As medidas foram feitas sempre no início da menstruação, antes e depois: massa magra da coxa por DXA (desfecho principal), área de secção transversa do vasto lateral por ultrassom, massa livre de gordura da perna por bioimpedância, biópsia do vasto lateral (tamanho das fibras, células satélites, capilares), 1RM no leg press e na extensora e contração isométrica máxima do joelho. Também aplicaram questionários de humor, sintomas pré-menstruais, fadiga e esforço percebido em todas as sessões."
+          ]
+        },
+        {
+          "t": "O que encontraram (resultados)",
+          "p": [
+            "<b>Hipertrofia:</b> as três formas de treino aumentaram a massa magra da coxa em cerca de 0,07 kg a mais do que a perna controle, sem nenhuma diferença entre elas. A área do vasto lateral cresceu de forma parecida (2,9 a 3,4 cm² acima do controle). O teste de equivalência confirmou que as três condições são equivalentes para a massa magra (DXA e bioimpedância). Para a área do vasto lateral, ele foi inconclusivo.",
+            "<b>Força:</b> o 1RM no leg press e na extensora também subiu igual nas três formas de treino. Para a força, porém, o teste de equivalência foi quase todo inconclusivo (só uma comparação na extensora deu equivalente): o estudo não tinha precisão para descartar diferenças pequenas.",
+            "<b>Fibras e biópsia:</b> o tamanho das fibras e as células satélites não mudaram de forma diferente entre as condições. Os capilares aumentaram com o treino em todas. Uma mudança na proporção de fibras tipo I e tipo II na condição folicular desapareceu ao retirar dois valores extremos, então não é um achado confiável.",
+            "<b>O que mais pesou:</b> o volume total levantado (carga × repetições × séries) previu o ganho de massa magra (R² = 0,47), de área muscular (0,30) e de 1RM no leg press (0,39), independentemente da fase.",
+            "<b>Ciclo real:</b> mesmo com critérios rígidos, os ciclos variaram de 21 a 39 dias, e o pico de LH aconteceu entre o 10º e o 27º dia. Humor, fadiga e esforço percebido não mudaram de forma clara entre as fases."
+          ]
+        },
+        {
+          "t": "O que os autores discutem",
+          "p": [
+            "Os resultados não confirmam a ideia de que o estrogênio da fase folicular favorece o anabolismo e a progesterona da fase lútea favorece o catabolismo. Isso combina com estudos agudos do mesmo grupo que não acharam diferença na síntese nem na degradação de proteína muscular entre as fases.",
+            "Eles atribuem os achados positivos de estudos antigos a falhas de método, principalmente identificar a fase pelo calendário (a variação entre mulheres e entre ciclos é grande, como este estudo mostrou) e não igualar o volume total.",
+            "A grande variação no tamanho do ciclo também torna difícil aplicar um treino rígido por fase na prática. Ajustes pelo ciclo podem existir por preferência ou por sintomas de cada aluna, mas não são necessários para ganhar músculo e força."
+          ]
+        },
+        {
+          "t": "Conclusão",
+          "p": [
+            "Em mulheres jovens destreinadas com ciclo regular, concentrar o treino na fase folicular ou na lútea não trouxe vantagem de hipertrofia nem de força sobre o treino constante com o mesmo volume. O que importa é a aderência, a progressão de carga e o volume suficiente."
+          ]
+        }
+      ],
+      "limitacoes": [
+        "Participantes destreinadas ou só recreacionalmente ativas. Atletas e mulheres treinadas há anos podem responder diferente.",
+        "Apenas 3 ciclos e só o quadríceps, em exercícios unilaterais em máquina.",
+        "12 pernas por condição: suficiente para mostrar equivalência na massa magra, mas não para descartar pequenas diferenças de força e de área do vasto lateral (equivalência inconclusiva).",
+        "O cálculo amostral foi feito para treino contra controle, não para a diferença entre as formas de treinar.",
+        "O ciclo foi dividido só em duas fases (folicular e lútea). Subfases poderiam mostrar nuances.",
+        "Não vale automaticamente para quem usa anticoncepcional hormonal, para mulheres com ciclo irregular ou com sintomas fortes.",
+        "DXA e bioimpedância medem massa magra, não só músculo. Os autores monitoraram a hidratação para reduzir esse problema."
+      ],
+      "aplicacao": [
+        "Não é preciso montar o treino das alunas em torno da fase do ciclo para ganhar músculo e força. A base continua sendo constância, progressão de carga e volume suficiente.",
+        "Se uma aluna se sente pior em certos dias do ciclo, ajuste por sintomas e preferência dela. Isso é individualização, não uma regra fisiológica.",
+        "Desconfie de protocolos que prometem “hipertrofia acelerada” pela fase do ciclo: o melhor estudo até agora não sustenta essa promessa.",
+        "Registrar o volume total da aluna faz sentido: aqui ele explicou boa parte da hipertrofia, mais do que a fase do ciclo."
+      ],
+      "glossario": [
+        [
+          "Fase folicular",
+          "Do primeiro dia da menstruação até a ovulação. O estrogênio sobe perto do fim."
+        ],
+        [
+          "Fase lútea",
+          "Da ovulação até a menstruação seguinte. A progesterona fica alta no meio dessa fase."
+        ],
+        [
+          "Eumenorreia",
+          "Ciclo menstrual regular (21 a 35 dias) e ovulatório, sem uso de anticoncepcional hormonal."
+        ],
+        [
+          "Pico de LH",
+          "Aumento do hormônio luteinizante que antecede a ovulação. Detectado por teste de urina."
+        ],
+        [
+          "Volume total (volume de carga)",
+          "Carga × repetições × séries somadas ao longo do treino."
+        ],
+        [
+          "DXA",
+          "Densitometria por dupla emissão de raios X. Estima massa magra, gordura e osso por região do corpo."
+        ],
+        [
+          "Intenção de tratar",
+          "Análise que inclui todas as participantes sorteadas, mesmo as que tiveram desvios do protocolo."
+        ],
+        [
+          "Análise de sensibilidade",
+          "Repetir a análise com outras escolhas (por exemplo, tirando valores extremos) para ver se o resultado se mantém."
+        ],
+        [
+          "Teste de equivalência (TOST)",
+          "Teste que verifica se a diferença entre condições é menor que um limite considerado sem importância."
+        ],
+        [
+          "SESOI",
+          "Menor tamanho de efeito de interesse: a menor diferença que importaria na prática."
+        ]
+      ],
+      "perguntas": [
+        "Por que identificar a fase do ciclo só pelo calendário pode levar a conclusões erradas? Use os dados de variação de ciclo deste estudo.",
+        "O que significa a massa muscular ter dado “equivalente” e a força ter dado “inconclusivo”?",
+        "Como você explicaria esse achado para uma aluna que leu na internet que deve treinar pesado só na primeira metade do ciclo?"
+      ]
+    },
+    {
+      "id": "2026-11-28-vitamina-k2",
+      "area": "bioquimica",
+      "titulo": "Efeitos da vitamina K2 na recuperação após treino de força com dano muscular em jovens e idosos: o ensaio randomizado TAKEOVER",
+      "original": "The Effects of Vitamin K2 on Recovery from Muscle-Damaging Resistance Exercise in Young and Older Adults: The TAKEOVER Randomized Controlled Trial",
+      "autores": "Lithgow H, Johnston L, Ho F, Dunning E, Nakada S, Celis-Morales C, Hunter AM, Lees JS, Mark PB, Quinn TJ, Gray SR",
+      "revista": "Medicine and Science in Sports and Exercise",
+      "ano": 2026,
+      "ref": "58(4): 683–694",
+      "doi": "10.1249/MSS.0000000000003901",
+      "pmid": "41843412",
+      "pmc": "PMC7618900",
+      "acesso": "Texto completo grátis no PubMed Central (versão aceita do autor)",
+      "tipo": "Ensaio randomizado duplo-cego controlado por placebo",
+      "minutos": 10,
+      "nota": "Moderada",
+      "nivel": 2,
+      "umaLinha": "12 semanas de vitamina K2 elevaram o nível da vitamina no sangue, mas não melhoraram a recuperação da força, a dor muscular nem a inflamação depois de um treino pesado.",
+      "porque": "Suplementos “para recuperação” aparecem toda semana, e a vitamina K2 é um dos novos. Este estudo tem o desenho que se espera para testar suplemento: duplo-cego, com placebo, registrado, com cálculo amostral e estatístico cego. Também é um bom exemplo de como ler achados de subgrupo sem se empolgar.",
+      "ficha": [
+        [
+          "Tipo de estudo",
+          "Ensaio randomizado duplo-cego: vitamina K2 ou placebo com comprimidos idênticos. Sorteio feito por uma pessoa independente, em blocos, estratificado por idade e sexo."
+        ],
+        [
+          "Participantes",
+          "80 inscritos e 71 terminaram: 35 jovens (18 a 40 anos) e 36 idosos (65 anos ou mais), saudáveis e sem treino de força no último ano."
+        ],
+        [
+          "Intervenção",
+          "240 µg por dia de vitamina K2 na forma MK-7 (menaquinona-7) ou placebo de celulose, por 12 semanas. Adesão de 98,4% pela contagem de comprimidos."
+        ],
+        [
+          "Registro prévio",
+          "✓ ClinicalTrials.gov (NCT04676958), registrado antes do início, com protocolo publicado."
+        ],
+        [
+          "Cálculo amostral",
+          "✓ 17 por grupo em cada faixa de idade, para detectar 10% de diferença na força. Porém, o treino derrubou a força só até cerca de 7%, menos do que o previsto no cálculo."
+        ],
+        [
+          "Cegamento",
+          "✓ Participantes e pesquisadores não sabiam o grupo, e o estatístico analisou os dados sem saber a alocação."
+        ],
+        [
+          "Estatística",
+          "Regressão e modelos mistos ajustados para o valor inicial. O texto disponível mostra os efeitos principalmente em valores de p e gráficos, com poucos tamanhos de efeito e intervalos. Muitos testes sem correção para comparações múltiplas, o que os próprios autores admitem."
+        ],
+        [
+          "Financiamento e conflitos",
+          "Os comprimidos foram fornecidos pela fabricante (Kappa Bioscience), que segundo os autores não participou da coleta nem da análise. Não consegui ler as declarações de financiamento e de conflitos na versão disponível. Confira no PDF da revista."
+        ]
+      ],
+      "numeros": [
+        {
+          "v": "71",
+          "l": "participantes que terminaram (35 jovens e 36 idosos)"
+        },
+        {
+          "v": "240 µg/dia",
+          "l": "dose de vitamina K2 (MK-7) por 12 semanas"
+        },
+        {
+          "v": "0",
+          "l": "efeitos do suplemento ao longo do tempo no grupo todo (força, dor, função, inflamação)"
+        },
+        {
+          "v": "≤ 7%",
+          "l": "queda de força causada pelo treino, menor que os 10% previstos no cálculo amostral"
+        }
+      ],
+      "secoes": [
+        {
+          "t": "A pergunta",
+          "p": [
+            "Quem não está acostumado a treinar sente dor muscular tardia, perde força por alguns dias e tem um aumento de inflamação depois de um treino pesado. Isso afasta muita gente do treino de força, principalmente idosos.",
+            "A vitamina K funciona como cofator da <b>gama-carboxilação</b>, uma reação que “ativa” várias proteínas ligadas ao osso, aos vasos, ao metabolismo da glicose, à inflamação e à função neuromuscular. A vitamina K2 na forma MK-7, presente em alimentos fermentados, é a mais ativa, e a dieta ocidental costuma ter pouca.",
+            "A pergunta foi: 12 semanas de vitamina K2 melhoram a recuperação depois de um treino de força com dano muscular, em jovens e em idosos?"
+          ]
+        },
+        {
+          "t": "Como fizeram (métodos)",
+          "p": [
+            "Antes da suplementação, cada participante fez um treino para provocar dano muscular: cadeira extensora a 70% do 1RM em 5 séries de 15 repetições (2 segundos na subida e 2 na descida, 90 segundos de intervalo, com ajuda na subida quando necessário) e, em seguida, o mesmo protocolo no supino em máquina.",
+            "Os pesquisadores mediram antes do treino e 3, 24, 48 e 72 horas depois: torque máximo isométrico do joelho (desfecho principal), atividade elétrica do vasto lateral, tempo entre o sinal elétrico e o início da força (atraso eletromecânico), teste de sentar e levantar 5 vezes, dor muscular à pressão, creatina quinase (CK) e citocinas inflamatórias (IL-6, IL-10, TNF-α, IL-1Ra).",
+            "Depois vieram 12 semanas de vitamina K2 ou placebo, tomados no almoço ou jantar (a vitamina é lipossolúvel), mantendo dieta e atividade habituais. Ao fim, todo o protocolo de treino e medidas foi repetido.",
+            "Também mediram a MK-7 no sangue e marcadores da ação da vitamina K, como a forma não carboxilada da proteína Gla da matriz (dp-ucMGP) e da osteocalcina."
+          ]
+        },
+        {
+          "t": "O que encontraram (resultados)",
+          "p": [
+            "<b>A suplementação funcionou no sangue:</b> a MK-7 subiu bastante no grupo da vitamina K2, tanto em jovens quanto em idosos. A dp-ucMGP caiu só nos idosos, que começaram com valores mais altos.",
+            "<b>Resultado principal:</b> não houve efeito da vitamina K2 na recuperação da força, no teste de sentar e levantar, na dor muscular nem na inflamação. Nenhuma das interações suplemento × tempo foi significativa.",
+            "<b>Achados nos idosos (exploratórios):</b> no grupo da vitamina K2, os idosos tiveram atraso eletromecânico menor, atividade elétrica maior depois do treino e CK um pouco menor 72 horas depois. A IL-6 também teve uma interação com a idade, sem um padrão claro.",
+            "<b>Diferenças que já existiam:</b> o grupo da K2 teve menos dor e foi mais lento no sentar e levantar, mas isso apareceu só como diferença geral entre os grupos (efeito principal), sem interação com o tempo. Ou seja, não mostra um efeito da suplementação.",
+            "<b>Dano pequeno:</b> o treino derrubou a força em até cerca de 7%, menos do que os autores esperavam."
+          ]
+        },
+        {
+          "t": "O que os autores discutem",
+          "p": [
+            "Mesmo elevando a vitamina K2 no sangue, a suplementação não mudou a recuperação. Isso combina com outros ensaios em que a vitamina K2 não melhorou equilíbrio, quedas ou função física em idosos.",
+            "Eles levantam três possibilidades para o resultado nulo: o dano muscular foi pequeno (pode haver efeito em danos maiores, embora achem improvável), a maioria dos participantes não tinha falta de vitamina K, e talvez sejam necessárias doses maiores ou mais tempo.",
+            "Os achados nos idosos podem indicar melhor eficiência neuromuscular, já que proteínas dependentes de vitamina K participam da sinalização entre nervo e músculo. Mas os autores dizem com clareza que são achados exploratórios, sem correção para múltiplos testes, e que precisam ser repetidos."
+          ]
+        },
+        {
+          "t": "Conclusão",
+          "p": [
+            "Em jovens e idosos saudáveis, 12 semanas de vitamina K2 melhoraram o nível da vitamina, mas não melhoraram a recuperação da força, a dor muscular nem a inflamação depois de um treino de força. Os sinais vistos nos idosos ainda precisam ser confirmados."
+          ]
+        }
+      ],
+      "limitacoes": [
+        "O treino causou pouco dano (queda de força de até cerca de 7%), menos que os 10% usados no cálculo amostral, o que reduz a chance de mostrar algum efeito.",
+        "A maioria dos participantes não tinha deficiência de vitamina K, e a ingestão de vitamina K na dieta não foi controlada.",
+        "Muitos desfechos e momentos testados sem correção para comparações múltiplas. Os achados de subgrupo (idosos) podem ser acaso.",
+        "O texto disponível traz poucos tamanhos de efeito e intervalos de confiança: quase tudo vem como valor de p e gráfico.",
+        "Uma única dose (240 µg/dia) e uma única duração (12 semanas).",
+        "Idosos muito saudáveis. Não vale automaticamente para idosos frágeis ou com sarcopenia.",
+        "Não houve teste de equivalência, então “sem efeito” aqui quer dizer que os dados não mostraram efeito, não que o efeito seja zero."
+      ],
+      "aplicacao": [
+        "Não há base para indicar vitamina K2 como suplemento de recuperação depois do treino.",
+        "Para reduzir a dor muscular tardia em iniciantes e idosos, o que funciona é a progressão gradual de volume e intensidade nas primeiras semanas (o efeito da carga repetida).",
+        "Quando um suplemento mostrar efeito “só em um subgrupo”, trate como hipótese, não como recomendação, principalmente se houver muitos testes sem correção.",
+        "O estudo excluiu quem usava anticoagulantes como a varfarina, porque a vitamina K interfere neles. Questões de suplementação ficam com o nutricionista e o médico do aluno."
+      ],
+      "glossario": [
+        [
+          "Vitamina K2 (menaquinona, MK-7)",
+          "Forma da vitamina K presente em alimentos fermentados e produtos animais. A MK-7 é a de ação mais longa."
+        ],
+        [
+          "Gama-carboxilação",
+          "Reação que depende da vitamina K e ativa proteínas como a osteocalcina e a proteína Gla da matriz."
+        ],
+        [
+          "dp-ucMGP",
+          "Forma inativa (não carboxilada) da proteína Gla da matriz. Valores altos indicam pouca vitamina K."
+        ],
+        [
+          "Dano muscular induzido pelo exercício",
+          "Microlesões no músculo depois de um esforço não habitual, com perda de força e dor por alguns dias."
+        ],
+        [
+          "Dor muscular tardia",
+          "Dor que aparece de 24 a 72 horas depois do treino. Em inglês, DOMS."
+        ],
+        [
+          "Creatina quinase (CK)",
+          "Enzima do músculo que aparece no sangue quando há dano muscular. É um marcador indireto."
+        ],
+        [
+          "Atraso eletromecânico",
+          "Tempo entre o início da atividade elétrica do músculo e o início da força."
+        ],
+        [
+          "Duplo-cego",
+          "Nem os participantes nem os pesquisadores sabem quem recebe o suplemento e quem recebe placebo."
+        ],
+        [
+          "Randomização estratificada em blocos",
+          "Sorteio feito separadamente por subgrupos (aqui, idade e sexo), em blocos, para os grupos ficarem equilibrados."
+        ],
+        [
+          "Análise de subgrupo",
+          "Análise só em parte da amostra (aqui, os idosos). Tem mais risco de achar diferenças por acaso."
+        ]
+      ],
+      "perguntas": [
+        "Por que um treino que causa pouco dano muscular dificulta mostrar o efeito de um suplemento de recuperação?",
+        "Como você leria o achado de “menos dor no grupo da K2” sabendo que ele foi um efeito principal de grupo, sem interação com o tempo?",
+        "O que faltaria neste estudo para afirmar que a vitamina K2 realmente não tem efeito nenhum na recuperação?"
+      ]
+    }
+  ]
+}
