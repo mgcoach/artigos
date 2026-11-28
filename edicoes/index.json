@@ -1,6 +1,55 @@
 {
- "atualizado": "2026-11-27",
+ "atualizado": "2026-11-28",
  "edicoes": [
+  {
+   "id": "2026-11-28",
+   "numero": 2,
+   "data": "2026-11-28",
+   "titulo": "Edição nº 2",
+   "chamada": "Nórdico × flexora com quadril flexionado, o limite do ultrassom para medir hipertrofia e a creatina em 63 ensaios",
+   "dica": "Antes do resultado, confira como foi medido",
+   "artigos": [
+    {
+     "id": "2026-11-28-isquiotibiais-nordico-flexora",
+     "area": "cinesiologia",
+     "titulo": "A hipertrofia dos isquiotibiais depende do exercício: flexão nórdica × treino excêntrico com o músculo alongado",
+     "umaLinha": "A flexora sentada com o quadril bem flexionado fez crescer mais o bíceps femoral (cabeça longa) e o semimembranáceo; o nórdico fez crescer mais o bíceps femoral (cabeça curta) e o sartório. O total dos flexores do joelho cresceu parecido.",
+     "nota": "Moderada",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "Medicine & Science in Sports & Exercise",
+     "ano": 2024,
+     "doi": "10.1249/MSS.0000000000003490",
+     "tipo": "Ensaio controlado com sorteio entre os dois treinos (grupo controle não sorteado)"
+    },
+    {
+     "id": "2026-11-28-ultrassom-ressonancia",
+     "area": "fisiologia",
+     "titulo": "A espessura muscular no ultrassom é um índice fraco da hipertrofia medida pela ressonância magnética após o treino de força",
+     "umaLinha": "Depois de 15 semanas de treino, a espessura no ultrassom mostrou menos da metade do crescimento do quadríceps visto na ressonância, e o ganho de cada pessoa no ultrassom não tinha relação com o ganho real.",
+     "nota": "Moderada a alta",
+     "nivel": 3,
+     "minutos": 11,
+     "revista": "Medicine & Science in Sports & Exercise",
+     "ano": 2026,
+     "doi": "10.1249/MSS.0000000000004078",
+     "tipo": "Estudo de validação de medida, com dados de um ensaio randomizado de 15 semanas"
+    },
+    {
+     "id": "2026-11-28-creatina-treino-forca",
+     "area": "bioquimica",
+     "titulo": "Treino de força combinado com suplementação de creatina: meta-análise de três níveis dos efeitos na força e na composição corporal",
+     "umaLinha": "Somada ao treino, a creatina deu ganho moderado de força e pequeno de massa magra, sem mudar a massa de gordura. Corrigindo o viés de publicação, o efeito na força fica menor, mas continua.",
+     "nota": "Moderada (certeza GRADE baixa a moderada)",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "Journal of the International Society of Sports Nutrition",
+     "ano": 2026,
+     "doi": "10.1080/15502783.2026.2718316",
+     "tipo": "Revisão sistemática com meta-análise de três níveis de ensaios randomizados com placebo"
+    }
+   ]
+  },
   {
    "id": "2026-11-27",
    "numero": 1,

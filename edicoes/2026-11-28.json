@@ -1,0 +1,348 @@
+{
+  "id": "2026-11-28",
+  "numero": 2,
+  "data": "2026-11-28",
+  "titulo": "Edição nº 2",
+  "chamada": "Nórdico × flexora com quadril flexionado, o limite do ultrassom para medir hipertrofia e a creatina em 63 ensaios",
+  "dica": {
+    "titulo": "Antes do resultado, confira como foi medido",
+    "texto": [
+      "Todo resultado depende do instrumento. Um estudo pode dizer que o músculo cresceu 5%, mas a pergunta certa é: <b>5% de quê, medido como?</b> Espessura no ultrassom, área de secção transversa, volume na ressonância e massa magra no DXA ou na bioimpedância são coisas diferentes.",
+      "Pense em três níveis. A <b>ressonância magnética</b> (volume ou área do músculo inteiro) é a referência. O <b>ultrassom</b> é prático, mas a espessura é uma medida de uma só dimensão, num ponto só. A <b>massa magra</b> do corpo todo inclui água, glicogênio e órgãos, então sobe e desce sem que o músculo mude de verdade.",
+      "Desconfie também dos <b>desfechos substitutos</b>: ativação no eletromiógrafo (EMG) não é hipertrofia, e um marcador no sangue não é desempenho. Eles podem ajudar a entender o mecanismo, mas não respondem sozinhos se o treino funciona.",
+      "Exercício desta semana: em cada artigo, anote qual foi o desfecho principal, com que instrumento ele foi medido e o que esse instrumento <i>não</i> consegue ver."
+    ]
+  },
+  "artigos": [
+    {
+      "id": "2026-11-28-isquiotibiais-nordico-flexora",
+      "area": "cinesiologia",
+      "titulo": "A hipertrofia dos isquiotibiais depende do exercício: flexão nórdica × treino excêntrico com o músculo alongado",
+      "original": "Hamstrings Hypertrophy Is Specific to the Training Exercise: Nordic Hamstring versus Lengthened State Eccentric Training",
+      "autores": "Maeo S, Balshaw TG, Nin DZ, Mc Dermott EJ, Osborne T, Cooper NB, Massey GJ, Kong PW, Pain MTG, Folland JP",
+      "revista": "Medicine & Science in Sports & Exercise",
+      "ano": 2024,
+      "ref": "56(10): 1893–1905",
+      "doi": "10.1249/MSS.0000000000003490",
+      "pmid": "38857522",
+      "pmc": "PMC11419281",
+      "acesso": "Texto completo grátis no PubMed Central",
+      "tipo": "Ensaio controlado com sorteio entre os dois treinos (grupo controle não sorteado)",
+      "minutos": 13,
+      "nota": "Moderada",
+      "nivel": 2,
+      "umaLinha": "A flexora sentada com o quadril bem flexionado fez crescer mais o bíceps femoral (cabeça longa) e o semimembranáceo; o nórdico fez crescer mais o bíceps femoral (cabeça curta) e o sartório. O total dos flexores do joelho cresceu parecido.",
+      "porque": "É um estudo de cinesiologia aplicada: mostra, com ressonância magnética de sete músculos, que exercícios para a mesma ação articular (flexão do joelho) fazem crescer músculos diferentes conforme a função de cada um no quadril. Saiu em 2024, um pouco fora da janela de 12 meses, mas entrou pela medida de alta qualidade e pelo uso direto na escolha de exercícios.",
+      "ficha": [
+        ["Tipo de estudo", "Três grupos: treino excêntrico com o músculo alongado (flexora sentada modificada), flexão nórdica e controle sem treino. Os dois grupos de treino foram sorteados entre si; o controle foi formado por quem não tinha agenda para treinar, sem sorteio."],
+        ["Participantes", "48 homens jovens sem treino há pelo menos 18 meses; 42 terminaram (14 por grupo)."],
+        ["Duração", "12 semanas, 34 sessões supervisionadas."],
+        ["Medida principal", "✓ Ressonância magnética (3 T) do volume de 7 flexores do joelho, analisada sem saber o grupo de cada participante. Força medida em dinamômetro isocinético, em duas sessões repetidas antes e depois, para reduzir o erro."],
+        ["Registro prévio", "✗ Não há registro do ensaio citado no texto."],
+        ["Cálculo amostral", "✗ Não aparece no texto."],
+        ["Estatística", "ANCOVA com o valor inicial como covariável e correção para comparações múltiplas. Os resultados vêm como média ± desvio-padrão e valor de p, sem tamanho de efeito nem intervalo de confiança."],
+        ["Financiamento e conflitos", "O PubMed indica apoio de pesquisa não governamental. Não consegui ler as declarações de conflito no texto disponível; confira no PDF original."]
+      ],
+      "numeros": [
+        { "v": "+19% × +5%", "l": "bíceps femoral (cabeça longa): flexora alongada × nórdico" },
+        { "v": "+14% × ≈0%", "l": "semimembranáceo: flexora alongada × nórdico (sem mudança significativa)" },
+        { "v": "+6% × +22%", "l": "bíceps femoral (cabeça curta): flexora alongada × nórdico" },
+        { "v": "+17% × +14%", "l": "volume total dos flexores do joelho (diferença não significativa)" }
+      ],
+      "secoes": [
+        {
+          "t": "A pergunta",
+          "p": [
+            "Os isquiotibiais flexionam o joelho e, com exceção da cabeça curta do bíceps femoral, também estendem o quadril. São músculos <b>biarticulares</b>: o comprimento deles depende ao mesmo tempo do ângulo do quadril e do joelho. A lesão mais comum acontece na corrida rápida, com o quadril flexionado e o joelho estendido, ou seja, com o músculo bem alongado.",
+            "A flexão nórdica é o exercício mais estudado para prevenir lesão, mas nela o quadril fica quase estendido, então os isquiotibiais não trabalham tão alongados. Já existia evidência de que treinar a flexão do joelho com o quadril flexionado gera mais hipertrofia.",
+            "Os autores compararam diretamente as duas estratégias: em qual delas os isquiotibiais crescem mais, quais músculos crescem em cada uma e o que acontece com a força excêntrica?"
+          ]
+        },
+        {
+          "t": "Como fizeram (métodos)",
+          "p": [
+            "<b>Treino com o músculo alongado:</b> uma cadeira flexora sentada teve o encosto modificado para manter o quadril em cerca de 120° de flexão. O participante subia o peso com as duas pernas e descia com uma só, em cerca de 4 segundos, para sobrecarregar a fase excêntrica. A extensão do joelho no fim da descida foi aumentada aos poucos nas primeiras 5 semanas, para reduzir o risco de lesão.",
+            "<b>Flexão nórdica:</b> ajoelhado, com os tornozelos presos, o participante descia o tronco devagar, também em cerca de 4 segundos, até não conseguir mais controlar. Quando chegava perto do chão com controle, ganhava um colete com peso.",
+            "Os dois grupos fizeram o mesmo número de séries e repetições excêntricas (de 2 a 4 séries e de 6 a 10 repetições, aumentando ao longo das semanas), três vezes por semana na maior parte do programa.",
+            "Antes e depois, a ressonância mediu o volume de cada flexor do joelho: as duas cabeças do bíceps femoral, semitendíneo, semimembranáceo, sartório, grácil e poplíteo, além da aponeurose proximal da cabeça longa do bíceps femoral. A força foi medida em contrações excêntricas, concêntricas e isométricas."
+          ]
+        },
+        {
+          "t": "O que encontraram (resultados)",
+          "p": [
+            "<b>Total:</b> os dois treinos aumentaram o volume dos flexores do joelho de forma parecida (cerca de 17% e 14%, sem diferença significativa). O controle não mudou.",
+            "<b>O padrão mudou muito.</b> Na flexora com o quadril flexionado, cresceram mais a cabeça longa do bíceps femoral (cerca de 19% contra 5% no nórdico) e o semimembranáceo (cerca de 14% contra uma mudança não significativa). No nórdico, cresceram mais a cabeça curta do bíceps femoral (cerca de 22% contra 6%) e o sartório. O semitendíneo e o grácil cresceram bastante nos dois.",
+            "<b>Pela função:</b> somando os flexores do joelho que também estendem o quadril (cabeça longa do bíceps femoral, semitendíneo e semimembranáceo), a flexora alongada deu mais que o dobro do ganho do nórdico. Somando os que não estendem o quadril (cabeça curta, sartório, grácil e poplíteo), o nórdico deu cerca do dobro.",
+            "<b>Isquiotibiais e aponeurose:</b> o volume dos quatro isquiotibiais subiu cerca de 18% na flexora alongada e 11% no nórdico. A área da aponeurose da cabeça longa subiu cerca de 9% contra 3%.",
+            "<b>Força:</b> a força excêntrica subiu cerca de 17% na flexora alongada e 11% no nórdico, sem diferença entre os dois. A força isométrica subiu até no controle (cerca de 14%), sinal de efeito de aprendizado no teste."
+          ]
+        },
+        {
+          "t": "O que os autores discutem",
+          "p": [
+            "A explicação central é cinesiológica. Com o quadril flexionado, os isquiotibiais biarticulares trabalham alongados, e a cabeça longa do bíceps femoral e o semimembranáceo passam a contribuir mais para o torque de flexão do joelho. No nórdico, o quadril fica estendido e pouco carregado, então a cabeça curta (que só cruza o joelho) e outros flexores assumem mais trabalho.",
+            "O sartório vai no sentido contrário e reforça a ideia: ele flexiona o quadril, então fica mais alongado com o quadril estendido, como no nórdico, e cresceu mais nesse treino.",
+            "Os autores lembram que estudos de EMG costumam mostrar muita ativação da cabeça longa no nórdico, mas a hipertrofia não acompanhou. A EMG de superfície sofre com a posição dos eletrodos e com a interferência dos músculos vizinhos (cross-talk).",
+            "A aponeurose maior da cabeça longa pode, em tese, distribuir melhor a tensão e proteger contra lesão, mas isso ainda não foi provado em estudos que acompanhem atletas ao longo do tempo."
+          ]
+        },
+        {
+          "t": "Conclusão",
+          "p": [
+            "Exercícios para a mesma ação no joelho geraram padrões bem diferentes de hipertrofia, ligados à função de cada músculo no quadril. Para fazer crescer os isquiotibiais, principalmente a cabeça longa do bíceps femoral e o semimembranáceo, a flexão do joelho com o quadril flexionado foi superior ao nórdico. O total de hipertrofia dos flexores do joelho e o ganho de força excêntrica foram parecidos."
+          ]
+        }
+      ],
+      "limitacoes": [
+        "Os dois treinos diferem em várias coisas ao mesmo tempo: posição do quadril, carga externa × peso do corpo, uma × duas pernas na fase excêntrica e presença de fase concêntrica só na flexora. Não dá para atribuir tudo só ao comprimento do músculo.",
+        "O grupo controle não foi sorteado, e 3 controles perderam a ressonância por qualidade de imagem.",
+        "Sem registro prévio e sem cálculo amostral descritos. Com 14 pessoas por grupo, diferenças pequenas (como a do volume total) podem passar despercebidas.",
+        "Só homens jovens destreinados. Em atletas ou em mulheres, a resposta pode ser diferente.",
+        "Sem tamanho de efeito e intervalo de confiança: só valores de p e médias.",
+        "Ninguém se lesionou nem foi acompanhado depois. O estudo não testa prevenção de lesão; as conclusões sobre isso são hipóteses."
+      ],
+      "aplicacao": [
+        "Para hipertrofia dos isquiotibiais, priorize flexão do joelho com o quadril flexionado (flexora sentada, com o tronco inclinado à frente se a máquina permitir) e exercícios de extensão do quadril com o joelho quase estendido, como o stiff.",
+        "O nórdico continua útil para prevenção de lesão, que tem boa evidência própria, mas não espere dele a maior hipertrofia da cabeça longa do bíceps femoral.",
+        "Combinar os dois tipos de exercício cobre melhor os diferentes flexores do joelho do que repetir só um.",
+        "Ao montar um treino, pergunte em quais articulações o músculo atua e em que comprimento ele vai trabalhar. Isso muda o resultado tanto quanto o número de séries.",
+        "Progrida aos poucos a amplitude em posições muito alongadas, como fizeram os autores, principalmente em quem não está acostumado."
+      ],
+      "glossario": [
+        ["Músculo biarticular", "Músculo que cruza duas articulações. O comprimento dele depende dos ângulos das duas, como os isquiotibiais no quadril e no joelho."],
+        ["Isquiotibiais", "Bíceps femoral (cabeças longa e curta), semitendíneo e semimembranáceo, na parte de trás da coxa."],
+        ["Flexão nórdica", "Exercício em que a pessoa, ajoelhada e com os tornozelos presos, desce o tronco à frente controlando com os isquiotibiais. Em inglês, Nordic hamstring exercise."],
+        ["Treino excêntrico", "Treino que enfatiza a fase em que o músculo produz força enquanto se alonga, como na descida controlada do peso."],
+        ["Aponeurose", "Lâmina de tecido conjuntivo, parecida com um tendão achatado, onde as fibras musculares se prendem e transmitem força."],
+        ["Ressonância magnética (RM)", "Exame de imagem que permite medir o volume de cada músculo ao longo de todo o comprimento. É a referência para medir hipertrofia."],
+        ["ANCOVA", "Análise que compara grupos ajustando pelo valor inicial de cada pessoa, o que reduz a influência de quem já começou maior ou menor."],
+        ["Cross-talk", "Interferência no sinal de EMG vinda de músculos vizinhos ao que se quer medir."],
+        ["Efeito de aprendizado", "Melhora no teste causada pela prática do próprio teste, e não pelo treino."]
+      ],
+      "perguntas": [
+        "Por que o sartório cresceu mais no nórdico, se ele quase não aparece quando se pensa em “treinar posterior de coxa”?",
+        "Se você tivesse só dois exercícios para os isquiotibiais num treino de hipertrofia, quais escolheria e por quê, com base no comprimento do músculo em cada um?",
+        "Quais diferenças entre os dois treinos, além da posição do quadril, poderiam explicar parte do resultado? Como você desenharia um estudo para isolar só o ângulo do quadril?"
+      ]
+    },
+    {
+      "id": "2026-11-28-ultrassom-ressonancia",
+      "area": "fisiologia",
+      "titulo": "A espessura muscular no ultrassom é um índice fraco da hipertrofia medida pela ressonância magnética após o treino de força",
+      "original": "Ultrasound Muscle Thickness Is a Poor Index of Criterion Magnetic Resonance Imaging Measures of Resistance Training-Induced Muscle Growth",
+      "autores": "Balshaw TG, Funnell MP, McDermott EJ, Maden-Wilkinson TM, James LJ, Folland JP",
+      "revista": "Medicine & Science in Sports & Exercise",
+      "ano": 2026,
+      "ref": "58(11): 2466–2476",
+      "doi": "10.1249/MSS.0000000000004078",
+      "pmid": "42406582",
+      "pmc": "PMC13652124",
+      "acesso": "Texto completo grátis no PubMed Central",
+      "tipo": "Estudo de validação de medida, com dados de um ensaio randomizado de 15 semanas",
+      "minutos": 11,
+      "nota": "Moderada a alta",
+      "nivel": 3,
+      "umaLinha": "Depois de 15 semanas de treino, a espessura no ultrassom mostrou menos da metade do crescimento do quadríceps visto na ressonância, e o ganho de cada pessoa no ultrassom não tinha relação com o ganho real.",
+      "porque": "Boa parte dos estudos de hipertrofia, inclusive o artigo de parciais da Edição nº 1, usa espessura muscular no ultrassom. Este estudo testa essa medida contra a referência (ressonância) num grupo grande e num treino longo. Ele muda a forma de ler quase toda a literatura de hipertrofia.",
+      "ficha": [
+        ["Tipo de estudo", "Validação de medida: compara a mudança na espessura (ultrassom) com a mudança na área de secção transversa e no volume (ressonância) nas mesmas pessoas."],
+        ["Participantes", "52 homens jovens sem treino de força há mais de 18 meses; 39 terminaram."],
+        ["Treino", "15 semanas, 3 vezes por semana (45 sessões supervisionadas): cadeira extensora unilateral, flexora sentada e leg press 45°, de cerca de 12 a 6 repetições máximas."],
+        ["Origem dos dados", "Reanálise de um ensaio randomizado sobre um suplemento de peptídeo de colágeno × placebo. Como os dois grupos cresceram, foram analisados juntos."],
+        ["Confiabilidade", "✓ Testada antes, em 9 pessoas: variação entre dias abaixo de 2,5% na ressonância e de 1,6% a 4,2% no ultrassom."],
+        ["Cegamento", "◐ As imagens foram analisadas sem identificação do participante, mas o avaliador sabia se a imagem era de antes ou de depois."],
+        ["Estatística", "✓ Diferença média com intervalo de confiança de 95%, erro quadrático médio e correlações com correção para múltiplas comparações (Benjamini-Hochberg)."],
+        ["Financiamento e conflitos", "Financiado em parte pelo Collagen Research Institute (Alemanha), por causa do ensaio original. Nenhum conflito declarado. Um dos autores é ligado a uma empresa (Emles Bioventures)."]
+      ],
+      "numeros": [
+        { "v": "+4,3%", "l": "espessura do quadríceps no ultrassom" },
+        { "v": "+12,4%", "l": "volume do quadríceps na ressonância" },
+        { "v": "−7,3%", "l": "subestimação média do ultrassom × área na ressonância [−10,8 a −3,8]" },
+        { "v": "r ≈ −0,1", "l": "relação entre o ganho de cada pessoa no ultrassom e na ressonância: nenhuma" }
+      ],
+      "secoes": [
+        {
+          "t": "A pergunta",
+          "p": [
+            "A ressonância magnética é a referência para medir o tamanho do músculo, mas é cara e pouco acessível. Por isso, muitos estudos usam o ultrassom e medem a <b>espessura muscular</b>: a distância entre as duas aponeuroses num ponto do músculo.",
+            "Já se sabia que, numa foto de um momento só, a espessura se relaciona razoavelmente com o tamanho do músculo. Mas o que interessa num estudo de treino é a <b>mudança</b>, que costuma ser pequena (de 5% a 15%). Medir uma mudança pequena exige muito mais precisão do que medir um tamanho.",
+            "A pergunta foi: a mudança de espessura no ultrassom acompanha a mudança de área e de volume na ressonância, no grupo e em cada pessoa, no quadríceps e em cada um dos seus quatro músculos?"
+          ]
+        },
+        {
+          "t": "Como fizeram (métodos)",
+          "p": [
+            "Os 39 participantes treinaram as pernas por 15 semanas. Antes e depois, fizeram ultrassom e ressonância da coxa dominante.",
+            "No ultrassom, a espessura de cada músculo (vasto lateral, vasto intermédio, vasto medial e reto femoral) foi medida em 2 ou 3 pontos de cada imagem, em locais escolhidos para coincidir com a região de maior área do músculo. A soma dos quatro deu a espessura do quadríceps.",
+            "Na ressonância, cada músculo foi contornado a cada 15 mm ao longo de todo o comprimento. Assim, os autores calcularam a <b>área de secção transversa máxima</b> e o <b>volume</b> de cada músculo e do quadríceps.",
+            "Eles compararam as mudanças em porcentagem no grupo, calcularam quanto o ultrassom errava em média e para cada pessoa e testaram se quem cresceu mais no ultrassom também cresceu mais na ressonância."
+          ]
+        },
+        {
+          "t": "O que encontraram (resultados)",
+          "p": [
+            "<b>Todos cresceram de verdade:</b> na ressonância, o volume do quadríceps subiu cerca de 12,4% e a área máxima cerca de 11,9%, com aumento em todos os quatro músculos.",
+            "<b>O ultrassom viu bem menos:</b> a espessura do quadríceps subiu só cerca de 4,3%. Em média, o ultrassom ficou cerca de 7 pontos percentuais abaixo da ressonância, ou seja, mostrou menos da metade do crescimento. No vasto lateral, o músculo mais usado nos estudos, a subestimação foi de cerca de 10 pontos. No vasto medial, a espessura nem mudou de forma significativa, embora a área tenha subido cerca de 13%.",
+            "No reto femoral e no vasto intermédio, a diferença entre os métodos não foi significativa.",
+            "<b>Para cada pessoa, o erro foi enorme:</b> o erro médio individual (cerca de 13% no quadríceps) foi maior do que o próprio crescimento medido na ressonância.",
+            "<b>Nenhuma relação:</b> o quanto cada pessoa cresceu no ultrassom não tinha relação com o quanto ela cresceu na ressonância, em nenhum músculo, nem em valores absolutos nem em porcentagem. Antes do treino, porém, a espessura e o tamanho do músculo se relacionavam de forma moderada."
+          ]
+        },
+        {
+          "t": "O que os autores discutem",
+          "p": [
+            "A explicação mais provável é geométrica. A espessura é uma medida de uma dimensão só, enquanto a hipertrofia acontece em três: o músculo engrossa, alarga e pode até mudar de forma em regiões diferentes. Num cilindro simples, a área cresce com o quadrado do raio, então a espessura sempre subestimaria a área.",
+            "A confiabilidade não é o problema: as duas medidas se repetiam bem de um dia para o outro. Ou seja, o ultrassom mede a espessura com precisão, mas a espessura não representa bem o crescimento do músculo.",
+            "Os autores citam estudos em que a <b>área</b> medida por ultrassom panorâmico acompanhou bem a ressonância. Isso sugere que o problema está em medir só a espessura, e não no ultrassom em si.",
+            "Eles recomendam cautela ao interpretar estudos com espessura e dizem que revisões não deveriam tratar espessura e volume como medidas equivalentes."
+          ]
+        },
+        {
+          "t": "Conclusão",
+          "p": [
+            "A mudança na espessura muscular medida por ultrassom subestimou bastante a hipertrofia do quadríceps e não teve relação com o crescimento real de cada pessoa. É preciso muita cautela ao usar ou interpretar essa medida em estudos de treino."
+          ]
+        }
+      ],
+      "limitacoes": [
+        "Os pontos do ultrassom e da ressonância não eram exatamente os mesmos, e a posição do corpo era diferente (sentado com o joelho flexionado × deitado com o joelho estendido).",
+        "Só homens jovens destreinados e só o quadríceps. Precisa ser repetido em mulheres, em treinados e em outros músculos.",
+        "Os dados vieram de um ensaio sobre suplemento, com os grupos juntados depois. A comparação entre métodos continua válida, mas o estudo não foi desenhado do zero para isso.",
+        "O avaliador sabia se a imagem era de antes ou de depois, o que pode introduzir algum viés de medida.",
+        "Uma outra técnica de ultrassom (área panorâmica) pode ter desempenho bem melhor; este estudo não a testou."
+      ],
+      "aplicacao": [
+        "Ao ler um estudo de hipertrofia, olhe primeiro como o músculo foi medido. Espessura no ultrassom serve como pista; volume ou área na ressonância pesam muito mais.",
+        "Diferenças pequenas entre métodos de treino medidas só por espessura (como “+2% a mais”) merecem muito ceticismo.",
+        "Na prática com alunos, a espessura no ultrassom não é confiável para dizer quanto um aluno específico cresceu. Fotos padronizadas, perimetria feita sempre igual e o desempenho dão informação complementar, cada uma com seus limites.",
+        "Desconfie de revisões que juntam espessura, área e volume como se fossem a mesma coisa."
+      ],
+      "glossario": [
+        ["Espessura muscular", "Distância entre a aponeurose superficial e a profunda de um músculo, medida em um ponto da imagem de ultrassom."],
+        ["Área de secção transversa anatômica (AST)", "Área do músculo num corte perpendicular ao comprimento da coxa, como uma fatia."],
+        ["Volume muscular", "Tamanho total do músculo, calculado somando as áreas de várias fatias ao longo do comprimento."],
+        ["Medida de referência (padrão-ouro)", "O método mais exato disponível, usado para testar os outros. Aqui, a ressonância magnética."],
+        ["Validade", "O quanto um instrumento mede de fato aquilo que diz medir."],
+        ["Confiabilidade", "O quanto a medida se repete igual quando nada mudou. Uma medida pode ser confiável e ainda assim pouco válida."],
+        ["Erro quadrático médio (RMS)", "Uma forma de resumir o tamanho típico do erro de cada pessoa, sem que erros para cima e para baixo se anulem."],
+        ["Correção de Benjamini-Hochberg", "Ajuste estatístico para quando se fazem muitos testes ao mesmo tempo, reduzindo achados falsos por acaso."],
+        ["Ultrassom panorâmico", "Técnica que junta várias imagens para mostrar a área inteira do músculo, e não só a espessura num ponto."]
+      ],
+      "perguntas": [
+        "Como uma medida pode ser muito confiável (repetir o mesmo valor) e ao mesmo tempo pouco válida para medir hipertrofia?",
+        "Releia o artigo das parciais da Edição nº 1: o que muda na sua confiança naquele resultado depois de ler este estudo?",
+        "Por que a espessura se relacionava com o tamanho do músculo antes do treino, mas a mudança na espessura não se relacionava com a mudança no tamanho?"
+      ]
+    },
+    {
+      "id": "2026-11-28-creatina-treino-forca",
+      "area": "bioquimica",
+      "titulo": "Treino de força combinado com suplementação de creatina: meta-análise de três níveis dos efeitos na força e na composição corporal",
+      "original": "Resistance training combined with creatine supplementation: a three-level meta-analysis of multidimensional outcomes from strength enhancement to body composition remodeling",
+      "autores": "Wang H, Wang H, Xin X, Yi Z",
+      "revista": "Journal of the International Society of Sports Nutrition",
+      "ano": 2026,
+      "ref": "23(sup1): 2718316",
+      "doi": "10.1080/15502783.2026.2718316",
+      "pmid": "42765482",
+      "pmc": "PMC13600305",
+      "acesso": "Texto completo grátis no PubMed Central",
+      "tipo": "Revisão sistemática com meta-análise de três níveis de ensaios randomizados com placebo",
+      "minutos": 13,
+      "nota": "Moderada (certeza GRADE baixa a moderada)",
+      "nivel": 2,
+      "umaLinha": "Somada ao treino, a creatina deu ganho moderado de força e pequeno de massa magra, sem mudar a massa de gordura. Corrigindo o viés de publicação, o efeito na força fica menor, mas continua.",
+      "porque": "Creatina é o suplemento mais usado e mais estudado no treino de força, e a bioquímica dela (fosfocreatina e ressíntese de ATP) é base da disciplina. Esta revisão é grande (63 ensaios), tem protocolo registrado, avalia risco de viés e certeza da evidência e mostra com honestidade onde o efeito pode estar inflado.",
+      "ficha": [
+        ["Tipo de estudo", "Revisão sistemática com meta-análise de três níveis: permite usar vários resultados do mesmo estudo sem contar o mesmo grupo de pessoas duas vezes."],
+        ["Estudos incluídos", "63 ensaios randomizados com placebo e 1.489 participantes (970 homens, 248 mulheres e 271 sem sexo informado), de 18 a 75 anos, com 4 a 12 semanas de treino. Todos usaram creatina monoidratada."],
+        ["Registro prévio", "✓ PROSPERO (CRD420251078957). Segue o PRISMA 2020."],
+        ["Busca e seleção", "✓ 5 bases de dados até abril de 2025, triagem e extração por dois revisores. Só artigos em inglês."],
+        ["Risco de viés", "Ferramenta da Cochrane: 41 ensaios com risco baixo, 16 moderado e 6 alto."],
+        ["Certeza da evidência", "GRADE de baixa a moderada, conforme o desfecho."],
+        ["Viés de publicação", "✗ Detectado na força (teste de Egger significativo). Após a correção por trim-and-fill, o efeito cai de cerca de 0,55 para cerca de 0,35."],
+        ["Financiamento e conflitos", "Não consegui ler as declarações no texto disponível; confira no PDF. A revista pertence à ISSN, sociedade que já recomenda a creatina em posicionamento oficial, o que não invalida o estudo, mas vale saber."]
+      ],
+      "numeros": [
+        { "v": "0,54 e 0,55", "l": "efeito na força de membros superiores e inferiores (g de Hedges): moderado" },
+        { "v": "≈ 0,35", "l": "efeito na força depois da correção do viés de publicação" },
+        { "v": "0,30", "l": "efeito na massa magra [0,18 a 0,41]: pequeno a moderado" },
+        { "v": "−0,10", "l": "efeito na massa de gordura [−0,23 a 0,03]: sem diferença" }
+      ],
+      "secoes": [
+        {
+          "t": "A pergunta",
+          "p": [
+            "Cerca de 95% da creatina do corpo fica no músculo esquelético, e cerca de dois terços dela estão na forma de <b>fosfocreatina</b>. Nas séries intensas, a enzima creatina quinase transfere o fosfato da fosfocreatina para o ADP e refaz ATP em segundos. É o sistema que sustenta os primeiros segundos de esforço máximo.",
+            "Suplementar creatina aumenta o estoque de fosfocreatina. A ideia é que isso permita fazer algumas repetições a mais ou usar um pouco mais de carga, o que, somado ao longo das semanas, gera mais adaptação. A creatina também puxa água para dentro da célula, e esse aumento de volume celular pode funcionar como sinal anabólico.",
+            "As meta-análises anteriores olhavam um desfecho de cada vez ou populações específicas. Esta quis juntar tudo: força de membros superiores e inferiores, massa magra, gordura, porcentagem de gordura e peso corporal, e ver o que modifica o efeito."
+          ]
+        },
+        {
+          "t": "Como fizeram (métodos)",
+          "p": [
+            "Entraram ensaios randomizados com adultos que fizeram treino de força com creatina ou com placebo (por exemplo, maltodextrina). Foram excluídos estudos em que a creatina vinha junto com outro suplemento ativo, para isolar o efeito dela.",
+            "O efeito foi medido em g de Hedges, uma diferença média padronizada (régua: abaixo de 0,2 é pequeno, de 0,5 a 0,8 é moderado). Como muitos ensaios mediam vários desfechos, os autores usaram um modelo de <b>três níveis</b>, que separa a variação dentro de cada estudo da variação entre estudos.",
+            "Eles também testaram moderadores (idade, sexo, nível de treino, duração, frequência, dose, uso ou não de fase de saturação), retiraram estudos muito discrepantes e procuraram viés de publicação com gráfico de funil, teste de Egger e trim-and-fill."
+          ]
+        },
+        {
+          "t": "O que encontraram (resultados)",
+          "p": [
+            "<b>Força:</b> a creatina somada ao treino deu efeito moderado na força de membros superiores (g 0,54, intervalo de 0,37 a 0,71) e inferiores (g 0,55, de 0,38 a 0,71, depois de retirar um estudo muito discrepante). Mas os dois desfechos mostraram sinais de viés de publicação. Corrigindo, os efeitos ficaram em cerca de 0,36 e 0,35, ainda positivos.",
+            "<b>Massa magra:</b> efeito pequeno a moderado (g 0,30, de 0,18 a 0,41), com estudos muito parecidos entre si.",
+            "<b>Gordura:</b> nenhuma diferença na massa de gordura (g −0,10, intervalo cruzando o zero). A porcentagem de gordura caiu um pouco (g −0,14), porque a massa magra aumentou e a gordura ficou igual. O peso corporal subiu um pouco (g 0,12).",
+            "<b>Moderadores:</b> dose acima ou abaixo de 5 g por dia, fase de saturação, sexo, nível de treino, duração e frequência não mudaram o efeito de forma significativa. Só a idade apareceu: o efeito na força foi menor nos estudos com adultos de 45 a 59 anos, mas esse grupo tinha só 4 resultados e 108 pessoas, então os próprios autores tratam isso como hipótese."
+          ]
+        },
+        {
+          "t": "O que os autores discutem",
+          "p": [
+            "O ganho de força combina com o mecanismo: mais fosfocreatina, ressíntese de ATP mais rápida entre as séries e um pouco mais de trabalho por sessão.",
+            "Sobre a massa magra, eles reconhecem um ponto bioquímico importante: parte do ganho, principalmente na primeira semana (cerca de 0,5 a 1,5 kg), é água dentro da célula. Como os ensaios quase não mediram água intracelular e extracelular, não dá para separar quanto da massa magra é tecido novo e quanto é água.",
+            "A creatina, portanto, ajuda a ganhar massa magra, não a perder gordura. A pequena queda da porcentagem de gordura é efeito de matemática: aumentou o denominador.",
+            "Na prática, uma manutenção de 3 a 5 g por dia parece suficiente. A fase de saturação acelera o enchimento dos estoques, mas não mudou o resultado final."
+          ]
+        },
+        {
+          "t": "Conclusão",
+          "p": [
+            "Somada ao treino de força, a creatina aumentou a força e a massa magra mais do que o treino sozinho, sem efeito importante na massa de gordura. O efeito real na força provavelmente é um pouco menor do que o estimado, por causa do viés de publicação, e a certeza da evidência vai de baixa a moderada."
+          ]
+        }
+      ],
+      "limitacoes": [
+        "Viés de publicação na força: estudos pequenos sem efeito provavelmente ficaram sem publicar, inflando a estimativa.",
+        "Massa magra medida por métodos que incluem água (DXA, bioimpedância e outros). Parte do “ganho de músculo” pode ser água intracelular.",
+        "Poucas mulheres (248 de 1.489) e poucos adultos de meia-idade, o que limita as conclusões por sexo e idade.",
+        "Dieta (proteína e calorias) e treino fora do programa quase não foram controlados nem relatados nos ensaios.",
+        "Muitas análises de moderadores sem correção para múltiplos testes; os achados sobre idade são exploratórios.",
+        "Só artigos em inglês, e a maioria dos ensaios durou no máximo 12 semanas."
+      ],
+      "aplicacao": [
+        "A creatina monoidratada é uma das poucas suplementações com efeito consistente na força. Uma dose diária de 3 a 5 g é suficiente para a maioria; a fase de saturação é opcional.",
+        "Ajuste a expectativa do aluno: o efeito é moderado na força e pequeno na massa magra, menor do que o efeito do próprio treino bem feito.",
+        "Avise que o peso pode subir um pouco nas primeiras semanas por água dentro do músculo. Isso não é gordura e não deve ser lido como ganho de músculo na bioimpedância.",
+        "Não use creatina como estratégia para perder gordura: o déficit calórico e a proteína continuam sendo a base.",
+        "Em atletas de categoria de peso, considere o pequeno aumento de peso na hora de planejar."
+      ],
+      "glossario": [
+        ["Fosfocreatina (PCr)", "Forma da creatina que guarda um fosfato. Doa esse fosfato para refazer ATP em esforços curtos e intensos."],
+        ["Creatina quinase", "Enzima que transfere o fosfato da fosfocreatina para o ADP, formando ATP."],
+        ["ATP", "A molécula que fornece energia direta para a contração muscular."],
+        ["g de Hedges", "Diferença média padronizada com uma correção para amostras pequenas. Lê-se como o d de Cohen."],
+        ["Meta-análise de três níveis", "Modelo que separa a variação causada pelo acaso, a variação entre resultados do mesmo estudo e a variação entre estudos diferentes."],
+        ["Intervalo de predição", "Faixa onde deve cair o resultado de um estudo novo. É mais largo que o intervalo de confiança."],
+        ["Viés de publicação", "Tendência de estudos com resultado positivo serem mais publicados do que os sem efeito, o que infla as médias."],
+        ["Trim-and-fill", "Método que estima quantos estudos “faltam” no gráfico de funil e recalcula o efeito como se eles existissem."],
+        ["Água intracelular", "Água dentro das células. A creatina aumenta essa água no músculo."],
+        ["PROSPERO", "Registro internacional onde os autores publicam o plano da revisão antes de começar."]
+      ],
+      "perguntas": [
+        "Por que a creatina pode aumentar a força ao longo das semanas se ela não “constrói músculo” diretamente?",
+        "Como você explicaria a um aluno que a balança subiu 1 kg na primeira semana de creatina, sem prometer nem negar ganho de músculo?",
+        "O efeito na força caiu de cerca de 0,55 para cerca de 0,35 depois da correção do viés de publicação. Qual dos dois números você usaria para orientar alunos, e por quê?"
+      ]
+    }
+  ]
+}
