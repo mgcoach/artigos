@@ -1,0 +1,542 @@
+{
+ "id": "2026-12-05",
+ "numero": 4,
+ "data": "2026-12-05",
+ "titulo": "Edição nº 4",
+ "chamada": "Rosca com o ombro estendido, treino até a falha com cargas leves em idosos frágeis e o custo muscular de virar vegano depois dos 65",
+ "dica": {
+  "titulo": "Quem entrou na conta? Intenção de tratar × só quem terminou",
+  "texto": [
+   "Num ensaio randomizado, o sorteio só protege contra o viés se os grupos continuarem sendo os grupos sorteados até o fim. Quando alguém abandona, se lesiona ou é tirado do estudo, a pergunta passa a ser: <b>quem entrou na análise?</b>",
+   "<b>Intenção de tratar</b> (em inglês, <i>intention-to-treat</i>, ITT): todo mundo que foi sorteado é analisado no grupo em que caiu, tenha seguido o protocolo ou não. Responde à pergunta prática “o que acontece quando eu <i>indico</i> essa estratégia?”. Costuma dar um efeito um pouco menor, mas mais realista e menos enviesado.",
+   "<b>Análise por protocolo</b> ou <b>só dos que completaram</b>: entra só quem seguiu tudo até o fim. Responde “o que acontece com quem <i>de fato faz</i>?”, mas quebra o sorteio: quem desiste raramente é igual a quem fica (pode ser quem respondia pior, sentia mais dor ou tinha menos tempo). Se as perdas forem diferentes entre os grupos, a comparação deixa de ser justa.",
+   "Na prática, confira três coisas: o fluxograma (CONSORT) com quantos foram sorteados e quantos foram analisados em cada grupo; se as perdas passaram de uns 10% a 20% ou foram desiguais entre os grupos; e se alguém foi excluído <i>depois</i> do sorteio. Exercício desta semana: compare o artigo da dieta vegana (intenção de tratar, 72 sorteados e 72 analisados) com o do treino até a falha (295 sorteados, 234 analisados) e o da rosca (30 sorteados, 24 analisados)."
+  ]
+ },
+ "artigos": [
+  {
+   "id": "2026-12-05-rosca-ombro-estendido",
+   "area": "biomecanica",
+   "titulo": "Efeito do ângulo de extensão do ombro na hipertrofia dos flexores do cotovelo na rosca no cabo",
+   "original": "The effects of shoulder extension angle on elbow flexor hypertrophy in the cable curl exercise",
+   "autores": "Larsen S, Sandvik Kristiansen B, Østerås Sandberg N, Bao Fredriksen A, van den Tillaar R, Wolf M, Swinton PA, Nygaard Falch H",
+   "revista": "Frontiers in Physiology",
+   "ano": 2026,
+   "ref": "17: 1750722",
+   "doi": "10.3389/fphys.2026.1750722",
+   "pmid": "41988507",
+   "pmc": "PMC13076143",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Ensaio randomizado intra-sujeito (um braço em cada condição)",
+   "minutos": 11,
+   "nota": "Moderada",
+   "nivel": 2,
+   "umaLinha": "Fazer a rosca no cabo com o ombro bem estendido (bíceps mais alongado) deu a mesma hipertrofia dos flexores do cotovelo que fazer com o ombro neutro, quando o perfil de resistência, a amplitude do cotovelo e o esforço foram iguais.",
+   "porque": "É biomecânica pura aplicada à escolha de exercício: o bíceps braquial é biarticular, então a posição do ombro muda o comprimento dele. A maioria dos estudos que comparou rosca inclinada com rosca Scott mudou duas coisas ao mesmo tempo (o comprimento do músculo e o perfil de resistência, isto é, onde a carga pesa mais na amplitude). Este estudo isolou só o ângulo do ombro, e por isso ajuda a separar o que é efeito do comprimento muscular e o que é efeito da curva de carga.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio intra-sujeito: o braço direito e o esquerdo de cada pessoa foram sorteados (pelo site randomizer.org) para uma das duas posições do ombro. A ordem dos braços variou entre as sessões."
+    ],
+    [
+     "Participantes",
+     "30 homens destreinados e fisicamente ativos (18 a 50 anos). 24 terminaram (média de 32 anos): 2 saíram por não cumprir o protocolo e 4 por motivos pessoais."
+    ],
+    [
+     "Duração",
+     "10 semanas, 2 sessões por semana, todas supervisionadas. Frequência média de 19,2 das 20 sessões."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no Open Science Framework antes do início. Os autores declaram três mudanças depois do piloto (entre elas, medir os flexores do cotovelo juntos em vez de bíceps e braquial separados)."
+    ],
+    [
+     "Cálculo amostral",
+     "✗ Não foi feito. Os autores dizem que recrutaram o máximo possível com os recursos que tinham e assumem que o poder estatístico pode ser limitado."
+    ],
+    [
+     "Cegamento",
+     "✗ O texto não diz se os avaliadores do ultrassom sabiam qual braço treinou em cada posição."
+    ],
+    [
+     "Medida principal",
+     "Espessura dos flexores do cotovelo (bíceps braquial + braquial) por ultrassom a 50% e 70% do comprimento do úmero. Erro típico menor que 0,54 mm e reprodutibilidade alta (ICC acima de 0,96)."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflito de interesses no texto disponível no PMC; confira no PDF da revista."
+    ],
+    [
+     "Estatística",
+     "✓ Modelos mistos bayesianos com efeito médio do tratamento, intervalos de credibilidade de 95%, fator de Bayes e uma faixa de equivalência prática definida antes (ROPE de −3% a +3%). Checklist de boas práticas bayesianas publicado como material suplementar."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+7,2% × +6,3%",
+     "l": "espessura distal (70% do úmero): ombro estendido × ombro neutro"
+    },
+    {
+     "v": "+7,9% × +9,2%",
+     "l": "espessura proximal (50% do úmero): ombro estendido × ombro neutro"
+    },
+    {
+     "v": "96% e >99%",
+     "l": "probabilidade de a diferença real estar dentro da faixa sem importância prática (proximal e distal)"
+    },
+    {
+     "v": "43 ± 11°",
+     "l": "extensão média do ombro usada na condição de ombro estendido"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "O bíceps braquial cruza o ombro e o cotovelo. Quando o ombro vai para trás (extensão), o bíceps fica mais alongado durante toda a rosca. Uma meta-análise recente sugeriu que treinar com o músculo mais alongado pode favorecer a hipertrofia da região distal, mas com pouca precisão.",
+      "Estudos anteriores compararam a rosca inclinada (ombro estendido) com a rosca Scott (ombro flexionado) e acharam diferenças regionais. O problema é que esses dois exercícios mudam também o <b>perfil de resistência</b>: na Scott, a carga pesa mais com o cotovelo estendido; na inclinada, pesa mais no meio do movimento. Assim, não dá para saber se a diferença veio do comprimento do músculo ou da curva de carga.",
+      "Os autores perguntaram: se a curva de carga e a amplitude do cotovelo forem iguais, estender o ombro ao máximo faz os flexores do cotovelo crescerem mais? A hipótese era que sim, porque o braquial (monoarticular) responderia igual nas duas posições, enquanto o bíceps cresceria mais quando alongado."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Cada participante fez rosca unilateral no cabo com os dois braços. Um braço treinou com o ombro em posição neutra (braço ao lado do tronco). O outro treinou com o ombro 5° a 10° antes da extensão máxima da pessoa, medida com goniômetro eletrônico (em média, 43°).",
+      "O cotovelo se moveu sempre de 0° a 90°. A altura da polia e a posição do corpo foram ajustadas para que as duas condições tivessem o mesmo perfil de resistência, <b>descendente</b>: mais pesado com o cotovelo estendido (músculo alongado) e mais leve perto de 90°. Um supervisor apoiava a parte de trás do cotovelo para dar estabilidade.",
+      "Foram 3 séries por braço por sessão (6 séries por semana), subindo para 8 séries por semana a partir da quinta semana. Cada série ia de 10 a 20 repetições até a falha concêntrica, com subida o mais rápido possível e descida em cerca de 2 segundos. A carga subia 0,25 kg quando a pessoa passava de 20 repetições na primeira série.",
+      "A espessura muscular foi medida por ultrassom em dois pontos do braço, duas vezes antes e duas vezes depois do treino, o que reduz o erro de medida. Os participantes podiam fazer outros exercícios de um programa padrão, mas nenhum que treinasse diretamente os flexores do cotovelo."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Hipertrofia:</b> os dois braços cresceram de forma parecida. No ponto distal, +7,2% com o ombro estendido e +6,3% com o ombro neutro. No ponto proximal, +7,9% e +9,2%.",
+      "<b>Diferença entre as condições:</b> o efeito médio ficou perto de zero nos dois pontos (proximal: −0,40 mm, intervalo de credibilidade de −1,06 a 0,26 mm; distal: 0,21 mm, de −0,25 a 0,65 mm). A probabilidade de a diferença real estar dentro da faixa sem importância prática foi de 96% no ponto proximal e de mais de 99% no distal.",
+      "<b>Força da evidência:</b> o fator de Bayes favoreceu a ausência de diferença de forma fraca no ponto proximal (0,56) e moderada no distal (0,24) e na análise conjunta dos dois pontos (0,17).",
+      "<b>Carga levantada:</b> com o ombro estendido, os participantes levantaram mais volume de carga em todas as sessões (na última, cerca de 1.715 kg contra 1.573 kg), mesmo assim sem crescer mais."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O resultado concorda com outro estudo (Attarieh e colaboradores, 2025), que também igualou o perfil de resistência entre uma rosca com o ombro estendido e uma com o ombro flexionado e não achou diferença no bíceps nem no braquial.",
+      "Para os autores, as diferenças regionais vistas em estudos de rosca inclinada contra rosca Scott provavelmente dependem mais do perfil de resistência (onde a carga pesa) do que do comprimento do bíceps em si. Quando só o comprimento muda, a vantagem não aparece.",
+      "Eles notaram, de forma informal, que alguns participantes falhavam de repente, ainda com o cotovelo se movendo rápido, em vez de ir desacelerando até parar, nas duas condições. A explicação que propõem: com o cotovelo estendido, o braço de momento da carga é grande e o braço de momento do bíceps é pequeno. Por isso, especulam que um perfil de resistência que pesa demais com o cotovelo estendido pode encerrar a série antes de o músculo chegar perto da falha de verdade, e pedem estudos para testar isso.",
+      "Com o ombro estendido, os participantes levantaram mais carga, o que combina com a ideia de que o bíceps produz mais força quando está mais alongado. Mais carga, porém, não se traduziu em mais hipertrofia."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Com o perfil de resistência, a amplitude do cotovelo e o esforço igualados, estender o ombro ao máximo na rosca no cabo não aumentou a hipertrofia dos flexores do cotovelo em homens destreinados. As duas posições funcionaram, e a escolha pode seguir a preferência da pessoa. Os autores pedem que o resultado seja visto como preliminar."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Sem cálculo amostral e com 24 pessoas no fim. Os intervalos de credibilidade ainda são largos o bastante para não descartar uma diferença pequena.",
+    "O ultrassom mediu os flexores do cotovelo juntos. Não dá para saber se o bíceps braquial e o braquial responderam de forma diferente, que era justamente a hipótese do estudo.",
+    "Espessura em dois pontos é um índice limitado do crescimento do músculo inteiro (veja o artigo da Edição nº 2 sobre ultrassom × ressonância).",
+    "Só homens destreinados, por 10 semanas. Pessoas treinadas e mulheres podem responder diferente.",
+    "O ângulo do ombro variou um pouco ao longo das séries, e a elevação e rotação da escápula foram permitidas.",
+    "O texto não descreve cegamento dos avaliadores, e as declarações de financiamento e conflitos não estavam no texto disponível."
+   ],
+   "aplicacao": [
+    "Para hipertrofia geral dos flexores do cotovelo, rosca com o ombro neutro ou estendido funciona: escolha pela preferência, conforto do ombro e equipamento disponível.",
+    "Se a ideia é variar exercícios para atingir regiões ou músculos diferentes, mude o <b>perfil de resistência</b> (onde a carga pesa mais), não só a posição do ombro. Outro estudo de 2026 (Kobayashi e colaboradores, J Sports Sci), que comparou rosca inclinada com rosca Scott sem igualar a curva de carga e mediu com ressonância, achou diferenças pequenas entre bíceps e braquial.",
+    "Cuidado com montagens de cabo que pesam demais com o cotovelo estendido: os autores suspeitam que isso faz a série acabar de repente, antes de o músculo chegar perto da falha. Um perfil um pouco mais suave nessa posição pode render séries mais completas (é uma hipótese, ainda não testada).",
+    "Mais carga na barra não significa mais estímulo: o braço com o ombro estendido levantou mais e cresceu igual."
+   ],
+   "glossario": [
+    [
+     "Músculo biarticular",
+     "Músculo que cruza duas articulações. O bíceps braquial cruza o ombro e o cotovelo."
+    ],
+    [
+     "Flexores do cotovelo",
+     "Bíceps braquial, braquial e braquiorradial. Aqui o ultrassom mediu bíceps + braquial juntos."
+    ],
+    [
+     "Braquial",
+     "Músculo monoarticular, abaixo do bíceps, que só cruza o cotovelo. A posição do ombro não muda o comprimento dele."
+    ],
+    [
+     "Perfil de resistência",
+     "Como o torque exigido pela carga muda ao longo da amplitude. Depende da direção do cabo ou da gravidade em relação ao segmento."
+    ],
+    [
+     "Braço de momento",
+     "Distância perpendicular entre a linha da força e o centro da articulação. Quanto maior, mais torque a mesma força gera."
+    ],
+    [
+     "Ensaio intra-sujeito",
+     "Cada pessoa recebe as duas condições (aqui, um braço em cada), servindo de controle para si mesma."
+    ],
+    [
+     "Intervalo de credibilidade (CrI)",
+     "Na estatística bayesiana, a faixa onde o valor real provavelmente está, dado o modelo e os dados. Parecido com o intervalo de confiança, mas lido como probabilidade."
+    ],
+    [
+     "Fator de Bayes (BF)",
+     "Quantas vezes os dados são mais compatíveis com uma hipótese do que com a outra. Abaixo de 1 favorece “sem diferença”; abaixo de 1/3, de forma moderada."
+    ],
+    [
+     "ROPE",
+     "Região de equivalência prática: faixa de diferenças pequenas demais para importar (aqui, de −3% a +3%)."
+    ]
+   ],
+   "perguntas": [
+    "Por que igualar o perfil de resistência é essencial para testar o efeito do comprimento muscular? O que ficaria confundido se não fosse igualado?",
+    "O braço com o ombro estendido levantou mais carga e cresceu igual. O que isso diz sobre usar a carga levantada como medida do estímulo de hipertrofia?",
+    "Como você montaria a rosca no cabo de um aluno para que ele não falhe logo no início da subida?"
+   ]
+  },
+  {
+   "id": "2026-12-05-falha-intensidade-idosos",
+   "area": "fisiologia",
+   "titulo": "Treino de força até a falha melhora a força e o desempenho de idosos frágeis independentemente da intensidade",
+   "original": "Resistance Training to Failure Improves Strength and Performance in Frail Older Adults Regardless of Intensity",
+   "autores": "Benali M, Biersteker EJM, van den Helder J, Twisk J, Tieland M, Schoufour JD, Weijs PJM",
+   "revista": "Journal of Cachexia, Sarcopenia and Muscle",
+   "ano": 2026,
+   "ref": "17(6): e70445",
+   "doi": "10.1002/jcsm.70445",
+   "pmid": "43095819",
+   "pmc": "PMC13810346",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Ensaio clínico randomizado (13 níveis de intensidade sorteados)",
+   "minutos": 13,
+   "nota": "Moderada",
+   "nivel": 2,
+   "umaLinha": "Em 12 semanas, idosos frágeis que treinaram até a falha ganharam em média de 20 a 28 kg no leg press em todas as faixas de carga entre 25% e 80% do 1RM. Nenhuma intensidade foi claramente a melhor, e as faixas de 25% a 35% e de 55% a 65% chegaram a render um pouco mais que a de 70% a 80%.",
+   "porque": "As diretrizes costumam indicar carga alta (70% a 80% do 1RM ou mais) para ganhar força, mas muitos idosos frágeis não toleram isso. Este é um ensaio grande (295 pessoas sorteadas) que testou 13 intensidades diferentes, todas levadas até a falha, com avaliador cego. A mensagem central para a fisiologia do treino é que o <b>esforço</b> (o quanto a série chega perto da falha) pode pesar mais do que a carga em si, pelo menos nessa população.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio randomizado em duas etapas (estudo TEAMS): primeiro sorteio da intensidade (13 níveis, de 20% a 80% do 1RM, de 5 em 5%); depois sorteio de receber ou não uma intervenção de proteína. Sequência gerada por computador e aplicada por pesquisador independente."
+    ],
+    [
+     "Participantes",
+     "295 idosos frágeis que moram na comunidade (média de 74 anos, 69% mulheres, 89% com duas ou mais doenças crônicas). O grupo de 20% (24 pessoas) foi excluído depois do sorteio porque não conseguia chegar à falha em 10 minutos. Mais 37 saíram durante o estudo. 234 entraram na análise principal."
+    ],
+    [
+     "Duração",
+     "12 semanas, 2 sessões por semana, em pequenos grupos com orientação individual de um treinador."
+    ],
+    [
+     "Registro prévio",
+     "✓ Registrado na plataforma internacional de ensaios clínicos (NL-OMON54919) em fevereiro de 2021, com protocolo publicado e plano de análise disponível."
+    ],
+    [
+     "Cálculo amostral",
+     "⚠️ Existe, mas foi feito para a comparação com e sem proteína, não para comparar intensidades. As comparações entre intensidades devem ser lidas com cautela (os próprios autores dizem isso)."
+    ],
+    [
+     "Cegamento",
+     "✓ O avaliador do desfecho principal não sabia a intensidade nem o grupo de proteína. ✓ Os participantes não sabiam a intensidade sorteada. Os treinadores sabiam."
+    ],
+    [
+     "Medida principal",
+     "1RM no leg press, com sessão de familiarização uma semana antes do teste oficial. Secundários: 1RM na cadeira extensora, bateria SPPB, velocidade de marcha em 4 m e testes de sentar e levantar."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Conselho de Pesquisa da Holanda (NWO). Apoio em dinheiro e em produtos de duas empresas de nutrição (Carezzo Nutrition e Fonterra), ligadas à parte de proteína. Declaram que as empresas não participaram do desenho nem da análise, e os autores dizem não ter conflitos de interesse."
+    ],
+    [
+     "Estatística",
+     "Modelos lineares mistos com mudança média e intervalo de confiança de 95% em cada grupo. As comparações entre faixas de intensidade são apresentadas como diferença em kg com valor de p, contra o grupo de 70% a 80% como referência."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+24,8 kg",
+     "l": "1RM no leg press do grupo todo (IC 95%: 22,3 a 27,3), de 100,7 para 125,6 kg"
+    },
+    {
+     "v": "+27,6 × +19,9 kg",
+     "l": "ganho no leg press: carga de 25% a 35% × carga de 70% a 80% do 1RM"
+    },
+    {
+     "v": "~80 repetições",
+     "l": "média por série no leg press a 25% do 1RM (algumas pessoas passaram de 100)"
+    },
+    {
+     "v": "+0,4 ponto",
+     "l": "na bateria SPPB (IC 95%: 0,2 a 0,6), acima do mínimo considerado clinicamente relevante (0,3)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "A fragilidade é uma síndrome do envelhecimento em que a força e o desempenho físico caem e a pessoa perde independência. O treino de força é uma das melhores formas de combater isso.",
+      "As recomendações tradicionais pedem cargas altas para maximizar a força, mas idosos frágeis muitas vezes não toleram: cansaço, várias doenças, medo de se machucar. Em adultos saudáveis, quando as séries vão até a falha, cargas leves também funcionam, embora o 1RM costume subir um pouco mais com cargas altas.",
+      "Os autores quiseram saber: em idosos frágeis treinando até a falha, existe uma intensidade ideal? E uma intervenção de proteína mudaria essa intensidade ideal?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Cada pessoa foi sorteada para uma das 13 intensidades, de 20% a 80% do 1RM. O treino tinha 4 exercícios em máquina: leg press, cadeira extensora, supino sentado na máquina e puxada frontal, com 3 séries até a falha em cada um e 1 minuto de intervalo.",
+      "<b>Falha</b> foi definida como não conseguir fazer mais uma repetição com técnica aceitável, mesmo com incentivo. Nas cargas leves, os treinadores controlavam o ritmo e a amplitude para garantir que a série fosse realmente até o fim. Cada exercício tinha limite de 10 minutos.",
+      "O 1RM foi retestado nas semanas 4 e 8 para ajustar a carga, mantendo cada pessoa na sua porcentagem. Metade recebeu orientação de nutricionista e suplemento para chegar a 1,2 a 1,5 g de proteína por kg por dia.",
+      "Para analisar, as intensidades foram agrupadas em quatro faixas definidas antes: baixa (25% a 35%), média-baixa (40% a 50%), média-alta (55% a 65%) e alta (70% a 80%)."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Grupo todo:</b> o 1RM no leg press subiu 24,8 kg e o da cadeira extensora, 17,1 kg (de 51,5 para 68,8 kg). A bateria SPPB melhorou 0,4 ponto, o sentar e levantar 5 vezes ficou 1 segundo mais rápido e o de 30 segundos ganhou 1 repetição. A velocidade de marcha não mudou.",
+      "<b>Por faixa de intensidade (leg press):</b> +27,6 kg na baixa, +23,6 kg na média-baixa, +28,3 kg na média-alta e +19,9 kg na alta. Comparadas com a faixa alta, a baixa ganhou 7,2 kg a mais (p = 0,045) e a média-alta, 8,9 kg a mais (p = 0,01). A média-baixa não diferiu.",
+      "<b>Intensidade ideal:</b> nem os gráficos nem os modelos (lineares ou curvos) mostraram um pico. Nenhum dos 12 níveis analisados foi melhor que a referência de carga alta.",
+      "<b>Cadeira extensora e testes funcionais:</b> nenhuma diferença entre as faixas.",
+      "<b>Proteína:</b> não mudou o padrão entre intensidades. No grupo todo, a vantagem da proteína no leg press foi de 4,2 kg, com intervalo de −0,3 a 8,8 kg (p = 0,069), ou seja, inconclusiva."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Treinando até a falha, idosos frágeis ganharam força em nível parecido ou maior que o de idosos saudáveis em meta-análises anteriores. Isso sugere que eles mantêm capacidade de adaptação, desde que haja esforço real e supervisão.",
+      "A explicação fisiológica proposta é a do <b>recrutamento</b>: com carga leve, as unidades motoras maiores só entram quando a fadiga se acumula perto da falha. Levar a série até o fim compensaria a carga menor.",
+      "Eles lembram que várias das intensidades com mais ganho também acumularam mais volume (carga × repetições), porque cargas leves exigem muito mais repetições. Isso pode explicar parte do resultado, mas o volume foi só descrito, não testado.",
+      "O lado prático pesa: a 25% do 1RM, as séries tinham cerca de 80 repetições, o que cansa e toma tempo. A 20%, as pessoas não chegavam à falha em 10 minutos. Os autores também ressaltam que a falha foi usada com máquinas e supervisão próxima, e que isso não é uma recomendação para idosos frágeis treinarem até a falha sozinhos."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Treinar até a falha melhorou a força e o desempenho físico de idosos frágeis com qualquer carga entre 25% e 80% do 1RM. Não houve uma intensidade ideal, e a proteína não mudou esse padrão. O foco da prescrição pode sair da porcentagem do 1RM e ir para o esforço, ajustando a carga ao que a pessoa tolera."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "O cálculo amostral foi feito para a pergunta da proteína, não para comparar intensidades. Cada um dos 13 níveis tinha poucas pessoas, e as diferenças entre faixas devem ser vistas como exploratórias.",
+    "Não houve grupo controle sem treino. Os testes de 1RM repetidos nas semanas 4 e 8 podem ter dado “prática” do teste, principalmente para quem treinava com carga leve e quase nunca fazia esforço máximo.",
+    "O grupo de 20% foi excluído depois do sorteio, e a análise usou 234 dos 271 restantes (só quem tinha o desfecho medido), não todos os sorteados.",
+    "A vantagem das cargas leves no leg press veio com mais volume acumulado; não dá para separar o efeito da intensidade do efeito do volume.",
+    "Não houve medida de hipertrofia neste artigo, só força e testes funcionais. Só 12 semanas.",
+    "Duas empresas de nutrição deram apoio financeiro e produtos (a parte de proteína). Os autores declaram que elas não interferiram."
+   ],
+   "aplicacao": [
+    "Para idosos frágeis ou pessoas que não toleram carga alta, cargas de 30% a 65% do 1RM levadas perto da falha podem dar ganhos de força parecidos com os de cargas altas.",
+    "Evite cargas muito leves (20% a 25%): séries de 80 a 100 repetições são cansativas, longas e difíceis de levar à falha de verdade.",
+    "O ponto-chave é o esforço: com carga leve, a série só vale se for até perto da falha. Supervisão e incentivo fazem diferença.",
+    "Em idosos frágeis, falha deve ser feita em máquinas, com técnica controlada e alguém do lado, como no estudo.",
+    "Para força máxima em pessoas saudáveis e treinadas, as meta-análises ainda apontam vantagem para cargas mais altas no 1RM; este estudo não muda isso."
+   ],
+   "glossario": [
+    [
+     "Fragilidade",
+     "Síndrome do envelhecimento com perda de reserva física (força, energia, mobilidade) e maior risco de dependência e hospitalização."
+    ],
+    [
+     "Falha muscular voluntária",
+     "Ponto em que a pessoa não consegue completar mais uma repetição com técnica aceitável, mesmo tentando."
+    ],
+    [
+     "1RM",
+     "Uma repetição máxima: a maior carga que a pessoa consegue levantar uma vez."
+    ],
+    [
+     "Intensidade relativa",
+     "Carga expressa como porcentagem do 1RM."
+    ],
+    [
+     "Volume de carga",
+     "Séries × repetições × carga. Cresce muito com cargas leves levadas até a falha, por causa do número de repetições."
+    ],
+    [
+     "Recrutamento de unidades motoras",
+     "Ativação progressiva de grupos de fibras musculares. As maiores e mais fortes entram com carga alta ou com a fadiga."
+    ],
+    [
+     "SPPB",
+     "Bateria curta de desempenho físico (equilíbrio, marcha e sentar e levantar), de 0 a 12 pontos."
+    ],
+    [
+     "Avaliador cego",
+     "Quem mede o resultado não sabe o grupo de cada participante, o que reduz o viés na medida."
+    ]
+   ],
+   "perguntas": [
+    "Se não houve grupo controle sem treino, como os autores defendem que a comparação entre intensidades continua válida? Você concorda?",
+    "Por que o grupo de carga baixa pode ter se beneficiado mais dos testes de 1RM repetidos do que o grupo de carga alta?",
+    "Como você prescreveria o leg press para uma aluna de 75 anos com medo de carga pesada, usando este estudo?"
+   ]
+  },
+  {
+   "id": "2026-12-05-dieta-vegana-idosos",
+   "area": "bioquimica",
+   "titulo": "Uma dieta vegana escolhida pela própria pessoa reduz a massa muscular de idosos saudáveis: ensaio clínico randomizado",
+   "original": "A self-selected vegan diet reduces skeletal muscle mass in healthy older adults: a randomized controlled trial",
+   "autores": "Domić J, Grootswagers P, Pinckaers PJ, Melchers M, van Loon LJ, de Groot LC",
+   "revista": "The American Journal of Clinical Nutrition",
+   "ano": 2026,
+   "ref": "124(3): 101416",
+   "doi": "10.1016/j.ajcnut.2026.101416",
+   "pmid": "42680254",
+   "pmc": "PMC13814705",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Ensaio clínico randomizado com 3 grupos paralelos (aberto)",
+   "minutos": 13,
+   "nota": "Moderada a alta",
+   "nivel": 3,
+   "umaLinha": "Em 12 semanas, idosos que viraram veganos sem orientação de quantidade de proteína perderam cerca de 5% do volume muscular da coxa e tiveram síntese de proteína muscular menor. O treino de força reduziu essa perda pela metade, mas não a evitou.",
+   "porque": "É bioquímica do músculo aplicada à vida real: a síntese de proteína muscular depende da quantidade e da qualidade dos aminoácidos que chegam ao músculo. Este estudo mediu tudo com métodos de referência (ressonância, densitometria, dinamômetro e água deuterada para a síntese de proteína) numa revista de nutrição de primeira linha, com registro, cálculo amostral e análise por intenção de tratar. Interessa a quem atende alunos que querem reduzir ou cortar alimentos de origem animal.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio randomizado aberto com 3 grupos: dieta vegana escolhida pela pessoa (VEG), dieta onívora habitual (ONI) e dieta vegana + treino de força (VEG-TF). Sorteio por blocos de tamanho variável, estratificado por sexo."
+    ],
+    [
+     "Participantes",
+     "72 idosos saudáveis e ativos, com 65 anos ou mais (média de 72 anos, 56% homens, cerca de 13.500 passos por dia), que comiam alimentos de origem animal pelo menos 5 dias por semana."
+    ],
+    [
+     "Duração",
+     "12 semanas. Treino de força supervisionado 2 vezes por semana no grupo VEG-TF (média de 21 de 24 sessões)."
+    ],
+    [
+     "Registro prévio",
+     "✓ ClinicalTrials.gov (NCT05809466), com protocolo publicado."
+    ],
+    [
+     "Cálculo amostral",
+     "✓ Feito para o desfecho principal: 20 por grupo para 80% de poder, mais 20% de margem de perda (24 por grupo)."
+    ],
+    [
+     "Cegamento",
+     "✗ Aberto: participantes e equipe sabiam o grupo (não dá para esconder uma dieta). ✓ A análise das imagens de ressonância foi feita por empresa externa sem saber o grupo."
+    ],
+    [
+     "Medida principal",
+     "✓ Volume muscular da coxa sem gordura por ressonância magnética (3 T). Também: massa magra apendicular por DEXA, força isométrica por dinamômetro e síntese de proteína muscular com água deuterada e biópsias."
+    ],
+    [
+     "Análise",
+     "✓ Intenção de tratar: os 72 sorteados foram analisados, inclusive 2 que não completaram a intervenção mas voltaram para as medidas. Correção para múltiplos desfechos secundários (Benjamini-Hochberg)."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Financiado por um programa regional holandês (Regio Deal Foodvalley), sem papel no estudo. Um dos autores (van Loon) recebe financiamento e honorários de empresas de proteínas animais e vegetais; outros dois recebem verbas de pesquisa que incluem a indústria de alimentos. Os autores declaram que isso não influenciou o estudo."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "−0,61 × −0,01 L",
+     "l": "volume muscular da coxa em 12 semanas: dieta vegana × dieta onívora (cerca de −5% no grupo vegano)"
+    },
+    {
+     "v": "−0,35 L",
+     "l": "perda no grupo vegano com treino de força: menor, mas ainda presente"
+    },
+    {
+     "v": "1,0 → ~0,7 g/kg/dia",
+     "l": "proteína consumida pelo grupo vegano (antes × durante a dieta)"
+    },
+    {
+     "v": "1,09 × 1,27 %/dia",
+     "l": "síntese de proteína muscular: dieta vegana × onívora (1,24 %/dia com treino)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Dietas à base de plantas são recomendadas por benefícios cardiometabólicos e ambientais. Mas os alimentos vegetais costumam ter menos proteína por porção, menos aminoácidos essenciais (como a leucina e a lisina) e digestão menos eficiente.",
+      "Idosos já precisam de mais proteína para manter o músculo, porque o músculo deles responde menos ao estímulo da refeição (resistência anabólica). Estudos curtos e controlados do mesmo grupo de pesquisa deram resultados conflitantes: uma refeição vegana estimulou menos a síntese de proteína, mas 10 dias de dieta vegana bem planejada, com proteína suficiente, não.",
+      "A pergunta aqui foi de vida real: se um idoso adota uma dieta vegana por conta própria, com orientação geral mas sem meta de proteína, o que acontece com a massa muscular, a força e a síntese de proteína em 12 semanas? E o treino de força protege?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Os grupos veganos cortaram todo alimento de origem animal. Todos os grupos (inclusive o onívoro) tiveram encontros mensais com nutricionista sobre as diretrizes alimentares holandesas e receberam alimentos comprados para eles a cada duas semanas, para aumentar a adesão. Num dos encontros, todos receberam orientação sobre a importância da proteína.",
+      "O treino de força do grupo VEG-TF tinha leg press, cadeira extensora, puxada, supino na máquina, desenvolvimento com halteres e remada no cabo. Membros inferiores com 4 séries de 10 a 15 repetições, de 50% a 75% do 1RM estimado ao longo das semanas; membros superiores com 3 séries de 15, de 50% a 60%.",
+      "Antes e depois, os pesquisadores mediram o volume muscular da coxa e a gordura dentro do músculo por ressonância, a massa magra dos braços e pernas por DEXA e a força de extensão e flexão do joelho em dinamômetro.",
+      "Nos primeiros 10 dias, os participantes beberam água com deutério (um isótopo estável do hidrogênio). Esse deutério é incorporado aos aminoácidos novos, e biópsias do músculo no dia 0 e no dia 10 mostram quanto proteína muscular foi fabricada por dia. A dieta foi registrada em diários de 3 dias e a atividade física, com acelerômetro."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Proteína na dieta:</b> no grupo vegano, a proteína caiu de cerca de 1,0 para cerca de 0,7 g/kg/dia (27,7 g a menos por dia na primeira semana e 19,3 g a menos na décima segunda), com queda de quase todos os aminoácidos essenciais. As calorias registradas não mudaram, mas a fibra subiu cerca de 10 g/dia. O grupo vegano com treino teve a mesma queda de proteína.",
+      "<b>Massa muscular:</b> o volume da coxa caiu 0,61 L no grupo vegano (de 11,4 para 10,8 L, cerca de 5%) e ficou estável no onívoro (−0,01 L). No grupo vegano com treino, caiu 0,35 L, significativamente menos que no vegano sem treino. A massa magra por DEXA seguiu o mesmo padrão: −1,15 kg (vegano), +0,05 kg (onívoro) e −0,62 kg (vegano com treino).",
+      "<b>Síntese de proteína muscular:</b> 1,09% por dia no grupo vegano, contra 1,27% no onívoro e 1,24% no vegano com treino. As duas diferenças foram significativas.",
+      "<b>Força:</b> no vegano, a força da perna dominante tendeu a cair; com treino, tendeu a subir. As diferenças deixaram de ser significativas depois da correção para múltiplos testes.",
+      "<b>Gordura:</b> a gordura dentro do músculo da coxa aumentou no grupo vegano (+0,45 ponto percentual) e não no onívoro. Por outro lado, o grupo vegano perdeu gordura visceral (−0,46 L) e gordura no fígado (de 7,6% para 5,3%), o que não aconteceu no onívoro. O peso corporal caiu cerca de 3 kg nos dois grupos veganos."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "A explicação principal é a <b>quantidade e a qualidade da proteína</b>. A recomendação para idosos é de cerca de 1,2 g/kg/dia e de cerca de 0,4 g/kg por refeição de proteína de boa qualidade; o grupo vegano ficou longe disso, e com proteína vegetal, que costuma ser menos digerível e mais pobre em leucina. Resultado: menos períodos do dia com balanço proteico positivo no músculo, síntese menor e perda de massa.",
+      "Um segundo fator é o <b>balanço energético negativo</b>. O peso caiu cerca de 3 kg, embora o diário mostrasse calorias iguais. Os autores sugerem que o aumento de cerca de 45% na fibra pode ter reduzido a energia absorvida. Com déficit calórico e pouca proteína, perder músculo fica ainda mais fácil.",
+      "O treino de força manteve a síntese de proteína perto do nível do grupo onívoro e cortou a perda muscular quase pela metade, mas não impediu a perda, provavelmente porque a proteína estava baixa demais para sustentar ganho.",
+      "Para dar dimensão: a perda de cerca de 5% em 3 meses equivale a uns 5 anos de perda muscular normal do envelhecimento (cerca de 1% ao ano depois dos 50). Os autores reconhecem os benefícios metabólicos (menos gordura visceral e no fígado) e defendem um equilíbrio entre comer mais plantas e garantir proteína suficiente."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Uma dieta vegana adotada sem meta de proteína reduziu a ingestão de proteína, a massa muscular e a síntese de proteína muscular em idosos saudáveis em 12 semanas. O treino de força atenuou esses efeitos, mas não os eliminou."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Estudo aberto: participantes e equipe sabiam o grupo. A análise das imagens foi cega, o que protege o desfecho principal.",
+    "A dieta não foi controlada em calorias: os grupos veganos perderam cerca de 3 kg. Não dá para separar o efeito de “ser vegano” do efeito de comer menos proteína e menos energia. Uma dieta vegana planejada com proteína suficiente pode dar resultado diferente (como no estudo de 10 dias do mesmo grupo).",
+    "A dieta foi medida por diários de 3 dias, que costumam ter erro de registro.",
+    "O grupo vegano ficou mais sedentário durante o estudo (+3,7 pontos percentuais do dia), mas isso não teve correlação com a perda muscular.",
+    "Idosos saudáveis e muito ativos, por 12 semanas. Não vale automaticamente para jovens nem para veganos de longa data, que já têm hábitos ajustados.",
+    "Um dos autores recebe financiamento de empresas de proteínas animais e vegetais (declarado)."
+   ],
+   "aplicacao": [
+    "Se um aluno, principalmente acima dos 60 anos, quiser virar vegano ou vegetariano, a prioridade é garantir quantidade de proteína: pelo menos 1,2 g/kg/dia, distribuída nas refeições. Encaminhe para nutricionista.",
+    "Nas fontes vegetais, prefira as mais densas em proteína e de melhor digestibilidade. Os autores citam análogos de carne e de laticínios ricos em proteína e a micoproteína, usados em estudos controlados anteriores nos quais a dieta vegana com proteína suficiente não reduziu a síntese de proteína muscular.",
+    "Fique de olho no peso: a dieta vegana com muita fibra pode gerar déficit calórico sem a pessoa perceber.",
+    "Treino de força nessa fase é obrigatório, não opcional: ele segurou a síntese de proteína e cortou a perda muscular pela metade, mesmo com proteína baixa.",
+    "O estudo não diz que dieta vegana é ruim: o grupo perdeu gordura visceral e no fígado. Diz que, sem planejamento de proteína, o músculo paga a conta."
+   ],
+   "glossario": [
+    [
+     "Síntese de proteína muscular (SPM)",
+     "Velocidade com que o músculo fabrica proteína nova. Junto com a degradação, define se o músculo cresce, mantém ou perde."
+    ],
+    [
+     "Taxa de síntese fracional (FSR)",
+     "Porcentagem da proteína do músculo renovada por dia (aqui, cerca de 1% a 1,3% por dia)."
+    ],
+    [
+     "Água deuterada (D₂O)",
+     "Água com deutério, um isótopo estável do hidrogênio. Funciona como marcador para medir a síntese de proteína ao longo de dias."
+    ],
+    [
+     "Aminoácidos essenciais",
+     "Aminoácidos que o corpo não fabrica e precisam vir da dieta. A leucina é o principal sinal para ligar a síntese de proteína."
+    ],
+    [
+     "Resistência anabólica",
+     "Resposta menor do músculo do idoso à proteína e ao exercício, o que aumenta a quantidade de proteína necessária."
+    ],
+    [
+     "Massa magra apendicular",
+     "Massa sem gordura dos braços e pernas, medida por DEXA. Muito usada para avaliar sarcopenia."
+    ],
+    [
+     "Infiltração de gordura no músculo",
+     "Gordura acumulada dentro e entre as fibras musculares. Piora a qualidade do músculo."
+    ],
+    [
+     "Estudo aberto",
+     "Ensaio em que participantes e pesquisadores sabem quem está em cada grupo (sem cegamento)."
+    ]
+   ],
+   "perguntas": [
+    "A perda muscular veio de “ser vegano” ou de comer menos proteína e menos calorias? Que desenho de estudo separaria essas duas coisas?",
+    "Por que o treino de força manteve a síntese de proteína perto do grupo onívoro, mas não evitou a perda de massa?",
+    "Monte um dia de alimentação vegana com cerca de 1,2 g/kg de proteína para um aluno de 70 kg. Quais alimentos você usaria?"
+   ]
+  }
+ ]
+}

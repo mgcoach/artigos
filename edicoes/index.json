@@ -1,6 +1,55 @@
 {
- "atualizado": "2026-11-29",
+ "atualizado": "2026-12-05",
  "edicoes": [
+  {
+   "id": "2026-12-05",
+   "numero": 4,
+   "data": "2026-12-05",
+   "titulo": "Edição nº 4",
+   "chamada": "Rosca com o ombro estendido, treino até a falha com cargas leves em idosos frágeis e o custo muscular de virar vegano depois dos 65",
+   "dica": "Quem entrou na conta? Intenção de tratar × só quem terminou",
+   "artigos": [
+    {
+     "id": "2026-12-05-rosca-ombro-estendido",
+     "area": "biomecanica",
+     "titulo": "Efeito do ângulo de extensão do ombro na hipertrofia dos flexores do cotovelo na rosca no cabo",
+     "umaLinha": "Fazer a rosca no cabo com o ombro bem estendido (bíceps mais alongado) deu a mesma hipertrofia dos flexores do cotovelo que fazer com o ombro neutro, quando o perfil de resistência, a amplitude do cotovelo e o esforço foram iguais.",
+     "nota": "Moderada",
+     "nivel": 2,
+     "minutos": 11,
+     "revista": "Frontiers in Physiology",
+     "ano": 2026,
+     "doi": "10.3389/fphys.2026.1750722",
+     "tipo": "Ensaio randomizado intra-sujeito (um braço em cada condição)"
+    },
+    {
+     "id": "2026-12-05-falha-intensidade-idosos",
+     "area": "fisiologia",
+     "titulo": "Treino de força até a falha melhora a força e o desempenho de idosos frágeis independentemente da intensidade",
+     "umaLinha": "Em 12 semanas, idosos frágeis que treinaram até a falha ganharam em média de 20 a 28 kg no leg press em todas as faixas de carga entre 25% e 80% do 1RM. Nenhuma intensidade foi claramente a melhor, e as faixas de 25% a 35% e de 55% a 65% chegaram a render um pouco mais que a de 70% a 80%.",
+     "nota": "Moderada",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "Journal of Cachexia, Sarcopenia and Muscle",
+     "ano": 2026,
+     "doi": "10.1002/jcsm.70445",
+     "tipo": "Ensaio clínico randomizado (13 níveis de intensidade sorteados)"
+    },
+    {
+     "id": "2026-12-05-dieta-vegana-idosos",
+     "area": "bioquimica",
+     "titulo": "Uma dieta vegana escolhida pela própria pessoa reduz a massa muscular de idosos saudáveis: ensaio clínico randomizado",
+     "umaLinha": "Em 12 semanas, idosos que viraram veganos sem orientação de quantidade de proteína perderam cerca de 5% do volume muscular da coxa e tiveram síntese de proteína muscular menor. O treino de força reduziu essa perda pela metade, mas não a evitou.",
+     "nota": "Moderada a alta",
+     "nivel": 3,
+     "minutos": 13,
+     "revista": "The American Journal of Clinical Nutrition",
+     "ano": 2026,
+     "doi": "10.1016/j.ajcnut.2026.101416",
+     "tipo": "Ensaio clínico randomizado com 3 grupos paralelos (aberto)"
+    }
+   ]
+  },
   {
    "id": "2026-11-29",
    "numero": 3,
