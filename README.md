@@ -19,7 +19,7 @@ Uma tarefa agendada do Claude roda todo sábado às 7h41 (horário da Bahia):
 
 ## Indicados pelo Menno Henselmans
 Além dos 3 artigos de sábado, o app tem uma seção **📌 Indicados pelo Menno Henselmans**, com os estudos que ele comenta no Instagram (@menno.henselmans), explicados no mesmo formato.
-- Uma tarefa agendada roda todo dia às 19h23 (horário da Bahia), lê o perfil pelo navegador do app Claude no notebook e publica cada post novo sobre um artigo. A cada 3 dias, também publica 2 posts antigos dele, do mais novo para o mais antigo, até acabar a lista.
+- Uma tarefa agendada roda todo dia às 19h24 (horário da Bahia), lê o perfil pelo navegador do app Claude no notebook e publica cada post novo sobre um artigo. Se o notebook estiver desligado à noite, ela tenta de novo às 7h24 do dia seguinte (a execução da manhã termina sem fazer nada se `ultimaVerificacao` em `menno/posts.json` mostrar que a da noite funcionou). A cada 3 dias, também publica 2 posts antigos dele, do mais novo para o mais antigo, até acabar a lista.
 - Cada lote fica em `edicoes/AAAA-MM-DD-menno.json` (mesmos campos dos artigos semanais, mais `post`, o link do post). Esses lotes entram na lista `menno` do `index.json` e não mudam a edição da semana nem a numeração.
 - `menno/posts.json` guarda todos os posts já vistos e o que aconteceu com cada um, para não repetir.
 - O `gerar-indice.py` para com erro se um DOI aparecer duas vezes no app.
