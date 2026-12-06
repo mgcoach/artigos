@@ -17,6 +17,13 @@ Uma tarefa agendada do Claude roda todo sábado às 7h41 (horário da Bahia):
 3. roda `python3 scripts/gerar-indice.py` (atualiza `edicoes/index.json` e confere os campos);
 4. faz o commit e o push. O push em `edicoes/index.json` dispara o workflow **Avisar edição nova**.
 
+## Indicados pelo Menno Henselmans
+Além dos 3 artigos de sábado, o app tem uma seção **📌 Indicados pelo Menno Henselmans**, com os estudos que ele comenta no Instagram (@menno.henselmans), explicados no mesmo formato.
+- Uma tarefa agendada roda todo dia às 19h23 (horário da Bahia), lê o perfil pelo navegador do app Claude no notebook e publica cada post novo sobre um artigo. A cada 3 dias, também publica 2 posts antigos dele, do mais novo para o mais antigo, até acabar a lista.
+- Cada lote fica em `edicoes/AAAA-MM-DD-menno.json` (mesmos campos dos artigos semanais, mais `post`, o link do post). Esses lotes entram na lista `menno` do `index.json` e não mudam a edição da semana nem a numeração.
+- `menno/posts.json` guarda todos os posts já vistos e o que aconteceu com cada um, para não repetir.
+- O `gerar-indice.py` para com erro se um DOI aparecer duas vezes no app.
+
 ## Notificações (Web Push)
 - Chave pública VAPID: dentro de `index.html` e `scripts/avisar.mjs`.
 - Chave privada: segredo do repositório **`VAPID_PRIVADA`** (Settings → Secrets and variables → Actions).

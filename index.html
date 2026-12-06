@@ -70,6 +70,10 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0}
 .hero .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fdba74;font-weight:700}
 .hero h2{font-size:25px;margin:6px 0 6px;position:relative;z-index:1}
 .hero p{margin:0;color:#d6d3d1;font-size:14px;position:relative;z-index:1}
+.chip.menno{background:#ede9fe;color:#6d28d9}
+.menno-k{display:flex;align-items:center;gap:8px;margin:28px 0 4px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#6d28d9;font-weight:700}
+.menno-sub{margin:0 0 12px;color:var(--ink2);font-size:14px}
+.vermais{display:block;text-align:center;margin-top:12px;font-weight:600;color:#6d28d9;text-decoration:none;font-size:14.5px}
 .novo{display:inline-block;background:var(--mg);color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;margin-left:6px;letter-spacing:.05em;vertical-align:2px}
 
 /* Cartão de artigo */
@@ -263,7 +267,10 @@ async function carregarEdicao(id) {
   if (!EDICOES[id]) { const r = await fetch(`edicoes/${id}.json`, { cache: 'no-store' }); EDICOES[id] = await r.json(); }
   return EDICOES[id];
 }
-const todos = () => INDICE.edicoes.flatMap(e => e.artigos.map(a => Object.assign({ edicao: e.id }, a)));
+const todos = () => INDICE.edicoes.flatMap(e => e.artigos.map(a => Object.assign({ edicao: e.id }, a)))
+  .concat((INDICE.menno || []).flatMap(e => e.artigos.map(a => Object.assign({ edicao: e.id, menno: true }, a))));
+const artigosMenno = () => todos().filter(a => a.menno);
+const ehNovoMenno = e => !EU.vistoMenno || e.id > EU.vistoMenno;
 const achar = id => todos().find(a => a.id === id);
 const ehNovo = e => !EU.vistoAte || e.id > EU.vistoAte;
 
@@ -272,7 +279,7 @@ function chipNota(a) { return `<span class="chip q q${a.nivel}"><i></i>${esc(a.n
 function cardArtigo(a) {
   const ar = AREAS[a.area] || { nome: a.area, ic: '' }, lido = EU.lidos[a.id], nota = EU.notas[a.id];
   return `<a class="card a-${a.area}${lido ? ' feito' : ''}" href="#/a/${a.id}">
-    <div class="row"><span class="chip area">${ar.ic} ${esc(ar.nome)}</span>${chipNota(a)}</div>
+    <div class="row"><span class="chip area">${ar.ic} ${esc(ar.nome)}</span>${a.menno ? '<span class="chip menno">📌 Menno</span>' : ''}${chipNota(a)}</div>
     <h3>${esc(a.titulo)}</h3><p>${esc(a.umaLinha)}</p>
     <div class="meta"><span>${esc(a.revista)} · ${a.ano} · ${a.minutos} min</span>
     <span>${nota && nota.t ? '📝 ' : ''}${lido ? '<span class="lido">✓ Lido</span>' : ''}</span></div></a>`;
@@ -306,7 +313,16 @@ function telaInicio() {
     <h2>${esc(ed.chamada)}</h2><p>${ed.artigos.filter(a => EU.lidos[a.id]).length} de ${ed.artigos.length} lidos nesta edição</p></section>
   <div class="cards">${ed.artigos.map(cardArtigo).join('')}</div>
   <div id="dica"></div>
+  ${blocoMenno()}
   ${antigas.length ? `<div class="sec-t"><h2>Edições anteriores</h2></div><div class="ed-list">${antigas.map(e => `<a class="ed" href="#/e/${e.id}"><div><b>${esc(e.titulo)}</b><small>${dataBR(e.data)} · ${esc(e.chamada)}</small></div><span class="prog">${e.artigos.filter(a => EU.lidos[a.id]).length}/${e.artigos.length}</span></a>`).join('')}</div>` : ''}`;
+}
+function blocoMenno() {
+  const lotes = INDICE.menno || []; if (!lotes.length) return '';
+  const l = artigosMenno(), novo = ehNovoMenno(lotes[0]);
+  return `<div class="menno-k">📌 Indicados pelo Menno Henselmans${novo ? '<span class="novo">NOVO</span>' : ''}</div>
+  <p class="menno-sub">Artigos que ele comentou no Instagram, explicados aqui no mesmo formato. ${l.filter(a => EU.lidos[a.id]).length} de ${l.length} lidos.</p>
+  <div class="cards">${l.slice(0, 4).map(cardArtigo).join('')}</div>
+  ${l.length > 4 ? `<a class="vermais" href="#/biblioteca" onclick="FILTRO.f='menno'">Ver todos os ${l.length} do Menno ›</a>` : ''}`;
 }
 async function montarDica(id, el) {
   try {
@@ -320,7 +336,7 @@ function telaEdicao(id) {
 }
 let FILTRO = { f: 'todos', q: '' };
 function telaBiblioteca() {
-  const fs = [['todos', 'Todos'], ['nao', 'Não lidos'], ['lidos', 'Lidos'], ['notas', 'Com anotações'], ...Object.entries(AREAS).map(([k, v]) => [k, v.nome.replace(' do exercício', '')])];
+  const fs = [['todos', 'Todos'], ['nao', 'Não lidos'], ['lidos', 'Lidos'], ['notas', 'Com anotações'], ...((INDICE.menno || []).length ? [['menno', '📌 Do Menno']] : []), ...Object.entries(AREAS).map(([k, v]) => [k, v.nome.replace(' do exercício', '')])];
   return `<div class="sec-t" style="margin-top:22px"><h2>Biblioteca</h2><small>${todos().length} artigos</small></div>
   <input class="busca" id="busca" type="search" placeholder="Buscar por tema, revista ou palavra…" value="${esc(FILTRO.q)}">
   <div class="filtros">${fs.map(([k, t]) => `<button data-f="${k}" class="${FILTRO.f === k ? 'on' : ''}">${esc(t)}</button>`).join('')}</div>
@@ -333,6 +349,7 @@ function listaBiblioteca() {
     if (f === 'nao' && EU.lidos[a.id]) return false;
     if (f === 'lidos' && !EU.lidos[a.id]) return false;
     if (f === 'notas' && !(EU.notas[a.id] && EU.notas[a.id].t)) return false;
+    if (f === 'menno' && !a.menno) return false;
     if (AREAS[f] && a.area !== f) return false;
     if (q && !`${a.titulo} ${a.umaLinha} ${a.revista} ${a.tipo} ${(EU.notas[a.id] || {}).t || ''}`.toLowerCase().includes(q)) return false;
     return true;
@@ -358,7 +375,7 @@ async function telaArtigo(id) {
   <header class="art-head"><div class="row"><span class="chip">${ar.ic} ${esc(ar.nome)}</span><span class="chip">${esc(a.tipo)}</span><span class="chip">⏱ ${a.minutos} min</span></div>
     <h1>${esc(a.titulo)}</h1><p class="orig">${esc(a.original)}</p>
     <p class="ref">${esc(a.autores)}<br><b>${esc(a.revista)}</b>, ${a.ano}${a.ref ? ', ' + esc(a.ref) : ''}</p>
-    <div class="links">${pmcUrl ? `<a href="${pmcUrl}" target="_blank" rel="noopener">📄 Artigo completo</a>` : ''}<a class="${pmcUrl ? 'sec' : ''}" href="https://doi.org/${esc(a.doi)}" target="_blank" rel="noopener">DOI</a>${a.pmid ? `<a class="sec" href="https://pubmed.ncbi.nlm.nih.gov/${esc(a.pmid)}/" target="_blank" rel="noopener">PubMed</a>` : ''}</div>
+    <div class="links">${pmcUrl ? `<a href="${pmcUrl}" target="_blank" rel="noopener">📄 Artigo completo</a>` : ''}<a class="${pmcUrl ? 'sec' : ''}" href="https://doi.org/${esc(a.doi)}" target="_blank" rel="noopener">DOI</a>${a.pmid ? `<a class="sec" href="https://pubmed.ncbi.nlm.nih.gov/${esc(a.pmid)}/" target="_blank" rel="noopener">PubMed</a>` : ''}${a.post && /^https:\/\/www\.instagram\.com\//.test(a.post) ? `<a class="sec" href="${esc(a.post)}" target="_blank" rel="noopener">📌 Post do Menno</a>` : ''}</div>
     ${a.acesso ? `<p class="ref" style="font-size:12px;opacity:.8;margin-top:10px">${esc(a.acesso)} · texto original em inglês</p>` : ''}
   </header>
 
@@ -500,7 +517,7 @@ const ICONES = {
   ajustes: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>'
 };
 function nav(atual) {
-  const novo = INDICE && INDICE.edicoes[0] && ehNovo(INDICE.edicoes[0]);
+  const novo = INDICE && ((INDICE.edicoes[0] && ehNovo(INDICE.edicoes[0])) || ((INDICE.menno || [])[0] && ehNovoMenno(INDICE.menno[0])));
   $('#nav').innerHTML = [['#/', 'inicio', 'Edição'], ['#/biblioteca', 'bib', 'Biblioteca'], ['#/notas', 'notas', 'Anotações'], ['#/ajustes', 'ajustes', 'Avisos']]
     .map(([h, k, t]) => `<a href="${h}" class="${atual === k ? 'on' : ''}">${ICONES[k]}${k === 'inicio' && novo && atual !== 'inicio' ? '<i class="dot"></i>' : ''}${t}</a>`).join('');
 }
@@ -525,6 +542,8 @@ async function render() {
     montarDica(INDICE.edicoes[0].id, $('#dica'));
     // a edição mais nova conta como vista depois de aberta a tela inicial
     if (ehNovo(INDICE.edicoes[0])) { setTimeout(() => { EU.vistoAte = INDICE.edicoes[0].id; salvar(); }, 1500); }
+    const m0 = (INDICE.menno || [])[0];
+    if (m0 && ehNovoMenno(m0)) { setTimeout(() => { EU.vistoMenno = m0.id; salvar(); }, 1500); }
   }
   if (h.startsWith('#/e/')) montarDica(h.slice(4), $('#dica'));
   if (aba === 'bib') listaBiblioteca();

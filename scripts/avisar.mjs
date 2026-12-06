@@ -1,6 +1,6 @@
 // Envia a notificação para todos os aparelhos registrados em avisos/aparelhos.json.
 // Uso (no GitHub Actions):
-//   node scripts/avisar.mjs edicao            -> avisa a edição mais nova, se ainda não avisou
+//   node scripts/avisar.mjs edicao            -> avisa a edição mais nova e o lote mais novo do Menno, se ainda não avisou
 //   node scripts/avisar.mjs teste <id>        -> notificação de teste só para um aparelho
 //   node scripts/avisar.mjs mensagem "texto"  -> mensagem livre para todos
 // Precisa do segredo VAPID_PRIVADA no repositório.
@@ -17,24 +17,35 @@ const ARQ = 'avisos/aparelhos.json', ULT = 'avisos/ultimo-aviso.txt';
 const reg = JSON.parse(fs.readFileSync(ARQ, 'utf8'));
 const [modo, arg] = process.argv.slice(2);
 
-let alvo = reg.aparelhos, msg;
+const ULT_MENNO = 'avisos/ultimo-aviso-menno.txt';
+const lerUlt = f => fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim() : '';
+let alvo = reg.aparelhos; const msgs = [];
 if (modo === 'edicao') {
   const idx = JSON.parse(fs.readFileSync('edicoes/index.json', 'utf8'));
   const ed = idx.edicoes[0];
-  const ultimo = fs.existsSync(ULT) ? fs.readFileSync(ULT, 'utf8').trim() : '';
-  if (!ed || ed.id <= ultimo) { console.log('Nenhuma edição nova para avisar.'); process.exit(0); }
-  msg = { title: `📚 ${ed.titulo}: 3 artigos novos`, body: ed.chamada, url: SITE + '#/', tag: 'edicao-' + ed.id };
-  fs.writeFileSync(ULT, ed.id + '\n');
+  if (ed && ed.id > lerUlt(ULT)) {
+    msgs.push({ title: `📚 ${ed.titulo}: 3 artigos novos`, body: ed.chamada, url: SITE + '#/', tag: 'edicao-' + ed.id });
+    fs.writeFileSync(ULT, ed.id + '\n');
+  }
+  // Lotes de artigos indicados pelo Menno Henselmans (lista "menno" do índice)
+  const lote = (idx.menno || [])[0];
+  if (lote && lote.id > lerUlt(ULT_MENNO)) {
+    const n = lote.artigos.length;
+    msgs.push({ title: `📌 Menno Henselmans: ${n} artigo${n === 1 ? '' : 's'} no app`, body: lote.chamada || lote.artigos.map(a => a.titulo).join(' · '), url: SITE + '#/', tag: 'menno-' + lote.id });
+    fs.writeFileSync(ULT_MENNO, lote.id + '\n');
+  }
+  if (!msgs.length) { console.log('Nada novo para avisar.'); process.exit(0); }
 } else if (modo === 'teste') {
   alvo = reg.aparelhos.filter(a => a.id === arg);
-  msg = { title: '🔔 Avisos ativados', body: 'Pronto! Quando sair uma edição nova, a notificação chega aqui.', url: SITE + '#/ajustes', tag: 'teste' };
+  msgs.push({ title: '🔔 Avisos ativados', body: 'Pronto! Quando sair uma edição nova, a notificação chega aqui.', url: SITE + '#/ajustes', tag: 'teste' });
 } else {
-  msg = { title: 'Leitura Científica', body: arg || 'Mensagem de teste', url: SITE, tag: 'mensagem' };
+  msgs.push({ title: 'Leitura Científica', body: arg || 'Mensagem de teste', url: SITE, tag: 'mensagem' });
 }
 
 let ok = 0; const mortos = new Set();
-for (const a of alvo) {
-  try { await webpush.sendNotification(a.inscricao, JSON.stringify(msg), { TTL: 60 * 60 * 24 * 3, urgency: 'normal' }); ok++; console.log('Enviado:', a.nome, a.id); }
+for (const msg of msgs) for (const a of alvo) {
+  if (mortos.has(a.id)) continue;
+  try { await webpush.sendNotification(a.inscricao, JSON.stringify(msg), { TTL: 60 * 60 * 24 * 3, urgency: 'normal' }); ok++; console.log('Enviado:', msg.tag, a.nome, a.id); }
   catch (e) {
     console.log('Falhou:', a.nome, a.id, e.statusCode, (e.body || '').slice(0, 120));
     if (e.statusCode === 404 || e.statusCode === 410) mortos.add(a.id);
@@ -45,4 +56,4 @@ if (mortos.size) {
   fs.writeFileSync(ARQ, JSON.stringify(reg, null, 1) + '\n');
   console.log('Aparelhos removidos (inscrição expirada):', [...mortos].join(', '));
 }
-console.log(`Notificações enviadas: ${ok} de ${alvo.length}`);
+console.log(`Notificações enviadas: ${ok} (${msgs.length} mensagem(ns) × ${alvo.length} aparelho(s))`);
