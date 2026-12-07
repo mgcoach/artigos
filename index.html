@@ -394,6 +394,7 @@ function listaBiblioteca() {
 }
 /* ====== Questões ====== */
 const LETRAS = 'ABCDE';
+const BANCA_IC = { 'Bahiana': '🏛️', 'ENADE': '📋', 'EF referência': '🏋️', 'Medicina': '🩺', 'Biomedicina': '🧫', 'Fisioterapia': '🦵', 'Ortopedia': '🦴', 'Nutrição': '🥗' };
 const pacotes = () => [...INDICE.edicoes, ...(INDICE.menno || [])].sort((a, b) => (a.id < b.id ? 1 : -1));
 const gidQ = (ed, q) => `${ed}:${q}`;
 const stQ = g => EU.questoes[g] || {};
@@ -423,7 +424,7 @@ async function telaQuestoes(soEd) {
     if (!qs.length) return '';
     const c = contaQ(p.id);
     return `<div class="qgrupo"><h3>${esc(e.titulo)}</h3><small>${c.feitas}/${c.n} feitas</small></div>` + qs.map(({ q, i, st }) =>
-      `<a class="qitem ${st}" href="#/q/${p.id}/${encodeURIComponent(q.id)}"><div class="row"><span class="chip qe">Questão ${i + 1}</span>${chipSt(st)}${q.artigos.length > 1 ? `<span class="chip st">🔗 ${q.artigos.length} artigos</span>` : ''}</div><p>${esc(resumoTexto(q.enunciado))}</p></a>`).join('');
+      `<a class="qitem ${st}" href="#/q/${p.id}/${encodeURIComponent(q.id)}"><div class="row"><span class="chip qe">Questão ${i + 1}</span>${chipSt(st)}${q.banca ? `<span class="chip st">${BANCA_IC[q.banca.split(' ·')[0]] || '🎓'} ${esc(q.banca.split(' ·')[0])}</span>` : ''}${q.artigos.length > 1 ? `<span class="chip st">🔗 ${q.artigos.length} artigos</span>` : ''}</div><p>${esc(resumoTexto(q.enunciado))}</p></a>`).join('');
   }).join('');
   return `${soEd ? topo('#/') : ''}<div class="sec-t" style="margin-top:22px"><h2>${soEd ? 'Questões · ' + esc(EDICOES[soEd].titulo) : 'Questões'}</h2><small>${tot}</small></div>
   <p style="margin:0 0 12px;color:var(--ink2);font-size:14.5px">Questões no estilo de prova de faculdade sobre os artigos. Tente responder; se não souber, releia os artigos indicados antes de ver a resposta.</p>
@@ -459,7 +460,7 @@ async function telaQuestao(edId, qid) {
   }
   return `${topo('#/questoes')}
   <div class="sec-t" style="margin-top:14px"><h2 style="font-size:19px">${esc(e.titulo)} · Questão ${i + 1} de ${qs.length}</h2></div>
-  <div class="row" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px"><span class="chip qe">${esc(q.estilo)}</span><span class="chip st">${q.tipo === 'multipla' ? 'Múltipla escolha' : 'Discursiva'}</span>${chipSt(st)}</div>
+  <div class="row" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">${q.banca ? `<span class="chip qe">${BANCA_IC[q.banca.split(' ·')[0]] || '🎓'} ${esc(q.banca)}</span>` : `<span class="chip qe">${esc(q.estilo)}</span>`}<span class="chip st">${q.tipo === 'multipla' ? 'Múltipla escolha' : 'Discursiva'}</span>${q.nivel ? `<span class="chip st">Nível: ${esc(q.nivel[0].toUpperCase() + q.nivel.slice(1))}</span>` : ''}${chipSt(st)}</div>
   <section class="box"><h2><span class="ic" style="background:#ede9fe">📚</span>${arts.length > 1 ? `Envolve ${arts.length} artigos` : 'Sobre o artigo'}</h2>
     ${arts.map(a => `<a class="qart" href="#/a/${a.id}">${esc(a.titulo)}<small>${(AREAS[a.area] || {}).ic || ''} ${esc((AREAS[a.area] || { nome: a.area }).nome)} · ${esc(a.revista)} · ${a.ano}${EU.lidos[a.id] ? ' · ✓ lido' : ''}</small></a>`).join('')}
     ${q.releia ? `<p class="qreleia"><b>Se não souber, releia:</b> ${esc(q.releia)}</p>` : '<p class="qreleia">Se não souber, releia os artigos antes de ver a resposta.</p>'}</section>

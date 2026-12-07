@@ -559,6 +559,8 @@
       "id": "q1",
       "tipo": "multipla",
       "estilo": "Estilo prova de Cinesiologia",
+      "banca": "Fisioterapia · Cinesiologia clínica",
+      "nivel": "analisar",
       "artigos": [
         "2026-11-28-extensora-legpress"
       ],
@@ -578,6 +580,8 @@
       "id": "q2",
       "tipo": "multipla",
       "estilo": "Estilo prova de Cinesiologia",
+      "banca": "Bahiana · Morfofuncional",
+      "nivel": "entender",
       "artigos": [
         "2026-11-28-extensora-legpress"
       ],
@@ -597,6 +601,8 @@
       "id": "q3",
       "tipo": "multipla",
       "estilo": "Estilo ENADE · Fisiologia",
+      "banca": "ENADE · Leitura crítica",
+      "nivel": "analisar",
       "artigos": [
         "2026-11-28-ciclo-menstrual"
       ],
@@ -616,6 +622,8 @@
       "id": "q4",
       "tipo": "discursiva",
       "estilo": "Questão discursiva · Prescrição",
+      "banca": "ENADE · Discursiva",
+      "nivel": "criar",
       "artigos": [
         "2026-11-28-ciclo-menstrual"
       ],
@@ -627,6 +635,8 @@
       "id": "q5",
       "tipo": "multipla",
       "estilo": "Estilo ENADE · Estatística",
+      "banca": "EF referência · Estatística",
+      "nivel": "analisar",
       "artigos": [
         "2026-11-28-vitamina-k2"
       ],
@@ -646,6 +656,8 @@
       "id": "q6",
       "tipo": "multipla",
       "estilo": "Estilo ENADE · Leitura crítica",
+      "banca": "Medicina · Leitura de ensaio clínico",
+      "nivel": "avaliar",
       "artigos": [
         "2026-11-28-ciclo-menstrual",
         "2026-11-28-vitamina-k2"
@@ -666,6 +678,8 @@
       "id": "q7",
       "tipo": "discursiva",
       "estilo": "Questão discursiva · Prescrição",
+      "banca": "Ortopedia · Prevenção de lesão",
+      "nivel": "criar",
       "artigos": [
         "2026-11-28-extensora-legpress"
       ],

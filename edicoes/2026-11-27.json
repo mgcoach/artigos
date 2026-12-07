@@ -352,6 +352,8 @@
       "id": "q1",
       "tipo": "multipla",
       "estilo": "Estilo ENADE · leitura crítica",
+      "banca": "ENADE · Leitura crítica",
+      "nivel": "analisar",
       "artigos": [
         "2026-11-27-parciais-alongamento",
         "2026-11-27-carboidrato-hipertrofia"
@@ -372,6 +374,8 @@
       "id": "q2",
       "tipo": "multipla",
       "estilo": "Estilo prova de Treinamento de Força",
+      "banca": "ENADE · Treinamento",
+      "nivel": "aplicar",
       "artigos": [
         "2026-11-27-parciais-alongamento"
       ],
@@ -391,6 +395,8 @@
       "id": "q3",
       "tipo": "discursiva",
       "estilo": "Questão discursiva · Fisiologia",
+      "banca": "Bahiana · Fisiologia muscular",
+      "nivel": "analisar",
       "artigos": [
         "2026-11-27-parciais-alongamento"
       ],
@@ -402,6 +408,8 @@
       "id": "q4",
       "tipo": "multipla",
       "estilo": "Estilo ENADE · Metodologia científica",
+      "banca": "EF referência · Metodologia",
+      "nivel": "entender",
       "artigos": [
         "2026-11-27-metodos-avancados"
       ],
@@ -421,6 +429,8 @@
       "id": "q5",
       "tipo": "multipla",
       "estilo": "Estilo ENADE · Asserção e razão",
+      "banca": "ENADE · Asserção e razão",
+      "nivel": "analisar",
       "artigos": [
         "2026-11-27-carboidrato-hipertrofia",
         "2026-11-27-parciais-alongamento"
@@ -441,6 +451,8 @@
       "id": "q6",
       "tipo": "multipla",
       "estilo": "Estilo prova de Bioquímica",
+      "banca": "Nutrição · Composição corporal",
+      "nivel": "aplicar",
       "artigos": [
         "2026-11-27-carboidrato-hipertrofia"
       ],
@@ -460,6 +472,8 @@
       "id": "q7",
       "tipo": "discursiva",
       "estilo": "Questão discursiva · Prescrição",
+      "banca": "ENADE · Discursiva",
+      "nivel": "criar",
       "artigos": [
         "2026-11-27-metodos-avancados"
       ],

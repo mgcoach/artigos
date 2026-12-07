@@ -22,7 +22,8 @@ Cada edição e cada lote do Menno traz questões no estilo de prova de faculdad
 - pelo menos 2 por artigo; uma questão pode envolver mais de um artigo (campo `artigos`, que também pode citar artigos de edições anteriores);
 - `tipo` = `multipla` (4 ou 5 `alternativas` e `correta`, o índice começando em 0) ou `discursiva`; `estilo`, `enunciado`, `resposta` (gabarito comentado) e `releia` (o que reler antes de ver a resposta);
 - no app, aba **Questões**: errou, a alternativa fica riscada e o app sugere reler os artigos antes de ver a resposta; nas discursivas, a pessoa escreve, vê a resposta esperada e marca como foi. O progresso fica no aparelho e entra no backup.
-- o `gerar-indice.py` para com erro se algum artigo tiver menos de 2 questões.
+- `banca` (Bahiana, ENADE, EF referência, Medicina, Biomedicina, Fisioterapia, Ortopedia ou Nutrição) e `nivel` (Bloom: lembrar, entender, aplicar, analisar, avaliar, criar): o **guia de banca em `questoes/BANCA.md`** explica como cada uma pensa e como manter o nível alto sem cobrar o que ainda não foi estudado;
+- o `gerar-indice.py` para com erro se algum artigo tiver menos de 2 questões, se faltar banca ou nível, se houver menos de 2 bancas, nenhuma de curso de saúde vizinho, menos de 60% das questões em aplicar ou acima, mais de 1 em lembrar/entender ou nenhuma em avaliar/criar.
 
 ## Indicados pelo Menno Henselmans
 Além dos 3 artigos de sábado, o app tem uma seção **📌 Indicados pelo Menno Henselmans**, com os estudos que ele comenta no Instagram (@menno.henselmans), explicados no mesmo formato.

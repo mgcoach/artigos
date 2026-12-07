@@ -544,6 +544,8 @@
    "id": "q1",
    "tipo": "multipla",
    "estilo": "Estilo prova de Biomecânica",
+   "banca": "EF referência · Biomecânica",
+   "nivel": "analisar",
    "artigos": [
     "2026-12-05-rosca-ombro-estendido"
    ],
@@ -563,6 +565,8 @@
    "id": "q2",
    "tipo": "multipla",
    "estilo": "Estilo prova de Biomecânica",
+   "banca": "Bahiana · Estudo do Movimento",
+   "nivel": "analisar",
    "artigos": [
     "2026-12-05-rosca-ombro-estendido"
    ],
@@ -582,6 +586,8 @@
    "id": "q3",
    "tipo": "multipla",
    "estilo": "Estilo ENADE · Fisiologia neuromuscular",
+   "banca": "Medicina · Fisiologia neuromuscular",
+   "nivel": "aplicar",
    "artigos": [
     "2026-12-05-falha-intensidade-idosos"
    ],
@@ -601,6 +607,8 @@
    "id": "q4",
    "tipo": "multipla",
    "estilo": "Dica da edição · Intenção de tratar",
+   "banca": "EF referência · Metodologia",
+   "nivel": "analisar",
    "artigos": [
     "2026-12-05-dieta-vegana-idosos",
     "2026-12-05-falha-intensidade-idosos",
@@ -622,6 +630,8 @@
    "id": "q5",
    "tipo": "multipla",
    "estilo": "Estilo prova de Bioquímica",
+   "banca": "Biomedicina · Metabolismo proteico",
+   "nivel": "analisar",
    "artigos": [
     "2026-12-05-dieta-vegana-idosos"
    ],
@@ -641,6 +651,8 @@
    "id": "q6",
    "tipo": "discursiva",
    "estilo": "Questão discursiva · Caso clínico",
+   "banca": "ENADE · Discursiva",
+   "nivel": "criar",
    "artigos": [
     "2026-12-05-dieta-vegana-idosos",
     "2026-12-05-falha-intensidade-idosos"
@@ -653,6 +665,8 @@
    "id": "q7",
    "tipo": "multipla",
    "estilo": "Estilo ENADE · Integração",
+   "banca": "ENADE · Integração",
+   "nivel": "avaliar",
    "artigos": [
     "2026-12-05-rosca-ombro-estendido",
     "2026-12-05-falha-intensidade-idosos"
@@ -668,6 +682,69 @@
    "correta": 1,
    "resposta": "Na rosca, os autores notaram falhas súbitas e especulam que um perfil que pesa muito com o cotovelo estendido (braço de momento da carga grande e do bíceps pequeno) pode encerrar a série antes de o músculo chegar perto da falha (hipótese a testar). No estudo com idosos, os treinadores controlavam ritmo e amplitude nas cargas leves para garantir que a série fosse até o fim; o foco da prescrição passa a ser o esforço, não só a porcentagem do 1RM.",
    "releia": "Rosca: “O que os autores discutem”. Falha em idosos: “Como fizeram”."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Caso clínico com exames",
+   "banca": "Medicina · Raciocínio clínico",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-05-dieta-vegana-idosos"
+   ],
+   "enunciado": "Uma mulher de 74 anos, saudável e ativa, adotou por conta própria uma dieta vegana há 3 meses e perdeu 3 kg. Nos exames de rotina, a creatinina sérica foi de 0,9 para 0,7 mg/dL e a ureia, de 38 para 24 mg/dL (todos dentro da faixa de referência), sem alteração no exame de urina.\nConsidere que a creatinina vem da degradação espontânea da creatina, guardada principalmente no músculo esquelético (e obtida na dieta só em alimentos de origem animal), e que a ureia é produzida no fígado a partir do nitrogênio dos aminoácidos.\nCom base no ensaio da dieta vegana em idosos, a interpretação mais coerente é:",
+   "alternativas": [
+    "Lesão renal inicial: a filtração caiu e por isso creatinina e ureia mudaram juntas.",
+    "Desidratação pela fibra da dieta: menos água no sangue concentra os dois marcadores.",
+    "Menos massa muscular e menos proteína e creatina na dieta: cai a produção dos dois marcadores.",
+    "Mais síntese de proteína muscular: o músculo passa a consumir a creatina e o nitrogênio.",
+    "Variação sem significado: valores dentro da referência não devem ser interpretados."
+   ],
+   "correta": 2,
+   "resposta": "Creatinina e ureia CAÍRAM. Lesão renal e desidratação fariam as duas SUBIREM, por menor filtração (A e B erradas). A creatinina cai com menos massa muscular e com menos creatina na dieta (ela só vem de alimentos de origem animal); a ureia cai quando entra menos proteína. No ensaio, o grupo vegano passou de ~1,0 para ~0,7 g/kg/dia de proteína, perdeu ~5% do volume da coxa e teve síntese de proteína MENOR (1,09 × 1,27%/dia), o que derruba a D. A E erra porque a tendência na mesma pessoa importa, mesmo dentro da referência. Lembre: interpretar exame não é diagnosticar; o papel do profissional de Educação Física é reconhecer o padrão e encaminhar para médico e nutricionista.",
+   "releia": "Dieta vegana: “O que encontraram” (proteína na dieta e massa muscular) e “O que os autores discutem”."
+  },
+  {
+   "id": "q9",
+   "tipo": "multipla",
+   "estilo": "Bioquímica do metabolismo proteico",
+   "banca": "Biomedicina · Bioquímica",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-05-dieta-vegana-idosos"
+   ],
+   "enunciado": "No ensaio da dieta vegana, a síntese de proteína muscular (medida com água deuterada nos primeiros 10 dias) foi de 1,09%/dia no grupo vegano sem treino, 1,24%/dia no vegano com treino e 1,27%/dia no onívoro. Mesmo assim, o grupo vegano com treino perdeu 0,35 L do volume da coxa em 12 semanas.\nSabendo que a leucina e o estímulo mecânico do treino convergem na ativação do complexo mTORC1, que aumenta o início da tradução de proteínas, e que a massa muscular depende do saldo entre síntese e degradação ao longo do tempo, qual afirmação explica melhor os três resultados juntos?",
+   "alternativas": [
+    "O treino ativou o mTORC1 e recuperou a síntese, mas o saldo síntese − degradação seguiu negativo.",
+    "O treino ativou a AMPK, reduziu a síntese e por isso o grupo com treino perdeu massa.",
+    "A água deuterada mede a síntese no fígado, que não tem relação com a massa da coxa.",
+    "Com síntese quase igual à do onívoro, a massa teria de ser igual; a ressonância errou.",
+    "A leucina inibe o mTORC1, então a proteína vegetal deveria ter aumentado a síntese."
+   ],
+   "correta": 0,
+   "resposta": "A síntese é só um lado da conta: massa = síntese − degradação, somadas ao longo do dia e das semanas. O treino segurou a síntese perto do onívoro (1,24 × 1,27%/dia) — a via mecânica ativa o mTORC1 mesmo com pouca leucina —, mas a proteína ficou em ~0,7 g/kg/dia, com menos aminoácidos essenciais, e o peso caiu ~3 kg (balanço energético negativo), o que favorece a degradação e deixa menos períodos do dia com saldo positivo. Resultado: a perda caiu quase pela metade (−0,35 × −0,61 L), mas não sumiu. B erra a direção (a síntese subiu com o treino); C erra o método (as biópsias foram do músculo); D esquece a degradação e que a síntese foi medida só nos 10 primeiros dias; E inverte o papel da leucina, que é o principal sinal de ativação do mTORC1.",
+   "releia": "Dieta vegana: “Como fizeram” (água deuterada e biópsias) e “O que os autores discutem” (quantidade e qualidade da proteína, balanço energético)."
+  },
+  {
+   "id": "q10",
+   "tipo": "multipla",
+   "estilo": "Biomecânica com cálculo",
+   "banca": "EF referência · Biomecânica (cálculo)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-05-rosca-ombro-estendido"
+   ],
+   "enunciado": "Na rosca no cabo, imagine que a força do cabo (100 N) atua sempre perpendicular ao antebraço, a 30 cm do eixo do cotovelo. O braço de momento do bíceps muda com o ângulo do cotovelo: cerca de 1 cm com o cotovelo quase estendido e cerca de 4 cm com o cotovelo a 90°.\nUse torque = força × braço de momento e desconsidere o peso do antebraço e os outros flexores.\nQual a força que o bíceps precisa fazer para segurar a carga parada em cada posição?",
+   "alternativas": [
+    "Cerca de 3.000 N quase estendido e 750 N a 90°: perto da extensão, quatro vezes mais força.",
+    "Cerca de 750 N nas duas posições: a carga do cabo e a distância até o cotovelo não mudam.",
+    "Cerca de 300 N quase estendido e 1.200 N a 90°: alongado, o bíceps precisa de menos força.",
+    "Cerca de 30 N nas duas posições: o bíceps só precisa igualar o torque da carga, que é constante.",
+    "Cerca de 3.000 N a 90° e 750 N quase estendido: a 90° o antebraço fica na horizontal."
+   ],
+   "correta": 0,
+   "resposta": "Torque da carga = 100 N × 0,30 m = 30 N·m (igual nas duas posições, porque a força é sempre perpendicular). Força do bíceps = 30 N·m ÷ braço de momento: 30 ÷ 0,01 m = 3.000 N quase estendido; 30 ÷ 0,04 m = 750 N a 90°. Ligando ao estudo da rosca, é exatamente o raciocínio dos autores: com o cotovelo estendido, o braço de momento da carga é grande e o do bíceps é pequeno, então um perfil de resistência que pesa demais nessa posição pode fazer a série acabar de repente, antes de o músculo chegar perto da falha (hipótese ainda não testada). B ignora o braço de momento do músculo; C inverte as posições e confunde capacidade de produzir força com força necessária; D confunde torque (N·m) com força (N); E troca as posições.",
+   "releia": "Rosca: “O que os autores discutem” e o glossário (braço de momento, perfil de resistência)."
   }
  ]
 }

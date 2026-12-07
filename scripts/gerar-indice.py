@@ -18,7 +18,11 @@ OBRIG = ["id", "area", "titulo", "original", "autores", "revista", "ano", "doi",
          "limitacoes", "aplicacao", "glossario", "perguntas", "minutos"]
 
 QTIPOS = {"multipla", "discursiva"}
-QOBRIG = ["id", "tipo", "estilo", "artigos", "enunciado", "resposta"]
+QOBRIG = ["id", "tipo", "estilo", "banca", "nivel", "artigos", "enunciado", "resposta"]
+# Guia completo em questoes/BANCA.md
+BANCAS = ["Bahiana", "ENADE", "EF referência", "Medicina", "Biomedicina", "Fisioterapia", "Ortopedia", "Nutrição"]
+SAUDE = {"Medicina", "Biomedicina", "Fisioterapia", "Ortopedia", "Nutrição"}
+NIVEIS = ["lembrar", "entender", "aplicar", "analisar", "avaliar", "criar"]
 
 arquivos = []
 for f in sorted(PASTA.glob("*.json")):
@@ -58,6 +62,29 @@ def conferir_questoes(f, e, erros):
     for aid, n in conta.items():
         if n < 2:
             erros.append(f"{f.name}: o artigo {aid} tem {n} questão(ões); o mínimo é 2")
+    # Banca e nível (questoes/BANCA.md)
+    cats, niv = set(), []
+    for q in qs:
+        cat = next((b for b in BANCAS if str(q.get("banca", "")).startswith(b)), None)
+        if not cat:
+            erros.append(f"{f.name} / questão {q.get('id')}: banca deve começar com uma destas: {', '.join(BANCAS)}")
+        cats.add(cat)
+        if q.get("nivel") not in NIVEIS:
+            erros.append(f"{f.name} / questão {q.get('id')}: nivel deve ser um destes: {', '.join(NIVEIS)}")
+        else:
+            niv.append(NIVEIS.index(q["nivel"]))
+    cats.discard(None)
+    if len(cats) < 2:
+        erros.append(f"{f.name}: use pelo menos 2 bancas diferentes")
+    if not cats & SAUDE:
+        erros.append(f"{f.name}: inclua pelo menos 1 questão de banca de curso de saúde vizinho ({', '.join(sorted(SAUDE))})")
+    if niv:
+        if sum(n >= 2 for n in niv) / len(niv) < 0.6:
+            erros.append(f"{f.name}: pelo menos 60% das questões devem ser de nível aplicar ou acima")
+        if sum(n <= 1 for n in niv) > 1:
+            erros.append(f"{f.name}: no máximo 1 questão de nível lembrar ou entender")
+        if not any(n >= 4 for n in niv):
+            erros.append(f"{f.name}: inclua pelo menos 1 questão de nível avaliar ou criar")
 
 
 edicoes, menno, ids, dois, erros = [], [], set(), {}, []
