@@ -344,5 +344,126 @@
         "O efeito na força caiu de cerca de 0,55 para cerca de 0,35 depois da correção do viés de publicação. Qual dos dois números você usaria para orientar alunos, e por quê?"
       ]
     }
+  ],
+  "questoes": [
+    {
+      "id": "q1",
+      "tipo": "multipla",
+      "estilo": "Estilo prova de Cinesiologia",
+      "artigos": [
+        "2026-11-28-isquiotibiais-nordico-flexora"
+      ],
+      "enunciado": "Na flexora sentada com o quadril em cerca de 120° de flexão, quais músculos cresceram claramente mais do que no nórdico?",
+      "alternativas": [
+        "Bíceps femoral (cabeça curta) e sartório",
+        "Bíceps femoral (cabeça longa) e semimembranáceo",
+        "Grácil e poplíteo",
+        "Semitendíneo e grácil",
+        "Sartório e semimembranáceo"
+      ],
+      "correta": 1,
+      "resposta": "Cabeça longa do bíceps femoral (~19% × 5%) e semimembranáceo (~14% × mudança não significativa). São biarticulares que também estendem o quadril: com o quadril flexionado, trabalham alongados e contribuem mais para o torque de flexão do joelho. A cabeça curta e o sartório cresceram mais no nórdico; semitendíneo e grácil cresceram bastante nos dois.",
+      "releia": "Isquiotibiais: “O que encontraram” e “O que os autores discutem”."
+    },
+    {
+      "id": "q2",
+      "tipo": "discursiva",
+      "estilo": "Questão discursiva · Cinesiologia",
+      "artigos": [
+        "2026-11-28-isquiotibiais-nordico-flexora"
+      ],
+      "enunciado": "Explique por que o sartório cresceu mais no nórdico do que na flexora com o quadril flexionado. Depois, explique por que a alta ativação da cabeça longa do bíceps femoral no nórdico, vista em estudos de eletromiografia, não se traduziu em mais hipertrofia.",
+      "resposta": "O sartório flexiona o quadril. No nórdico o quadril fica estendido, o que deixa o sartório mais alongado enquanto ele ajuda a flexionar o joelho; na flexora com o quadril flexionado ele fica encurtado. É o raciocínio do comprimento muscular ao contrário do que acontece com os isquiotibiais biarticulares. Sobre a eletromiografia: a EMG de superfície mede ativação, não hipertrofia, e sofre com a posição dos eletrodos e com a interferência dos músculos vizinhos (cross-talk). Ativação alta numa sessão não garante o maior crescimento, que depende também do comprimento em que o músculo trabalha sob tensão.",
+      "releia": "Isquiotibiais: “O que os autores discutem”."
+    },
+    {
+      "id": "q3",
+      "tipo": "multipla",
+      "estilo": "Estilo ENADE · Medidas e avaliação",
+      "artigos": [
+        "2026-11-28-ultrassom-ressonancia"
+      ],
+      "enunciado": "Depois de 15 semanas de treino, a espessura do quadríceps no ultrassom subiu cerca de 4,3% e o volume na ressonância, cerca de 12,4%. Segundo os autores, a explicação mais provável é:",
+      "alternativas": [
+        "O ultrassom tem baixa confiabilidade de um dia para o outro.",
+        "A espessura é uma medida de uma só dimensão, e a hipertrofia acontece em três; a área cresce mais do que a espessura.",
+        "A ressonância superestima o volume por causa da água dentro do músculo.",
+        "Os avaliadores do ultrassom sabiam o grupo dos participantes.",
+        "O quadríceps não cresceu de verdade, só incharam os vastos."
+      ],
+      "correta": 1,
+      "resposta": "A explicação é geométrica: o músculo engrossa, alarga e pode mudar de forma em regiões diferentes. Num cilindro simples, a área cresce com o quadrado do raio, então a espessura sempre subestima a área. A confiabilidade não era o problema, porque as duas medidas se repetiam bem; o problema é que a espessura não representa bem o crescimento. O ultrassom panorâmico, que mede área, acompanhou bem a ressonância em outros estudos.",
+      "releia": "Ultrassom × ressonância: “O que os autores discutem”."
+    },
+    {
+      "id": "q4",
+      "tipo": "multipla",
+      "estilo": "Estilo ENADE · Leitura crítica",
+      "artigos": [
+        "2026-11-28-isquiotibiais-nordico-flexora",
+        "2026-11-28-ultrassom-ressonancia"
+      ],
+      "enunciado": "O estudo dos isquiotibiais mediu o volume de cada flexor do joelho por ressonância. Considerando o estudo do ultrassom, por que essa escolha fortalece as conclusões sobre as diferenças entre os músculos?",
+      "alternativas": [
+        "Porque a ressonância mede a ativação muscular, e o ultrassom não.",
+        "Porque a espessura num ponto tende a subestimar o crescimento e não acompanha o ganho de cada pessoa, enquanto o volume ao longo de todo o músculo capta diferenças entre músculos e regiões.",
+        "Porque a ressonância elimina a necessidade de grupo controle.",
+        "Porque o ultrassom só funciona em músculos superficiais como o quadríceps.",
+        "Porque a ressonância mede também a força excêntrica."
+      ],
+      "correta": 1,
+      "resposta": "No estudo de validação, o ganho de cada pessoa no ultrassom não tinha relação com o ganho real (r ≈ −0,1), e a espessura mostrou menos da metade do crescimento. Medindo o volume de cada flexor ao longo de todo o comprimento, o estudo dos isquiotibiais conseguiu ver diferenças como +19% × +5% na cabeça longa do bíceps femoral, que uma espessura num ponto poderia apagar ou distorcer.",
+      "releia": "Ultrassom × ressonância: “O que encontraram”. Isquiotibiais: “Como fizeram”."
+    },
+    {
+      "id": "q5",
+      "tipo": "multipla",
+      "estilo": "Estilo prova de Nutrição Esportiva",
+      "artigos": [
+        "2026-11-28-creatina-treino-forca"
+      ],
+      "enunciado": "Um aluno quer usar creatina para “secar”. Segundo a meta-análise, qual afirmação está correta?",
+      "alternativas": [
+        "A creatina reduz a massa de gordura de forma moderada.",
+        "A porcentagem de gordura caiu um pouco porque a massa magra aumentou e a massa de gordura ficou igual.",
+        "A creatina só funciona com fase de saturação de 20 g por dia.",
+        "Todo o ganho de massa magra com creatina é tecido muscular novo.",
+        "O peso corporal cai nas primeiras semanas de uso."
+      ],
+      "correta": 1,
+      "resposta": "A massa de gordura não mudou (g −0,10, intervalo cruzando o zero). A porcentagem caiu um pouco (g −0,14) por matemática: aumentou o denominador (massa magra), não caiu a gordura. Parte da massa magra é água dentro da célula, principalmente na primeira semana (cerca de 0,5 a 1,5 kg), e o peso tende a subir um pouco. Dose acima ou abaixo de 5 g/dia e fase de saturação não mudaram o resultado.",
+      "releia": "Creatina: “O que encontraram” e “O que os autores discutem”."
+    },
+    {
+      "id": "q6",
+      "tipo": "multipla",
+      "estilo": "Estilo ENADE · Medidas e avaliação",
+      "artigos": [
+        "2026-11-28-creatina-treino-forca",
+        "2026-11-28-ultrassom-ressonancia"
+      ],
+      "enunciado": "Juntando os dois estudos desta edição, qual afirmação sobre medir a hipertrofia está correta?",
+      "alternativas": [
+        "A massa magra por DXA ou bioimpedância mede só proteína muscular, então é a melhor medida para avaliar a creatina.",
+        "A massa magra pode subir por água dentro da célula (como com a creatina), e a espessura no ultrassom pode subestimar o crescimento: nenhuma das duas equivale ao volume medido por ressonância.",
+        "A espessura no ultrassom é a medida de referência para hipertrofia.",
+        "Medidas com fita métrica são equivalentes à ressonância quando feitas pelo mesmo avaliador.",
+        "Como as duas medidas são confiáveis, podem ser tratadas como equivalentes em revisões."
+      ],
+      "correta": 1,
+      "resposta": "A meta-análise da creatina não conseguiu separar quanto da massa magra era tecido novo e quanto era água, porque os ensaios quase não mediram água intra e extracelular. O estudo do ultrassom mostrou que a espessura é confiável, mas não representa bem o crescimento. Os autores pedem que revisões não tratem espessura, área e volume como equivalentes. A medida de referência entre as citadas é o volume ou a área por ressonância.",
+      "releia": "Creatina: “O que os autores discutem”. Ultrassom: “O que os autores discutem”."
+    },
+    {
+      "id": "q7",
+      "tipo": "discursiva",
+      "estilo": "Questão discursiva · Metodologia",
+      "artigos": [
+        "2026-11-28-creatina-treino-forca"
+      ],
+      "enunciado": "O efeito da creatina na força foi de cerca de 0,54 a 0,55 (g de Hedges), mas caiu para cerca de 0,35 depois da correção do viés de publicação. Explique o que é viés de publicação, como ele infla o resultado de uma meta-análise e qual a mensagem prática que continua valendo.",
+      "resposta": "Viés de publicação é a tendência de estudos com resultado positivo e significativo serem mais publicados do que estudos com resultado nulo. Se os nulos ficam de fora, a média da meta-análise fica maior do que o efeito real. Os autores procuraram esse viés com o gráfico de funil, o teste de Egger e o trim-and-fill, que estima os estudos que faltam e recalcula o efeito; ele caiu para cerca de 0,35, mas continuou positivo. A mensagem prática: a creatina tem efeito consistente, mas moderado a pequeno, menor que o do próprio treino; 3 a 5 g por dia bastam e a saturação é opcional.",
+      "releia": "Creatina: “Como fizeram” e “O que encontraram”."
+    }
   ]
 }

@@ -24,14 +24,14 @@ if (modo === 'edicao') {
   const idx = JSON.parse(fs.readFileSync('edicoes/index.json', 'utf8'));
   const ed = idx.edicoes[0];
   if (ed && ed.id > lerUlt(ULT)) {
-    msgs.push({ title: `📚 ${ed.titulo}: 3 artigos novos`, body: ed.chamada, url: SITE + '#/', tag: 'edicao-' + ed.id });
+    msgs.push({ title: `📚 ${ed.titulo}: 3 artigos novos${ed.questoes ? ` e ${ed.questoes} questões` : ''}`, body: ed.chamada, url: SITE + '#/', tag: 'edicao-' + ed.id });
     fs.writeFileSync(ULT, ed.id + '\n');
   }
   // Lotes de artigos indicados pelo Menno Henselmans (lista "menno" do índice)
   const lote = (idx.menno || [])[0];
   if (lote && lote.id > lerUlt(ULT_MENNO)) {
     const n = lote.artigos.length;
-    msgs.push({ title: `📌 Menno Henselmans: ${n} artigo${n === 1 ? '' : 's'} no app`, body: lote.chamada || lote.artigos.map(a => a.titulo).join(' · '), url: SITE + '#/', tag: 'menno-' + lote.id });
+    msgs.push({ title: `📌 Menno Henselmans: ${n} artigo${n === 1 ? '' : 's'}${lote.questoes ? ` e ${lote.questoes} questões` : ''} no app`, body: lote.chamada || lote.artigos.map(a => a.titulo).join(' · '), url: SITE + '#/', tag: 'menno-' + lote.id });
     fs.writeFileSync(ULT_MENNO, lote.id + '\n');
   }
   if (!msgs.length) { console.log('Nada novo para avisar.'); process.exit(0); }

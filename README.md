@@ -17,6 +17,13 @@ Uma tarefa agendada do Claude roda todo sábado às 7h41 (horário da Bahia):
 3. roda `python3 scripts/gerar-indice.py` (atualiza `edicoes/index.json` e confere os campos);
 4. faz o commit e o push. O push em `edicoes/index.json` dispara o workflow **Avisar edição nova**.
 
+## Questões
+Cada edição e cada lote do Menno traz questões no estilo de prova de faculdade (ENADE, provas de Cinesiologia, Fisiologia, Bioquímica etc.) sobre os artigos, no campo `questoes` do arquivo:
+- pelo menos 2 por artigo; uma questão pode envolver mais de um artigo (campo `artigos`, que também pode citar artigos de edições anteriores);
+- `tipo` = `multipla` (4 ou 5 `alternativas` e `correta`, o índice começando em 0) ou `discursiva`; `estilo`, `enunciado`, `resposta` (gabarito comentado) e `releia` (o que reler antes de ver a resposta);
+- no app, aba **Questões**: errou, a alternativa fica riscada e o app sugere reler os artigos antes de ver a resposta; nas discursivas, a pessoa escreve, vê a resposta esperada e marca como foi. O progresso fica no aparelho e entra no backup.
+- o `gerar-indice.py` para com erro se algum artigo tiver menos de 2 questões.
+
 ## Indicados pelo Menno Henselmans
 Além dos 3 artigos de sábado, o app tem uma seção **📌 Indicados pelo Menno Henselmans**, com os estudos que ele comenta no Instagram (@menno.henselmans), explicados no mesmo formato.
 - Uma tarefa agendada roda todo dia às 19h24 (horário da Bahia), lê o perfil pelo navegador do app Claude no notebook e publica cada post novo sobre um artigo. Se o notebook estiver desligado à noite, ela tenta de novo às 7h24 do dia seguinte (a execução da manhã termina sem fazer nada se `ultimaVerificacao` em `menno/posts.json` mostrar que a da noite funcionou). A cada 3 dias, também publica 2 posts antigos dele, do mais novo para o mais antigo, até acabar a lista.

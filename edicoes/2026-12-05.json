@@ -538,5 +538,136 @@
     "Monte um dia de alimentação vegana com cerca de 1,2 g/kg de proteína para um aluno de 70 kg. Quais alimentos você usaria?"
    ]
   }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Biomecânica",
+   "artigos": [
+    "2026-12-05-rosca-ombro-estendido"
+   ],
+   "enunciado": "Estudos anteriores compararam rosca inclinada (ombro estendido) com rosca Scott (ombro flexionado) e acharam diferenças regionais no bíceps. Por que esses estudos não conseguem dizer se a diferença veio do comprimento muscular?",
+   "alternativas": [
+    "Porque usaram homens e mulheres juntos.",
+    "Porque os dois exercícios mudam também o perfil de resistência, isto é, onde a carga pesa mais na amplitude.",
+    "Porque o bíceps é monoarticular.",
+    "Porque mediram por ressonância, e não por ultrassom.",
+    "Porque o braquial também cruza o ombro."
+   ],
+   "correta": 1,
+   "resposta": "Na Scott, a carga pesa mais com o cotovelo estendido; na inclinada, no meio do movimento. Mudando o comprimento do músculo e a curva de carga ao mesmo tempo, os dois efeitos ficam confundidos. O estudo desta edição igualou o perfil de resistência e a amplitude do cotovelo e mudou só o ângulo do ombro, e não achou diferença. O braquial é monoarticular (só cruza o cotovelo).",
+   "releia": "Rosca: “A pergunta”."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Biomecânica",
+   "artigos": [
+    "2026-12-05-rosca-ombro-estendido"
+   ],
+   "enunciado": "O braço que treinou com o ombro estendido levantou mais volume de carga em todas as sessões (na última, cerca de 1.715 kg contra 1.573 kg), mas cresceu igual. O que isso indica?",
+   "alternativas": [
+    "Que o volume de carga é a melhor medida do estímulo de hipertrofia.",
+    "Que mais carga levantada não significa necessariamente mais estímulo; a carga também depende da capacidade de produzir força em cada comprimento muscular.",
+    "Que o ombro estendido causou fadiga menor por usar menos músculos.",
+    "Que a medida de ultrassom estava errada.",
+    "Que o bíceps produz menos força quando está alongado."
+   ],
+   "correta": 1,
+   "resposta": "Com o ombro estendido, o bíceps fica mais alongado e produz mais força, o que permitiu levantar mais. Mesmo assim, a hipertrofia foi igual. A carga levantada reflete a capacidade de produzir força naquela posição, não o tamanho do estímulo para o músculo crescer.",
+   "releia": "Rosca: “O que encontraram” e “O que os autores discutem”."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Estilo ENADE · Fisiologia neuromuscular",
+   "artigos": [
+    "2026-12-05-falha-intensidade-idosos"
+   ],
+   "enunciado": "Idosos frágeis treinando até a falha ganharam força parecida com cargas de 25% a 80% do 1RM. A explicação fisiológica proposta pelos autores é:",
+   "alternativas": [
+    "Com carga leve, todas as unidades motoras são recrutadas desde a primeira repetição.",
+    "Com carga leve, as unidades motoras maiores entram quando a fadiga se acumula perto da falha, compensando a carga menor.",
+    "Carga leve aumenta a síntese de proteína por causa do maior número de repetições, sem relação com o recrutamento.",
+    "A força aumenta só por aprendizado motor, sem relação com a intensidade.",
+    "Idosos frágeis não têm unidades motoras grandes, então a carga não importa."
+   ],
+   "correta": 1,
+   "resposta": "Pelo princípio do tamanho (recrutamento ordenado), as unidades motoras pequenas entram primeiro. Com carga leve, as maiores e mais fortes só são recrutadas quando a fadiga se acumula perto da falha. Por isso levar a série até o fim compensaria a carga menor. Os autores lembram que as cargas leves também acumularam mais volume, o que não foi testado.",
+   "releia": "Falha em idosos: “O que os autores discutem”."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Dica da edição · Intenção de tratar",
+   "artigos": [
+    "2026-12-05-dieta-vegana-idosos",
+    "2026-12-05-falha-intensidade-idosos",
+    "2026-12-05-rosca-ombro-estendido"
+   ],
+   "enunciado": "Sobre quem entrou na análise dos três estudos desta edição, qual afirmação está correta?",
+   "alternativas": [
+    "Os três analisaram só quem completou o protocolo.",
+    "A dieta vegana analisou todos os 72 sorteados (intenção de tratar); o treino até a falha excluiu um grupo depois do sorteio e analisou 234 dos 295; a rosca analisou 24 dos 30.",
+    "A rosca usou intenção de tratar, porque cada pessoa foi controle de si mesma.",
+    "O treino até a falha analisou todos os sorteados, inclusive o grupo de 20%.",
+    "A dieta vegana excluiu os 2 participantes que não completaram a intervenção."
+   ],
+   "correta": 1,
+   "resposta": "Só a dieta vegana fez intenção de tratar completa: os 72 sorteados foram analisados, incluindo 2 que não terminaram a intervenção mas voltaram para as medidas. No treino até a falha, o grupo de 20% (24 pessoas) foi excluído depois do sorteio e entraram 234 dos 271 restantes. Na rosca, 24 dos 30 terminaram (2 saíram por não cumprir o protocolo, 4 por motivos pessoais). Perdas grandes ou desiguais e exclusões depois do sorteio enfraquecem a proteção do sorteio contra o viés.",
+   "releia": "A dica da edição e a ficha de qualidade dos três artigos (“Participantes”)."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Bioquímica",
+   "artigos": [
+    "2026-12-05-dieta-vegana-idosos"
+   ],
+   "enunciado": "No ensaio da dieta vegana, o volume da coxa caiu cerca de 5% e a síntese de proteína muscular foi de 1,09%/dia, contra 1,27%/dia no grupo onívoro. Qual afirmação descreve corretamente o que o estudo permite concluir?",
+   "alternativas": [
+    "Que qualquer dieta vegana faz o idoso perder músculo.",
+    "Que a perda veio da combinação de menos proteína (de ~1,0 para ~0,7 g/kg/dia), de menor qualidade, e de balanço energético negativo; não dá para separar o efeito de “ser vegano” desses fatores.",
+    "Que a proteína vegetal tem a mesma digestibilidade e o mesmo teor de leucina da animal.",
+    "Que o treino de força evitou totalmente a perda muscular.",
+    "Que a fibra aumentou a síntese de proteína muscular."
+   ],
+   "correta": 1,
+   "resposta": "A proteína caiu e com ela quase todos os aminoácidos essenciais; a proteína vegetal costuma ser menos digerível e mais pobre em leucina. O peso caiu ~3 kg com calorias registradas iguais, talvez pela fibra a mais reduzindo a energia absorvida. Como a dieta não foi controlada em proteína e energia, não dá para separar “ser vegano” de comer menos proteína e menos energia; num estudo de 10 dias com proteína suficiente, a síntese não caiu. O treino de força cortou a perda quase pela metade (−0,35 L), mas não a evitou.",
+   "releia": "Dieta vegana: “O que encontraram” e “O que os autores discutem”."
+  },
+  {
+   "id": "q6",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Caso clínico",
+   "artigos": [
+    "2026-12-05-dieta-vegana-idosos",
+    "2026-12-05-falha-intensidade-idosos"
+   ],
+   "enunciado": "Uma aluna de 72 anos, com medo de carga pesada, conta que vai virar vegana. Usando os dois estudos com idosos desta edição, monte a orientação de treino e diga o que você orientaria (e para quem encaminharia) em relação à alimentação.",
+   "resposta": "Treino (estudo da falha): cargas de cerca de 30% a 65% do 1RM levadas perto da falha deram ganhos de força parecidos aos de cargas altas em idosos frágeis; evitar cargas muito leves (20% a 25%), que geram séries de 80 a 100 repetições. A falha deve ser feita em máquinas, com técnica controlada e supervisão, não sozinha. Alimentação (estudo vegano): sem meta de proteína, idosos perderam ~5% do volume da coxa em 12 semanas. A prioridade é garantir pelo menos 1,2 g/kg/dia de proteína distribuída nas refeições (~0,4 g/kg por refeição), com fontes vegetais mais densas e digeríveis, e acompanhar o peso (a fibra pode gerar déficit sem ela perceber). Encaminhar para nutricionista. O treino de força é obrigatório nessa fase: segurou a síntese de proteína e cortou a perda pela metade, mas não substitui a proteína.",
+   "releia": "Falha em idosos: “Na prática do treino”. Dieta vegana: “Na prática do treino”."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Estilo ENADE · Integração",
+   "artigos": [
+    "2026-12-05-rosca-ombro-estendido",
+    "2026-12-05-falha-intensidade-idosos"
+   ],
+   "enunciado": "Os estudos da rosca e do treino até a falha discutem como a série termina. Qual conclusão é coerente com os dois?",
+   "alternativas": [
+    "Basta usar carga alta; a proximidade da falha não importa.",
+    "O estímulo depende de a série chegar perto da falha de verdade; detalhes como um perfil de resistência que pesa demais no início da subida ou um ritmo sem controle em cargas leves podem encerrar a série antes disso.",
+    "A falha muscular deve ser evitada em qualquer população.",
+    "Séries com mais de 20 repetições não geram adaptação.",
+    "A falha só existe em exercícios multiarticulares."
+   ],
+   "correta": 1,
+   "resposta": "Na rosca, os autores notaram falhas súbitas e especulam que um perfil que pesa muito com o cotovelo estendido (braço de momento da carga grande e do bíceps pequeno) pode encerrar a série antes de o músculo chegar perto da falha (hipótese a testar). No estudo com idosos, os treinadores controlavam ritmo e amplitude nas cargas leves para garantir que a série fosse até o fim; o foco da prescrição passa a ser o esforço, não só a porcentagem do 1RM.",
+   "releia": "Rosca: “O que os autores discutem”. Falha em idosos: “Como fizeram”."
+  }
  ]
 }

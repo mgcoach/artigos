@@ -346,5 +346,126 @@
         "Que tipo de aluno ainda se beneficiaria de mais carboidrato, mesmo com este resultado?"
       ]
     }
+  ],
+  "questoes": [
+    {
+      "id": "q1",
+      "tipo": "multipla",
+      "estilo": "Estilo ENADE · leitura crítica",
+      "artigos": [
+        "2026-11-27-parciais-alongamento",
+        "2026-11-27-carboidrato-hipertrofia"
+      ],
+      "enunciado": "Em dois estudos desta edição, um fator que não era o foco da pergunta pode explicar parte da diferença observada entre os grupos. Qual alternativa liga corretamente cada estudo ao seu fator?",
+      "alternativas": [
+        "Parciais no alongamento: o braço da parcial levantou mais volume de carga. Carboidrato: os grupos com menos carboidrato tenderam a comer menos calorias sem perceber.",
+        "Parciais no alongamento: o braço da amplitude completa treinou mais séries. Carboidrato: os grupos com mais carboidrato comeram mais proteína.",
+        "Parciais no alongamento: os participantes eram destreinados. Carboidrato: os estudos eram muito diferentes entre si (heterogeneidade alta).",
+        "Parciais no alongamento: a cadência foi mais lenta na parcial. Carboidrato: a maioria dos estudos mediu o músculo por ressonância.",
+        "Parciais no alongamento: o braço da parcial teve mais intervalo entre as séries. Carboidrato: o glicogênio esvaziou por completo nos treinos."
+      ],
+      "correta": 0,
+      "resposta": "Na parcial, a amplitude menor deixa usar mais peso, e o braço da parcial acumulou mais volume de carga, o que pode explicar parte da pequena vantagem na região distal. Na revisão do carboidrato, a proteína era igual entre os grupos (critério de inclusão), mas os grupos com pouco carboidrato tenderam a perder mais gordura, sinal de que comeram menos calorias espontaneamente. As outras alternativas contradizem os métodos: as séries eram iguais, os participantes da parcial eram treinados, a heterogeneidade foi I² = 0% e só 2 estudos mediram o músculo diretamente (por ultrassom).",
+      "releia": "Parciais: “O que encontraram” (volume de carga). Carboidrato: “O que os autores discutem”."
+    },
+    {
+      "id": "q2",
+      "tipo": "multipla",
+      "estilo": "Estilo prova de Treinamento de Força",
+      "artigos": [
+        "2026-11-27-parciais-alongamento"
+      ],
+      "enunciado": "No estudo das parciais, o 1RM na máquina subiu cerca de 28% no braço da amplitude completa e 22% no da parcial no alongamento. Qual princípio do treinamento explica melhor esse resultado?",
+      "alternativas": [
+        "Sobrecarga progressiva",
+        "Especificidade",
+        "Individualidade biológica",
+        "Reversibilidade",
+        "Supercompensação"
+      ],
+      "correta": 1,
+      "resposta": "Especificidade: quem treina o movimento inteiro melhora mais no teste do movimento inteiro. O 1RM foi testado na amplitude completa, que só um dos braços praticava. Por isso, mesmo com hipertrofia parecida, o ganho no teste favoreceu a amplitude completa.",
+      "releia": "Parciais: “O que encontraram” (Força)."
+    },
+    {
+      "id": "q3",
+      "tipo": "discursiva",
+      "estilo": "Questão discursiva · Fisiologia",
+      "artigos": [
+        "2026-11-27-parciais-alongamento"
+      ],
+      "enunciado": "Explique, com base no estudo das parciais, por que treinar com o músculo alongado pode favorecer a hipertrofia. Cite também por que a vantagem encontrada foi pequena e o que ainda falta provar sobre a sarcomerogênese.",
+      "resposta": "Com o músculo alongado, a tensão passiva (dos elementos elásticos) soma-se à tensão ativa, e a tensão mecânica é o principal estímulo para a hipertrofia. Na parcial do início da amplitude, o bíceps fica alongado durante toda a repetição, enquanto na amplitude completa isso acontece só em parte dela. A vantagem foi pequena (efeito trivial a pequeno, DMP 0,10, na região distal) provavelmente porque os participantes eram treinados, que respondem menos que iniciantes, e porque parte dela pode vir do maior volume de carga. A ideia de que o treino alongado adiciona sarcômeros em série aparece na discussão, mas a evidência direta disso em humanos ainda é limitada.",
+      "releia": "Parciais: “O que os autores discutem”."
+    },
+    {
+      "id": "q4",
+      "tipo": "multipla",
+      "estilo": "Estilo ENADE · Metodologia científica",
+      "artigos": [
+        "2026-11-27-metodos-avancados"
+      ],
+      "enunciado": "Na meta-análise em rede sobre métodos avançados, os intervalos de credibilidade de 95% de força e potência cruzaram o zero para todos os métodos. A leitura correta é:",
+      "alternativas": [
+        "Todos os métodos avançados foram piores que o tradicional.",
+        "Não há diferença convincente entre os métodos e o tradicional, e o ranking entre eles deve ser lido com muita cautela.",
+        "O primeiro colocado no ranking é comprovadamente o melhor método.",
+        "O resultado só vale para as comparações diretas, porque as indiretas foram descartadas.",
+        "O estudo provou que todos os métodos são exatamente iguais."
+      ],
+      "correta": 1,
+      "resposta": "Quando o intervalo cruza o zero, os dados são compatíveis tanto com benefício quanto com prejuízo ou nenhuma diferença: não há diferença convincente. Isso também não prova igualdade exata (para isso seria preciso um teste de equivalência). A meta-análise em rede usa comparações diretas e indiretas juntas, e o ranking, com intervalos assim, é frágil.",
+      "releia": "Métodos avançados: “Como fizeram” e “O que encontraram”."
+    },
+    {
+      "id": "q5",
+      "tipo": "multipla",
+      "estilo": "Estilo ENADE · Asserção e razão",
+      "artigos": [
+        "2026-11-27-carboidrato-hipertrofia",
+        "2026-11-27-parciais-alongamento"
+      ],
+      "enunciado": "Leia as asserções.\nI. Com a proteína igual entre os grupos, aumentar o carboidrato da dieta não aumentou de forma significativa a hipertrofia.\nPORQUE\nII. O principal estímulo da hipertrofia é a tensão mecânica, e um treino de força comum não esvazia o glicogênio a ponto de limitar o desempenho.\nA respeito dessas asserções, assinale a opção correta.",
+      "alternativas": [
+        "As asserções I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "As asserções I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correta": 0,
+      "resposta": "As duas são verdadeiras e a II justifica a I: é exatamente o argumento dos autores da revisão do carboidrato (efeito DMP 0,15, sem significância). Um treino de até ~10 séries por músculo reduz o glicogênio em no máximo cerca de 40%, e a tensão mecânica, que também é o eixo da discussão do estudo das parciais, é o que mais pesa para o músculo crescer.",
+      "releia": "Carboidrato: “O que os autores discutem”. Parciais: “O que os autores discutem”."
+    },
+    {
+      "id": "q6",
+      "tipo": "multipla",
+      "estilo": "Estilo prova de Bioquímica",
+      "artigos": [
+        "2026-11-27-carboidrato-hipertrofia"
+      ],
+      "enunciado": "Um aluno cortou o carboidrato por duas semanas e a bioimpedância mostrou queda de 1,5 kg de massa magra. A explicação mais provável, segundo a revisão, é:",
+      "alternativas": [
+        "Perda real de proteína muscular por falta de insulina.",
+        "Redução do glicogênio, que é armazenado junto com água, sem perda real de músculo.",
+        "Aumento da gordura visceral, que a bioimpedância confunde com músculo.",
+        "Queda da síntese de proteína pela falta de leucina no carboidrato.",
+        "Erro do aparelho, que não tem relação com a dieta."
+      ],
+      "correta": 1,
+      "resposta": "Cada grama de glicogênio é guardada com água. Ao cortar carboidrato, o glicogênio e a água caem, e a bioimpedância e o DXA leem isso como “massa magra” perdida. Ao voltar a comer carboidrato, ela volta: num dos estudos, a massa livre de gordura subiu 4,8% em uma semana.",
+      "releia": "Carboidrato: “O que os autores discutem”."
+    },
+    {
+      "id": "q7",
+      "tipo": "discursiva",
+      "estilo": "Questão discursiva · Prescrição",
+      "artigos": [
+        "2026-11-27-metodos-avancados"
+      ],
+      "enunciado": "Uma aluna intermediária tem só 40 minutos por treino e quer ganhar força. Com base na meta-análise dos métodos avançados, qual seria a base do treino, que métodos poderiam entrar e com qual justificativa? O que você não deveria prometer a ela?",
+      "resposta": "A base continua sendo o treino tradicional bem feito (progressão de carga, volume suficiente, séries perto da falha), porque nenhum método avançado superou o tradicional em força, potência ou hipertrofia. O bi-set pode entrar para encurtar a sessão com resultado parecido. Os cluster sets podem ajudar a manter a qualidade das repetições com cargas altas, e na meta-regressão renderam mais força que o tradicional quando os estudos tinham mais mulheres (DMP 0,38), possivelmente pela maior resistência à fadiga delas. Não se deve prometer que drop-set ou outro método “hipertrofia mais”: 13 de 17 estudos de hipertrofia não acharam diferença. Lembrando que a média de experiência dos participantes era de 1,9 ano.",
+      "releia": "Métodos avançados: “O que encontraram” e “O que os autores discutem”."
+    }
   ]
 }

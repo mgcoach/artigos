@@ -553,5 +553,125 @@
         "O que faltaria neste estudo para afirmar que a vitamina K2 realmente não tem efeito nenhum na recuperação?"
       ]
     }
+  ],
+  "questoes": [
+    {
+      "id": "q1",
+      "tipo": "multipla",
+      "estilo": "Estilo prova de Cinesiologia",
+      "artigos": [
+        "2026-11-28-extensora-legpress"
+      ],
+      "enunciado": "O reto femoral cresceu 13,2% com a cadeira extensora e só 1,1% com o leg press. Qual a explicação cinesiológica mais coerente?",
+      "alternativas": [
+        "O reto femoral é monoarticular e só é ativado com o quadril estendido.",
+        "O reto femoral também flexiona o quadril; no leg press, o quadril estende junto com o joelho, o que reduz a participação dele (ativação de 22% contra 38% na extensora).",
+        "O leg press é um exercício de cadeia aberta e não carrega o quadríceps.",
+        "A extensora usou carga relativa maior do que o leg press.",
+        "O reto femoral é recrutado só em contrações excêntricas."
+      ],
+      "correta": 1,
+      "resposta": "O reto femoral é biarticular: estende o joelho e flexiona o quadril. No leg press, enquanto o joelho estende, o quadril também estende (de 90° a 60°), e o reto femoral participa pouco, como mostrou a ativação menor (22% × 38%). Na extensora, com o quadril parado, ele trabalha como extensor do joelho. As duas pernas usaram a mesma carga relativa (70% do 1RM).",
+      "releia": "Extensora × leg press: “O que encontraram” e “O que os autores discutem”."
+    },
+    {
+      "id": "q2",
+      "tipo": "multipla",
+      "estilo": "Estilo prova de Cinesiologia",
+      "artigos": [
+        "2026-11-28-extensora-legpress"
+      ],
+      "enunciado": "Com o leg press, o glúteo máximo cresceu cerca de 15,4% e o adutor magno, 6,2%; com a extensora, quase nada. O que esse resultado ensina?",
+      "alternativas": [
+        "Que músculos extensores do quadril só crescem quando o quadril estende sob carga.",
+        "Que o glúteo máximo é um extensor do joelho.",
+        "Que a extensora deveria ser usada para o glúteo máximo.",
+        "Que o glúteo máximo responde só a cargas acima de 80% do 1RM.",
+        "Que a eletromiografia não teve relação nenhuma com a hipertrofia."
+      ],
+      "correta": 0,
+      "resposta": "Glúteo máximo e adutor magno trabalham como extensores do quadril. No leg press o quadril estende sob carga (ativação do glúteo de 41% × 9% na extensora). Por isso o leg press aumentou mais o volume total da perna (+6,3% × +2,8%) e é eficiente para ganho geral; a extensora é essencial quando o alvo é o reto femoral. A eletromiografia de uma sessão acompanhou bem o que cresceu depois.",
+      "releia": "Extensora × leg press: “O que encontraram”."
+    },
+    {
+      "id": "q3",
+      "tipo": "multipla",
+      "estilo": "Estilo ENADE · Fisiologia",
+      "artigos": [
+        "2026-11-28-ciclo-menstrual"
+      ],
+      "enunciado": "Segundo o ensaio sobre o ciclo menstrual, por que estudos antigos encontraram vantagem em concentrar o treino na fase folicular?",
+      "alternativas": [
+        "Porque o estrogênio comprovadamente aumenta a síntese de proteína muscular.",
+        "Porque identificavam a fase pelo calendário e não igualavam o volume total de treino entre as condições.",
+        "Porque usavam ressonância, que é mais sensível que o DXA.",
+        "Porque estudavam só atletas de elite.",
+        "Porque mediam força e não hipertrofia."
+      ],
+      "correta": 1,
+      "resposta": "Os autores atribuem esses achados a falhas de método: a fase identificada pelo calendário (a variação entre mulheres e entre ciclos é grande) e o volume total não igualado. Neste estudo, o volume total levantado explicou cerca de 47% (R² = 0,47) do ganho de massa magra da coxa, e as três formas de treino deram o mesmo resultado. Estudos agudos do mesmo grupo também não acharam diferença na síntese nem na degradação de proteína entre as fases.",
+      "releia": "Ciclo menstrual: “O que encontraram” e “O que os autores discutem”."
+    },
+    {
+      "id": "q4",
+      "tipo": "discursiva",
+      "estilo": "Questão discursiva · Prescrição",
+      "artigos": [
+        "2026-11-28-ciclo-menstrual"
+      ],
+      "enunciado": "Uma aluna pede um treino “periodizado pelo ciclo menstrual” para ganhar massa muscular. Usando o ensaio desta edição, explique o que você diria a ela, o que de fato importa para o resultado e em que situação faz sentido ajustar o treino pelo ciclo.",
+      "resposta": "O ensaio mostrou que concentrar o volume na fase folicular ou na lútea não deu mais hipertrofia nem mais força do que treinar igual o mês todo; para a massa magra, a equivalência foi confirmada. O que mais pesou foi o volume total (R² = 0,47). Para a força, o teste de equivalência foi quase todo inconclusivo, então diferenças pequenas não foram descartadas. Na prática: manter o volume e a progressão ao longo do mês; ajustes pelo ciclo podem existir por preferência ou por sintomas da aluna, mas não são necessários para ganhar músculo e força. Um treino rígido por fase também é difícil de aplicar, por causa da grande variação no tamanho do ciclo.",
+      "releia": "Ciclo menstrual: “O que encontraram” e “Conclusão”."
+    },
+    {
+      "id": "q5",
+      "tipo": "multipla",
+      "estilo": "Estilo ENADE · Estatística",
+      "artigos": [
+        "2026-11-28-vitamina-k2"
+      ],
+      "enunciado": "No ensaio TAKEOVER, o grupo da vitamina K2 teve menos dor muscular, mas só como diferença geral entre os grupos (efeito principal), sem interação suplemento × tempo. A conclusão correta é:",
+      "alternativas": [
+        "A vitamina K2 reduziu a dor muscular depois do treino.",
+        "A diferença já existia entre os grupos e não mostra efeito da suplementação, que exigiria mudança diferente ao longo do tempo.",
+        "A vitamina K2 aumentou a dor nos idosos.",
+        "O efeito principal é mais importante que a interação num ensaio randomizado.",
+        "O estudo não teve grupo placebo, então nada pode ser concluído."
+      ],
+      "correta": 1,
+      "resposta": "Num ensaio com medidas repetidas, o efeito do suplemento aparece na interação grupo × tempo: o grupo suplementado precisa mudar de forma diferente do placebo depois do treino. Um efeito principal de grupo sem interação indica uma diferença que já existia, não causada pela vitamina K2. O estudo era duplo-cego e controlado por placebo.",
+      "releia": "Vitamina K2: “O que encontraram”."
+    },
+    {
+      "id": "q6",
+      "tipo": "multipla",
+      "estilo": "Estilo ENADE · Leitura crítica",
+      "artigos": [
+        "2026-11-28-ciclo-menstrual",
+        "2026-11-28-vitamina-k2"
+      ],
+      "enunciado": "Os dois ensaios desta edição chegaram a resultados “sem diferença”. Qual afirmação interpreta corretamente esses resultados?",
+      "alternativas": [
+        "Nos dois casos, o estudo provou que não existe nenhum efeito.",
+        "No ciclo menstrual, a equivalência foi confirmada para a massa magra, mas não para a força; na vitamina K2, o dano muscular menor que o previsto no cálculo amostral (≤ 7% contra 10%) reduziu a capacidade de detectar um efeito.",
+        "Os dois estudos tinham amostra grande demais, o que esconde efeitos.",
+        "Nos dois estudos, a falta de cegamento explica o resultado nulo.",
+        "Resultados sem significância nunca devem ser publicados."
+      ],
+      "correta": 1,
+      "resposta": "Ausência de diferença significativa não é prova de igualdade. O ensaio do ciclo fez teste de equivalência: confirmou a equivalência para a massa magra, mas foi inconclusivo para quase todas as comparações de força. No TAKEOVER, o cálculo amostral previa queda de força de 10%, e o treino causou no máximo cerca de 7%, um dano menor que reduz a chance de ver um efeito na recuperação. Os autores ainda citam que a maioria não tinha falta de vitamina K.",
+      "releia": "Ciclo menstrual: “O que encontraram”. Vitamina K2: “O que os autores discutem”."
+    },
+    {
+      "id": "q7",
+      "tipo": "discursiva",
+      "estilo": "Questão discursiva · Prescrição",
+      "artigos": [
+        "2026-11-28-extensora-legpress"
+      ],
+      "enunciado": "Um jogador de futebol com histórico de estiramento no reto femoral quer ganhar massa nas pernas e tem pouco tempo para treinar. Usando o estudo da extensora × leg press, como você escolheria os exercícios? Justifique.",
+      "resposta": "O leg press é eficiente para ganho geral: aumentou o quadríceps de forma parecida com a extensora e ainda trabalhou glúteo máximo e adutor magno, com mais volume total da perna (+6,3% × +2,8%). Mas ele quase não fez o reto femoral crescer (+1,1%). Como o reto femoral é a cabeça do quadríceps que mais sofre estiramento, a cadeira extensora deve entrar para fortalecê-lo diretamente (+13,2%). A combinação leg press + extensora atende os dois objetivos. A força também foi específica: cada exercício melhorou mais o seu próprio 1RM.",
+      "releia": "Extensora × leg press: “O que os autores discutem” e “Na prática do treino”."
+    }
   ]
 }

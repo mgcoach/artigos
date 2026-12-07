@@ -4,7 +4,9 @@
 Menno Henselmans, que ficam na lista "menno" e não mudam a edição da semana).
 
 Rode depois de criar uma edição ou um lote novo:  python3 scripts/gerar-indice.py
-Também confere os campos obrigatórios de cada artigo e para com erro se faltar algo.
+Também confere os campos obrigatórios de cada artigo e as questões de cada arquivo
+(pelo menos 2 por artigo; uma questão pode valer para mais de um artigo) e para com
+erro se faltar algo.
 """
 import json, pathlib, re, sys
 
@@ -15,13 +17,52 @@ OBRIG = ["id", "area", "titulo", "original", "autores", "revista", "ano", "doi",
          "nota", "nivel", "umaLinha", "porque", "ficha", "numeros", "secoes",
          "limitacoes", "aplicacao", "glossario", "perguntas", "minutos"]
 
-edicoes, menno, ids, dois, erros = [], [], set(), {}, []
+QTIPOS = {"multipla", "discursiva"}
+QOBRIG = ["id", "tipo", "estilo", "artigos", "enunciado", "resposta"]
+
+arquivos = []
 for f in sorted(PASTA.glob("*.json")):
     m = re.fullmatch(r"\d{4}-\d{2}-\d{2}(-menno)?\.json", f.name)
-    if not m:
-        continue
-    eh_menno = bool(m.group(1))
-    e = json.loads(f.read_text(encoding="utf-8"))
+    if m:
+        arquivos.append((f, bool(m.group(1)), json.loads(f.read_text(encoding="utf-8"))))
+todos_ids = {a.get("id") for _, _, e in arquivos for a in e.get("artigos", [])}
+
+
+def conferir_questoes(f, e, erros):
+    qs = e.get("questoes")
+    if not isinstance(qs, list) or not qs:
+        erros.append(f"{f.name}: falta a lista questoes (pelo menos 2 por artigo)")
+        return
+    vistos, conta = set(), {a.get("id"): 0 for a in e.get("artigos", [])}
+    for q in qs:
+        rot = f"{f.name} / questão {q.get('id')}"
+        for c in QOBRIG:
+            if not q.get(c):
+                erros.append(f"{rot}: falta o campo {c}")
+        if q.get("id") in vistos:
+            erros.append(f"{rot}: id repetido")
+        vistos.add(q.get("id"))
+        if q.get("tipo") not in QTIPOS:
+            erros.append(f"{rot}: tipo deve ser multipla ou discursiva")
+        if q.get("tipo") == "multipla":
+            alt = q.get("alternativas") or []
+            if not 4 <= len(alt) <= 5:
+                erros.append(f"{rot}: múltipla escolha precisa de 4 ou 5 alternativas")
+            if not isinstance(q.get("correta"), int) or not 0 <= q["correta"] < len(alt):
+                erros.append(f"{rot}: campo correta inválido (índice da alternativa, começando em 0)")
+        for aid in q.get("artigos") or []:
+            if aid not in todos_ids:
+                erros.append(f"{rot}: artigo {aid} não existe no app")
+            if aid in conta:
+                conta[aid] += 1
+    for aid, n in conta.items():
+        if n < 2:
+            erros.append(f"{f.name}: o artigo {aid} tem {n} questão(ões); o mínimo é 2")
+
+
+edicoes, menno, ids, dois, erros = [], [], set(), {}, []
+for f, eh_menno, e in arquivos:
+    conferir_questoes(f, e, erros)
     if e.get("id") != f.stem:
         erros.append(f"{f.name}: id da edição deve ser {f.stem}")
     for a in e.get("artigos", []):
@@ -43,6 +84,7 @@ for f in sorted(PASTA.glob("*.json")):
         "id": e["id"], "numero": e.get("numero"), "data": e.get("data", e["id"]),
         "titulo": e.get("titulo"), "chamada": e.get("chamada", ""),
         "dica": (e.get("dica") or {}).get("titulo", ""),
+        "questoes": len(e.get("questoes") or []),
         "artigos": [{k: a.get(k) for k in ("id", "area", "titulo", "umaLinha", "nota", "nivel",
                                             "minutos", "revista", "ano", "doi", "tipo", "post")
                      if k != "post" or eh_menno}
@@ -58,4 +100,5 @@ datas = [x["id"][:10] for x in edicoes + menno]
 (PASTA / "index.json").write_text(
     json.dumps({"atualizado": max(datas) if datas else None, "edicoes": edicoes, "menno": menno},
                ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-print(f"index.json: {len(edicoes)} edições, {len(menno)} lotes do Menno, {len(ids)} artigos")
+print(f"index.json: {len(edicoes)} edições, {len(menno)} lotes do Menno, {len(ids)} artigos, "
+      f"{sum(x['questoes'] for x in edicoes + menno)} questões")
