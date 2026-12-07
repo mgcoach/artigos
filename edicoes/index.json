@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05",
+ "atualizado": "2026-12-07",
  "edicoes": [
   {
    "id": "2026-12-05",
@@ -202,5 +202,73 @@
    ]
   }
  ],
- "menno": []
+ "menno": [
+  {
+   "id": "2026-12-07-menno",
+   "numero": null,
+   "data": "2026-12-07",
+   "titulo": "Indicados pelo Menno · 7 dez 2026",
+   "chamada": "Proteína alta e rins, a fadiga das séries longas com carga leve, linguagem sob anestesia e massa muscular × mortalidade",
+   "dica": "",
+   "questoes": 9,
+   "artigos": [
+    {
+     "id": "2026-12-07-menno-proteina-rins",
+     "area": "bioquimica",
+     "titulo": "Respostas exploratórias de marcadores renais no sangue e da eGFR a dietas ricas em proteína durante treino de força ou treino concorrente em homens treinados",
+     "umaLinha": "Em 16 semanas, homens treinados que comeram 3,2 g/kg/dia de proteína terminaram com ureia e cistatina C um pouco mais altas e eGFR um pouco mais baixa, mas essa mudança não foi estatisticamente diferente da dos grupos de 1,6 g/kg. Com 11 pessoas por grupo e sem exame de urina, o estudo não confirma nem descarta um efeito pequeno nos rins.",
+     "nota": "Baixa",
+     "nivel": 1,
+     "minutos": 12,
+     "revista": "Journal of the International Society of Sports Nutrition",
+     "ano": 2026,
+     "doi": "10.1080/15502783.2026.2757309",
+     "tipo": "Análise secundária de ensaio randomizado fatorial 2 × 2 (exploratória)",
+     "post": "https://www.instagram.com/p/DgptVj-F_51/"
+    },
+    {
+     "id": "2026-12-07-menno-fadiga-cargas-leves",
+     "area": "fisiologia",
+     "titulo": "Exercício com carga mais leve causa mais fadiga, imediata e prolongada, no membro treinado e no não treinado",
+     "umaLinha": "Com o volume-carga igualado e as séries levadas até a falha na cadeira extensora, a carga leve (40% da força máxima isométrica) derrubou mais a força do que a carga pesada (80%), tanto na perna treinada quanto na outra perna. A perna treinada com carga pesada já tinha recuperado a força em 24 h; com carga leve, ainda não tinha recuperado por completo em 48 h.",
+     "nota": "Baixa",
+     "nivel": 1,
+     "minutos": 7,
+     "revista": "Research Quarterly for Exercise and Sport",
+     "ano": 2021,
+     "doi": "10.1080/02701367.2020.1734521",
+     "tipo": "Estudo experimental agudo com medidas repetidas (os mesmos 11 homens fizeram as duas condições de carga)",
+     "post": "https://www.instagram.com/p/DgnJEqUIQlz/"
+    },
+    {
+     "id": "2026-12-07-menno-consciencia-anestesia",
+     "area": "fisiologia",
+     "titulo": "Plasticidade e linguagem no hipocampo humano anestesiado",
+     "umaLinha": "Em 7 pacientes operados de epilepsia e anestesiados com propofol, neurônios do hipocampo continuaram respondendo a sons e palavras: separaram o som raro do comum, cada vez melhor ao longo de cerca de 10 minutos, e carregaram informação sobre o sentido e a classe gramatical das palavras de um podcast, em níveis parecidos com os de pacientes acordados de estudos anteriores do mesmo grupo.",
+     "nota": "Baixa",
+     "nivel": 1,
+     "minutos": 14,
+     "revista": "Nature",
+     "ano": 2026,
+     "doi": "10.1038/s41586-026-10448-0",
+     "tipo": "Estudo observacional de neurofisiologia (registro de neurônios durante cirurgia) com modelo computacional",
+     "post": "https://www.instagram.com/p/DgkkAVijMaK/"
+    },
+    {
+     "id": "2026-12-07-menno-massa-muscular-mortalidade",
+     "area": "fisiologia",
+     "titulo": "Associação da perda de massa muscular com o risco de morte em adultos: revisão sistemática e meta-análise de estudos prospectivos",
+     "umaLinha": "Em 49 coortes com quase 880 mil adultos, quem estava na categoria de menor massa muscular teve risco de morrer por qualquer causa 36% maior do que quem tinha massa normal. A direção do resultado é consistente, mas os estudos são muito diferentes entre si (I² de 95%) e, por serem observacionais, não mostram que pouco músculo seja a causa das mortes.",
+     "nota": "Baixa",
+     "nivel": 1,
+     "minutos": 14,
+     "revista": "Journal of Cachexia, Sarcopenia and Muscle",
+     "ano": 2023,
+     "doi": "10.1002/jcsm.13263",
+     "tipo": "Revisão sistemática com meta-análise de coortes prospectivas (49 estudos)",
+     "post": "https://www.instagram.com/p/Dgf2LC2F6Xh/"
+    }
+   ]
+  }
+ ]
 }

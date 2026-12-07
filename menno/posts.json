@@ -1,7 +1,1640 @@
 {
  "perfil": "https://www.instagram.com/menno.henselmans/",
- "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed).",
- "ultimoLoteAntigos": null,
- "ultimaVerificacao": null,
- "posts": []
+ "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
+ "ultimoLoteAntigos": "2026-12-07",
+ "ultimaVerificacao": "2026-12-07T12:35",
+ "posts": [
+  {
+   "post": "https://www.instagram.com/p/DgptVj-F_51/",
+   "data": "2026-12-07",
+   "tema": "Proteína alta (3,2 × 1,6 g/kg) e marcadores renais",
+   "status": "publicado",
+   "doi": "10.1080/15502783.2026.2757309",
+   "pmid": "42978043",
+   "lote": "2026-12-07-menno"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgnJEqUIQlz/",
+   "data": "2026-12-06",
+   "tema": "Séries longas com carga leve cansam mais que séries pesadas",
+   "status": "publicado",
+   "doi": "10.1080/02701367.2020.1734521",
+   "pmid": "32401690",
+   "lote": "2026-12-07-menno"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgkkAVijMaK/",
+   "data": "2026-12-05",
+   "tema": "Processamento de linguagem sob anestesia e consciência",
+   "status": "publicado",
+   "doi": "10.1038/s41586-026-10448-0",
+   "pmid": "42092132",
+   "lote": "2026-12-07-menno"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Dgh_JzHhOON/",
+   "data": "2026-12-04",
+   "tema": "Vídeo: dano metabólico e efeito sanfona",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dgf2LC2F6Xh/",
+   "data": "2026-12-03",
+   "tema": "Força, massa muscular e mortalidade",
+   "status": "publicado",
+   "doi": "10.1002/jcsm.13263",
+   "pmid": "37209044",
+   "lote": "2026-12-07-menno"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgfagEXDRI3/",
+   "data": "2026-12-03",
+   "tema": "Potencialização tardia após treino de força pela manhã (meta-análise de 18 estudos)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dgc1tb5jf4i/",
+   "data": "2026-12-02",
+   "tema": "Diretrizes alimentares (conferir qual estudo)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgashWyFN-9/",
+   "data": "2026-12-01",
+   "tema": "Musculação na gestação",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgaQYHUFLQi/",
+   "data": "2026-12-01",
+   "tema": "Massa livre de gordura e mortalidade (meta-análise de 49 coortes)",
+   "status": "fila",
+   "doi": "10.1002/jcsm.70331",
+   "pmid": "42430205"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgYMXgEDcOg/",
+   "data": "2026-11-30",
+   "tema": "Recomposição corporal em estudo novo",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgVKUHQDvUA/",
+   "data": "2026-11-29",
+   "tema": "Remédios GLP-1 (conferir qual estudo)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgShzV1loux/",
+   "data": "2026-11-28",
+   "tema": "Força baixa e suas causas (conferir qual estudo)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgP9ME2FNVH/",
+   "data": "2026-11-27",
+   "tema": "Recomposição corporal positiva",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgNYxgjDFmO/",
+   "data": "2026-11-26",
+   "tema": "Opinião: contentamento e ambição",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgKzcsAl7vi/",
+   "data": "2026-11-25",
+   "tema": "Supino com 10RM em 30 levantadores",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgIOlHFl9SJ/",
+   "data": "2026-11-24",
+   "tema": "Exercícios mais estáveis (tendência do TikTok)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgFqSP5jYC_/",
+   "data": "2026-11-23",
+   "tema": "Lista de suplementos (cafeína etc.)",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgDFPC2lyez/",
+   "data": "2026-11-22",
+   "tema": "Métodos de recuperação em atletas de endurance (meta-análise em rede de 16 ensaios)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgAgTf0DLl8/",
+   "data": "2026-11-21",
+   "tema": "Estratégia de recuperação pós-treino em estudo novo",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Df97clskhzA/",
+   "data": "2026-11-20",
+   "tema": "Vídeo: síntese proteica muscular",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Df7Wyvol8_U/",
+   "data": "2026-11-19",
+   "tema": "Meta-análise de 95 estudos (preprint)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Df4yCWBFzhV/",
+   "data": "2026-11-18",
+   "tema": "Volume de exercício e saúde em 30 anos de dados",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Df2NN5al5BQ/",
+   "data": "2026-11-17",
+   "tema": "Proteína vegetal × animal",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfzodEUlyXN/",
+   "data": "2026-11-16",
+   "tema": "Opinião: pump, dor e fadiga não medem crescimento",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfxDzwWl9QO/",
+   "data": "2026-11-15",
+   "tema": "Dorsiflexão dos dedos no exercício",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfufFnWlyds/",
+   "data": "2026-11-14",
+   "tema": "Gasto energético diário máximo registrado",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Dfr6SmkHANd/",
+   "data": "2026-11-13",
+   "tema": "Vídeo: flexores do cotovelo além do bíceps",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfpVodQF00p/",
+   "data": "2026-11-12",
+   "tema": "Exercício e expectativa de vida",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dfmwe6PDZ9C/",
+   "data": "2026-11-11",
+   "tema": "Álcool em mulheres que treinam",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfkMXfvl6S2/",
+   "data": "2026-11-10",
+   "tema": "Terapia com testosterona (revisão guarda-chuva)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dfh-90tl6FI/",
+   "data": "2026-11-09",
+   "tema": "Falta de mulheres nos estudos (revisão)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DffCWBOFzWi/",
+   "data": "2026-11-08",
+   "tema": "Vantagens físicas de homens sobre mulheres",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfcdZ70F7CL/",
+   "data": "2026-11-07",
+   "tema": "Sensação de contração × crescimento regional em fisiculturistas",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DfZ5G7aoUI7/",
+   "data": "2026-11-06",
+   "tema": "Vídeo: potencial muscular natural (FFMI)",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfXT7woDEX_/",
+   "data": "2026-11-05",
+   "tema": "Exercício × terapia na saúde mental (meta-análise em rede de 183 ensaios)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfUu4y9jbkp/",
+   "data": "2026-11-04",
+   "tema": "Efeito de interferência do treino concorrente",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfSKUJslx1Q/",
+   "data": "2026-11-03",
+   "tema": "Dor muscular tardia não mede dano nem estímulo",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfPlL7GF1hy/",
+   "data": "2026-11-02",
+   "tema": "Suplementos de colágeno (meta-análise)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfNA4ikl42a/",
+   "data": "2026-11-01",
+   "tema": "Suplementação de magnésio",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfKcJDol4nk/",
+   "data": "2026-10-31",
+   "tema": "Enxágue bucal com carboidrato (meta-análise de 90 estudos)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfH3aOClz6E/",
+   "data": "2026-10-30",
+   "tema": "Duas semanas sem treinar",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfFSpUllATA/",
+   "data": "2026-10-29",
+   "tema": "Terapia de calor e pressão arterial (2 meta-análises)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfCtsE4lGn_/",
+   "data": "2026-10-28",
+   "tema": "Ciclo menstrual e desempenho (2 estudos)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DfAJFDTlyOy/",
+   "data": "2026-10-27",
+   "tema": "Treino até a falha e as últimas repetições",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/De9j5FQDZJj/",
+   "data": "2026-10-26",
+   "tema": "Eritritol e xilitol",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/De6_IaGF4NF/",
+   "data": "2026-10-25",
+   "tema": "Volume máximo produtivo",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/De4Tdeql4yN/",
+   "data": "2026-10-24",
+   "tema": "Métodos de recuperação em atletas de endurance (repostagem; parece o mesmo estudo de DgDFPC2lyez)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/De1ufZcjFOm/",
+   "data": "2026-10-23",
+   "tema": "Creatina monohidratada",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DezKGhgFwcc/",
+   "data": "2026-10-22",
+   "tema": "Agulhamento seco (revisão de 24 estudos)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dewkw3sFs7e/",
+   "data": "2026-10-21",
+   "tema": "Rosca inclinada e rosca Scott",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeuAQtCll-H/",
+   "data": "2026-10-20",
+   "tema": "Proteína em déficit calórico (meta-análise criticada)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DerbhwjF1ma/",
+   "data": "2026-10-19",
+   "tema": "Proteína pelo peso total ou pela massa livre de gordura",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Deo2oj0l6Bz/",
+   "data": "2026-10-18",
+   "tema": "Saciedade da proteína em ingestões altas",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DemRsoAl-25/",
+   "data": "2026-10-17",
+   "tema": "Ômega-3 (meta-análise de 9 ensaios)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DejtQNCl9ny/",
+   "data": "2026-10-16",
+   "tema": "Adventist Health Study (análise nova)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DehIDy6F6bw/",
+   "data": "2026-10-15",
+   "tema": "Extensão de quadril × abdução de quadril no cabo",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeejejnlxAZ/",
+   "data": "2026-10-14",
+   "tema": "Sais de amônia",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Deb-tEfDcwy/",
+   "data": "2026-10-13",
+   "tema": "Ritmo de aumento do volume em mulheres treinadas",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeZZzzfDH9-/",
+   "data": "2026-10-12",
+   "tema": "Musculação além do músculo (saúde)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeW084GDDu_/",
+   "data": "2026-10-11",
+   "tema": "Ideia popular no fitness (conferir qual estudo)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeUQHeaDNE8/",
+   "data": "2026-10-10",
+   "tema": "Exercício e TPM (corrida × musculação)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeRrlrtl-Uf/",
+   "data": "2026-10-09",
+   "tema": "Frequência no leg press com flywheel",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DePGuL7DKsg/",
+   "data": "2026-10-08",
+   "tema": "Pesquisa com 5,2 mil mulheres jovens",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeMhnk4F5VY/",
+   "data": "2026-10-07",
+   "tema": "Recuperação após 21 séries excêntricas de quadríceps",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeJ841lDKp0/",
+   "data": "2026-10-06",
+   "tema": "Crucifixo × supino com halteres",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeHYDTzDFVw/",
+   "data": "2026-10-05",
+   "tema": "Mesomorfos × ectomorfos (preprint)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeEzYQmjC29/",
+   "data": "2026-10-04",
+   "tema": "Volume alto de treino e crítica comum",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DeCOe4BjIJ3/",
+   "data": "2026-10-03",
+   "tema": "Comentários sobre estudos novos (conferir)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Dd_p2pjkStx/",
+   "data": "2026-10-02",
+   "tema": "Vídeo: erro comum na progressão de carga",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dd9FJHVF7DW/",
+   "data": "2026-10-01",
+   "tema": "Eletrólitos",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dd6gA0uF3BC/",
+   "data": "2026-09-30",
+   "tema": "Impulso de tensão como estímulo de crescimento",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dd37SMvlx0m/",
+   "data": "2026-09-29",
+   "tema": "Falha absoluta × parar antes na extensora e na rosca",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dd1WdUqF_kv/",
+   "data": "2026-09-28",
+   "tema": "Dieta cetogênica e perda de gordura",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Dd0tJLBCrNv/",
+   "data": "2026-09-28",
+   "tema": "Depoimento sobre o curso",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Ddyx4i9lyyV/",
+   "data": "2026-09-27",
+   "tema": "Revisão sistemática de 20 estudos (conferir tema)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdwNJStF32s/",
+   "data": "2026-09-26",
+   "tema": "Exercício (meta-análise de 59 ensaios)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DdtoiR8FSJ6/",
+   "data": "2026-09-25",
+   "tema": "Vídeo: realidade da perda de gordura",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Dds-wVmjkPj/",
+   "data": "2026-09-25",
+   "tema": "Depoimento sobre o curso",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdrDuRFDNpo/",
+   "data": "2026-09-24",
+   "tema": "Peptídeos para desempenho e lesões (revisão)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Ddoer1HDd58/",
+   "data": "2026-09-23",
+   "tema": "Etiqueta na academia",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Ddn1QOCjkMQ/",
+   "data": "2026-09-23",
+   "tema": "Depoimento sobre o curso",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Ddl56r_DRpd/",
+   "data": "2026-09-22",
+   "tema": "Horário dos nutrientes",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdjU4ujjQIA/",
+   "data": "2026-09-21",
+   "tema": "Especialização em agachamento em 30 atletas",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdhLjkbDUTt/",
+   "data": "2026-09-20",
+   "tema": "Imagem falsa feita por IA",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdgwNypDY3E/",
+   "data": "2026-09-20",
+   "tema": "Testosterona e risco cardiovascular",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdeLmB1DG2_/",
+   "data": "2026-09-19",
+   "tema": "Fibra alimentar para atletas (revisão)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Ddbm5WTjBYX/",
+   "data": "2026-09-18",
+   "tema": "Vídeo: RPE e RIR",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdZB-mzDRGZ/",
+   "data": "2026-09-17",
+   "tema": "Banho de gelo e recuperação (meta-análise de 22 estudos)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdWdQxJDtpn/",
+   "data": "2026-09-16",
+   "tema": "Suplementos que funcionam",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdT4TQzI2Mt/",
+   "data": "2026-09-15",
+   "tema": "Até a falha × com repetições na reserva (meta-análise de 20 estudos)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdRTYdlHBgP/",
+   "data": "2026-09-14",
+   "tema": "Frequência de treino de quadríceps em 18 homens",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdOund_Dgak/",
+   "data": "2026-09-13",
+   "tema": "Dimensões do esqueleto e genética para músculo",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdMJ-Ymlv-Q/",
+   "data": "2026-09-12",
+   "tema": "Jejum intermitente (achado acidental)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DdJlSIWD5GL/",
+   "data": "2026-09-11",
+   "tema": "Vídeo: platô do intermediário",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdHAYk1l0O6/",
+   "data": "2026-09-10",
+   "tema": "Parciais alongadas × amplitude completa",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdEbqNAlvCx/",
+   "data": "2026-09-09",
+   "tema": "Passos por dia e mortalidade em 8,6 mil americanos",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DdB2xagFlTF/",
+   "data": "2026-09-08",
+   "tema": "Caseína antes do jejum do Ramadã em lutadores",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dc_Rw6mlqXw/",
+   "data": "2026-09-07",
+   "tema": "Custo energético de ganhar músculo",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dc8tFH_lp6u/",
+   "data": "2026-09-06",
+   "tema": "Adoçantes de baixa caloria",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dc6ITQRFl5_/",
+   "data": "2026-09-05",
+   "tema": "Ácido lático e fadiga",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Dc3jwBLDZux/",
+   "data": "2026-09-04",
+   "tema": "Vídeo: sauna e hipertrofia",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dc0-sYkFC9_/",
+   "data": "2026-09-03",
+   "tema": "Academia e fome",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcyZzsKFksW/",
+   "data": "2026-09-02",
+   "tema": "Células de gordura são permanentes?",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dcv0-f8DAcZ/",
+   "data": "2026-09-01",
+   "tema": "Hormônio do crescimento",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DctQZEOH1Ak/",
+   "data": "2026-08-31",
+   "tema": "Perda de IMC antes do câncer em 144 mil pessoas",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dcqrn9MFqHR/",
+   "data": "2026-08-30",
+   "tema": "Precisão do MyFitnessPal",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcoGsUMFv0x/",
+   "data": "2026-08-29",
+   "tema": "Músculos competem por recursos anabólicos? (105 destreinados)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DcliCJAExiV/",
+   "data": "2026-08-28",
+   "tema": "Vídeo: barriga de fisiculturista",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dci9SkWliTJ/",
+   "data": "2026-08-27",
+   "tema": "Exercício respiratório e 1RM no levantamento terra",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcgYbuiFjUZ/",
+   "data": "2026-08-26",
+   "tema": "Jejum intermitente e hipertrofia (meta-análise de 11 estudos)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcdzqgcllR4/",
+   "data": "2026-08-25",
+   "tema": "Extensora em 23 levantadores",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcbO21DFvoH/",
+   "data": "2026-08-24",
+   "tema": "Falha × parar antes na extensora em 19 treinados",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcYp-PwFhIl/",
+   "data": "2026-08-23",
+   "tema": "Política de saúde americana (MAHA)",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcWFOpHFvVr/",
+   "data": "2026-08-22",
+   "tema": "Volume mínimo para hipertrofia",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DcTgcRmidXH/",
+   "data": "2026-08-21",
+   "tema": "Vídeo: remada",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcQ-b5EltE4/",
+   "data": "2026-08-20",
+   "tema": "Panturrilha: sóleo e gastrocnêmio",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcOW5ztFsCT/",
+   "data": "2026-08-19",
+   "tema": "Um ano de treino de força em 309 adultos de 60 anos",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcLyMqEFjU_/",
+   "data": "2026-08-18",
+   "tema": "IA em provas de medicina",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcJNED0lo9T/",
+   "data": "2026-08-17",
+   "tema": "Agachamento × cadeira extensora em 24 homens",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcGoXUGltvq/",
+   "data": "2026-08-16",
+   "tema": "Opinião: crescimento muscular nas redes sociais",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DcEDoh7FjTa/",
+   "data": "2026-08-15",
+   "tema": "Óleos de sementes",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DcBe1qtCfNH/",
+   "data": "2026-08-14",
+   "tema": "Vídeo: hormônio do crescimento e longevidade",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Db-6CJAlsuB/",
+   "data": "2026-08-13",
+   "tema": "Deload e ressensibilização anabólica",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Db8VRlFllBG/",
+   "data": "2026-08-12",
+   "tema": "Magnésio e testosterona",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Db5wdtEFmEC/",
+   "data": "2026-08-11",
+   "tema": "Obesos metabolicamente saudáveis",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Db3LvBxFlAW/",
+   "data": "2026-08-10",
+   "tema": "Proteína em estudos curtos de hipertrofia",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Db0m4_Plrc6/",
+   "data": "2026-08-09",
+   "tema": "Superávit calórico em 38 atletas de elite",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbyB4cslq1K/",
+   "data": "2026-08-08",
+   "tema": "Genética de atletas africanos (preprint)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DbvdZcBDVar/",
+   "data": "2026-08-07",
+   "tema": "Vídeo: realidade da perda de gordura",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dbs4nDVFl5M/",
+   "data": "2026-08-06",
+   "tema": "Proteína e caminhada na gestação",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbqT1mbFprN/",
+   "data": "2026-08-05",
+   "tema": "Alongamento estático pós-treino (meta-análise de 15 estudos)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dbnu-XwFjZH/",
+   "data": "2026-08-04",
+   "tema": "Limite natural de FFMI 25",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DblJ6UGlmr2/",
+   "data": "2026-08-03",
+   "tema": "Opinião: otimizar a variável errada",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbilSeilnY6/",
+   "data": "2026-08-02",
+   "tema": "Joelho à frente da ponta do pé no agachamento",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbgAkJnlp1b/",
+   "data": "2026-08-01",
+   "tema": "Precisão do RPE/RIR com experiência",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Dbdb8sxiE-I/",
+   "data": "2026-07-31",
+   "tema": "Vídeo: como fazer skull-over",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dba2_rbDmGT/",
+   "data": "2026-07-30",
+   "tema": "Food noise (pensamentos intrusivos sobre comida)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbYSQfKmPxw/",
+   "data": "2026-07-29",
+   "tema": "Mortalidade de fisiculturistas IFBB",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbVtZjvFutm/",
+   "data": "2026-07-28",
+   "tema": "Carne vermelha × frango ou lentilha",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbTInx_Fuwi/",
+   "data": "2026-07-27",
+   "tema": "Singles pesados × séries no leg press",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbSXmV2lr19/",
+   "data": "2026-07-27",
+   "tema": "Treino extra em jogadores adolescentes de futebol",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbN-_KPlmtv/",
+   "data": "2026-07-25",
+   "tema": "Opinião: nutrição como finanças",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DbLaLSMDI4o/",
+   "data": "2026-07-24",
+   "tema": "Vídeo: contagem de volume",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbI1iHklifs/",
+   "data": "2026-07-23",
+   "tema": "Força de preensão em estudantes",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbGQhlQFoup/",
+   "data": "2026-07-22",
+   "tema": "Horário de verão",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbDrknwD9hG/",
+   "data": "2026-07-21",
+   "tema": "Descanso por sensação × cronometrado (preprint)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DbBG_kAFq8M/",
+   "data": "2026-07-20",
+   "tema": "Creatina e privação de sono",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Da-iIEOFlgB/",
+   "data": "2026-07-19",
+   "tema": "Descanso de 2 min × 20 s na extensora",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Da79UOflo7Y/",
+   "data": "2026-07-18",
+   "tema": "Estudo com 27 homens treinados (criticado)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Da5YfeEEr5l/",
+   "data": "2026-07-17",
+   "tema": "Vídeo: eletrólitos",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Da2zwDLliiC/",
+   "data": "2026-07-16",
+   "tema": "Opinião: ser anormal",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/Da0PBLaFsfp/",
+   "data": "2026-07-15",
+   "tema": "Ultraprocessados (Cell Metabolism)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DaxqC7zFqOf/",
+   "data": "2026-07-14",
+   "tema": "Dieta reversa",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DavFPy7lsly/",
+   "data": "2026-07-13",
+   "tema": "Técnicas de intensificação",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dasgi0ulsLk/",
+   "data": "2026-07-12",
+   "tema": "Adoçantes artificiais (Nature 2014)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dap7vLHlpQi/",
+   "data": "2026-07-11",
+   "tema": "Álcool e saúde (revisão federal)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DanW1dajerP/",
+   "data": "2026-07-10",
+   "tema": "Vídeo: como fazer lat prayer",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DakyDkPFoYp/",
+   "data": "2026-07-09",
+   "tema": "GLP-1 e testosterona",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DaiNPkhFl2l/",
+   "data": "2026-07-08",
+   "tema": "Exercícios na gestação (deitada, carga, Valsalva)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DafodafFqFr/",
+   "data": "2026-07-07",
+   "tema": "Opinião: escolha dos macros",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DaeurIFoBlt/",
+   "data": "2026-07-07",
+   "tema": "Divulgação do app",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DadK1j2IyBO/",
+   "data": "2026-07-06",
+   "tema": "Vídeo: metabolismo lento (parceria)",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DadD12qlqvv/",
+   "data": "2026-07-06",
+   "tema": "Parciais alongadas × encurtadas",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/Daae_bIlgc6/",
+   "data": "2026-07-05",
+   "tema": "Repetições lentas (meta-análise)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DaX6MhCljd3/",
+   "data": "2026-07-04",
+   "tema": "Limites do IMC",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DaVVcHMgJMd/",
+   "data": "2026-07-03",
+   "tema": "Vídeo: realidade da perda de gordura",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DaSwkePFrS7/",
+   "data": "2026-07-02",
+   "tema": "Opinião: reputação do treino baseado em ciência",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DaQLsTvFiRm/",
+   "data": "2026-07-01",
+   "tema": "Glúten",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DaNm7LUlm2b/",
+   "data": "2026-06-30",
+   "tema": "Perda de gordura e cognição em 83 pessoas",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DaLCJjiFm4H/",
+   "data": "2026-06-29",
+   "tema": "GLP-1 e perda muscular",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DaIdXCNFu0c/",
+   "data": "2026-06-28",
+   "tema": "Recém-nascidos frágeis e desempenho futuro",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DaF4lkVFtcU/",
+   "data": "2026-06-27",
+   "tema": "Opinião: todo mundo está de dieta",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DaE5gOXt0VD/",
+   "data": "2026-06-27",
+   "tema": "Divulgação do app",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DaDT3V0AAWg/",
+   "data": "2026-06-26",
+   "tema": "Vídeo: como fazer elevação lateral deitado",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DaAu-oSFq1f/",
+   "data": "2026-06-25",
+   "tema": "Drogas ergogênicas",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZ-ZYielhBB/",
+   "data": "2026-06-24",
+   "tema": "Contrações isométricas e hipertrofia",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DZ9KnbBtQau/",
+   "data": "2026-06-24",
+   "tema": "Deload pelo calendário (Coleman e colaboradores, 2024)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZ7lU5FlnRk/",
+   "data": "2026-06-23",
+   "tema": "Distância da falha em 46 homens treinados",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZ5AiRJFpuP/",
+   "data": "2026-06-22",
+   "tema": "Estilo de vida e longevidade em 59 mil britânicos",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZ2b3m3lgxw/",
+   "data": "2026-06-21",
+   "tema": "Tamanho × resistência no esporte",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DZz2--KCmie/",
+   "data": "2026-06-20",
+   "tema": "Vídeo: erro comum na progressão de carga",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZxSLgtFsHp/",
+   "data": "2026-06-19",
+   "tema": "Carboidrato alto em fisiculturismo (estudo do próprio Menno)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZutXsDFtOj/",
+   "data": "2026-06-18",
+   "tema": "Treino pelas fases do ciclo menstrual",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DZt4t3mIu7r/",
+   "data": "2026-06-18",
+   "tema": "Divulgação do app",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZsIr0AFtJJ/",
+   "data": "2026-06-17",
+   "tema": "Aromatase, gordura e testosterona",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZpj4Xrlma9/",
+   "data": "2026-06-16",
+   "tema": "Lista: estimuladores de testosterona",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZnNoFSliHH/",
+   "data": "2026-06-15",
+   "tema": "Prevenção de lesões",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZkaUnEFp1g/",
+   "data": "2026-06-14",
+   "tema": "Stiff × flexão nórdica para isquiotibiais",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZh1dyvFnno/",
+   "data": "2026-06-13",
+   "tema": "Parciais alongadas (revisão da polêmica)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DZfkdB0Fl3V/",
+   "data": "2026-06-12",
+   "tema": "Vídeo: compromisso com a ciência",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZcr_4PFhNm/",
+   "data": "2026-06-11",
+   "tema": "Ovos e colina",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZaLLzilvmV/",
+   "data": "2026-06-10",
+   "tema": "Detox",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZXijRqlosy/",
+   "data": "2026-06-09",
+   "tema": "Lista: compromissos na dieta e no treino",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZU9X-bFpUl/",
+   "data": "2026-06-08",
+   "tema": "Precisão de smartwatches",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZSYtyilqHp/",
+   "data": "2026-06-07",
+   "tema": "Hipertrofia para emagrecer e ganhar saúde (revisão)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZPz-lWln53/",
+   "data": "2026-06-06",
+   "tema": "Carboidrato e desempenho na musculação",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DZNPU2DFCFe/",
+   "data": "2026-06-05",
+   "tema": "Vídeo: como fazer abdução deitado",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZKqnA1Fvlw/",
+   "data": "2026-06-04",
+   "tema": "Técnicas avançadas de treino (meta-análise; pode ser a da Edição nº 1)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZIFuAUltOl/",
+   "data": "2026-06-03",
+   "tema": "Adoçantes artificiais",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZFiU3nFoqo/",
+   "data": "2026-06-02",
+   "tema": "Conexão mente-músculo em destreinados",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZC73yHFszF/",
+   "data": "2026-06-01",
+   "tema": "Calor e hipertrofia",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DZAXE-BFsmv/",
+   "data": "2026-05-31",
+   "tema": "Musculação × aeróbico para emagrecer (meta-análise de 31 estudos)",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DY9yS_rFpef/",
+   "data": "2026-05-30",
+   "tema": "Microbiota e depressão",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DY7Nnecmtmy/",
+   "data": "2026-05-29",
+   "tema": "Vídeo: costas contam como volume de bíceps?",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DY4oulqll26/",
+   "data": "2026-05-28",
+   "tema": "Jejum do Ramadã e desempenho",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DY2D1RvllBJ/",
+   "data": "2026-05-27",
+   "tema": "Testosterona e o que ela faz",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DYzd7RSDVBM/",
+   "data": "2026-05-26",
+   "tema": "Barriga de fisiculturistas na ressonância",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DYw9RLQjVzM/",
+   "data": "2026-05-25",
+   "tema": "Opinião: IA nas redes sociais",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DYue5RPDWi9/",
+   "data": "2026-05-24",
+   "tema": "Séries de aquecimento",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DYsCZCbjW82/",
+   "data": "2026-05-23",
+   "tema": "Opinião: epidemia de meta-análises",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/reel/DYpMASllRqs/",
+   "data": "2026-05-22",
+   "tema": "Vídeo: desenvolvimento no cabo",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DYmnHhMllG0/",
+   "data": "2026-05-21",
+   "tema": "Myo-reps × séries tradicionais no peitoral",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DYkCWOulnto/",
+   "data": "2026-05-20",
+   "tema": "Opinião: treino \"baseado em ciência\"",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DYheNP3li71/",
+   "data": "2026-05-19",
+   "tema": "Treino descalço",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  },
+  {
+   "post": "https://www.instagram.com/p/DYfDBCCjVIT/",
+   "data": "2026-05-18",
+   "tema": "Frase curta sem estudo",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DYe4rp-lq7j/",
+   "data": "2026-05-18",
+   "tema": "Exercícios de braço",
+   "status": "fila",
+   "conferido": false,
+   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+  }
+ ]
 }

@@ -1,0 +1,982 @@
+{
+ "id": "2026-12-07-menno",
+ "tipo": "menno",
+ "data": "2026-12-07",
+ "titulo": "Indicados pelo Menno · 7 dez 2026",
+ "chamada": "Proteína alta e rins, a fadiga das séries longas com carga leve, linguagem sob anestesia e massa muscular × mortalidade",
+ "artigos": [
+  {
+   "id": "2026-12-07-menno-proteina-rins",
+   "area": "bioquimica",
+   "titulo": "Respostas exploratórias de marcadores renais no sangue e da eGFR a dietas ricas em proteína durante treino de força ou treino concorrente em homens treinados",
+   "original": "Exploratory serum renal biomarker and eGFR responses to high-protein diets during resistance versus concurrent training in resistance-trained men",
+   "autores": "Bagheri R, Karimi Z, Ghobadi H, Kazeminasab F, Kreider RB, Ferns GA, Ghayour-Mobarhan M, Malekinezhad H, Hatamzadeh H, Kargarfard M",
+   "revista": "Journal of the International Society of Sports Nutrition",
+   "ano": 2026,
+   "ref": "23(1): 2757309",
+   "doi": "10.1080/15502783.2026.2757309",
+   "pmid": "42978043",
+   "pmc": "PMC13757858",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Análise secundária de ensaio randomizado fatorial 2 × 2 (exploratória)",
+   "minutos": 12,
+   "nota": "Baixa",
+   "nivel": 1,
+   "umaLinha": "Em 16 semanas, homens treinados que comeram 3,2 g/kg/dia de proteína terminaram com ureia e cistatina C um pouco mais altas e eGFR um pouco mais baixa, mas essa mudança não foi estatisticamente diferente da dos grupos de 1,6 g/kg. Com 11 pessoas por grupo e sem exame de urina, o estudo não confirma nem descarta um efeito pequeno nos rins.",
+   "porque": "O Menno Henselmans indicou este estudo lembrando que creatinina, eGFR calculada pela creatinina e ureia costumam subir em quem treina e come muita proteína sem que isso signifique lesão nos rins, e destacou que aqui também se mediu a cistatina C, um marcador que depende menos da massa muscular; ele leu o resultado como um “atestado de saúde” para 3,2 g/kg, que segundo ele não deu mais músculo nem mais força que 1,6 g/kg, e contou que na reanálise dele com a amostra toda a cistatina C subiu cerca de 3% a mais com a dose alta (p = 0,06). Vale ler porque é um ótimo exercício para separar <b>mudança dentro de um grupo</b> de <b>diferença entre grupos</b>, e para ver que o próprio artigo é bem mais cauteloso que o “atestado” do post.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Análise secundária de um ensaio randomizado com desenho fatorial 2 × 2: tipo de treino (força × concorrente) e dose de proteína (1,6 × 3,2 g/kg/dia). Sorteio feito pelo site randomizer.org. O texto não descreve como a alocação foi mantida em sigilo. Os próprios autores chamam a análise de exploratória e geradora de hipóteses."
+    ],
+    [
+     "Participantes",
+     "112 avaliados e 48 sorteados (12 por grupo): homens saudáveis de 18 a 36 anos (média de 26 anos, IMC 25,6), com pelo menos 1 ano de musculação, consumo habitual abaixo de ~1,6 g/kg/dia de proteína, sem doença renal, hipertensão ou diabetes e sem creatina nas 8 semanas anteriores nem durante o estudo. Saiu 1 pessoa de cada grupo; 44 analisados (11 por grupo), só quem tinha as duas coletas."
+    ],
+    [
+     "Duração",
+     "16 semanas de treino, 4 sessões por semana, todas supervisionadas. O plano original era de 6 meses, mas o estudo foi encurtado por causa da pandemia de COVID-19."
+    ],
+    [
+     "Registro prévio",
+     "⚠️ Registrado no Registro Iraniano de Ensaios Clínicos (IRCT20191204045612N2) em 31/01/2022. O texto não informa quando o recrutamento começou, então não dá para confirmar que o registro foi feito antes, nem se os marcadores renais constavam nele."
+    ],
+    [
+     "Cálculo amostral",
+     "✗ Não para este desfecho. O cálculo foi feito para a força (desfecho principal do ensaio-mãe): 40 pessoas para 80% de poder com efeito médio (f = 0,25), mais 8 para perdas. Para os marcadores renais não houve cálculo, e os autores admitem que o estudo pode não ter poder para detectar diferenças clinicamente relevantes."
+    ],
+    [
+     "Cegamento",
+     "✗ Participantes e pesquisadores sabiam o treino e a dose de proteína. ✓ O laboratório analisou as amostras com códigos, sem saber o grupo nem se era antes ou depois."
+    ],
+    [
+     "Medida principal",
+     "Sangue em jejum de 8 horas, entre 8h e 9h, pelo menos 48 horas após o último treino: ureia (expressa como nitrogênio ureico, BUN), relação BUN/creatinina, cistatina C (em duplicata) e eGFR por três equações CKD-EPI (pela creatinina, pela cistatina C e combinada). ✗ Sem albumina na urina e sem medida direta da filtração."
+    ],
+    [
+     "Força e massa muscular",
+     "✗ Não aparecem neste artigo. O desfecho principal do ensaio foi a força, e ureia e creatinina já tinham sido publicadas antes em outro artigo do mesmo ensaio. A afirmação de que 3,2 g/kg não deu mais músculo nem força que 1,6 g/kg vem dessa(s) outra(s) publicação(ões), não deste texto."
+    ],
+    [
+     "Dieta real",
+     "Pelos registros alimentares (feitos pelos próprios participantes em aplicativos): 1,62 a 1,63 g/kg/dia nos grupos de 1,6 e 3,25 a 3,29 g/kg/dia nos de 3,2. Os grupos de dose alta também comeram mais energia durante o estudo (144,3 e 137,3 kJ/kg/dia, contra ~123 a 125 nos de dose moderada). Cada treino terminava com 40 g de whey isolado."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠️ O texto completo disponível no PubMed Central não traz as seções de financiamento nem de conflitos de interesse, então não é possível avaliar. O whey usado foi de uma marca iraniana (Wisser nutrition); o texto não diz se foi doado."
+    ],
+    [
+     "Estatística",
+     "✓ Modelos lineares mistos (Tempo × Treino × Proteína), com as interações como teste principal; testes t pareados dentro de cada grupo apresentados só como descritivos; valores de p corrigidos por Holm e por Benjamini-Hochberg. ⚠️ Há uma inconsistência: o texto diz que nenhuma mudança dentro dos grupos sobreviveu à correção de Holm, mas a Tabela 4 mostra p de Holm abaixo de 0,05 para todas as mudanças dos grupos de 3,2 g/kg."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+4,5% a +4,7%",
+     "l": "subida da cistatina C nos grupos de 3,2 g/kg, contra +1,1% a +2,4% nos de 1,6 g/kg (calculado pelas médias da Tabela 4)"
+    },
+    {
+     "v": "p = 0,18",
+     "l": "interação tempo × proteína para a cistatina C no modelo do artigo: +0,020 mg/L a mais com 3,2 g/kg (IC 95%: −0,010 a 0,050)"
+    },
+    {
+     "v": "−15 a −24",
+     "l": "queda da eGFR pela creatinina (mL/min/1,73 m²) nos quatro grupos, inclusive nos de 1,6 g/kg"
+    },
+    {
+     "v": "11 por grupo",
+     "l": "pessoas analisadas em cada um dos 4 grupos (44 no total), sem cálculo amostral para os rins"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Dietas com muita proteína (acima de 1,5 g/kg/dia, às vezes de 2,5 a 3,4 g/kg/dia) são comuns em quem faz musculação. A preocupação de sempre é com os rins, porque os exames de sangue usados para avaliar a função renal mudam quando a pessoa come mais proteína, treina pesado, tem mais músculo ou está desidratada.",
+      "Os autores lembram uma distinção importante: ureia e creatinina mais altas por pouco tempo podem refletir só mais proteína sendo metabolizada e mais músculo produzindo creatinina. Lesão renal de verdade apareceria como queda <b>sustentada</b> da filtração e como perda de proteína (albumina) na urina.",
+      "Faltavam dados com a <b>cistatina C</b>, um marcador que depende menos da massa muscular, e ninguém tinha testado se o tipo de treino (só força ou força mais aeróbio, o chamado treino concorrente) muda a resposta dos rins a uma dose muito alta de proteína.",
+      "A hipótese principal: 3,2 g/kg/dia faria ureia e eGFR mudarem mais do que 1,6 g/kg/dia (o efeito tempo × proteína). A secundária: o tipo de treino modificaria essa resposta (tempo × treino × proteína)."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Os 48 homens foram sorteados para quatro grupos: treino concorrente com 1,6 ou 3,2 g/kg/dia de proteína, e treino de força com 1,6 ou 3,2 g/kg/dia. Não houve grupo sem treino nem grupo com a dieta habitual; a comparação é entre os quatro grupos, e o valor inicial de cada pessoa serve de referência para ela mesma.",
+      "<b>Treino de força:</b> 4 sessões por semana (2 de membros superiores e 2 de inferiores), com periodização linear: 3 × 12 a 75% do 1RM nas primeiras semanas até 4 × 6 a 90% do 1RM no fim. Exercícios como supino na máquina, puxada frontal, desenvolvimento com barra, leg press 45°, agachamento livre, mesa flexora e elevação de quadril com barra. Tudo supervisionado.",
+      "<b>Treino concorrente:</b> o mesmo treino de força e, logo depois, bicicleta ergométrica com subidas simuladas, blocos contínuos a 50% e 70% da potência aeróbia máxima e treino intervalado de alta intensidade a 100%.",
+      "<b>Dieta:</b> 40 g de whey isolado depois de cada treino, consulta com nutricionista a cada duas semanas, proteína dividida em 4 a 7 refeições de 20 a 40 g e superávit calórico. A orientação era misturar fontes animais e vegetais (cerca de metade de cada), mas isso não foi medido com precisão. Os participantes registravam tudo em aplicativo.",
+      "<b>Exames:</b> sangue em jejum antes e depois, sempre de manhã e pelo menos 48 horas após o último treino. Mediram ureia, creatinina e cistatina C e calcularam a eGFR de três jeitos: só pela creatinina, só pela cistatina C e combinando as duas.",
+      "<b>Análise:</b> o teste principal foi o modelo misto, que pergunta se a <b>mudança</b> do antes para o depois foi diferente entre as doses de proteína ou entre os tipos de treino. Os testes dentro de cada grupo (antes × depois) foram apresentados só como descrição."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Adesão:</b> os grupos começaram parecidos em tudo, inclusive nos marcadores renais. Durante o estudo, a proteína chegou a ~1,6 g/kg nos grupos de dose moderada e a 3,25 a 3,29 g/kg nos de dose alta.",
+      "<b>Dentro dos grupos de 3,2 g/kg:</b> a ureia subiu (cerca de +2 mg/dL de BUN), a cistatina C subiu (de 0,86 para 0,90 e de 0,88 para 0,92 mg/L) e as três eGFR caíram. Esses testes deram p ≤ 0,017. Nos grupos de 1,6 g/kg nenhuma mudança foi estatisticamente significativa. A relação BUN/creatinina não mudou em nenhum grupo.",
+      "<b>Entre os grupos (o teste que importa):</b> nenhuma interação foi significativa. Para a cistatina C, a dose alta teve uma subida de 0,020 mg/L a mais (IC 95%: −0,010 a 0,050; p = 0,18). Para a eGFR pela cistatina C, uma queda de 2,8 mL/min/1,73 m² a mais (p = 0,26). Para a ureia, +1,5 mg/dL a mais (p = 0,23). O tipo de treino também não mudou nada (todas as interações com treino p ≥ 0,40).",
+      "<b>Um detalhe que ajuda a interpretar:</b> a eGFR calculada pela creatinina caiu muito em <b>todos</b> os grupos, inclusive nos de 1,6 g/kg (−15,8 e −15,0 mL/min/1,73 m², contra −23,7 e −17,1 nos de 3,2). Isso combina com a ideia de que treinar e ganhar músculo eleva a creatinina e faz essa conta subestimar a filtração. Pela cistatina C, as quedas foram bem menores (−6,6 e −5,0 com 3,2 g/kg; −3,9 e −1,9 com 1,6 g/kg).",
+      "<b>Por que o resultado “dentro do grupo” não basta:</b> dizer que a cistatina C subiu de forma significativa no grupo de 3,2 g/kg e não no de 1,6 g/kg não é o mesmo que dizer que ela subiu <b>mais</b> com 3,2 g/kg. Para afirmar isso é preciso comparar as mudanças diretamente, e essa comparação (a interação) não foi significativa. Com 11 pessoas por grupo, a diferença observada pode ser real e pequena ou pode ser acaso; o estudo não consegue separar as duas coisas.",
+      "<b>Contexto clínico:</b> as médias de eGFR ficaram acima de 60 mL/min/1,73 m² antes e depois. Os autores lembram que doença renal crônica exige eGFR abaixo de 60 por pelo menos 3 meses ou sinal de lesão, como albumina na urina, e nada disso foi medido."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para eles, o padrão (algumas mudanças dentro dos grupos de dose alta, sem diferença entre grupos) bate com estudos anteriores em atletas: um ensaio de 1 ano com 2,5 a 3,3 g/kg/dia em homens que treinam musculação e uma meta-análise em adultos sem doença renal, ambos sem diferença clara na filtração.",
+      "Também citam o outro lado: fisiculturistas comendo mais de 200 g de proteína por dia tiveram creatinina e albumina na urina mais altas que controles, e um ensaio com dieta de 25% de proteína aumentou a eGFR pela cistatina C. Concluem que o contexto (risco de base, hidratação, fonte da proteína e duração) decide se a proteína alta parece neutra ou estressante.",
+      "<b>Mecanismos:</b> a ureia sobe porque o fígado transforma em ureia o nitrogênio dos aminoácidos que sobram, o que não indica, por si, que o rim filtra menos. A creatinina depende da massa muscular e da hidratação. A cistatina C sofre menos influência do músculo e por isso complementa a avaliação. A hiperfiltração (rim filtrando mais por causa da proteína) costuma <b>aumentar</b> a filtração, então a pequena queda vista aqui pode vir de produção de creatinina ou de hidratação, e não de dano.",
+      "Os autores insistem várias vezes que a ausência de interação significativa <b>não</b> prova que as dietas tenham efeito igual nos rins e que os dados não servem como prova conclusiva de segurança renal, porque o estudo não tinha poder para isso e faltaram exame de urina e medida direta da filtração.",
+      "<b>Onde a leitura do Menno é mais otimista que o artigo:</b> chamar o resultado de “atestado de saúde” para 3,2 g/kg vai além do que os autores defendem; eles falam em mudanças bioquímicas de curto prazo e em análise exploratória. A reanálise do Menno (cistatina C +3%, p = 0,06) não está no artigo; no modelo publicado, a mesma comparação deu p = 0,18, e pelas médias da tabela a diferença entre as doses fica mesmo na casa de 3%. Ou seja, a cistatina C, justamente o marcador que não se explica pelo músculo, tendeu a subir um pouco mais com a dose alta, e o estudo é pequeno demais para dizer se isso é real. A mudança é pequena e as médias ficaram em faixa normal de filtração, então também não é motivo de alarme. Já o ponto de que 3,2 g/kg não deu mais músculo nem força vem de outra publicação do mesmo ensaio, não deste artigo."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em homens jovens, saudáveis e treinados, 16 semanas com 3,2 g/kg/dia de proteína, junto com treino de força ou concorrente, não produziram mudança nos marcadores renais estatisticamente diferente da de 1,6 g/kg/dia. Nos grupos de dose alta houve aumentos pequenos de ureia e cistatina C e quedas pequenas da eGFR, mas, sem exame de urina, sem medida direta da filtração e com poucas pessoas, isso deve ser visto como um resultado exploratório: não é sinal de lesão e também não é prova de segurança."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Análise secundária sem cálculo amostral para os marcadores renais: 11 pessoas por grupo, poder baixo para detectar interações. A falta de diferença entre grupos não significa que os efeitos sejam iguais.",
+    "Não mediram albumina na urina nem a filtração diretamente (com inulina ou ioexol, por exemplo). Tudo se baseia em estimativas por fórmulas, que podem errar em pessoas musculosas.",
+    "A hidratação não foi medida de forma objetiva, e ela mexe com ureia e creatinina. O uso de creatina e outros suplementos foi controlado só por autorrelato.",
+    "Os grupos de dose alta também comeram mais energia, e a fonte da proteína (animal ou vegetal) não foi quantificada; ambos podem ter influenciado os marcadores.",
+    "Sem cegamento de participantes e pesquisadores (só o laboratório era cego) e sem descrição do sigilo de alocação. A dieta foi registrada pelos próprios participantes, em dois aplicativos diferentes.",
+    "Só 16 semanas (o plano era 6 meses), só homens jovens e saudáveis. Não vale para mulheres, idosos ou pessoas com risco de doença renal.",
+    "Financiamento e conflitos de interesse não aparecem no texto disponível, e o registro tem data de 2022 sem informação de quando o estudo começou.",
+    "Há uma inconsistência entre o texto (nenhuma mudança dentro dos grupos sobreviveu à correção de Holm) e a Tabela 4 (todas as mudanças dos grupos de 3,2 g/kg com p de Holm abaixo de 0,05).",
+    "Força e massa muscular não são relatadas aqui; para essas conclusões é preciso ler a publicação principal do ensaio."
+   ],
+   "aplicacao": [
+    "Para homens jovens, saudáveis e treinados, o estudo não mostra problema detectável com até ~3,2 g/kg/dia por 16 semanas. Mas, se a dose alta não traz ganho extra de músculo ou força (o que segundo o Menno mostra a outra publicação do ensaio), não há motivo para prescrever o dobro: ~1,6 g/kg/dia continua sendo um alvo eficiente.",
+    "Exame de sangue de aluno que treina pesado e come muita proteína: ureia e creatinina altas, ou eGFR pela creatinina mais baixa, podem vir da dieta e da massa muscular. A cistatina C e a albumina na urina ajudam a esclarecer. A interpretação é do médico; o papel do consultor é dar o contexto (dieta, treino, suplementos) e encaminhar.",
+    "Antes de exames, orientar hidratação normal e informar o uso de creatina e de treino recente, porque isso muda os resultados.",
+    "Para quem tem doença renal, hipertensão, diabetes ou histórico familiar de problema renal, este estudo não serve de garantia; proteína muito alta só com acompanhamento médico.",
+    "Ao ler posts sobre estudos, conferir se o “não houve diferença” vem de um estudo com poder para detectar diferença. Ausência de evidência não é evidência de ausência."
+   ],
+   "glossario": [
+    [
+     "Ureia e BUN",
+     "A ureia é o principal resíduo do nitrogênio das proteínas, produzida no fígado e eliminada pelos rins. BUN é a mesma ureia expressa como nitrogênio ureico."
+    ],
+    [
+     "Creatinina",
+     "Resíduo da creatina muscular. Quanto mais músculo, mais creatinina no sangue, mesmo com rim normal."
+    ],
+    [
+     "Cistatina C",
+     "Proteína produzida por quase todas as células e filtrada pelos rins. Depende bem menos da massa muscular que a creatinina."
+    ],
+    [
+     "TFG e eGFR",
+     "Taxa de filtração glomerular: quanto sangue os rins filtram por minuto. A eGFR é uma estimativa calculada por fórmula a partir de creatinina e/ou cistatina C."
+    ],
+    [
+     "CKD-EPI",
+     "Família de equações usadas para calcular a eGFR a partir de creatinina, cistatina C ou das duas."
+    ],
+    [
+     "Albuminúria (ACR)",
+     "Albumina na urina, medida pela relação albumina/creatinina. Sinal de lesão renal que não foi medido neste estudo."
+    ],
+    [
+     "Treino concorrente",
+     "Treino de força e treino aeróbio feitos no mesmo programa, aqui na mesma sessão."
+    ],
+    [
+     "Interação tempo × grupo",
+     "Teste que compara a mudança ao longo do tempo entre grupos. É ele que diz se uma dieta mudou um marcador mais que a outra."
+    ],
+    [
+     "Hiperfiltração",
+     "Aumento da filtração renal, por exemplo depois de muita proteína. Em rim saudável costuma ser uma adaptação."
+    ],
+    [
+     "Correção para múltiplas comparações",
+     "Ajuste do valor de p quando se fazem muitos testes, para reduzir falsos positivos (ex.: Holm, mais rígida; Benjamini-Hochberg, mais branda)."
+    ]
+   ],
+   "perguntas": [
+    "A cistatina C subiu de forma significativa no grupo de 3,2 g/kg e não no de 1,6 g/kg, mas a interação deu p = 0,18. Por que isso não basta para dizer que a dose alta aumentou mais a cistatina C?",
+    "Por que a eGFR calculada pela creatinina caiu até nos grupos de 1,6 g/kg, e por que a cistatina C ajuda a interpretar esse resultado em quem treina força?",
+    "Um aluno de 25 anos, saudável, quer subir de 1,8 para 3 g/kg/dia de proteína. O que este estudo permite e o que não permite dizer a ele sobre os rins e sobre os ganhos?"
+   ],
+   "post": "https://www.instagram.com/p/DgptVj-F_51/"
+  },
+  {
+   "id": "2026-12-07-menno-fadiga-cargas-leves",
+   "area": "fisiologia",
+   "titulo": "Exercício com carga mais leve causa mais fadiga, imediata e prolongada, no membro treinado e no não treinado",
+   "original": "Lighter-Load Exercise Produces Greater Acute- and Prolonged-Fatigue in Exercised and Non-Exercised Limbs",
+   "autores": "Farrow J, Steele J, Behm DG, Skivington M, Fisher JP",
+   "revista": "Research Quarterly for Exercise and Sport",
+   "ano": 2021,
+   "ref": "92(3): 369-379",
+   "doi": "10.1080/02701367.2020.1734521",
+   "pmid": "32401690",
+   "pmc": null,
+   "acesso": "Só o resumo no PubMed; texto completo pago na revista (o repositório da Solent University só tem o registro, sem PDF). Este resumo foi escrito apenas a partir do resumo do artigo.",
+   "tipo": "Estudo experimental agudo com medidas repetidas (os mesmos 11 homens fizeram as duas condições de carga)",
+   "minutos": 7,
+   "nota": "Baixa",
+   "nivel": 1,
+   "umaLinha": "Com o volume-carga igualado e as séries levadas até a falha na cadeira extensora, a carga leve (40% da força máxima isométrica) derrubou mais a força do que a carga pesada (80%), tanto na perna treinada quanto na outra perna. A perna treinada com carga pesada já tinha recuperado a força em 24 h; com carga leve, ainda não tinha recuperado por completo em 48 h.",
+   "porque": "O Menno Henselmans usou este estudo para defender que séries longas até a falha com carga leve desgastam mais o sistema neuromuscular e pedem mais tempo de recuperação do que séries curtas e pesadas, que a ideia de que carga alta “frita o sistema nervoso central” é um mito e que a escolha entre carga alta e baixa deve partir do que limita cada pessoa: as articulações e os tecidos conjuntivos ou a recuperação muscular. Vale ler porque o estudo acompanhou a força até 48 h depois e também mediu a perna que não treinou, mas é um único experimento com 11 homens e um só exercício, o que não basta para dizer que isso acontece “consistentemente”.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Comparação de duas condições nos mesmos participantes: extensão de joelho unilateral até a falha com carga mais pesada (80% da CVM) e com carga mais leve (40% da CVM), com o volume-carga igualado. Classificado no PubMed como estudo comparativo."
+    ],
+    [
+     "Participantes",
+     "11 homens treinados em força. Idade, tempo de treino e outras características não aparecem no resumo. Só homens."
+    ],
+    [
+     "Duração",
+     "Cada condição foi uma sessão de exercício, com a força medida antes, logo depois, 24 h e 48 h depois."
+    ],
+    [
+     "Ordem das condições",
+     "⚠️ Não informado no resumo (não consegui ler o texto completo). Não dá para saber se a ordem foi sorteada nem quanto tempo separou as duas condições."
+    ],
+    [
+     "Registro prévio",
+     "⚠️ Não informado no resumo (não consegui ler o texto completo)."
+    ],
+    [
+     "Cálculo amostral",
+     "⚠️ Não informado no resumo (não consegui ler o texto completo). Com 11 pessoas, é provável que o estudo tenha pouco poder estatístico."
+    ],
+    [
+     "Cegamento",
+     "✗ Não é possível cegar os participantes para a carga que levantam. Se quem media a força sabia a condição: não informado no resumo (não consegui ler o texto completo)."
+    ],
+    [
+     "Medida principal",
+     "Força isométrica máxima (CVM) da extensão de joelho, nas duas pernas: a que treinou (a dominante) e a que não treinou. Desconforto percebido medido logo ao fim do exercício."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠️ Não informado no resumo (não consegui ler o texto completo)."
+    ],
+    [
+     "Estatística",
+     "O resumo apresenta os resultados de força como estimativas pontuais com intervalos de confiança, sem os valores numéricos. O desconforto foi comparado com teste não paramétrico (Z = −2,232; p = 0,026)."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "11",
+     "l": "homens treinados em força, todos fazendo as duas condições"
+    },
+    {
+     "v": "80% × 40%",
+     "l": "da CVM isométrica: carga pesada × carga leve, ambas até a falha e com volume-carga igualado"
+    },
+    {
+     "v": "24 h × >48 h",
+     "l": "tempo para a perna treinada voltar à força inicial: carga pesada × carga leve (com carga leve, ainda não tinha voltado em 48 h)"
+    },
+    {
+     "v": "10 × 8",
+     "l": "desconforto mediano logo após o exercício: carga leve × carga pesada (p = 0,026)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Todo treino causa <b>fadiga</b>: uma queda temporária na capacidade de produzir força. Ela pode ser <b>local</b>, no músculo que trabalhou, ou <b>não local</b> (também chamada de fadiga cruzada), quando um músculo que não foi exercitado, como a outra perna, também perde força. A fadiga não local sugere que parte do cansaço não está só no músculo, mas em mecanismos mais gerais, como o sistema nervoso.",
+      "Existe a crença de que cargas pesadas “cansam mais o sistema nervoso” e por isso exigem mais descanso. Mas séries com carga leve até a falha duram muito mais e têm muito mais repetições, o que também pode gerar bastante fadiga.",
+      "Os autores quiseram comparar a fadiga e o desconforto causados por carga mais pesada e carga mais leve, as duas até a falha e com o mesmo volume-carga, tanto na perna treinada quanto na que não treinou, e acompanhar a recuperação por 48 h."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "11 homens treinados em força fizeram extensão de joelho com uma perna só (a dominante), em duas condições: carga mais pesada e carga mais leve.",
+      "As cargas foram definidas pela <b>contração voluntária máxima (CVM) isométrica</b>: a maior força que a pessoa consegue fazer empurrando contra algo que não se move, com o joelho parado. A carga pesada correspondia a 80% dessa força e a leve, a 40%. Repare que a referência não foi o 1RM, e sim a força isométrica.",
+      "Nas duas condições, o exercício foi feito até a <b>falha momentânea</b>, o ponto em que a pessoa não consegue completar mais uma repetição apesar de tentar. Além disso, o <b>volume-carga</b> (carga × repetições) foi igualado entre as condições, para que a diferença não fosse simplesmente “uma fez mais trabalho que a outra”. O resumo não explica como o volume foi igualado mantendo as séries até a falha.",
+      "A fadiga foi medida como a queda da CVM isométrica de extensão de joelho, nas duas pernas, antes, logo após, 24 h e 48 h depois. O desconforto foi perguntado logo que o exercício terminou."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Logo após o exercício:</b> pelas estimativas e intervalos de confiança, a carga leve causou mais fadiga, tanto na perna treinada quanto na que não treinou. O resumo não dá os valores de queda de força.",
+      "<b>Perna treinada, recuperação:</b> com carga pesada, a força já tinha voltado ao nível inicial em 24 h. Com carga leve, ainda não tinha voltado por completo em 48 h.",
+      "<b>Perna não treinada:</b> só a carga leve causou fadiga nela, e essa queda de força já tinha passado em 48 h.",
+      "<b>Desconforto:</b> a mediana foi 10 com carga leve (intervalo interquartil 0, ou seja, praticamente todos marcaram 10) e 8 com carga pesada (intervalo interquartil 3), diferença estatisticamente significativa (p = 0,026). O resumo não detalha a escala usada."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Não li a discussão completa, só o resumo. Nele, os autores apontam uma implicação prática: como a carga pesada causou menos fadiga e a força voltou mais rápido, pode ser possível treinar com carga pesada <b>com mais frequência</b> do que um protocolo de mesmo volume-carga feito com carga leve.",
+      "O resumo não diz quais mecanismos os autores propõem para explicar a fadiga maior com carga leve nem para a fadiga na perna que não treinou."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Neste estudo, com volume-carga igualado e séries até a falha, a carga leve causou mais fadiga e recuperação mais lenta do que a carga pesada, e foi a única que reduziu a força da perna que não treinou. Isso contraria a ideia de que carga alta é a que mais cansa o sistema neuromuscular, mas é um resultado de um único experimento pequeno, com um exercício e uma população específica."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só 11 participantes, todos homens treinados. Não dá para generalizar para mulheres, iniciantes ou outras idades.",
+    "Um único exercício monoarticular (extensão de joelho com uma perna). Exercícios multiarticulares, como agachamento, podem se comportar de forma diferente.",
+    "Fadiga medida por força isométrica. A carga leve foi definida por porcentagem da CVM isométrica, não do 1RM, o que dificulta comparar com prescrições do dia a dia.",
+    "O resumo não informa se a ordem das condições foi sorteada, o intervalo entre elas, cálculo amostral, registro prévio, cegamento do avaliador, financiamento nem conflitos de interesse.",
+    "Os resultados de força são descritos por estimativas e intervalos de confiança, sem os valores no resumo. Não sei o tamanho das diferenças.",
+    "Pelo resumo, a medida é a queda de força. Não sei se o estudo separou a fadiga do músculo da fadiga do sistema nervoso, então não dá para afirmar onde está a fadiga, só que a força caiu mais e por mais tempo com carga leve.",
+    "Desfecho agudo: mostra fadiga após uma sessão, não o que acontece com força ou hipertrofia ao longo de semanas."
+   ],
+   "aplicacao": [
+    "Séries longas com carga leve até a falha não são “mais leves” para a recuperação: neste estudo, elas cansaram mais e por mais tempo do que séries pesadas com o mesmo volume-carga.",
+    "Se a recuperação entre sessões é o que limita o aluno, cargas mais pesadas podem permitir treinar o mesmo músculo com mais frequência.",
+    "Se o que limita são articulações ou tendões, carga leve continua sendo uma opção, mas talvez com mais tempo de recuperação entre sessões do mesmo grupo muscular.",
+    "Como a carga leve afetou até a perna que não treinou, vale considerar que muitas séries leves até a falha podem atrapalhar outros exercícios da mesma sessão ou do dia seguinte.",
+    "Carga leve até a falha teve desconforto quase máximo. Isso pesa na adesão de alunos que não gostam de “queimação”.",
+    "Use como hipótese, não como regra: é um estudo pequeno com um exercício só."
+   ],
+   "glossario": [
+    [
+     "Fadiga neuromuscular",
+     "Queda temporária na capacidade de produzir força depois de um esforço. Pode vir do músculo, do sistema nervoso ou dos dois."
+    ],
+    [
+     "Fadiga local",
+     "Perda de força no músculo que foi exercitado."
+    ],
+    [
+     "Fadiga não local (cruzada)",
+     "Perda de força em um músculo que não foi exercitado, como a perna do outro lado. Sugere mecanismos gerais, além do músculo que trabalhou."
+    ],
+    [
+     "CVM (contração voluntária máxima) isométrica",
+     "A maior força que a pessoa consegue fazer contra uma resistência fixa, sem movimento da articulação. Aqui, usada para medir a fadiga e para definir as cargas."
+    ],
+    [
+     "Falha momentânea",
+     "Ponto em que a pessoa não consegue completar mais uma repetição com técnica adequada, mesmo tentando."
+    ],
+    [
+     "Volume-carga",
+     "Carga × repetições (× séries). Igualar o volume-carga garante que as duas condições tiveram o mesmo “trabalho total” aproximado."
+    ],
+    [
+     "Intervalo interquartil (IQR)",
+     "Faixa que contém a metade do meio dos valores. IQR 0 significa que quase todos deram a mesma resposta."
+    ],
+    [
+     "Intervalo de confiança",
+     "Faixa de valores plausíveis para o efeito real, dado o que foi medido. Quanto mais larga, mais incerteza."
+    ]
+   ],
+   "perguntas": [
+    "Se a carga leve derrubou a força até da perna que não treinou, o que isso sugere sobre a ideia de que carga pesada é a que mais “cansa o sistema nervoso”?",
+    "Por que igualar o volume-carga é importante para comparar a fadiga de carga leve e de carga pesada? O que mudaria se cada condição fizesse só uma série até a falha?",
+    "Como você usaria este estudo para organizar a frequência semanal de um aluno que treina perna com séries de 25 a 30 repetições até a falha?"
+   ],
+   "post": "https://www.instagram.com/p/DgnJEqUIQlz/"
+  },
+  {
+   "id": "2026-12-07-menno-consciencia-anestesia",
+   "area": "fisiologia",
+   "titulo": "Plasticidade e linguagem no hipocampo humano anestesiado",
+   "original": "Plasticity and language in the anaesthetized human hippocampus",
+   "autores": "Katlowitz KA, Cole ER, Mickiewicz EA, Shah S, Franch M, Adkinson JA, et al.",
+   "revista": "Nature",
+   "ano": 2026,
+   "ref": "654(8119): 714-723",
+   "doi": "10.1038/s41586-026-10448-0",
+   "pmid": "42092132",
+   "pmc": "PMC13275293",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Estudo observacional de neurofisiologia (registro de neurônios durante cirurgia) com modelo computacional",
+   "minutos": 14,
+   "nota": "Baixa",
+   "nivel": 1,
+   "umaLinha": "Em 7 pacientes operados de epilepsia e anestesiados com propofol, neurônios do hipocampo continuaram respondendo a sons e palavras: separaram o som raro do comum, cada vez melhor ao longo de cerca de 10 minutos, e carregaram informação sobre o sentido e a classe gramatical das palavras de um podcast, em níveis parecidos com os de pacientes acordados de estudos anteriores do mesmo grupo.",
+   "porque": "O Menno Henselmans chamou atenção para o fato de que pessoas sob anestesia geral ainda processavam a linguagem (o sentido das palavras, a gramática e até algo da palavra seguinte) sem guardar nenhuma lembrança, e usou isso para argumentar que a consciência é mais um efeito colateral do processamento do que a sua causa; daí concluiu que contar só com a força de vontade é uma estratégia fraca e que mexer no ambiente (por exemplo, tirar da vista a comida que você quer evitar) funciona melhor. Atenção: essa ponte para comportamento e dieta é dele, não dos autores, que não testaram nada disso.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Observacional e exploratório: registro agudo de neurônios do hipocampo durante a cirurgia, enquanto os pacientes anestesiados ouviam sons ou um podcast. Inclui um modelo de rede neural recorrente e uma comparação com pacientes acordados de estudos anteriores do mesmo grupo."
+    ],
+    [
+     "Participantes",
+     "7 pacientes com epilepsia do lobo temporal resistente a remédios, operados para retirar parte do lobo temporal (25 a 54 anos, média de 39,6; 3 mulheres e 4 homens). 3 ouviram tons e 4 ouviram o podcast (pela numeração dos métodos, o paciente p6 fez as duas tarefas). A análise mais completa dos tons (com os papéis dos sons trocados na metade) usou só 2 pacientes."
+    ],
+    [
+     "Situação/condição",
+     "Anestesia intravenosa total com propofol. Gases anestésicos só na indução, desligados pelo menos 1 hora antes do registro. O anestesista manteve o BIS entre 45 e 60 (faixa cirúrgica padrão). Registros feitos horas depois da indução, com no máximo 30 minutos por paciente, em tecido que seria retirado de qualquer forma."
+    ],
+    [
+     "Como confirmaram a inconsciência",
+     "⚠️ Pelo monitor BIS e pelo relato: nenhum paciente disse lembrar de algo da cirurgia ao conversar no pós-operatório ou no dia seguinte. Não houve teste formal de resposta durante o registro nem teste de memória implícita."
+    ],
+    [
+     "Registro prévio",
+     "✗ Não citado no texto (é comum em neurofisiologia básica não haver). Aprovado pelo comitê de ética do Baylor College of Medicine (H-50885)."
+    ],
+    [
+     "Cálculo amostral",
+     "✗ Não há. A amostra é de conveniência: os pacientes que iam passar por essa cirurgia e aceitaram participar."
+    ],
+    [
+     "Grupo controle/comparação",
+     "⚠️ Não há registro dos mesmos neurônios com a pessoa acordada. A comparação é com outra coorte: 10 pacientes acordados de estudos anteriores (356 unidades), registrados com outro tipo de eletrodo (microfios) na unidade de monitorização de epilepsia. Os testes de cada análise são feitos contra dados embaralhados (nível do acaso)."
+    ],
+    [
+     "Medida principal",
+     "Disparos de neurônios individuais (651 unidades no total) e potencial de campo local, captados por sonda Neuropixels 1.0-S de 384 canais, alinhados a cada tom e a cada palavra do podcast."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠️ Não constam no texto completo disponível no PubMed Central. O artigo remete à versão online da Nature para agradecimentos, financiamento e conflitos de interesse, que não puderam ser conferidos aqui."
+    ],
+    [
+     "Estatística",
+     "Modelos mistos (que levam em conta vários neurônios dentro de cada paciente) e decodificadores (SVM) com validação cruzada em 10 partes, comparados com dados embaralhados. Em várias figuras os autores declaram que não houve correção para comparações múltiplas; mostram que boa parte dos efeitos se mantém com limiares mais rígidos (p < 0,01 e p < 0,001)."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "7 pacientes",
+     "l": "anestesiados com propofol, com 651 unidades (neurônios) registradas no hipocampo durante a cirurgia"
+    },
+    {
+     "v": "~10 min",
+     "l": "tempo em que a resposta ao som raro foi ficando cada vez mais distinta da resposta ao som comum (sinal de plasticidade)"
+    },
+    {
+     "v": "85,6% × 76,1%",
+     "l": "unidades que diferenciavam categorias de sentido das palavras: anestesiados (321 de 375) × acordados de outra coorte (271 de 356)"
+    },
+    {
+     "v": "60,5% × 50%",
+     "l": "acerto médio ao adivinhar a categoria de sentido de cada palavra pela atividade dos neurônios × acerto esperado pelo acaso"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Uma questão central da neurociência é saber quanto do processamento complexo do cérebro (reconhecer padrões, entender o sentido das coisas, antecipar o que vem a seguir) depende de estarmos conscientes. Algumas teorias dizem que isso exige consciência; outras pesquisas mostram que muita coisa acontece sem que a gente perceba.",
+      "A anestesia geral é um bom cenário para testar isso, porque produz uma inconsciência reversível e controlada. Já se sabia que as áreas que recebem primeiro os sinais dos sentidos (como o córtex auditivo primário) continuam respondendo sob anestesia.",
+      "O <b>hipocampo</b> é uma estrutura no interior do lobo temporal, famosa pelo papel na memória, e fica longe tanto das entradas dos sentidos quanto das saídas para os músculos. A pergunta dos autores: sinais de processamento de alto nível, como detectar o que é diferente e entender palavras, continuam aparecendo no hipocampo durante a anestesia?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Os participantes eram 7 pacientes com epilepsia do lobo temporal que não respondia a remédios e que iam retirar parte desse lobo para controlar as crises. O registro foi feito no hipocampo depois da retirada do córtex lateral e antes da retirada do próprio hipocampo, ou seja, em tecido que seria removido de qualquer forma.",
+      "Usaram uma sonda <b>Neuropixels</b>: uma haste muito fina, de 10 mm, com 384 pontos de registro, posicionada com ajuda de um braço robótico. Ela capta os disparos de neurônios individuais (as <b>unidades</b>) e o <b>potencial de campo local</b>, que é a soma da atividade elétrica de muitas células ao redor. No total foram 651 unidades.",
+      "A anestesia foi intravenosa com propofol, ajustada para manter o BIS (um índice de 0 a 100 calculado a partir do eletroencefalograma) entre 45 e 60. Cada registro durou no máximo 30 minutos. Nenhum paciente relatou lembrar de algo da cirurgia.",
+      "<b>Tarefa dos sons (3 pacientes):</b> no paradigma <b>oddball</b>, tons de 100 ms tocavam a cada 1 a 3 segundos, sendo 80% de um tom comum e 20% de um tom raro. Em 2 pacientes os papéis foram trocados na metade (150 tons em cada bloco), com 30 tons intercalados meio a meio entre os blocos, para separar o efeito do som em si do efeito de ele ser raro.",
+      "<b>Tarefa da linguagem (4 pacientes):</b> ouviram de 10 a 20 minutos de podcast (histórias reais narradas e um vídeo educativo em inglês). Cada palavra foi transcrita e marcada no tempo. Para cada palavra, mediram a frequência de uso, uma representação numérica do sentido (palavras parecidas, como cão e gato, ficam próximas), 12 categorias de sentido, a classe gramatical e o grau de surpresa calculado por um modelo de linguagem (GPT-2).",
+      "Para analisar, usaram modelos estatísticos mistos e decodificadores: programas que tentam adivinhar, só pela atividade dos neurônios, qual era o som ou a categoria da palavra, comparando com dados embaralhados. Os dados de linguagem foram comparados com 10 pacientes acordados de estudos anteriores. Também criaram uma <b>rede neural recorrente</b> no computador, com 200 unidades (80% excitatórias e 20% inibitórias), treinada apenas para distinguir os dois tons."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Sons:</b> 70,9% das unidades (122 de 172) responderam aos tons e 22,7% distinguiam um tom do outro. Na análise com os papéis trocados (2 pacientes, 150 unidades), 24,7% sinalizavam o som raro nos primeiros 300 ms, e o potencial de campo também mostrou resposta ao raro. O decodificador acertou qual tom tocou em 61% a 70% das vezes; o som raro foi detectado acima do acaso com os dois pacientes juntos, mas não num deles sozinho, e esse sinal foi bem mais fraco que o do tom.",
+      "<b>Plasticidade:</b> nas 43 unidades sensíveis ao som raro, a distinção entre raro e comum foi crescendo ao longo de cerca de 10 minutos, melhorando da primeira para a segunda metade nos dois pacientes. Ao mesmo tempo, a informação sobre qual tom tocou diminuiu (correlação de −0,23 entre as duas curvas). O padrão de resposta ao raro foi se afastando do padrão do comum tanto em distância (r = 0,34) quanto, mais ainda, em direção (r = 0,5), o que indica uma reorganização da resposta e não só um aumento de intensidade.",
+      "<b>Modelo de computador:</b> mesmo treinada só para separar os dois tons, a rede passou a distinguir também o raro do comum e reproduziu o afastamento entre os padrões. Cortar as conexões inibitórias foi o que mais atrapalhou esse resultado.",
+      "<b>Palavras:</b> nos 4 pacientes, o disparo dos neurônios acompanhou a frequência de uso da palavra (correlação média de 0,48), mesmo controlando pela duração. Um modelo baseado no sentido das palavras previu o disparo melhor que o acaso em todas as unidades (correlação média de 0,397; nos acordados, 0,226). Usando só palavras que apareciam uma vez, o resultado se manteve em 75,4% das unidades (acordados: 73,2%).",
+      "<b>Sentido e gramática:</b> 85,6% das unidades diferenciavam categorias de sentido (acordados: 76,1%) e 298 de 375 diferenciavam classes gramaticais (acordados: 298 de 356). 80% separavam substantivos do resto; nenhuma separava verbos. Palavra por palavra, o decodificador acertou a categoria de sentido em 60,5% e a classe gramatical em 56,5% das vezes, contra 50% do acaso.",
+      "<b>Contexto:</b> a atividade carregava informação sobre o sentido das palavras anteriores e também das seguintes, quase na mesma medida, sem diferença estatística em relação aos acordados. A surpresa de cada palavra modulou o disparo de 246 de 375 unidades, mas a correlação foi pequena (r = 0,06)."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para os autores, os achados não se explicam só por respostas simples dos sentidos: o aumento lento ao longo de 10 minutos não parece adaptação, que acontece mais rápido, e reconhecer o sentido de palavras exige processamento específico. A interpretação deles é que, sob anestesia, a integração dos estímulos continua e o que falha é a <b>consolidação</b> (a formação da memória). Isso ajudaria a explicar relatos de memória implícita depois de anestesias.",
+      "Eles dizem que o estudo amplia trabalhos anteriores em três pontos: mostra mudança na escala de minutos, oferece um modelo que não depende de controle executivo e mostra informação de linguagem além do nível auditivo. As respostas de sentido parecidas com as dos acordados sugerem que isso pode ocorrer sem consciência.",
+      "Os próprios autores fazem uma ressalva importante: conseguir decodificar palavras futuras não significa necessariamente que o cérebro estava fazendo previsão ativa; pode ser só o efeito do contexto acumulado.",
+      "Sobre a consciência, a posição deles é mais modesta do que a leitura do post: esses processos podem acontecer sem ela, e a consciência teria alguma relação com eles mas não seria essencial, como quando acompanhamos sem perceber a conversa de outra mesa numa festa. O que diferencia o consciente do não consciente não estaria na atividade local do hipocampo; citam teorias que apontam para a coordenação entre regiões, a propagação global de sinais, o processamento recorrente ou a revisão contínua da experiência.",
+      "Limitações que eles reconhecem: a relação entre anestesia e vigília é incerta; não se sabe se vale para sono, coma ou outros anestésicos além do propofol; havia poucos pacientes para testar diferenças entre os lados do cérebro; o efeito pode não ser exclusivo do hipocampo; a rede de computador depende de receber os tons já separados em categorias; não dá para afirmar que a queda na informação do tom seja compensação; e tons em tempos imprevisíveis podem ter enfraquecido os efeitos."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em pacientes anestesiados com propofol, neurônios do hipocampo continuaram codificando a identidade de sons, a diferença entre som raro e comum (com mudança ao longo de minutos) e características de sentido e gramática de palavras faladas. Para os autores, processamento sensorial complexo pode ocorrer mesmo inconsciente. São resultados exploratórios, com poucos pacientes e uma situação muito especial, e o estudo não mediu comportamento nem mostrou que essa informação é usada para algo."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Amostra muito pequena: 7 pacientes, 3 na tarefa dos sons e 4 na de linguagem. A análise principal do som raro com os papéis trocados usou 2 pacientes, e num deles o som raro não foi decodificado acima do acaso sozinho.",
+    "Pacientes especiais: todos tinham epilepsia do lobo temporal resistente a remédios, e o registro foi feito justamente no hipocampo que seria retirado. Não dá para garantir que esse hipocampo funcione como o de uma pessoa saudável (ponto não discutido pelos autores).",
+    "A inconsciência foi inferida pelo BIS entre 45 e 60 (faixa cirúrgica comum, não a anestesia mais profunda possível) e pela ausência de lembrança explícita relatada. Não houve teste de resposta durante o registro nem de memória implícita.",
+    "Sem comparação nos mesmos neurônios acordados: os acordados são outra coorte, com outro tipo de eletrodo, de estudos anteriores do mesmo grupo.",
+    "Registros curtos (até 30 minutos; tarefa dos sons de cerca de 10 minutos). Não se sabe se a mudança observada dura ou serve para alguma coisa.",
+    "Só propofol; os autores dizem que pode não valer para outros anestésicos, sono ou coma.",
+    "Efeitos modestos (acertos de 55% a 70% contra 50% do acaso; correlação com a surpresa de 0,06) e várias análises sem correção para comparações múltiplas.",
+    "Decodificar palavras futuras não prova previsão ativa, como os próprios autores ressaltam. Também não mostra que a pessoa entendeu algo; mostra que a informação está presente nos neurônios.",
+    "Financiamento e conflitos de interesse não estão no texto disponível no PubMed Central e não puderam ser verificados."
+   ],
+   "aplicacao": [
+    "Antes de tudo: este estudo não testa comportamento, dieta, hábitos nem força de vontade. Ele mostra que neurônios do hipocampo de pacientes anestesiados continuam codificando sons e palavras. Qualquer ponte daqui para o treino ou para a dieta é extrapolação.",
+    "Os autores também não afirmam que a consciência é um subproduto. Dizem algo mais limitado: que certos processos podem ocorrer sem ela e que ela não seria essencial para eles. Vale separar o que o artigo mostra do que se conclui a partir dele nas redes.",
+    "Como hipótese, não como conclusão deste estudo: se muito do processamento acontece fora da consciência, faz sentido não depender só da força de vontade do aluno e organizar o ambiente a favor dele, como não deixar à vista a comida que ele quer evitar ou deixar a roupa e a bolsa de treino prontas na véspera.",
+    "Se for usar essa ideia na consultoria, apoie-se em estudos de comportamento alimentar e de formação de hábitos, que testam isso diretamente, e não neste artigo.",
+    "Use este estudo como exercício de leitura crítica: um achado sólido e interessante de laboratório, numa situação muito específica, não vira automaticamente uma recomendação prática."
+   ],
+   "glossario": [
+    [
+     "Hipocampo",
+     "Estrutura em forma de cavalo-marinho no interior do lobo temporal, ligada à formação de memórias, à orientação no espaço e, como se vem mostrando, à linguagem."
+    ],
+    [
+     "Neurônio isolado (unidade)",
+     "Atividade de disparo atribuída a um único neurônio a partir do registro elétrico. Nos artigos de neurofisiologia aparece como single unit."
+    ],
+    [
+     "Potencial de campo local",
+     "Sinal elétrico que soma a atividade de muitas células próximas ao eletrodo, como o barulho geral de uma sala em vez da voz de uma pessoa. Em inglês, local field potential (LFP)."
+    ],
+    [
+     "Neuropixels",
+     "Sonda de silício muito fina, com centenas de pontos de registro ao longo da haste, que capta ao mesmo tempo muitos neurônios individuais e o potencial de campo."
+    ],
+    [
+     "Paradigma oddball",
+     "Tarefa em que um estímulo comum se repete e, de vez em quando, aparece um diferente (o raro). Serve para ver se o cérebro detecta o que foge do padrão."
+    ],
+    [
+     "Propofol",
+     "Anestésico intravenoso muito usado para induzir e manter a anestesia geral."
+    ],
+    [
+     "BIS (índice bispectral)",
+     "Número de 0 a 100 calculado a partir do eletroencefalograma para estimar a profundidade da anestesia; 100 é totalmente acordado e valores entre 40 e 60 são a faixa cirúrgica comum."
+    ],
+    [
+     "Decodificação",
+     "Treinar um programa para adivinhar o estímulo (qual som, que tipo de palavra) só olhando a atividade dos neurônios. Acerto acima do acaso indica que a informação está ali."
+    ],
+    [
+     "Representação de sentido (embedding)",
+     "Lista de números que resume o significado de uma palavra, de modo que palavras parecidas ficam próximas entre si."
+    ],
+    [
+     "Surpresa (surprisal)",
+     "Quão inesperada é uma palavra dado o que veio antes, calculada por um modelo de linguagem."
+    ],
+    [
+     "Rede neural recorrente",
+     "Modelo de computador formado por unidades artificiais conectadas entre si em circuito, em que a atividade de agora influencia a do momento seguinte. Usado para testar se um mecanismo simples consegue reproduzir o que se vê no cérebro."
+    ],
+    [
+     "Plasticidade",
+     "Capacidade do sistema nervoso de mudar suas respostas com a experiência. Aqui, a resposta ao som raro mudou em poucos minutos."
+    ]
+   ],
+   "perguntas": [
+    "Encontrar informação sobre o sentido das palavras nos disparos dos neurônios é o mesmo que dizer que a pessoa entendeu o que ouviu? O que faltaria medir para afirmar isso?",
+    "Por que comparar os anestesiados com outra coorte de pacientes acordados é mais fraco do que registrar os mesmos neurônios nas duas condições?",
+    "Que tipo de estudo seria necessário para testar se organizar o ambiente funciona melhor do que depender da força de vontade na dieta de um aluno?"
+   ],
+   "post": "https://www.instagram.com/p/DgkkAVijMaK/"
+  },
+  {
+   "id": "2026-12-07-menno-massa-muscular-mortalidade",
+   "area": "fisiologia",
+   "titulo": "Associação da perda de massa muscular com o risco de morte em adultos: revisão sistemática e meta-análise de estudos prospectivos",
+   "original": "Association of muscle wasting with mortality risk among adults: A systematic review and meta-analysis of prospective studies",
+   "autores": "Zhou HH, Liao Y, Peng Z, Liu F, Wang Q, Yang W",
+   "revista": "Journal of Cachexia, Sarcopenia and Muscle",
+   "ano": 2023,
+   "ref": "14(4): 1596-1612",
+   "doi": "10.1002/jcsm.13263",
+   "pmid": "37209044",
+   "pmc": "PMC10401550",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Revisão sistemática com meta-análise de coortes prospectivas (49 estudos)",
+   "minutos": 14,
+   "nota": "Baixa",
+   "nivel": 1,
+   "umaLinha": "Em 49 coortes com quase 880 mil adultos, quem estava na categoria de menor massa muscular teve risco de morrer por qualquer causa 36% maior do que quem tinha massa normal. A direção do resultado é consistente, mas os estudos são muito diferentes entre si (I² de 95%) e, por serem observacionais, não mostram que pouco músculo seja a causa das mortes.",
+   "porque": "No post, o Menno Henselmans defendeu que pessoas mais fortes vivem mais, mas que a força em si provavelmente não é a causa: ela seria um sinal de quanto a pessoa treina e de quanto músculo carrega, e ele usou esta meta-análise para dizer que ter pouca massa muscular (ele falou em braços maiores como fator de proteção) se associa a mais mortalidade independentemente da força, relacionando isso ao papel do músculo no controle da glicose e da inflamação. O artigo, porém, só permite falar em <b>associação</b>, não em causa, e o “independentemente da força” vem de uma <b>análise de subgrupo</b> que separou os estudos pela força de preensão dos participantes (e não de um ajuste pela força dentro de cada estudo, que faltou na maioria deles); a parte dos “braços” vem da dose-resposta da circunferência muscular do braço, feita com apenas 4 estudos.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise de coortes prospectivas. A comparação principal é a categoria de menor massa muscular contra a categoria normal, combinada por modelo de efeitos aleatórios."
+    ],
+    [
+     "Estudos incluídos",
+     "49 artigos, que viraram 66 relatos (quando um estudo separava homens e mulheres, cada sexo contou como um relato). Todos os 49 entraram na mortalidade por qualquer causa; 8 na cardiovascular, 3 na de câncer, 3 na respiratória e 1 na de diabetes."
+    ],
+    [
+     "Participantes",
+     "878.349 adultos de populações em geral saudáveis (coortes de doentes foram excluídas), com 61.055 mortes. Amostras de 191 a 405.980 pessoas (mediana de 1.358). Idade média de 38,7 a 93,5 anos, com mediana de 73,5: a maior parte dos dados vem de idosos. Mediana de 53,4% de mulheres. 16 estudos europeus, 15 das Américas, 11 asiáticos e 7 de outras regiões."
+    ],
+    [
+     "Seguimento",
+     "De 2,5 a 32 anos (mediana de 9,2 anos)."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no PROSPERO (CRD42022299232) e relato conforme o guia PRISMA 2020."
+    ],
+    [
+     "Busca",
+     "⚠️ Três bases (PubMed, Web of Science e Cochrane Library) até 22 de março de 2023, mais busca manual nas referências. Ficaram de fora bases como Embase e Scopus. ✓ Triagem feita por três autores de forma independente, com um quarto para desempate, e extração de dados em dupla."
+    ],
+    [
+     "Qualidade dos estudos",
+     "✓ Escala Newcastle-Ottawa: 46 estudos de qualidade alta, 3 de qualidade média e nenhum de qualidade baixa. ⚠️ Pelo GRADE, a certeza é moderada para morte por qualquer causa, baixa para câncer e doença respiratória e muito baixa para cardiovascular e diabetes."
+    ],
+    [
+     "Heterogeneidade",
+     "✗ Altíssima: I² de 94,9% para qualquer causa e de 88,1% para cardiovascular. Só caiu para 32,3% depois de retirar mais da metade dos estudos (28 de 49), embora o risco tenha continuado elevado (RR 1,31)."
+    ],
+    [
+     "Viés de publicação",
+     "✓ Teste de Egger sem sinal de viés para qualquer causa (p = 0,400) e cardiovascular (p = 0,193). Não foi testado para as outras causas, que tinham poucos estudos."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠️ O texto completo disponível no PubMed Central não traz seção de financiamento (o PubMed classifica o trabalho como pesquisa com apoio não governamental, sem nomear a fonte). ✓ Os autores declaram não ter conflitos de interesse."
+    ],
+    [
+     "Estatística",
+     "Efeitos aleatórios; razões de risco (HR) tratadas como risco relativo e razões de chances (OR) convertidas. Subgrupos e meta-regressão quando havia pelo menos 5 estudos (p < 0,1 como critério). Análise retirando um estudo por vez, teste de Egger e dose-resposta com curvas flexíveis (splines cúbicos com 3 nós). Programa Stata 16."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "RR 1,36",
+     "l": "risco de morte por qualquer causa na menor categoria de massa muscular × normal (IC 95%: 1,28 a 1,44), com I² de 94,9%"
+    },
+    {
+     "v": "878.349",
+     "l": "participantes em 49 coortes, com 61.055 mortes em 2,5 a 32 anos de seguimento"
+    },
+    {
+     "v": "1,54 / 1,17 / 1,19",
+     "l": "RR em estudos com participantes de força fraca, intermediária e forte (subgrupo, não ajuste individual pela força)"
+    },
+    {
+     "v": "7,62 → 1,02",
+     "l": "RR de morte cardiovascular em estudos com menos de 5 anos × 10 anos ou mais de seguimento"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "<b>Perda muscular</b> (<i>muscle wasting</i>) é a redução progressiva da massa de músculo esquelético que acompanha o envelhecimento e várias doenças. Os autores citam prevalência estimada entre 24,2% e 40,4% e lembram que não existe uma definição de consenso.",
+      "O músculo não serve só para produzir força: ele ajuda a controlar a glicose depois das refeições e funciona como órgão endócrino, liberando substâncias (miocinas) que regulam a inflamação e outros tecidos. Pouca massa muscular já foi ligada a fragilidade, quedas, fraturas, internações e síndrome metabólica.",
+      "Já havia meta-análises em grupos de doentes (câncer de fígado, transplante, pós-operatório) e sobre sarcopenia, mas não na população geral. E as coortes isoladas discordavam: algumas achavam mais mortes com pouco músculo, outras não.",
+      "A pergunta: em adultos da população geral, estar na categoria de menor massa muscular se associa a maior risco de morrer, por qualquer causa e por causas específicas? E essa relação muda conforme idade, tempo de seguimento, método de medida e força muscular?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Seguiram o guia PRISMA 2020 com protocolo registrado. Buscaram em três bases até março de 2023 e nas listas de referências. Três autores fizeram a triagem de forma independente e dois extraíram os dados em dupla.",
+      "Entraram coortes prospectivas com pessoas em geral saudáveis, em que a exposição era massa muscular reduzida e o desfecho era morte, com medida de risco e intervalo de confiança. Coortes de doentes, ensaios, estudos caso-controle e coortes retrospectivas ficaram de fora. Quando o mesmo grupo de pessoas gerava vários artigos, ficava o de seguimento mais longo e amostra maior.",
+      "A definição de perda muscular foi propositalmente ampla: qualquer gravidade e qualquer critério, com ou sem queda de função. Valiam medidas por <b>DXA</b>, <b>bioimpedância (BIA)</b>, antropometria (como <b>circunferência muscular do braço</b> e <b>circunferência da panturrilha</b>), tomografia e ressonância, expressas como massa muscular apendicular, massa magra, índice de músculo esquelético (massa dividida pela altura ao quadrado) ou massa livre de gordura. Se um estudo trazia vários indicadores, usaram o mais comum. Os pontos de corte variavam de estudo para estudo.",
+      "A comparação principal foi entre a categoria de <b>menor</b> massa muscular e a categoria <b>normal</b> de cada estudo. Apesar do nome “perda”, a análise não separa quem perdeu músculo ao longo do tempo de quem sempre teve pouco.",
+      "A qualidade foi julgada pela escala Newcastle-Ottawa e a certeza da evidência pelo GRADE. Para entender por que os estudos discordavam, fizeram subgrupos e meta-regressão por idade, sexo, IMC, país, tempo de seguimento, tamanho, método e indicador de massa, <b>força de preensão manual dos participantes</b> (pelos pontos de corte de Alley e colaboradores), qualidade e ajuste para fatores de confusão.",
+      "Também retiraram um estudo por vez para testar a robustez, aplicaram o teste de Egger para viés de publicação e fizeram análises de dose-resposta com os 8 estudos que tinham pelo menos três categorias do mesmo indicador."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Busca:</b> dos 7.849 registros, sobraram 49 artigos (66 relatos), com 878.349 pessoas e 61.055 mortes.",
+      "<b>Por causa de morte:</b> qualquer causa, RR 1,36 (IC 95%: 1,28 a 1,44; I² 94,9%). Cardiovascular, RR 1,29 (1,05 a 1,58; 8 estudos; I² 88,1%). Câncer, RR 1,14 (1,02 a 1,27; 3 estudos; I² 38,7%). Doença respiratória, RR 1,36 (1,11 a 1,67; 3 estudos; I² 62,8%). Diabetes, RR 1,14 (0,67 a 1,92; 1 estudo), sem associação clara.",
+      "<b>Força muscular (subgrupo):</b> o risco ficou elevado em estudos com participantes de força fraca (RR 1,54; IC 1,11 a 2,08), intermediária (1,17; 1,00 a 1,38) e forte (1,19; 1,10 a 1,28). Foi daí que os autores tiraram a ideia de que a massa importa “independentemente da força”.",
+      "<b>Idade e método:</b> o risco associado foi maior em estudos com pessoas de 65 anos ou mais (RR 1,47; 1,32 a 1,63) do que nos de 45 a 65 anos (1,11; 1,03 a 1,19). Também foi maior quando a massa foi medida por DXA (1,52; 1,27 a 1,80) do que por bioimpedância (1,16; 1,08 a 1,25).",
+      "<b>Tempo de seguimento:</b> quanto mais longo o estudo, menor o risco associado (meta-regressão, p = 0,06). Na morte cardiovascular, a diferença foi enorme: RR 7,62 (4,57 a 12,7) com menos de 5 anos, 1,46 com 5 a 10 anos e 1,02 (0,88 a 1,16) com 10 anos ou mais. O risco cardiovascular apareceu nos homens (1,52) e não nas mulheres (1,01).",
+      "<b>Robustez:</b> tirar um estudo por vez não mudou o resultado. Retirando os estudos que mais geravam discordância, o I² caiu para 32,3% e o RR ficou em 1,31 (1,23 a 1,39). O teste de Egger não indicou viés de publicação.",
+      "<b>Dose-resposta:</b> quanto maior a circunferência muscular do braço, menor o risco de morte, numa relação não linear (4 estudos). A massa magra mostrou curva em U, com menor risco por volta de 36 kg (só 2 estudos). O índice de massa livre de gordura, medido por bioimpedância em 3 dos 4 estudos, não mostrou relação."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para eles, pouca massa muscular se associa a mais mortes provavelmente independentemente da força. Uma meta-análise anterior (Lee e colaboradores, 9 estudos em idosos) achou risco 21% maior, um pouco abaixo do encontrado aqui. Eles reconhecem que, em doentes graves, outros estudos sugerem que a força pesa mais que a massa.",
+      "Separam a perda muscular da <b>caquexia</b> (perda de músculo com inflamação, típica de câncer e doenças terminais) e levantam a hipótese de que seria a perda ligada à idade, e não à doença, a que se associa à mortalidade na população geral. Eles mesmos dizem que isso precisa ser confirmado.",
+      "Sobre medidas: a DXA pareceu prever melhor o risco; a bioimpedância depende de equações, marca do aparelho e população de referência, o que pode explicar a falta de relação com o índice de massa livre de gordura. Sugerem a circunferência muscular do braço como medida simples para estimar risco. A curva em U da massa magra seria explicada pelo fato de que massa magra absoluta sobe junto com o peso e a gordura.",
+      "Explicam o risco menor nos estudos longos pela idade: 7 dos 11 estudos com menos de 5 anos tinham participantes acima de 75 anos, contra 5 dos 22 com 10 anos ou mais. Também descrevem um ciclo vicioso: doenças aceleram a perda de músculo, e a perda de músculo piora a saúde. Essa mesma ideia abre espaço para a <b>causalidade reversa</b>: doenças ainda não diagnosticadas podem derrubar a massa muscular e matar logo, o que inflaria o risco nos seguimentos curtos.",
+      "Como mecanismos, citam desequilíbrio entre síntese e degradação de proteína muscular, pior função mitocondrial, estresse oxidativo, inflamação, queda de testosterona, IGF-1 e hormônio do crescimento, inatividade e desnutrição. Também citam alterações nas miocinas (irisina, miostatina, IL-6). O exercício, em especial o treino de força (com cargas baixas ou altas), aparece como a estratégia mais viável, junto com nutrição adequada."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Na população geral, estar na categoria de menor massa muscular se associou a maior risco de morte por qualquer causa, por doença cardiovascular, por câncer e por doença respiratória. Quanto maior a circunferência muscular do braço, menor o risco, e a massa magra teve relação em U com a mortalidade. Os autores defendem detectar e tratar cedo a perda muscular, mas os dados são observacionais, muito heterogêneos e não mostram que aumentar a massa muscular reduza a mortalidade."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Todos os estudos são observacionais: mostram associação, não causa. Confundimento residual (atividade física, alimentação, doenças) continua possível mesmo com ajustes.",
+    "<b>Causalidade reversa</b> é uma explicação forte para parte do resultado: o risco cardiovascular cai de 7,62 em estudos com menos de 5 anos para 1,02 nos de 10 anos ou mais, padrão esperado quando doenças ainda não diagnosticadas derrubam o músculo e levam à morte logo depois.",
+    "Heterogeneidade altíssima (I² de 94,9%). Os estudos usaram métodos, indicadores e pontos de corte diferentes, então “menor categoria de massa muscular” significa coisas diferentes em cada um.",
+    "O “independentemente da força” vem de subgrupos que comparam estudos entre si, não pessoas fortes e fracas dentro do mesmo estudo. Os próprios autores admitem que a maioria dos estudos não ajustou pela força, então não dá para descartar que a força explique parte da associação.",
+    "Apesar do título, a análise compara pouca massa com massa normal; não mede perda de músculo ao longo do tempo.",
+    "A dose-resposta da circunferência muscular do braço usou só 4 estudos, e a curva em U da massa magra, só 2. As causas específicas tiveram poucos estudos (diabetes, apenas 1).",
+    "Mediana de idade de 73,5 anos: a evidência vem sobretudo de idosos. Extrapolar para adultos jovens e treinados é arriscado.",
+    "Busca em só três bases. O texto também tem pequenas inconsistências: a discussão fala em risco 29% maior para doença respiratória, mas a tabela mostra RR 1,36; o resumo chama de “aproximadamente linear” uma relação que os resultados descrevem como não linear; e o número de estudos responsáveis pela heterogeneidade aparece como 25 e como 28.",
+    "O texto não descreve o financiamento."
+   ],
+   "aplicacao": [
+    "Construir e manter massa muscular é uma meta de saúde, não só de estética, e estes dados são coerentes com isso. Mas eles não provam que ganhar músculo faz viver mais; não diga ao aluno que “braço grande aumenta a expectativa de vida”.",
+    "Uma meta-análise mais recente (Haas e colaboradores, 2026, na mesma revista, com 49 estudos e 1,15 milhão de participantes) aponta na mesma direção, com RR de 1,42 para massa livre de gordura baixa.",
+    "Treine força <b>e</b> massa: a força continua sendo um bom marcador, mas este estudo sugere que a quantidade de músculo também importa. Para quem não tolera carga alta, os autores lembram que cargas baixas também geram hipertrofia.",
+    "Na avaliação, a circunferência do braço e da panturrilha são triagens baratas e fáceis de repetir. A DXA é mais confiável; resultados de bioimpedância devem ser vistos com cautela, principalmente comparando aparelhos diferentes.",
+    "Em idosos, o risco associado à pouca massa foi maior. Priorize treino de força supervisionado e oriente procurar nutricionista para garantir proteína suficiente.",
+    "Perda de peso ou de músculo sem explicação em um aluno é sinal de alerta: pode ser doença, não falta de treino. Encaminhe para avaliação médica."
+   ],
+   "glossario": [
+    [
+     "Risco relativo (RR)",
+     "Quantas vezes o risco de um grupo é maior ou menor que o de outro. RR de 1,36 significa risco 36% maior; RR de 1 significa nenhuma diferença."
+    ],
+    [
+     "Intervalo de confiança (IC 95%)",
+     "Faixa de valores plausíveis para o resultado verdadeiro. Se o intervalo de um RR inclui o 1, não dá para descartar ausência de efeito."
+    ],
+    [
+     "I²",
+     "Porcentagem da variação entre os estudos que não se explica pelo acaso. Acima de 50% já é considerada alta; perto de 95% indica que os estudos medem coisas bem diferentes."
+    ],
+    [
+     "Sarcopenia",
+     "Perda de massa e de força (ou função) muscular, típica do envelhecimento."
+    ],
+    [
+     "Dinapenia",
+     "Perda de força muscular ligada à idade, independentemente de haver perda de massa."
+    ],
+    [
+     "Caquexia",
+     "Perda de músculo, com ou sem perda de gordura, acompanhada de inflamação; comum em câncer e doenças em fase avançada."
+    ],
+    [
+     "Circunferência muscular do braço",
+     "Estimativa da área de músculo no meio do braço, calculada a partir da circunferência do braço descontando a dobra cutânea do tríceps."
+    ],
+    [
+     "DXA e bioimpedância (BIA)",
+     "DXA é um exame de raio X de baixa dose que separa osso, gordura e massa magra. A bioimpedância estima a composição corporal pela passagem de uma corrente elétrica fraca e depende de equações e do aparelho."
+    ],
+    [
+     "Causalidade reversa",
+     "Quando o desfecho (ou o que leva a ele) causa a exposição, e não o contrário. Aqui: uma doença ainda não diagnosticada faz a pessoa perder músculo e também a leva à morte."
+    ],
+    [
+     "Confundimento",
+     "Distorção causada por um terceiro fator ligado à exposição e ao desfecho, como o nível de atividade física, que influencia tanto a massa muscular quanto a mortalidade."
+    ],
+    [
+     "Modelo de efeitos aleatórios",
+     "Forma de combinar estudos que assume que o efeito verdadeiro varia de um estudo para outro, e não que todos medem exatamente o mesmo efeito."
+    ],
+    [
+     "GRADE",
+     "Sistema que classifica a certeza da evidência em alta, moderada, baixa ou muito baixa. Estudos observacionais começam como baixa."
+    ]
+   ],
+   "perguntas": [
+    "O risco de morte cardiovascular associado à pouca massa muscular cai de 7,62 em estudos com menos de 5 anos para 1,02 nos de 10 anos ou mais. Os autores explicam isso pela idade. Que outra explicação você daria, e o que ela muda na interpretação do estudo?",
+    "Mesmo em estudos com participantes fortes, o RR foi de 1,19. Por que isso não basta para afirmar que a massa muscular importa “independentemente da força”? Que tipo de estudo responderia melhor a essa pergunta?",
+    "Como você usaria a circunferência do braço e da panturrilha na avaliação de um aluno de 70 anos, e o que diria a ele sobre o que esses números significam e não significam?"
+   ],
+   "post": "https://www.instagram.com/p/Dgf2LC2F6Xh/"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Bioquímica clínica",
+   "banca": "Biomedicina · Bioquímica clínica",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-07-menno-proteina-rins"
+   ],
+   "enunciado": "Num ensaio de 16 semanas com homens treinados em força, a eGFR calculada só pela creatinina caiu de 15 a 24 mL/min/1,73 m² em <b>todos</b> os grupos, inclusive nos que comiam 1,6 g/kg/dia de proteína. Nos mesmos grupos, a eGFR calculada pela cistatina C caiu de 2 a 7 mL/min/1,73 m². Qual explicação é a mais coerente com esses dados?",
+   "alternativas": [
+    "A filtração dos rins caiu de verdade em todos os grupos, e a cistatina C não consegue detectar essa queda.",
+    "A creatinina vem da degradação da creatina do músculo; treinar e ganhar massa muscular aumenta a produção dela, e a fórmula lê creatinina mais alta como filtração mais baixa.",
+    "A ureia formada a partir do excesso de proteína é convertida em creatinina no fígado, o que explica a queda em todos os grupos.",
+    "A cistatina C é produzida só pelo músculo esquelético e, por isso, varia menos que a creatinina com o treino.",
+    "A eGFR pela creatinina só é válida em mulheres, por isso deu resultados errados nesses homens."
+   ],
+   "correta": 1,
+   "resposta": "A creatinina é um produto da degradação da creatina muscular: quem tem mais músculo, treina pesado ou ganha massa produz mais creatinina, e a fórmula da eGFR, que supõe produção “média”, interpreta isso como filtração menor. Por isso a queda apareceu até nos grupos de 1,6 g/kg. A cistatina C é produzida pela maioria das células (não só pelo músculo) e depende menos da massa muscular, e as quedas por ela foram bem menores. A ureia não vira creatinina; ela sobe porque a pessoa come e elimina mais nitrogênio.",
+   "releia": "Proteína e rins: “O que encontraram (resultados)” e o glossário."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Metodologia científica",
+   "banca": "EF referência · Metodologia",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-07-menno-proteina-rins"
+   ],
+   "enunciado": "No estudo da proteína e dos rins, a cistatina C subiu de forma estatisticamente significativa dentro dos grupos de 3,2 g/kg (p ≤ 0,017) e não dentro dos de 1,6 g/kg. Já a interação tempo × proteína, que compara diretamente as mudanças entre as doses, deu +0,020 mg/L a mais com 3,2 g/kg (IC 95%: −0,010 a 0,050; p = 0,18), com 11 pessoas por grupo. Qual conclusão é a mais adequada?",
+   "alternativas": [
+    "Ficou provado que 3,2 g/kg/dia prejudica os rins de homens treinados.",
+    "Ficou provado que 3,2 g/kg/dia é tão seguro para os rins quanto 1,6 g/kg/dia.",
+    "Não houve diferença significativa entre as doses, mas o intervalo é compatível tanto com nenhuma diferença quanto com uma subida um pouco maior com 3,2 g/kg; o estudo não permite afirmar segurança nem dano.",
+    "Como um grupo mudou de forma significativa e o outro não, a diferença entre as doses é significativa.",
+    "A interação não importa; para comparar doses, o correto é olhar o teste antes × depois de cada grupo."
+   ],
+   "correta": 2,
+   "resposta": "“Significativo num grupo e não no outro” não é o mesmo que “diferente entre os grupos”: para isso é preciso comparar as mudanças diretamente, e essa comparação (a interação) não foi significativa. Ao mesmo tempo, “sem diferença significativa” não prova igualdade: o intervalo vai de −0,010 a +0,050 mg/L e a amostra é pequena. Os próprios autores dizem que os dados não permitem excluir diferenças clinicamente relevantes.",
+   "releia": "Proteína e rins: “O que encontraram (resultados)” e “O que os autores discutem”."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Fisiologia neuromuscular",
+   "banca": "Medicina · Fisiologia neuromuscular",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-07-menno-fadiga-cargas-leves"
+   ],
+   "enunciado": "Onze homens treinados fizeram extensão de joelho com uma perna só, até a falha, com 80% ou 40% da força isométrica máxima (CVM) e o mesmo volume-carga. Só a condição com carga leve reduziu a CVM da perna que <b>não</b> treinou, e essa queda tinha passado em 48 h. O que esse achado sugere?",
+   "alternativas": [
+    "Que a carga leve provocou hipertrofia na perna que não treinou.",
+    "Que parte da fadiga causada pela carga leve não fica restrita ao músculo exercitado, envolvendo provavelmente mecanismos centrais ou sistêmicos que afetam outros membros.",
+    "Que a perna que não treinou fez contrações escondidas durante o exercício e acumulou dano muscular.",
+    "Que a carga pesada sobrecarrega mais o sistema nervoso central, já que não afetou a outra perna.",
+    "Que a carga pesada não foi levada até a falha momentânea."
+   ],
+   "correta": 1,
+   "resposta": "A perna não treinada não fez o exercício; se a força dela caiu, a fadiga não está só nos músculos que trabalharam. Isso é chamado de fadiga não local (ou cruzada) e costuma ser atribuído a fatores centrais (menor ativação pelo sistema nervoso) ou sistêmicos. O estudo não mediu o mecanismo, por isso a palavra é “sugere”. O achado vai contra a ideia de que carga pesada “frita” o sistema nervoso: aqui, quem afetou a outra perna foi a carga leve. As duas condições foram até a falha.",
+   "releia": "Fadiga com carga leve: “O que encontraram (resultados)” e o glossário (fadiga não local)."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Prescrição de exercício",
+   "banca": "Fisioterapia · Progressão de carga",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-07-menno-fadiga-cargas-leves"
+   ],
+   "enunciado": "Um aluno treinado faz quadríceps na segunda e de novo na quarta-feira (48 h depois) e quer chegar à quarta com a força recuperada. Considerando só o estudo da extensora com carga leve × pesada (11 homens, um exercício), qual organização da sessão de segunda é a mais coerente com os resultados?",
+   "alternativas": [
+    "Séries até a falha com cerca de 40% da força máxima, porque cargas leves cansam menos.",
+    "Séries até a falha com carga alta (cerca de 80% da força máxima), porque nesse estudo a força da perna treinada voltou em 24 h, enquanto com carga leve ainda não tinha voltado em 48 h.",
+    "Qualquer uma, porque o volume-carga foi igualado e é o volume-carga que define a recuperação.",
+    "Séries até a falha com carga leve, porque o desconforto relatado foi menor.",
+    "Séries até a falha com carga alta, porque ela não provoca fadiga nenhuma, nem logo após o exercício."
+   ],
+   "correta": 1,
+   "resposta": "Com o volume-carga igualado, a carga leve até a falha derrubou mais a força e demorou mais para recuperar (mais de 48 h), além de gerar mais desconforto (mediana 10 × 8). A carga pesada também causou fadiga logo após, mas a força voltou em 24 h. Ressalvas: são 11 homens, um exercício e uma sessão; e cargas altas pesam mais nas articulações e nos tendões, o que pode inverter a escolha em quem tem dor ou lesão.",
+   "releia": "Fadiga com carga leve: “O que encontraram (resultados)” e “Na prática do treino”."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Neurofisiologia",
+   "banca": "Medicina · Neurofisiologia",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-07-menno-consciencia-anestesia"
+   ],
+   "enunciado": "Para testar se neurônios do hipocampo de pacientes anestesiados com propofol detectavam o som raro (paradigma <i>oddball</i>: 80% de um tom comum e 20% de um tom raro), os pesquisadores trocaram, na metade do registro, qual tom era o comum e qual era o raro. Qual o objetivo principal dessa troca?",
+   "alternativas": [
+    "Aumentar o número de neurônios registrados pela sonda.",
+    "Separar a resposta às características físicas do som (a altura do tom) da resposta ao fato de ele ser raro.",
+    "Confirmar a profundidade da anestesia pelo índice BIS.",
+    "Treinar a rede neural recorrente do computador com mais dados.",
+    "Fazer os pacientes lembrarem dos sons depois da cirurgia."
+   ],
+   "correta": 1,
+   "resposta": "Se o tom A fosse sempre o raro, um neurônio que respondesse mais a ele poderia estar só preferindo aquela frequência de som. Trocando os papéis, o mesmo tom passa a ser comum e o outro passa a ser raro; se a resposta “de raridade” acompanha a troca, ela está ligada à novidade, e não ao som em si. Essa análise foi feita em 2 pacientes.",
+   "releia": "Linguagem sob anestesia: “Como fizeram (métodos)”, tarefa dos sons."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Questão de afirmativas (I, II e III)",
+   "banca": "ENADE · Leitura crítica",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-07-menno-consciencia-anestesia"
+   ],
+   "enunciado": "Um post em rede social usou o estudo do hipocampo anestesiado para concluir que depender de força de vontade é uma estratégia fraca para seguir a dieta. Avalie as afirmativas.\nI. O estudo mostrou que, sob propofol com BIS entre 45 e 60, neurônios do hipocampo ainda carregavam informação sobre o sentido e a classe gramatical das palavras ouvidas.\nII. O estudo testou comportamento alimentar e mostrou que mudar o ambiente funciona melhor que a força de vontade.\nIII. O acerto do decodificador para a categoria de sentido (60,5% contra 50% do acaso) indica um sinal real, porém modesto, medido em poucos pacientes.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 2,
+   "resposta": "I e III estão corretas: o estudo registrou informação de sentido e de classe gramatical no hipocampo sob anestesia, e os acertos ficaram acima do acaso, mas modestos, com 4 pacientes na tarefa de linguagem (7 no total). II está errada: o estudo não testou comportamento, dieta nem força de vontade. A ponte para a dieta é uma extrapolação do autor do post, e os próprios pesquisadores não chamam a consciência de subproduto.",
+   "releia": "Linguagem sob anestesia: “O que encontraram (resultados)”, “Limitações” e “Na prática do treino”."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Epidemiologia",
+   "banca": "Medicina · Epidemiologia",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-07-menno-massa-muscular-mortalidade"
+   ],
+   "enunciado": "Na meta-análise de 49 coortes sobre massa muscular e mortalidade, o risco relativo de morte cardiovascular na menor categoria de massa muscular foi 7,62 nos estudos com menos de 5 anos de seguimento e 1,02 (IC 95%: 0,88 a 1,16) nos estudos com 10 anos ou mais. Qual interpretação é a mais coerente?",
+   "alternativas": [
+    "O efeito protetor do músculo aumenta quanto mais tempo a pessoa é acompanhada.",
+    "Parte da associação nos estudos curtos pode vir de causalidade reversa: pessoas que já tinham uma doença, ainda não diagnosticada, perdiam músculo e morriam pouco depois.",
+    "O resultado prova que a perda de músculo causa morte cardiovascular nos primeiros 5 anos.",
+    "Os estudos longos usaram métodos de medida que não detectam perda muscular.",
+    "A diferença indica viés de publicação, confirmado pelo teste de Egger."
+   ],
+   "correta": 1,
+   "resposta": "Se a associação fosse só efeito do músculo sobre a saúde, ela não deveria sumir com o tempo. Uma associação muito forte no curto prazo que desaparece no longo prazo é o padrão típico de causalidade reversa: a doença vem antes e causa a perda de músculo e a morte. Estudos observacionais não provam causa, e o teste de Egger não indicou viés de publicação nessa meta-análise.",
+   "releia": "Massa muscular e mortalidade: “O que encontraram (resultados)” e “Limitações”."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Bioestatística",
+   "banca": "EF referência · Bioestatística",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-07-menno-massa-muscular-mortalidade"
+   ],
+   "enunciado": "Numa coorte hipotética, 10 de cada 100 adultos com massa muscular normal morrem em 10 anos. Se o risco relativo de morte da menor categoria de massa muscular for 1,36 (o valor geral da meta-análise) e, só para o cálculo, a associação for tratada como causal, quantas mortes <b>a mais</b> a cada 100 pessoas seriam esperadas no grupo de menor massa muscular?",
+   "alternativas": [
+    "36",
+    "13,6",
+    "3,6",
+    "1,36",
+    "0,36"
+   ],
+   "correta": 2,
+   "resposta": "Risco no grupo de menor massa = 10% × 1,36 = 13,6%. A diferença absoluta é 13,6 − 10 = 3,6 mortes a cada 100 pessoas em 10 anos. “36% a mais” é um aumento relativo; o tamanho absoluto depende do risco de base da população. Lembre que a meta-análise é de estudos observacionais e a associação pode não ser causal.",
+   "releia": "Massa muscular e mortalidade: glossário (risco relativo) e “O que encontraram (resultados)”."
+  },
+  {
+   "id": "q9",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Caso",
+   "banca": "ENADE · Discursiva",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-07-menno-proteina-rins",
+    "2026-12-07-menno-fadiga-cargas-leves",
+    "2026-12-07-menno-massa-muscular-mortalidade"
+   ],
+   "enunciado": "Um aluno de 30 anos, treinado, come cerca de 3 g/kg/dia de proteína. Ele trouxe um exame de rotina com creatinina um pouco acima da referência e eGFR pela creatinina um pouco abaixo do esperado e, assustado, quer parar de treinar pesado e passar a fazer só séries longas até a falha com carga leve, “para poupar o corpo”. Usando os estudos deste lote, explique o que você diria a ele sobre o exame e sobre a troca de carga, e diga o que está fora da sua atuação.",
+   "resposta": "Uma resposta completa deve conter: (1) Exame: a creatinina vem do músculo e sobe com massa muscular e treino; por isso a eGFR pela creatinina pode subestimar a filtração em quem treina (no estudo, caiu até nos grupos de 1,6 g/kg). Marcadores menos dependentes do músculo, como a cistatina C, e o exame de urina ajudam a esclarecer. (2) Limites: o estudo dos rins não prova segurança (11 pessoas por grupo, 16 semanas, sem exame de urina, só homens saudáveis), então não dá para dizer “está tudo bem”. Interpretar o exame e pedir novos exames é papel do médico, e a quantidade de proteína deve ser discutida com o médico ou o nutricionista; o profissional de Educação Física encaminha e não diagnostica. (3) Carga: carga leve até a falha não “poupa” a recuperação; no estudo da extensora, cansou mais, demorou mais de 48 h para recuperar e reduziu até a força da perna que não treinou. A vantagem possível das cargas leves é pesar menos nas articulações e nos tendões, útil quando há dor (argumento do Menno, não testado nesse estudo). (4) Proposta: manter o treino de força com cargas variadas e intervalos adequados entre sessões do mesmo grupo muscular, porque manter massa muscular se associa a menor mortalidade (associação observacional, não prova de causa).",
+   "releia": "Proteína e rins: “O que encontraram” e “Limitações”. Fadiga com carga leve: “Na prática do treino”. Massa muscular e mortalidade: “Conclusão”."
+  }
+ ]
+}
