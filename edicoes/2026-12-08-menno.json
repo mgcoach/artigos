@@ -1,0 +1,545 @@
+{
+ "id": "2026-12-08-menno",
+ "tipo": "menno",
+ "data": "2026-12-08",
+ "titulo": "Indicados pelo Menno · 8 dez 2026",
+ "chamada": "Musculação e telômeros, e por que o alongamento não previne lesões",
+ "artigos": [
+  {
+   "id": "2026-12-08-menno-musculacao-telomeros",
+   "area": "fisiologia",
+   "titulo": "Comprimento dos telômeros e envelhecimento biológico: o papel do treino de força em 4.814 homens e mulheres dos EUA",
+   "original": "Telomere Length and Biological Aging: The Role of Strength Training in 4814 US Men and Women",
+   "autores": "Tucker LA, Bates CJ",
+   "revista": "Biology (Basel)",
+   "ano": 2024,
+   "ref": "13(11): 883",
+   "doi": "10.3390/biology13110883",
+   "pmid": "39596838",
+   "pmc": "PMC11591842",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Estudo observacional transversal (dados do NHANES 1999–2002)",
+   "minutos": 12,
+   "nota": "Baixa",
+   "nivel": 1,
+   "umaLinha": "Numa amostra representativa de adultos dos EUA, quem relatou treinar força 60 min ou mais por semana tinha telômeros dos leucócitos cerca de 225 pares de bases mais longos que quem não treinava, mesmo com ajuste para idade, fumo, IMC e outras atividades. É uma associação medida num único momento, com o treino autorrelatado e só 3,8% da amostra no grupo que mais treinava.",
+   "porque": "O Menno Henselmans destacou a conta dos autores de que três horas semanais de musculação equivalem a 7,8 anos a menos de envelhecimento biológico, ressaltou que a associação quase não mudou quando se levou em conta a outra atividade física e arriscou que a explicação mais simples seria a musculação acrescentar uns 8 anos de vida. Vale ler porque é um ótimo treino de leitura crítica: o número que viralizou é uma extrapolação feita na discussão, a partir de um estudo transversal, e “anos de telômero” não são anos de vida.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Observacional transversal: treino e telômeros foram medidos no mesmo período, sem acompanhamento no tempo e sem intervenção. Usa dados públicos do NHANES (inquérito nacional de saúde dos EUA) de 1999 a 2002, os únicos anos em que o comprimento dos telômeros foi medido."
+    ],
+    [
+     "Participantes",
+     "4.814 adultos de 20 a 69 anos (idade média de 42,9 anos; 51,4% mulheres), escolhidos por sorteio em quatro etapas (condados, quarteirões, domicílios e pessoas). Ficaram de fora gestantes, quem tinha dados faltando e uma pessoa com telômero mais de 10 desvios-padrão acima da média. Os cálculos usam pesos amostrais para representar a população adulta dos EUA."
+    ],
+    [
+     "Exposição",
+     "Tempo de treino de força por semana, informado pela própria pessoa (dias por semana × minutos por sessão, referentes aos últimos 30 dias). Três grupos: menos de 10 min (93,1% da amostra ponderada), 10 a 50 min (3,1%) e 60 min ou mais (3,8%). Também analisado como variável contínua."
+    ],
+    [
+     "Medida principal",
+     "Comprimento dos telômeros no DNA dos leucócitos, por PCR quantitativa, convertido em pares de bases (pb). Cada amostra foi analisada 3 vezes, em 3 dias diferentes e em duplicata, por um laboratório de referência, independente deste estudo."
+    ],
+    [
+     "Ajustes",
+     "Modelo 1: idade, sexo, raça/etnia, renda e tamanho da família. Modelo 2: tudo isso mais fumo (maços-ano), IMC e MET-minutos de 47 outras atividades físicas."
+    ],
+    [
+     "Registro prévio",
+     "✗ Não informado. O estudo reanalisa uma base pública, e o texto não cita protocolo ou plano de análise registrado antes."
+    ],
+    [
+     "Cálculo amostral",
+     "Não se aplica do jeito usual. Os autores avisam que, pelo desenho do NHANES, a estatística trabalha com apenas 29 graus de liberdade (57 conglomerados menos 28 estratos), e não com milhares de pessoas, o que reduz o poder."
+    ],
+    [
+     "Cegamento",
+     "Não se aplica a um estudo transversal. ✓ A medida dos telômeros foi feita pelo laboratório anos antes e sem relação com esta pergunta."
+    ],
+    [
+     "Estatística",
+     "Regressão múltipla ponderada e médias ajustadas (SAS 9.4), com p < 0,05. ⚠️ A conversão em “anos de envelhecimento” divide o coeficiente do treino pelo coeficiente da idade; isso supõe que a diferença entre pessoas de idades diferentes num mesmo momento seja igual ao encurtamento de uma pessoa ao longo do tempo. ⚠️ O valor de 7,8 anos para 180 min por semana fica além do que o grupo mais ativo (a partir de 60 min) representa bem."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠️ O texto completo que consegui ler no PubMed Central não trouxe as seções de financiamento e de conflitos de interesse, então não foi possível avaliá-las."
+    ],
+    [
+     "Revista",
+     "Biology, da editora MDPI, de acesso aberto. Não é uma revista da área de ciências do esporte."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+6,7 pb",
+     "l": "a mais no comprimento dos telômeros para cada 10 min semanais de treino de força, com todos os ajustes (p = 0,0006)"
+    },
+    {
+     "v": "−15,5 pb",
+     "l": "por ano de idade na mesma amostra; é a régua usada para converter pares de bases em “anos de envelhecimento”"
+    },
+    {
+     "v": "225 pb",
+     "l": "diferença média entre quem treinava 60 min ou mais por semana e quem não treinava (6.119 × 5.894 pb, modelo 2)"
+    },
+    {
+     "v": "3,8%",
+     "l": "da amostra ponderada no grupo que mais treinava; 93,1% praticamente não faziam treino de força"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Os <b>telômeros</b> são sequências repetidas de DNA, associadas a proteínas, que protegem as pontas dos cromossomos. A cada divisão celular por mitose, um pedaço do DNA telomérico não é copiado, então os telômeros encurtam ao longo da vida. Quando ficam curtos demais, a célula entra em senescência (para de se dividir).",
+      "Por isso, o comprimento dos telômeros é usado como um índice de <b>envelhecimento celular</b>. Os autores lembram estudos em que telômeros mais curtos se associaram a mais mortalidade, e fatores ligados a inflamação e estresse oxidativo (obesidade, fumo, dieta ruim, diabetes tipo 2, baixa renda) a telômeros mais curtos.",
+      "Já se sabia que o treino de força melhora força, massa muscular, pressão arterial e perfil lipídico, mas ninguém tinha olhado, numa amostra grande e representativa da população, se o tempo de treino de força se relaciona com o comprimento dos telômeros.",
+      "A pergunta: o tempo semanal de treino de força explica diferenças no comprimento dos telômeros de adultos dos EUA? E essa relação se mantém depois de levar em conta idade, sexo, raça/etnia, renda, tamanho da família, fumo, IMC e outras atividades físicas?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Usaram os dados do NHANES de 1999 a 2002. Das 10.291 pessoas convidadas, 7.827 deram uma amostra de sangue válida; restringindo a 20–69 anos, tirando gestantes e quem tinha dados faltando, sobraram 4.814.",
+      "<b>Treino de força:</b> num questionário sobre 48 atividades físicas nos últimos 30 dias, a pessoa informava se fazia musculação, quantas vezes e por quanto tempo. Com isso, os autores calcularam os minutos por semana e formaram três grupos: sem treino (menos de 10 min), moderado (10 a 50 min) e alto (60 min ou mais).",
+      "<b>Telômeros:</b> medidos no DNA dos leucócitos do sangue por PCR quantitativa, que compara a quantidade de sequência telomérica com a de um gene de cópia única (razão T/S), depois convertida em pares de bases.",
+      "<b>Outras atividades:</b> as outras 47 atividades foram transformadas em MET-minutos por semana (intensidade × tempo), para separar o efeito do treino de força do efeito de ser ativo em geral.",
+      "<b>Análise:</b> regressão ponderada pelo desenho do NHANES, em dois modelos de ajuste (só fatores demográficos; demográficos mais estilo de vida), com o treino em grupos e como variável contínua."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Idade:</b> como esperado, os telômeros eram mais curtos quanto mais velha a pessoa: 15,5 pb a menos por ano em média (15,8 nos homens e 15,3 nas mulheres). Isso funciona como um controle de qualidade da medida. A média geral foi de 5.890 pb.",
+      "<b>Por grupos:</b> com ajuste demográfico, os telômeros eram 238 pb mais longos no grupo alto e 140 pb no moderado, em relação a quem não treinava (p = 0,013). Com todos os ajustes, as diferenças foram de 225 e 123 pb (p = 0,019). A diferença entre o grupo alto e o moderado ficou no limite (p = 0,09).",
+      "<b>Como variável contínua:</b> cada 10 min semanais de treino de força se associaram a 7,1 pb a mais (modelo 1) e a 6,7 pb a mais (modelo 2), ambos com p = 0,0006. O coeficiente caiu pouco, cerca de 6%, quando entraram fumo, IMC e outras atividades.",
+      "<b>Outros fatores:</b> fumo (quanto mais maços-ano, telômeros mais curtos) e IMC (peso normal com telômeros mais longos que obesidade) se associaram ao comprimento. Renda não. Curiosamente, os MET-minutos das outras 47 atividades também <b>não</b> se associaram aos telômeros (p = 0,79).",
+      "<b>A conversão em anos:</b> na discussão, os autores fazem a conta 90 min × 6,7 pb por 10 min = 60,3 pb; 60,3 ÷ 15,47 pb por ano = 3,9 anos “a menos de envelhecimento biológico”. Dobrando para 180 min por semana (três sessões de 1 hora), chegam aos 7,8 anos citados no post."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para os autores, a relação é forte, linear e não se explica pelos fatores ajustados. Como mecanismos possíveis, citam o que o treino de força faz pela saúde: preserva massa muscular (contra a sarcopenia), aumenta o metabolismo de repouso, reduz gordura (inclusive a visceral), melhora a sensibilidade à insulina, a pressão arterial e o perfil lipídico, e reduz o estresse oxidativo. Nada disso foi medido neste estudo; é uma explicação plausível, não testada aqui.",
+      "Eles mesmos listam as limitações: o desenho transversal não permite falar em causa e efeito; o treino foi autorrelatado e só sobre os últimos 30 dias; e quem treina pode ter outros hábitos saudáveis que não foram medidos.",
+      "<b>Onde o post vai além do artigo:</b> a ideia de que a musculação “estende a vida em cerca de 8 anos” não está no artigo. Os autores falam em “envelhecimento biológico” medido pelo telômero dos leucócitos, um marcador, não em expectativa de vida. Além disso, a queda de “só 6%” do coeficiente veio de ajustar ao mesmo tempo fumo, IMC e outras atividades, e não só a outra atividade física.",
+      "Também vale notar que o resultado nulo para as outras atividades físicas não prova que exercício aeróbio “não protege” os telômeros: o questionário autorrelatado dos últimos 30 dias mede mal o hábito de longo prazo, e o próprio estudo não foi desenhado para essa pergunta."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Numa amostra grande e representativa de adultos dos EUA, quem relatou fazer treino de força tinha telômeros dos leucócitos mais longos, numa relação que acompanha o tempo de treino e resiste aos ajustes disponíveis. É um achado coerente com os benefícios conhecidos da musculação, mas, por ser transversal, autorrelatado e baseado em poucas pessoas no grupo mais ativo, mostra associação, não prova que treinar alonga os telômeros, e muito menos que acrescenta anos de vida."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Desenho transversal: treino e telômeros medidos no mesmo momento. Não dá para saber se o treino preserva os telômeros ou se pessoas mais saudáveis (com telômeros mais longos) é que conseguem treinar (causalidade reversa).",
+    "Treino de força autorrelatado e só dos últimos 30 dias; não há dado sobre anos de prática, carga, volume em séries ou tipo de treino.",
+    "Só 3,8% da amostra ponderada treinava 60 min ou mais por semana. A conta de 7,8 anos para 180 min por semana depende de supor que a relação linear continua em volumes pouco representados.",
+    "Converter pares de bases em “anos” supõe que a diferença entre pessoas de idades diferentes seja igual ao encurtamento de uma pessoa ao longo do tempo. O comprimento dos telômeros também varia muito de pessoa para pessoa desde o nascimento.",
+    "Confundimento residual: dieta, sono, uso de serviços de saúde e outros hábitos de quem treina não foram medidos.",
+    "Dados de 1999 a 2002, telômero medido só em leucócitos e por PCR quantitativa (um método indireto); não diz nada sobre os telômeros do músculo.",
+    "Sem registro prévio do plano de análise, e as seções de financiamento e conflitos não estavam no texto lido."
+   ],
+   "aplicacao": [
+    "O estudo reforça, por outro caminho, que vale a pena manter o treino de força na rotina de adultos, inclusive de quem já faz aeróbio. Mas o argumento principal para prescrever musculação continua vindo de ensaios randomizados (força, massa muscular, função, glicemia, pressão) e não de telômeros.",
+    "Ao explicar a um aluno, use “associado a” e não “causa”. Evite prometer “anos de vida”: o número de 7,8 anos se refere a um marcador celular, numa extrapolação.",
+    "Para quem não treina nada, o grupo moderado (10 a 50 min por semana) já se associou a telômeros mais longos que o de quem não treinava. Uma ou duas sessões curtas por semana são um começo realista.",
+    "Em exames de “idade biológica” vendidos ao público (inclusive testes de telômero), lembre que são marcadores com muita variação entre pessoas e de laboratório para laboratório; não servem para avaliar um programa de treino individual."
+   ],
+   "glossario": [
+    [
+     "Telômero",
+     "Sequência repetida de DNA, com proteínas associadas, que protege a ponta de cada cromossomo. Encurta um pouco a cada divisão celular."
+    ],
+    [
+     "Senescência celular",
+     "Estado em que a célula deixa de se dividir de forma permanente, por exemplo quando os telômeros ficam curtos demais."
+    ],
+    [
+     "Telomerase",
+     "Enzima que acrescenta repetições teloméricas. É ativa em células-tronco, células germinativas e muitos tumores; na maioria das células somáticas, quase não age."
+    ],
+    [
+     "Leucócitos",
+     "Glóbulos brancos do sangue. São renovados o tempo todo a partir de células-tronco da medula óssea; por isso são usados para medir telômeros."
+    ],
+    [
+     "PCR quantitativa (razão T/S)",
+     "Técnica que compara a quantidade de DNA telomérico (T) com a de um gene de cópia única (S) para estimar o comprimento médio dos telômeros."
+    ],
+    [
+     "Pares de bases (pb)",
+     "Unidade de comprimento do DNA: cada par A–T ou C–G conta como 1."
+    ],
+    [
+     "Estudo transversal",
+     "Estudo que mede exposição e desfecho no mesmo momento. Mostra associação, não a ordem dos acontecimentos."
+    ],
+    [
+     "Confundimento",
+     "Quando um terceiro fator (ex.: dieta, renda, fumo) se liga à exposição e ao desfecho e cria ou exagera uma associação."
+    ],
+    [
+     "Causalidade reversa",
+     "Quando o desfecho (ou o que leva a ele) causa a exposição, e não o contrário. Ex.: pessoas mais saudáveis conseguem treinar mais."
+    ],
+    [
+     "MET-minuto",
+     "Medida de atividade física: intensidade da atividade em METs (múltiplos do gasto de repouso) × minutos de prática."
+    ],
+    [
+     "NHANES",
+     "Inquérito nacional de saúde e nutrição dos EUA, com sorteio de participantes e exames físicos e de sangue."
+    ]
+   ],
+   "perguntas": [
+    "Por que o desenho transversal impede afirmar que o treino de força preserva os telômeros, mesmo com ajuste para fumo, IMC e outras atividades?",
+    "Refaça a conta dos autores para 90 min por semana e explique por que o número de 7,8 anos para 180 min é menos confiável que o de 3,9 anos.",
+    "Que diferença existe entre “7,8 anos a menos de envelhecimento biológico no telômero” e “7,8 anos a mais de vida”?"
+   ],
+   "post": "https://www.instagram.com/p/DgsuGjiFX1N/"
+  },
+  {
+   "id": "2026-12-08-menno-alongamento-lesoes",
+   "area": "cinesiologia",
+   "titulo": "Quão eficaz é o alongamento para prevenir lesões? Revisão sistemática de grande escala com meta-análise",
+   "original": "How Effective is Stretching for Injury Prevention? A Large-Scale Systematic Review with Meta-analysis",
+   "autores": "Afonso J, Martins R, Thapa RK, Lohmann LH, Andrade R, Behm DG, Tilp M, Blazevich AJ, Warneke K, Pizzari T, Pizarro A, Ramirez-Campillo R",
+   "revista": "Sports Medicine",
+   "ano": 2026,
+   "ref": "Publicado online em 21/11/2026 (ainda sem volume e páginas)",
+   "doi": "10.1007/s40279-026-02559-5",
+   "pmid": "43066902",
+   "pmc": null,
+   "acesso": "Só o resumo no PubMed e na página da revista (artigo por assinatura), mais as declarações de registro, financiamento e interesses, que estão abertas. Este resumo foi escrito a partir do resumo do artigo.",
+   "tipo": "Revisão sistemática com meta-análise (ensaios randomizados e não randomizados)",
+   "minutos": 9,
+   "nota": "Moderada (certeza GRADE muito baixa)",
+   "nivel": 2,
+   "umaLinha": "Juntando 15 estudos com mais de 9 mil pessoas, programas de alongamento (quase sempre estático, de 4 a 24 semanas) não reduziram o risco de lesão esportiva, nem as lesões musculares, tendíneas ou ligamentares. A revisão é bem feita, mas os estudos que ela reúne são fracos, então a certeza é muito baixa e um efeito pequeno não está descartado.",
+   "porque": "O Menno Henselmans destacou que a maior revisão já feita sobre o tema não encontrou proteção contra lesões em nenhuma das análises, explicou que o alongamento aumenta a amplitude sobretudo por maior tolerância, sem alongar de fato os tecidos, e contrapôs o treino de força com amplitude completa e ênfase excêntrica, que segundo ele reduz o risco de lesão. Vale ler porque o resultado é consistente em dezenas de análises; só lembre que a comparação com a musculação vem de outras pesquisas citadas por ele, não desta revisão.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise, seguindo o guia PRISMA 2020. Incluiu ensaios randomizados e não randomizados que comparassem um programa de alongamento com pelo menos um grupo de comparação e que registrassem lesões ligadas ao esporte."
+    ],
+    [
+     "Busca",
+     "✓ Seis bases (CINAHL, Embase, PubMed, Scopus, SPORTDiscus e Web of Science), mais listas de referências, rastreamento de citações e consulta a especialistas externos. Mais de 300 mil registros triados."
+    ],
+    [
+     "Estudos e participantes",
+     "19 estudos elegíveis, 15 deles na meta-análise. Mais de 9 mil participantes (9.002 na análise principal), mais de 80% homens, de 14 a 59 anos."
+    ],
+    [
+     "Intervenções",
+     "Programas de 4 a 24 semanas, na maioria alongamento estático feito pela própria pessoa (sem ajuda de parceiro), com volumes variados. Quase nenhum estudo usou alongamentos específicos do esporte. Nenhum estudo avaliou o efeito agudo (alongar logo antes da atividade) sobre lesões."
+    ],
+    [
+     "Comparadores",
+     "Metade dos estudos com controle passivo (sem intervenção extra) e metade com comparadores ativos diversos (outros tipos de exercício ou aquecimento)."
+    ],
+    [
+     "Registro prévio",
+     "✓ PROSPERO (CRD42024616532) e projeto e registro no OSF."
+    ],
+    [
+     "Risco de viés",
+     "✗ Alto em cerca de 90% dos ensaios randomizados e sério em todos os não randomizados (ferramentas da Cochrane)."
+    ],
+    [
+     "Estatística",
+     "✓ Razão de chances (OR) calculada a partir dos dados brutos de lesão, efeitos aleatórios (DerSimonian e Laird), intervalo de confiança e intervalo de predição. 19 análises de sensibilidade, 3 de subgrupo e 3 secundárias. ⚠️ A heterogeneidade (I²) e os testes de viés de publicação não aparecem no resumo."
+    ],
+    [
+     "Certeza da evidência",
+     "✗ GRADE muito baixa para todos os desfechos, exceto o risco de lesão óssea (baixa)."
+    ],
+    [
+     "Financiamento e conflitos",
+     "✓ Sem financiamento específico para a pesquisa; o centro do primeiro autor (CIFI2D, Universidade do Porto) é financiado pela fundação de ciência de Portugal (FCT). Na declaração de interesses, os autores dizem que montaram de propósito uma equipe com expectativas diferentes (de efeito preventivo a efeito neutro) e com especialistas em método. Não declaram conflitos financeiros."
+    ],
+    [
+     "Dados",
+     "✓ Dados disponíveis no material suplementar e no projeto do OSF."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "OR 0,945",
+     "l": "alongamento × todos os comparadores (IC 95%: 0,828 a 1,078; p = 0,396), em 15 estudos e 9.002 pessoas"
+    },
+    {
+     "v": "0,773 a 1,155",
+     "l": "intervalo de predição: a faixa em que se espera o efeito num novo estudo parecido"
+    },
+    {
+     "v": "> 80%",
+     "l": "dos participantes eram homens, de 14 a 59 anos"
+    },
+    {
+     "v": "~90%",
+     "l": "dos ensaios randomizados com risco de viés alto; certeza GRADE muito baixa"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Lesões tiram atletas de treinos e competições, podem encerrar carreiras e custam caro. O alongamento é uma das estratégias de prevenção mais usadas por atletas, treinadores e profissionais de saúde.",
+      "As grandes revisões sobre o assunto são antigas, tinham problemas de método e chegaram a conclusões conflitantes. Os autores quiseram atualizar a resposta com uma busca muito ampla e métodos mais rigorosos.",
+      "A pergunta: programas de alongamento, comparados com não fazer nada a mais ou com outras intervenções, reduzem o risco de lesão relacionada ao esporte?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Buscaram em seis bases de dados, nas referências dos artigos, nos artigos que citavam os estudos encontrados e com especialistas externos. Mais de 300 mil registros foram triados.",
+      "Entraram estudos com seres humanos que fizessem alongamento e tivessem pelo menos um grupo de comparação, desde que registrassem lesões esportivas. Ensaios randomizados e não randomizados foram aceitos, cada um avaliado com a ferramenta de risco de viés da Cochrane própria para seu desenho.",
+      "A medida de efeito foi a <b>razão de chances</b> (OR), calculada a partir dos números brutos de lesionados em cada grupo. OR menor que 1 indica proteção; OR igual a 1, nenhum efeito; maior que 1, mais lesões com o alongamento.",
+      "Os estudos foram combinados por um modelo de efeitos aleatórios, que aceita que o efeito verdadeiro varie de um estudo para outro. Além do intervalo de confiança, os autores relataram o <b>intervalo de predição</b>, que mostra onde deve cair o efeito num novo contexto parecido. A certeza da evidência foi graduada pelo GRADE.",
+      "Testaram a robustez do resultado de várias formas: 19 análises de sensibilidade (por exemplo, retirando estudos), 3 análises de subgrupo e 3 análises secundárias."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Quem foi estudado:</b> 19 estudos elegíveis e 15 na meta-análise, com mais de 9 mil participantes, mais de 80% homens, de 14 a 59 anos. Os programas duravam de 4 a 24 semanas e eram, na maioria, de alongamento estático feito pela própria pessoa.",
+      "<b>Alongamento × todos os comparadores:</b> OR 0,945 (IC 95%: 0,828 a 1,078; p = 0,396; intervalo de predição 0,773 a 1,155), em 15 estudos e 9.002 pessoas. Nenhum efeito preventivo detectado.",
+      "<b>Contra controle passivo:</b> OR 0,923 (IC 95%: 0,814 a 1,046; p = 0,209), em 10 estudos e 6.273 pessoas. <b>Contra comparador ativo:</b> OR 1,190 (IC 95%: 0,849 a 1,667; p = 0,312), em 6 estudos e 2.744 pessoas. Nenhuma das duas diferenças foi significativa.",
+      "<b>Por tipo de lesão:</b> também sem efeito para lesões musculares, de tendão e de ligamento ou cápsula articular. O resultado nulo se repetiu nas 19 análises de sensibilidade, nas 3 de subgrupo e nas 3 secundárias.",
+      "<b>Qualidade:</b> risco de viés alto em cerca de 90% dos ensaios randomizados e sério em todos os não randomizados. Pelo GRADE, certeza muito baixa para todos os desfechos, exceto lesão óssea (baixa)."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Mesmo com certeza muito baixa a baixa, os dados apontaram sempre na mesma direção: nenhum efeito crônico do alongamento sobre o risco de lesão, em todas as formas de analisar.",
+      "Eles delimitam bem o alcance da conclusão: vale sobretudo para homens de 14 a 60 anos fazendo alongamento estático sozinhos. Há pouca ou nenhuma informação sobre mulheres, outras faixas etárias e outros tipos de alongamento, quase nenhuma pesquisa com alongamentos específicos do esporte, e nenhum estudo testou o efeito agudo (alongar logo antes do jogo ou do treino).",
+      "<b>Como ler o “sem efeito”:</b> o intervalo de confiança da análise principal vai de cerca de 17% menos chances de lesão a cerca de 8% mais. Ou seja, um benefício pequeno não está descartado, mas um benefício grande é improvável. E a comparação contra comparadores ativos não responde se alongar é melhor que nada, porque alguns desses comparadores podem ter efeito próprio.",
+      "<b>O que vem do Menno, e não da revisão:</b> o resumo não discute mecanismos nem compara com a musculação. A ideia de que o alongamento aumenta a amplitude mais por tolerância ao estiramento do que por alongar o tecido, e de que o treino de força com amplitude completa e ênfase excêntrica reduz lesões, vem de outras linhas de pesquisa que ele cita no post. São argumentos com bom apoio na literatura, mas não foram testados neste artigo."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Programas de alongamento, como costumam ser feitos (estático, de 4 a 24 semanas), não mostraram efeito na prevenção de lesões esportivas em mais de 9 mil participantes, de forma consistente em todas as análises. A certeza é muito baixa porque os estudos originais são fracos, e a conclusão vale principalmente para homens jovens e adultos. Alongar continua útil para ganhar amplitude de movimento, mas não deve ser vendido como estratégia de prevenção de lesões."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só consegui ler o resumo e as declarações; detalhes como heterogeneidade (I²), viés de publicação, lista dos estudos incluídos e resultados dos subgrupos não foram conferidos.",
+    "Os estudos incluídos são fracos: risco de viés alto em cerca de 90% dos randomizados e sério em todos os não randomizados. Certeza GRADE muito baixa.",
+    "Mais de 80% homens de 14 a 59 anos: pouco se sabe sobre mulheres, idosos e crianças.",
+    "Quase só alongamento estático feito pela própria pessoa; quase nada sobre alongamento dinâmico, com parceiro ou específico do esporte, e nada sobre o efeito agudo antes da atividade.",
+    "Comparadores ativos muito diferentes entre si; quando o comparador é outro programa preventivo, um resultado nulo não quer dizer que alongar seja igual a não fazer nada.",
+    "O intervalo de confiança não exclui um benefício pequeno (até cerca de 17% menos chances de lesão)."
+   ],
+   "aplicacao": [
+    "Não use o alongamento como sua principal ferramenta de prevenção de lesões. Se o objetivo é prevenir, o tempo costuma render mais em treino de força, controle de carga e aquecimento específico (pontos que vêm de outras pesquisas, não desta revisão).",
+    "Alongar continua valendo quando o objetivo é amplitude de movimento (para uma modalidade, um exercício ou uma tarefa do dia a dia) ou quando a pessoa simplesmente gosta e se sente melhor. Não há motivo para proibir.",
+    "Se o aluno sente que “alongar previne”, explique a diferença entre ganhar amplitude e ficar mais protegido: ganhar amplitude não significa que o tecido ficou mais forte ou mais resistente.",
+    "Para mulheres, idosos e esportes com exigência extrema de amplitude (ginástica, dança, lutas), a revisão quase não tem dados; avalie caso a caso."
+   ],
+   "glossario": [
+    [
+     "Revisão sistemática",
+     "Revisão que busca todos os estudos sobre uma pergunta com método definido antes, para reduzir a escolha seletiva."
+    ],
+    [
+     "Meta-análise",
+     "Combinação estatística dos resultados de vários estudos num único efeito médio."
+    ],
+    [
+     "Razão de chances (OR)",
+     "Compara as chances de lesão entre dois grupos. OR = 1, sem diferença; abaixo de 1, menos lesões no grupo que alongou."
+    ],
+    [
+     "Intervalo de confiança (IC 95%)",
+     "Faixa de valores compatíveis com os dados para o efeito médio. Se inclui 1 (no caso da OR), a diferença não é significativa."
+    ],
+    [
+     "Intervalo de predição",
+     "Faixa em que se espera o efeito num novo estudo ou contexto parecido. É mais larga que o IC porque inclui a variação entre estudos."
+    ],
+    [
+     "Efeitos aleatórios",
+     "Modelo de meta-análise que admite que o efeito verdadeiro varia de estudo para estudo."
+    ],
+    [
+     "Risco de viés",
+     "Avaliação de falhas de desenho que podem distorcer o resultado (sorteio, sigilo, perdas, cegamento)."
+    ],
+    [
+     "GRADE",
+     "Sistema que classifica a certeza da evidência em alta, moderada, baixa ou muito baixa."
+    ],
+    [
+     "Controle passivo × ativo",
+     "Passivo: o grupo de comparação não faz nada a mais. Ativo: faz outra intervenção."
+    ],
+    [
+     "Tolerância ao alongamento",
+     "Capacidade de aceitar mais tensão e desconforto no fim da amplitude. Muda com o treino de alongamento mesmo quando o tecido não muda."
+    ],
+    [
+     "Comprimento do fascículo",
+     "Comprimento dos feixes de fibras musculares, ligado ao número de sarcômeros em série."
+    ]
+   ],
+   "perguntas": [
+    "O OR de 0,945 é menor que 1. Por que mesmo assim a revisão conclui que não houve efeito preventivo?",
+    "Por que um resultado nulo contra comparadores ativos não responde se alongar é melhor que não fazer nada?",
+    "Para quem esta conclusão vale bem e para quem ela quase não tem dados?"
+   ],
+   "post": "https://www.instagram.com/p/DgsSTKsHEi5/"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Biologia celular e Histologia",
+   "banca": "Medicina · Biologia celular e histologia",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-08-menno-musculacao-telomeros"
+   ],
+   "enunciado": "No estudo do NHANES, o comprimento dos telômeros foi medido no DNA dos <b>leucócitos</b> do sangue, células repostas continuamente a partir de células-tronco da medula óssea. O artigo lembra que, a cada mitose, um pedaço do DNA telomérico não é copiado. Um colega conclui: “quem faz musculação tem telômeros mais longos porque, na hipertrofia, as fibras musculares se dividem menos e poupam telômeros”. Qual alternativa corrige o raciocínio do colega de forma coerente com a histologia e com o método do estudo?",
+   "alternativas": [
+    "A fibra muscular esquelética adulta não se divide; a hipertrofia é aumento do tamanho das fibras, e o estudo mediu telômeros de células do sangue, que se dividem o tempo todo.",
+    "As fibras musculares se dividem mais na hipertrofia e perdem telômeros; por isso o resultado do estudo só pode ser explicado por erro de medida.",
+    "O telômero é uma capa de proteína do RNA mensageiro, e o estudo mediu essa capa diretamente nas fibras do quadríceps dos participantes.",
+    "Os leucócitos se dividem por meiose, e é nessa divisão, e não na mitose, que o DNA telomérico deixa de ser copiado.",
+    "Como os novos núcleos das fibras vêm das células satélites, o telômero dos leucócitos tem exatamente o mesmo comprimento do telômero do músculo treinado."
+   ],
+   "correta": 0,
+   "resposta": "A fibra muscular esquelética é uma célula multinucleada e pós-mitótica: seus núcleos não se dividem, e a hipertrofia é aumento do tamanho (mais miofibrilas), não do número de fibras. Os núcleos novos vêm das células satélites, que se dividem e depois se fundem à fibra. Além disso, o estudo nem olhou o músculo: mediu telômeros de leucócitos, células de alta renovação, cujo comprimento reflete a história de divisões do sistema que forma o sangue (e fatores como inflamação e estresse oxidativo). Por isso a explicação do colega falha em dois pontos. (b) Fibras não se dividem na hipertrofia. (c) Telômero é DNA repetitivo com proteínas, na ponta dos cromossomos, não do RNA mensageiro, e não foi medido no músculo. (d) Leucócitos se dividem por mitose; meiose só nas células germinativas. (e) Tecidos diferentes têm históricos de divisão diferentes; o telômero do sangue não é cópia do telômero do músculo.",
+   "releia": "Telômeros e musculação: “A pergunta”, “Como fizeram (métodos)” e o glossário (telômero, leucócitos)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Bioestatística (cálculo)",
+   "banca": "EF referência · Bioestatística",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-08-menno-musculacao-telomeros"
+   ],
+   "enunciado": "No estudo dos telômeros, com todos os ajustes, cada 10 minutos semanais de treino de força se associaram a telômeros 6,7 pares de bases (pb) mais longos, e cada ano de idade a telômeros 15,47 pb mais curtos. O grupo que mais treinava era o de “60 min ou mais por semana” e reunia 3,8% da amostra ponderada. Usando o mesmo método dos autores, quantos “anos a menos de envelhecimento biológico” corresponderiam a 150 min de treino por semana, e qual é a ressalva mais importante para esse número?",
+   "alternativas": [
+    "Cerca de 6,5 anos; mas o número supõe que a relação linear continue valendo em volumes pouco representados na amostra e vem de um estudo transversal.",
+    "Cerca de 2,3 anos; a conta certa divide os pb por ano de idade pelos pb do treino, e o número pode ser lido como efeito causal.",
+    "Cerca de 6,9 anos; o modelo só com ajustes demográficos é o mais confiável, porque ajustar fumo e IMC distorce o efeito do treino.",
+    "Cerca de 6,5 anos; como a regressão foi ajustada para fumo, IMC e outras atividades, o número mostra quanto o treino retarda o envelhecimento.",
+    "Cerca de 10,1 anos; cada minuto semanal vale 0,067 ano, e a relação linear foi confirmada até 300 min por semana."
+   ],
+   "correta": 0,
+   "resposta": "Conta: 150 min = 15 blocos de 10 min; 15 × 6,7 = 100,5 pb; 100,5 ÷ 15,47 ≈ 6,5 anos. Ressalva: o grupo mais ativo começava em 60 min e era só 3,8% da amostra, então volumes como 150 ou 180 min estão pouco representados, e a conversão supõe linearidade e que a diferença entre pessoas de idades diferentes equivalha ao envelhecimento de uma pessoa ao longo do tempo; tudo isso num estudo transversal. (b) 2,3 é a divisão invertida (15,47 ÷ 6,7) e transversal não prova causa. (c) 6,9 usaria o coeficiente do modelo 1 (7,1 pb); ajustar fatores de confusão é desejável, não uma distorção. (d) A conta está certa, mas ajuste estatístico não transforma associação em efeito. (e) 6,7 pb por 10 min são 0,67 pb por minuto, não 0,067 ano; e o estudo não testou a relação até 300 min.",
+   "releia": "Telômeros e musculação: “O que encontraram (resultados)”, parágrafo da conversão em anos, e “Limitações”."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Questão de afirmativas (I, II e III)",
+   "banca": "ENADE · Leitura crítica",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-08-menno-musculacao-telomeros",
+    "2026-12-07-menno-massa-muscular-mortalidade"
+   ],
+   "enunciado": "Um post afirma que “uma hora de musculação três vezes por semana acrescenta cerca de 8 anos de vida”, citando o estudo dos telômeros (transversal, NHANES) e a meta-análise de 49 coortes prospectivas sobre massa muscular e mortalidade. Avalie as afirmativas.\nI. No estudo dos telômeros, treino e telômero foram medidos no mesmo período, então não dá para saber se o treino preserva os telômeros ou se pessoas mais saudáveis é que conseguem treinar; nas coortes da meta-análise, a massa muscular foi medida antes das mortes, mas a causalidade reversa ainda aparece, como sugere o risco cardiovascular de 7,62 nos estudos com menos de 5 anos de seguimento contra 1,02 nos de 10 anos ou mais.\nII. Como telômeros mais curtos se associam a maior mortalidade, “7,8 anos a menos de envelhecimento biológico” no telômero equivalem a 7,8 anos a mais de expectativa de vida.\nIII. No estudo dos telômeros, o coeficiente do treino caiu só de 7,1 para 6,7 pb por 10 min quando entraram fumo, IMC e outras atividades; isso torna menos provável que esses fatores expliquem a associação, mas não elimina o confundimento por fatores não medidos, como dieta e sono.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 2,
+   "resposta": "I está correta: no desenho transversal, exposição e desfecho são medidos juntos, sem ordem temporal. Nas coortes, a exposição vem antes, mas doenças ainda não diagnosticadas podem reduzir o músculo e levar à morte pouco depois; a queda do risco cardiovascular de 7,62 (menos de 5 anos de seguimento) para 1,02 (10 anos ou mais) é compatível com isso. II está errada: os 7,8 anos são uma conversão de pares de bases em “anos de telômero”, um marcador celular de leucócitos, feita por extrapolação para 180 min por semana; o artigo não fala em expectativa de vida, e um marcador associado a mortalidade não se converte um a um em anos de vida. III está correta: a pequena mudança do coeficiente sugere que os fatores medidos explicam pouco da associação, mas o ajuste só controla o que foi medido.",
+   "releia": "Telômeros e musculação: “O que os autores discutem” e “Limitações”. Massa muscular e mortalidade: “O que encontraram (resultados)”, análise por tempo de seguimento."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Metodologia científica",
+   "banca": "EF referência · Metodologia",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-08-menno-alongamento-lesoes"
+   ],
+   "enunciado": "Na meta-análise sobre alongamento e lesões, a comparação entre alongamento e todos os comparadores (15 estudos, 9.002 pessoas) deu OR = 0,945 (IC 95%: 0,828 a 1,078; intervalo de predição 95%: 0,773 a 1,155; p = 0,396), com certeza GRADE muito baixa. OR menor que 1 indica efeito preventivo. Qual leitura é a mais correta?",
+   "alternativas": [
+    "Não se detectou efeito preventivo; o IC é compatível desde cerca de 17% menos chances de lesão até cerca de 8% mais, e um efeito pequeno não pode ser descartado.",
+    "O alongamento reduziu em 5,5% as chances de lesão, e esse benefício vale para todos os atletas, porque o OR ficou abaixo de 1.",
+    "Ficou provado que o alongamento não tem efeito nenhum sobre lesões, em qualquer população e com qualquer técnica de alongamento.",
+    "Como o intervalo de predição é mais largo que o IC, houve erro de cálculo, e o resultado da meta-análise deve ser descartado.",
+    "O alongamento aumentou o risco de lesão, porque o limite superior do IC passa de 1 e o valor de p é maior que 0,05."
+   ],
+   "correta": 0,
+   "resposta": "Com IC de 0,828 a 1,078, os dados são compatíveis com chances de lesão cerca de 17% menores (1 − 0,828) até cerca de 8% maiores (1,078 − 1). Como o IC inclui 1 (p = 0,396), não se detectou efeito; e, com certeza muito baixa, um efeito pequeno não está descartado, embora um efeito grande seja improvável. O intervalo de predição (0,773 a 1,155) mostra que, num novo contexto parecido, o efeito esperado vai de cerca de 23% menos a 16% mais chances. (b) O ponto 0,945 sozinho não é significativo e não vale para “todos os atletas”: a amostra tinha mais de 80% homens de 14 a 59 anos. (c) Ausência de evidência não é prova de ausência, e quase só se estudou alongamento estático. (d) O intervalo de predição é mais largo por definição, pois inclui a variação entre estudos. (e) IC atravessando 1 significa incerteza nos dois sentidos, não aumento de risco.",
+   "releia": "Alongamento e lesões: “Como fizeram (métodos)”, “O que encontraram (resultados)” e o glossário (OR, IC, intervalo de predição)."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Prevenção de lesões no esporte",
+   "banca": "Fisioterapia · Prevenção de lesões",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-08-menno-alongamento-lesoes",
+    "2026-11-28-isquiotibiais-nordico-flexora"
+   ],
+   "enunciado": "O preparador físico de um time de futebol masculino adulto quer reduzir os estiramentos de isquiotibiais, que costumam acontecer na corrida rápida, com o quadril flexionado e o joelho estendido. Ele tem 20 minutos, três vezes por semana, e está em dúvida entre um programa de alongamento estático e um de força excêntrica. Considerando a meta-análise do alongamento e o estudo que comparou a flexão nórdica com a flexora sentada de quadril flexionado, qual decisão é a mais bem sustentada?",
+   "alternativas": [
+    "Priorizar força excêntrica dos isquiotibiais, combinando flexora com quadril flexionado e nórdico, sabendo que esse estudo mediu hipertrofia e força, não lesões, e que o alongamento estático crônico não reduziu lesões.",
+    "Priorizar alongamento estático diário, porque o OR de 0,923 contra controle passivo mostra redução clara e significativa das lesões musculares nos jogadores.",
+    "Priorizar só a flexão nórdica, porque ela foi o exercício que mais fez crescer a cabeça longa do bíceps femoral, a porção mais lesionada na corrida.",
+    "Alongar os isquiotibiais logo antes dos jogos, porque a meta-análise mostrou que o efeito agudo do alongamento, ao contrário do crônico, previne lesões.",
+    "Escolher qualquer um dos dois programas, porque ambos aumentam a amplitude de movimento, e é a amplitude que define o risco de estiramento."
+   ],
+   "correta": 0,
+   "resposta": "A meta-análise não encontrou efeito preventivo do alongamento crônico, nem para lesões musculares (OR geral 0,945; contra controle passivo 0,923, IC 0,814 a 1,046, não significativo). No estudo dos isquiotibiais, a flexora com o quadril a ~120° de flexão fez crescer mais a cabeça longa do bíceps femoral (~19% × ~5%) e o semimembranáceo, e o nórdico a cabeça curta e o sartório; a força excêntrica subiu ~17% e ~11%, sem diferença. Combinar os dois cobre os isquiotibiais trabalhando alongados (a posição da lesão) e a ação de flexão do joelho. A ressalva honesta é que esse estudo mediu hipertrofia e força, não lesões; o elo com a prevenção vem de outras pesquisas. (b) 0,923 não foi significativo. (c) Inverte o resultado: o nórdico fez crescer menos a cabeça longa. (d) Nenhum estudo da revisão testou o efeito agudo. (e) Ganhar amplitude não mostrou reduzir lesões; amplitude e resistência do tecido não são a mesma coisa.",
+   "releia": "Alongamento e lesões: “O que encontraram (resultados)” e “O que os autores discutem”. Isquiotibiais (Edição de 28/11): “O que encontraram (resultados)”."
+  },
+  {
+   "id": "q6",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Caso tutorial e prescrição",
+   "banca": "Bahiana · Caso tutorial (discursiva)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-08-menno-musculacao-telomeros",
+    "2026-12-08-menno-alongamento-lesoes"
+   ],
+   "enunciado": "Carla, 45 anos, sem treinar há 10 anos e sem doenças conhecidas, procura a consultoria com <b>3 horas livres por semana</b>. Ela leu dois posts e quer usar 1 hora semanal só para alongamento, “para não se machucar”, e o resto para caminhar, porque acha que “musculação desgasta as articulações”. Também pergunta se é verdade que treinar força “acrescenta 8 anos de vida”. Com base nos dois estudos deste lote, proponha uma distribuição das 3 horas e explique a ela, com honestidade, o que cada estudo permite e o que não permite afirmar.",
+   "resposta": "Uma resposta completa deve conter: (1) <b>Alongamento:</b> a revisão com 15 estudos e 9.002 pessoas não mostrou efeito preventivo de programas de alongamento (OR 0,945; IC 0,828 a 1,078), nem para lesões musculares, tendíneas ou ligamentares; a certeza é muito baixa e mais de 80% dos participantes eram homens de 14 a 59 anos, então os dados quase não cobrem mulheres como ela. Conclusão para Carla: alongar não é a melhor forma de “não se machucar”, mas pode ficar em pequena dose se ela quiser amplitude ou gostar. (2) <b>Força e telômeros:</b> quem treinava 60 min ou mais por semana tinha telômeros dos leucócitos ~225 pb mais longos, e até o grupo de 10 a 50 min já diferia de quem não treinava; mas é um estudo transversal, com treino autorrelatado e poucos praticantes, que mostra associação. Os “7,8 anos” são uma extrapolação dos autores para 180 min por semana e se referem a um marcador celular, não a anos de vida; “8 anos de vida” é leitura do post. (3) <b>Articulações:</b> nenhum dos dois estudos mostra que musculação desgaste articulações; o medo deve ser tratado com progressão gradual de carga e técnica. (4) <b>Proposta coerente:</b> por exemplo, 2 a 3 sessões semanais com 35 a 40 min de treino de força para os grandes grupos musculares, com progressão gradual e amplitude completa, mais 15 a 20 min de caminhada na mesma sessão (cerca de 2 h de força e 1 h de caminhada no total); mobilidade ou alongamento breve no aquecimento ou no fim, se ela quiser; incentivar caminhadas também nos outros dias. (5) <b>Limites da atuação:</b> avaliação inicial e, se surgir sintoma ou doença, encaminhamento ao médico; sem prometer resultados de saúde que os estudos não mostram.",
+   "releia": "Alongamento e lesões: “Conclusão” e “Na prática do treino”. Telômeros e musculação: “O que encontraram (resultados)” e “Limitações”."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Estilo prova morfofuncional (osteomioarticular)",
+   "banca": "Bahiana · Morfofuncional (osteomioarticular)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-08-menno-alongamento-lesoes"
+   ],
+   "enunciado": "Um aluno de 20 anos fez 6 semanas de alongamento estático dos isquiotibiais. No teste de elevação da perna estendida, feito de forma passiva num aparelho que mede o torque de resistência dos tecidos, os resultados foram:\n• amplitude máxima tolerada: 70° antes e 80° depois;\n• torque passivo no mesmo ângulo de 70°: igual antes e depois;\n• torque passivo no ponto máximo tolerado: maior depois.\nQual interpretação é a mais coerente com esses dados?",
+   "alternativas": [
+    "O ganho veio sobretudo de maior tolerância ao alongamento: o tecido resiste igual no mesmo ângulo, mas o aluno aceita mais tensão antes de pedir para parar.",
+    "As fibras colágenas do tecido conjuntivo denso do tendão ficaram permanentemente mais longas, o que explica a resistência igual no mesmo ângulo.",
+    "Houve acréscimo de sarcômeros em série nos isquiotibiais, o que deixaria o músculo mais rígido e com mais torque no mesmo ângulo.",
+    "Os isquiotibiais sofreram hiperplasia, e as fibras novas passaram a dividir a tensão, o que reduziu a dor no fim do movimento.",
+    "O reflexo miotático foi abolido, e por isso os fusos musculares deixaram de detectar o estiramento no fim da amplitude."
+   ],
+   "correta": 0,
+   "resposta": "Se o tecido tivesse ficado mais longo ou mais complacente (mais sarcômeros em série, mudança no colágeno do tendão ou nas bainhas de tecido conjuntivo, como endomísio, perimísio e epimísio), a curva torque–ângulo se deslocaria e o torque passivo no mesmo ângulo de 70° seria <b>menor</b>. Torque igual no mesmo ângulo, com mais torque aceito no fim, indica que as propriedades mecânicas não mudaram e que o aluno passou a tolerar mais tensão: um efeito sensorial. Esse é o padrão mais descrito em programas típicos de alongamento, e ajuda a entender por que ganhar amplitude não se traduziu em menos lesões na meta-análise. (b) Colágeno mais longo reduziria o torque no mesmo ângulo; o tendão (tecido conjuntivo denso modelado, colágeno tipo I em feixes paralelos) é muito resistente à deformação permanente. (c) Mais sarcômeros em série deixariam o músculo menos rígido no mesmo ângulo, não mais. (d) Fibras musculares adultas não se dividem; hipertrofia e hiperplasia não explicam esse padrão. (e) O reflexo miotático não é abolido por alongamento crônico, e o teste é passivo e lento.",
+   "releia": "Alongamento e lesões: “O que os autores discutem” e o glossário (tolerância ao alongamento, comprimento do fascículo)."
+  }
+ ]
+}

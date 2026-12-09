@@ -2,8 +2,26 @@
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
  "ultimoLoteAntigos": "2026-12-07",
- "ultimaVerificacao": "2026-12-07T19:24",
+ "ultimaVerificacao": "2026-12-08T20:53",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/DgsuGjiFX1N/",
+   "data": "2026-12-08",
+   "tema": "Musculação e comprimento dos telômeros (NHANES)",
+   "status": "publicado",
+   "doi": "10.3390/biology13110883",
+   "pmid": "39596838",
+   "lote": "2026-12-08-menno"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgsSTKsHEi5/",
+   "data": "2026-12-08",
+   "tema": "Alongamento não previne lesões (meta-análise de 15 estudos)",
+   "status": "publicado",
+   "doi": "10.1007/s40279-026-02559-5",
+   "pmid": "43066902",
+   "lote": "2026-12-08-menno"
+  },
   {
    "post": "https://www.instagram.com/p/DgptVj-F_51/",
    "data": "2026-12-07",

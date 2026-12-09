@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-08",
  "edicoes": [
   {
    "id": "2026-12-05",
@@ -203,6 +203,45 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-08-menno",
+   "numero": null,
+   "data": "2026-12-08",
+   "titulo": "Indicados pelo Menno · 8 dez 2026",
+   "chamada": "Musculação e telômeros, e por que o alongamento não previne lesões",
+   "dica": "",
+   "questoes": 7,
+   "artigos": [
+    {
+     "id": "2026-12-08-menno-musculacao-telomeros",
+     "area": "fisiologia",
+     "titulo": "Comprimento dos telômeros e envelhecimento biológico: o papel do treino de força em 4.814 homens e mulheres dos EUA",
+     "umaLinha": "Numa amostra representativa de adultos dos EUA, quem relatou treinar força 60 min ou mais por semana tinha telômeros dos leucócitos cerca de 225 pares de bases mais longos que quem não treinava, mesmo com ajuste para idade, fumo, IMC e outras atividades. É uma associação medida num único momento, com o treino autorrelatado e só 3,8% da amostra no grupo que mais treinava.",
+     "nota": "Baixa",
+     "nivel": 1,
+     "minutos": 12,
+     "revista": "Biology (Basel)",
+     "ano": 2024,
+     "doi": "10.3390/biology13110883",
+     "tipo": "Estudo observacional transversal (dados do NHANES 1999–2002)",
+     "post": "https://www.instagram.com/p/DgsuGjiFX1N/"
+    },
+    {
+     "id": "2026-12-08-menno-alongamento-lesoes",
+     "area": "cinesiologia",
+     "titulo": "Quão eficaz é o alongamento para prevenir lesões? Revisão sistemática de grande escala com meta-análise",
+     "umaLinha": "Juntando 15 estudos com mais de 9 mil pessoas, programas de alongamento (quase sempre estático, de 4 a 24 semanas) não reduziram o risco de lesão esportiva, nem as lesões musculares, tendíneas ou ligamentares. A revisão é bem feita, mas os estudos que ela reúne são fracos, então a certeza é muito baixa e um efeito pequeno não está descartado.",
+     "nota": "Moderada (certeza GRADE muito baixa)",
+     "nivel": 2,
+     "minutos": 9,
+     "revista": "Sports Medicine",
+     "ano": 2026,
+     "doi": "10.1007/s40279-026-02559-5",
+     "tipo": "Revisão sistemática com meta-análise (ensaios randomizados e não randomizados)",
+     "post": "https://www.instagram.com/p/DgsSTKsHEi5/"
+    }
+   ]
+  },
   {
    "id": "2026-12-07-menno",
    "numero": null,
