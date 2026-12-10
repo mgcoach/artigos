@@ -2,8 +2,26 @@
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
  "ultimoLoteAntigos": "2026-12-10",
- "ultimaVerificacao": "2026-12-10T09:05",
+ "ultimaVerificacao": "2026-12-10T19:30",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/Dgx3vU6iGAA/",
+   "data": "2026-12-10",
+   "tema": "Força mantida 3 anos depois de 1 ano de treino pesado (estudo LISA)",
+   "status": "publicado",
+   "doi": "10.1136/bmjsem-2024-001899",
+   "pmid": "38911477",
+   "lote": "2026-12-10-menno"
+  },
+  {
+   "post": "https://www.instagram.com/p/DgxckWgDHJy/",
+   "data": "2026-12-10",
+   "tema": "Inclinação do tronco e torque quadril × joelho no agachamento de levantadores de elite",
+   "status": "publicado",
+   "doi": "10.1519/JSC.0000000000005532",
+   "pmid": "42342242",
+   "lote": "2026-12-10-menno"
+  },
   {
    "post": "https://www.instagram.com/p/Dgu2i7Pl3WH/",
    "data": "2026-12-09",

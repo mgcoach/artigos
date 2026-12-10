@@ -3,7 +3,7 @@
  "tipo": "menno",
  "data": "2026-12-10",
  "titulo": "Indicados pelo Menno · 10 dez 2026",
- "chamada": "Desinformação de nutrição nas redes, gordura saturada e coração, e musculação na gestação",
+ "chamada": "Desinformação de nutrição nas redes, gordura saturada e coração, musculação na gestação, força que dura após parar de treinar e o agachamento dos levantadores de elite",
  "artigos": [
   {
    "id": "2026-12-10-menno-influenciadores-nutricao",
@@ -590,6 +590,380 @@
     "O que a revisão permite e o que não permite dizer sobre gestantes que querem continuar treinando com cargas altas?"
    ],
    "post": "https://www.instagram.com/p/DgashWyFN-9/"
+  },
+  {
+   "id": "2026-12-10-menno-lisa-forca-idosos",
+   "area": "fisiologia",
+   "titulo": "Um ano de treino de força pesado perto da aposentadoria deixa efeitos na força que duram 4 anos: seguimento de longo prazo de um ensaio randomizado",
+   "original": "Heavy resistance training at retirement age induces 4-year lasting beneficial effects in muscle strength: a long-term follow-up of an RCT",
+   "autores": "Bloch-Ibenfeldt M, Theil Gates A, Karlog K, Demnitz N, Kjaer M, Boraxbekk CJ",
+   "revista": "BMJ Open Sport & Exercise Medicine",
+   "ano": 2024,
+   "ref": "10(2): e001899",
+   "doi": "10.1136/bmjsem-2024-001899",
+   "pmid": "38911477",
+   "pmc": "PMC11191791",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Seguimento de longo prazo (análise interina) de um ensaio clínico randomizado com 3 grupos paralelos (estudo LISA)",
+   "minutos": 11,
+   "nota": "Moderada",
+   "nivel": 2,
+   "umaLinha": "451 adultos saudáveis perto da aposentadoria, na Dinamarca, foram sorteados para 1 ano de musculação pesada, 1 ano de treino moderado com elásticos ou nenhum treino, e depois seguidos sem intervenção. Quatro anos depois do início, só o grupo do treino pesado tinha a força isométrica do quadríceps igual à inicial (149,7 → 151,5 N·m), enquanto o controle perdeu cerca de 7%. O desfecho principal do estudo (potência dos extensores da perna), porém, caiu igual nos três grupos.",
+   "porque": "O Menno Henselmans destacou que a força ganha com um ano de musculação durou anos depois que as pessoas pararam de treinar, ao contrário da ideia de “use ou perca”, e que o treino moderado não protegeu tanto; daí o conselho dele de construir uma “poupança” de força e de músculo antes da aposentadoria. Vale ler porque é um dos poucos ensaios grandes que acompanharam o destreinamento por anos e porque mostra bem a diferença entre o desfecho principal e os secundários.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio clínico randomizado de 3 grupos paralelos (LISA, LIve active Successful Ageing), num hospital universitário de Copenhague. Este artigo é uma análise interina do seguimento: 1 ano de intervenção e avaliações aos 2 e 4 anos do início, sem treino supervisionado depois do primeiro ano. Há seguimentos de 7 e 10 anos planejados."
+    ],
+    [
+     "Participantes",
+     "451 adultos saudáveis e ativos perto da aposentadoria (média de 66 anos no início, 61% mulheres, cerca de 9.500 passos por dia), sem experiência em musculação. Sorteio estratificado por sexo, IMC e teste de sentar e levantar: treino pesado (149), treino moderado (154) e controle (148)."
+    ],
+    [
+     "Intervenções",
+     "Treino pesado: academia, 3 vezes por semana, supervisionado, em máquinas, 9 exercícios de corpo inteiro, 3 séries de 6 a 12 repetições a cerca de 70% a 85% do 1RM (estimado pela equação de Brzycki), com 6 a 8 semanas de adaptação. Treino moderado: circuito com peso do corpo e elásticos, 1 vez por semana no hospital e 2 em casa, 3 séries de 10 a 18 repetições a cerca de 50% a 60% do 1RM. Controle: manter a atividade habitual, com encontros culturais e sociais."
+    ],
+    [
+     "Desfechos",
+     "Principal: potência dos extensores da perna. Secundários: torque isométrico máximo do quadríceps (“força isométrica da perna”), força de preensão manual, composição corporal por DXA (massa magra total e das pernas, gordura e gordura visceral), área de secção transversa do vasto lateral na ressonância e passos por dia (acelerômetro)."
+    ],
+    [
+     "Retenção",
+     "369 de 451 (82%) fizeram a avaliação de 4 anos. ⚠️ Os 82 que saíram (falta de motivação ou doença grave) tinham peso, IMC e cintura maiores no início, mas tinham respondido ao treino como os demais no primeiro ano."
+    ],
+    [
+     "Registro prévio",
+     "✓ Registrado no ClinicalTrials.gov (NCT02123641), com protocolo e cálculo amostral publicados antes; o cálculo foi feito para o estudo original, não para este seguimento."
+    ],
+    [
+     "Cegamento",
+     "✓ Quem mediu a área do vasto lateral na ressonância não sabia o grupo. ⚠️ O texto não diz se os avaliadores dos testes de força eram cegos, e os participantes, claro, sabiam o próprio grupo."
+    ],
+    [
+     "Estatística",
+     "ANOVA de modelo misto com 2 fatores (grupo × tempo, 4 momentos), ajustada por idade e sexo, com testes post hoc. Significância corrigida por Bonferroni para 8 testes: p < 0,006. ⚠️ Alguns achados destacados no texto (aumento da gordura visceral do controle, p = 0,04) não passam nesse limite."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠️ O texto completo que consegui ler no PubMed Central não trouxe as seções de financiamento e de conflitos de interesse, então não foi possível avaliá-las."
+    ],
+    [
+     "Revista",
+     "BMJ Open Sport & Exercise Medicine, revista de acesso aberto do grupo BMJ. É um artigo curto, sem tabela de todos os momentos e sem seção formal de limitações."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "149,7 → 151,5 N·m",
+     "l": "força isométrica do quadríceps no treino pesado, do início aos 4 anos (sem queda; p = 1,00)"
+    },
+    {
+     "v": "144,4 → 134,5 N·m",
+     "l": "a mesma medida no controle: queda de cerca de 7% em 4 anos (p < 0,001)"
+    },
+    {
+     "v": "p = 0,39",
+     "l": "interação grupo × tempo na potência dos extensores da perna, o desfecho principal: caiu igual nos três grupos"
+    },
+    {
+     "v": "−6,9%",
+     "l": "área do vasto lateral no treino pesado em 4 anos (1.403,7 → 1.306,2 mm²), mesmo com a força mantida"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Com a idade, o músculo perde força e tamanho, e isso pesa na autonomia. A musculação reverte parte dessa perda, mas quase todos os estudos duram poucos meses e quase nenhum acompanha o que acontece <b>depois</b> que a pessoa para de treinar.",
+      "O próprio grupo já tinha mostrado, no estudo LISA, que a força ganha com um ano de treino pesado ainda estava presente 1 ano depois do fim do treino, o que não aconteceu com o treino moderado. Isso sugeria que a carga alta poderia ser necessária para um efeito duradouro.",
+      "A pergunta deste artigo: 3 anos depois de terminar 1 ano de treino supervisionado, ainda sobra algum benefício na força, na massa magra e na gordura de pessoas perto da aposentadoria?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "<b>Participantes e sorteio:</b> 451 adultos saudáveis e ativos, recém-aposentados ou perto disso, sem experiência em musculação, foram sorteados (com estratificação por sexo, IMC e desempenho no teste de sentar e levantar) para três grupos.",
+      "<b>Treino pesado:</b> numa academia comercial, 3 vezes por semana, sempre com supervisão. Programa de corpo inteiro em máquinas, com periodização, 9 exercícios, 3 séries de 6 a 12 repetições a cerca de 70% a 85% do 1RM. O 1RM foi estimado por uma equação a partir de repetições com carga submáxima (Brzycki), e as primeiras 6 a 8 semanas foram de adaptação.",
+      "<b>Treino moderado:</b> circuito com peso do corpo e elásticos, 1 vez por semana no hospital e 2 vezes em casa, imitando os mesmos 9 exercícios, com 3 séries de 10 a 18 repetições a cerca de 50% a 60% do 1RM. Os dois programas seguiam as recomendações oficiais.",
+      "<b>Controle:</b> mantinha a atividade habitual e era convidado para encontros culturais e sociais, para que o contato com a equipe fosse parecido. Ninguém recebeu orientação de estilo de vida.",
+      "<b>Medidas:</b> composição corporal por DXA (inclusive gordura visceral estimada pelo software); torque isométrico máximo do quadríceps numa cadeira com sensor de força (pelo menos 3 tentativas por perna); ressonância da coxa para a área do vasto lateral, medida por avaliadores cegos; potência dos extensores da perna; preensão manual; e passos por dia com acelerômetro por 5 dias. Tudo no início, ao fim do ano de treino e aos 2 e 4 anos.",
+      "<b>Análise:</b> modelos de ANOVA mista com grupo e tempo, ajustados por idade e sexo, olhando a <b>interação grupo × tempo</b> (se as trajetórias dos grupos são diferentes). Como foram 8 testes, o nível de significância foi corrigido para p < 0,006."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Quem ficou:</b> 369 pessoas (82%) fizeram a avaliação de 4 anos, com 71 anos em média. Peso, IMC, cintura e passos por dia (perto de 9.600) praticamente não mudaram no grupo todo.",
+      "<b>Força isométrica do quadríceps:</b> houve interação grupo × tempo significativa (p < 0,001). O treino pesado subiu no primeiro ano, ainda estava acima do início aos 2 anos e, aos 4 anos, voltou ao valor inicial (149,7 → 151,5 N·m), sem queda. O controle caiu de 144,4 para 134,5 N·m. O treino moderado caiu de 147,6 para 142,9 N·m; essa queda não foi significativa num teste (p = 0,28) e foi em outro (p = 0,01, na comparação só do início com os 4 anos). A variação em 4 anos do treino pesado foi maior que a do moderado e a do controle.",
+      "<b>Massa magra total (DXA):</b> interação significativa a favor do treino pesado, que ficou estável (47,5 → 47,3 kg), enquanto moderado (46,8 → 46,4 kg) e controle (46,5 → 46,0 kg) diminuíram. As diferenças são de poucos centésimos de quilo a meio quilo.",
+      "<b>Gordura visceral:</b> interação significativa (p = 0,005). Os dois grupos de treino não mudaram, e o controle aumentou de 1.099,6 para 1.184,4 g (p = 0,04 no teste post hoc).",
+      "<b>O que não diferiu:</b> a potência dos extensores da perna (desfecho principal), a preensão manual e a massa magra das pernas caíram com o tempo nos três grupos, sem diferença entre eles. A área do vasto lateral caiu em todos (no treino pesado, de 1.403,7 para 1.306,2 mm²); a interação significativa nessa medida e no percentual de gordura veio das mudanças do primeiro e do segundo ano, já relatadas antes."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para os autores, o treino pesado deixou um efeito duradouro na força da perna, mesmo com a massa magra das pernas e a área do vasto lateral diminuindo. Isso sugere que as <b>adaptações neurais</b> (como o sistema nervoso recruta e comanda as unidades motoras) ajudam a manter a força além do tamanho do músculo. Eles citam um estudo que associou anos de treino a mais receptores de acetilcolina na junção neuromuscular e a melhor função neuromuscular.",
+      "A preensão manual, usada como medida de força geral, não mudou com nenhum treino, o que é coerente com programas focados em grandes grupos musculares.",
+      "Os autores se dizem surpresos por o treino moderado não ter deixado efeito aos 4 anos, já que ele melhorou massa e função no primeiro ano, só que menos que o pesado. Concluem, com cautela, que carga alta parece importante para adaptações que duram.",
+      "A gordura visceral se manteve nos dois grupos de treino, o que sugere que alguns efeitos talvez não dependam da carga.",
+      "Como pontos fortes, citam a amostra grande, o ano inteiro de intervenção e a boa retenção. Como ressalva, lembram que os participantes (quase 10.000 passos por dia) eram mais ativos e saudáveis que a média da idade, embora cerca de 80% tivessem pelo menos uma doença crônica."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em adultos saudáveis e ativos perto da aposentadoria, 1 ano de musculação pesada e supervisionada deixou a força isométrica do quadríceps no nível inicial 4 anos depois, enquanto quem não treinou perdeu cerca de 7%. A massa magra total teve um padrão parecido, com diferenças pequenas. Mas o desfecho principal, a potência da perna, e a preensão manual caíram igual em todos os grupos, e o tamanho do vasto lateral diminuiu mesmo no treino pesado. A mensagem honesta é: um ano de treino pesado “atrasa” a perda de força por alguns anos, mas não impede o declínio de tudo, e o ideal continua sendo não parar."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "O desfecho principal (potência dos extensores da perna) não mostrou diferença entre grupos. Os resultados positivos são de desfechos secundários, o que pede mais cautela.",
+    "É uma análise interina de um ensaio maior, com vários desfechos e momentos; alguns resultados destacados (como a gordura visceral do controle, p = 0,04) não passam do limite corrigido pelos próprios autores (p < 0,006).",
+    "Há uma inconsistência no texto sobre o treino moderado: a queda da força aparece como não significativa num teste e significativa em outro.",
+    "18% saíram até os 4 anos, e quem saiu tinha mais peso e cintura no início. A análise usa quem tinha dados, sem dizer se seguiu a intenção de tratar.",
+    "O texto não informa se as pessoas continuaram ou começaram a fazer musculação por conta própria depois do primeiro ano, o que poderia explicar parte do efeito duradouro.",
+    "Os grupos diferiam em mais coisas que a carga: o treino pesado era supervisionado 3 vezes por semana numa academia, e o moderado tinha 2 das 3 sessões em casa. O texto não informa quão perto da falha as séries chegavam.",
+    "Massa magra no DXA não é só músculo (inclui água, glicogênio, órgãos e tecido conjuntivo), e as diferenças entre grupos foram de décimos de quilo.",
+    "Participantes saudáveis, ativos e dinamarqueses; o resultado não vale automaticamente para idosos frágeis ou sedentários. Financiamento e conflitos não estavam no texto lido."
+   ],
+   "aplicacao": [
+    "Para alunos de 55 a 70 anos, use o estudo como argumento de adesão: força construída agora funciona como uma reserva que demora anos para se perder, mas a reserva não é permanente.",
+    "Programas com carga mais alta (cerca de 6 a 12 repetições perto de 70% a 85% do 1RM), supervisionados, em máquinas e com algumas semanas de adaptação, foram viáveis nessa população saudável (este seguimento não traz dados de adesão nem de eventos adversos).",
+    "Não conclua que carga leve “não funciona”: o grupo moderado também tinha menos supervisão e treinava em casa. Em idosos frágeis, cargas baixas levadas perto da falha deram ganhos parecidos aos de cargas altas (veja o estudo TEAMS na edição de 5 de dezembro).",
+    "Inclua trabalho de potência (movimentos rápidos na fase concêntrica): ela caiu em todos os grupos e é muito ligada a quedas e a tarefas do dia a dia.",
+    "Ao ler laudos de DXA de alunos idosos, compare a força junto com a massa magra: a força pode se manter mesmo quando a massa das pernas cai, e o contrário também acontece."
+   ],
+   "glossario": [
+    [
+     "Ensaio clínico randomizado (ECR)",
+     "Estudo em que os participantes são sorteados para os grupos, o que distribui por acaso as características que poderiam confundir o resultado."
+    ],
+    [
+     "Análise interina",
+     "Análise feita no meio de um estudo que ainda vai continuar (aqui, antes dos seguimentos de 7 e 10 anos)."
+    ],
+    [
+     "Destreinamento",
+     "Perda parcial ou total das adaptações do treino depois que ele é interrompido ou muito reduzido."
+    ],
+    [
+     "Desfecho principal e secundário",
+     "O principal é a medida para a qual o estudo foi planejado (inclusive o cálculo amostral); os secundários são medidas extras, mais sujeitas a achados por acaso."
+    ],
+    [
+     "Interação grupo × tempo",
+     "Teste que verifica se a mudança ao longo do tempo é diferente entre os grupos. É ele, e não a diferença de um grupo contra o próprio início, que mostra efeito da intervenção."
+    ],
+    [
+     "Correção de Bonferroni",
+     "Ajuste que divide o nível de significância (0,05) pelo número de testes (aqui, 8), para reduzir falsos positivos."
+    ],
+    [
+     "Torque isométrico máximo",
+     "Maior momento de força que o músculo consegue produzir numa articulação sem movimento, em N·m."
+    ],
+    [
+     "Potência dos extensores da perna",
+     "Quanto trabalho os extensores do quadril e do joelho fazem por unidade de tempo num empurrão rápido, em watts; depende de força e de velocidade."
+    ],
+    [
+     "DXA",
+     "Absorciometria por raios X de dupla energia: separa o corpo em osso, gordura e massa magra (que inclui músculo, água, órgãos e tecido conjuntivo)."
+    ],
+    [
+     "Gordura visceral",
+     "Gordura dentro da cavidade abdominal, ao redor dos órgãos, mais ligada a risco metabólico que a gordura sob a pele."
+    ],
+    [
+     "Junção neuromuscular",
+     "Sinapse entre o neurônio motor e a fibra muscular, onde a acetilcolina liberada se liga a receptores na placa motora e dispara a contração."
+    ],
+    [
+     "Equação de Brzycki",
+     "Fórmula que estima o 1RM a partir da carga e do número de repetições feitas até a falha com uma carga submáxima."
+    ]
+   ],
+   "perguntas": [
+    "Se a área do vasto lateral caiu cerca de 7% no treino pesado, como a força isométrica pode ter voltado ao valor inicial e não abaixo dele?",
+    "Por que um resultado positivo num desfecho secundário, com o desfecho principal sem diferença, pede mais cautela?",
+    "Que diferenças entre os grupos, além da carga, poderiam explicar por que o treino moderado não deixou efeito duradouro?"
+   ],
+   "post": "https://www.instagram.com/p/Dgx3vU6iGAA/"
+  },
+  {
+   "id": "2026-12-10-menno-agachamento-elite",
+   "area": "biomecanica",
+   "titulo": "O agachamento de levantadores de elite: análise biomecânica de levantamentos máximos e quase máximos",
+   "original": "Squat Performance in Elite Powerlifters: Biomechanical Analyses of Maximal and Near Maximal Lifts",
+   "autores": "Andersen V, Petushek EJ, Saeterbakken AH, Paulsen G, Krosshaug T",
+   "revista": "Journal of Strength and Conditioning Research",
+   "ano": 2026,
+   "ref": "40(11): 1374-1382",
+   "doi": "10.1519/JSC.0000000000005532",
+   "pmid": "42342242",
+   "pmc": null,
+   "acesso": "Só o resumo no PubMed; texto completo pago na revista (o repositório da Michigan Tech só tem o registro, sem PDF). Este resumo foi escrito apenas a partir do resumo do artigo.",
+   "tipo": "Estudo transversal de laboratório com medidas repetidas (os mesmos 8 levantadores em 3 cargas)",
+   "minutos": 7,
+   "nota": "Baixa a moderada",
+   "nivel": 1,
+   "umaLinha": "Oito levantadores de elite da Noruega fizeram agachamentos de 1 repetição a 90%, 95% e 100% do 1RM. Em todas as fases da subida, o torque no quadril foi maior que no joelho, passando de 3 para 1 na região de travamento, e o tronco inclinou mais para a frente no fim dessa região quando a carga subiu. É uma amostra muito pequena e de atletas muito específicos, e só o resumo está acessível.",
+   "porque": "O Menno Henselmans usou o estudo para defender que a inclinação do tronco para a frente perto da carga máxima (o “agachamento-bom-dia”) é o normal até nos melhores levantadores e não necessariamente um erro de técnica, porque o agachamento depende muito dos extensores do quadril; ele lembrou também o papel subestimado do adutor magno. Vale ler porque obriga a pensar em torque e braço de momento, e não só em “postura bonita”, ao corrigir técnica.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Transversal, de laboratório, com medidas repetidas: cada atleta foi comparado com ele mesmo em 3 cargas. Não há grupo controle nem intervenção."
+    ],
+    [
+     "Participantes",
+     "8 levantadores de elite de nível nacional, voluntários. ⚠️ Sexo, idade, massa corporal, 1RM, posição da barra (alta ou baixa) e equipamento (cinto, joelheiras) não aparecem no resumo."
+    ],
+    [
+     "Protocolo",
+     "Uma repetição a 90%, 95% e 100% do 1RM no agachamento livre com barra. A subida foi dividida em antes do travamento, região de travamento e depois do travamento."
+    ],
+    [
+     "Medidas",
+     "Torque no quadril e no joelho, razão entre os dois, deslocamento e velocidade da barra, tempo do levantamento e ângulos das articulações. ⚠️ O resumo não descreve os equipamentos; torque articular costuma ser calculado por dinâmica inversa, com plataforma de força e captura de movimento."
+    ],
+    [
+     "Estatística",
+     "ANOVA de medidas repetidas e teste de equivalência, com limites de d = ±0,51 (diferenças menores que isso foram tratadas como equivalentes)."
+    ],
+    [
+     "Cálculo amostral",
+     "⚠️ Não aparece no resumo. Com 8 pessoas, só diferenças grandes têm boa chance de ser detectadas."
+    ],
+    [
+     "Registro prévio",
+     "Não se aplica da mesma forma que num ensaio clínico; o resumo não menciona protocolo registrado."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠️ Não foi possível avaliar: as declarações estão no texto completo, que é pago."
+    ],
+    [
+     "Revista",
+     "Journal of Strength and Conditioning Research, revista da NSCA, a mais tradicional em treinamento de força."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "8",
+     "l": "levantadores de elite de nível nacional, todos testados nas 3 cargas"
+    },
+    {
+     "v": "90, 95 e 100%",
+     "l": "do 1RM: uma repetição em cada carga"
+    },
+    {
+     "v": "> 3:1",
+     "l": "razão entre o torque do quadril e o do joelho na região de travamento"
+    },
+    {
+     "v": "+8%",
+     "l": "torque no joelho antes do travamento ao passar de 90% para 95% do 1RM"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "No agachamento pesado, a barra costuma desacelerar num trecho da subida, a <b>região de travamento</b> (<i>sticking region</i>), onde a maioria das falhas acontece. Entender como quadril e joelho dividem o esforço nesse trecho ajuda a explicar a técnica e a escolher exercícios de reforço.",
+      "Estudos com praticantes recreativos já tinham medido essa divisão, mas pouco se sabia sobre atletas de elite levantando cargas máximas de verdade.",
+      "A pergunta: como levantadores de elite distribuem o torque entre quadril e joelho a 90%, 95% e 100% do 1RM, e que estratégias usam para completar o levantamento?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "<b>Atenção:</b> só o resumo está acessível, então esta seção traz apenas o que ele informa.",
+      "Oito levantadores de elite de nível nacional (o estudo foi feito na Noruega: os laboratórios são noruegueses, com um colaborador dos EUA) fizeram uma repetição única de agachamento livre com barra a 90%, 95% e 100% do 1RM.",
+      "A fase de subida foi dividida em três partes: antes da região de travamento, a própria região de travamento e depois dela. Em cada uma, os pesquisadores calcularam o <b>torque</b> (momento de força) no quadril e no joelho, a razão quadril/joelho, o deslocamento e a velocidade da barra, o tempo do levantamento e os ângulos das articulações.",
+      "Na estatística, além da ANOVA, usaram um <b>teste de equivalência</b>: em vez de perguntar só se as cargas eram diferentes, perguntaram se as diferenças eram pequenas o bastante (menores que d = 0,51) para serem consideradas equivalentes."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Quadril dominante:</b> o torque no quadril foi significativamente maior que no joelho em todas as fases, sobretudo na região de travamento, onde a razão passou de <b>3 para 1</b>. Os autores dizem que essa proporção é bem maior que a descrita antes em praticantes recreativos.",
+      "<b>Efeito da carga:</b> subir a carga aumentou o torque no joelho na fase inicial, antes do travamento (8% de 90% para 95% do 1RM), aumentou a inclinação do tronco para a frente no fim da região de travamento e reduziu a velocidade da barra no travamento e depois dele.",
+      "<b>Distribuição mantida:</b> no conjunto, a divisão do esforço entre quadril e joelho se manteve quando a carga aumentou."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para os autores, levantadores de elite conseguem manter a forma de distribuir a carga entre joelho e quadril mesmo no máximo, e usam um “empurrão” inicial mais forte do joelho na saída do fundo nas cargas mais pesadas.",
+      "Como a maior parte da demanda vai para o quadril, eles concluem que o agachamento de competição exige muita força dos extensores do quadril (no quadril, os principais são glúteo máximo, adutor magno e isquiotibiais).",
+      "<b>Leitura biomecânica (explicação de base, não está no resumo):</b> inclinar o tronco leva o quadril para trás, para longe da linha de ação da força, e aproxima o joelho dela. Isso aumenta o braço de momento no quadril e diminui no joelho, transferindo a demanda para os extensores do quadril, que são o grupo mais forte nesse movimento."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em 8 levantadores de elite, o agachamento pesado foi fortemente dominado pelo quadril, com mais de 3 vezes o torque do joelho na região de travamento, e a inclinação do tronco aumentou no fim do travamento quando a carga chegou ao máximo. É um retrato útil de como atletas muito fortes resolvem o levantamento, mas não diz se essa estratégia é a melhor para hipertrofia, nem se é mais ou menos segura, e vale para um grupo pequeno e muito específico."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só o resumo foi lido: não deu para conferir posição da barra, uso de cinto e joelheiras, como a região de travamento foi definida, os valores de torque e de ângulo nem as declarações de financiamento e conflitos.",
+    "Amostra de 8 atletas, sem cálculo amostral no resumo: resultados “equivalentes” com tão poucas pessoas podem esconder diferenças reais.",
+    "Atletas de elite de levantamento básico, provavelmente homens e com técnica de competição; não dá para transferir direto para iniciantes, mulheres, agachamento frontal ou treino para hipertrofia.",
+    "Torque articular líquido é a soma do que todos os músculos e estruturas fazem na articulação; não mostra quanto cada músculo trabalhou.",
+    "Um levantamento por carga, sem medir dor, lesão ou carga na coluna lombar: o estudo não responde se inclinar mais o tronco é mais ou menos seguro."
+   ],
+   "aplicacao": [
+    "Perto da carga máxima, alguma inclinação do tronco no fim da região de travamento é esperada; antes de “corrigir”, veja se a coluna se mantém estável e se não há dor.",
+    "Para quem trava no meio da subida, reforce os extensores do quadril: levantamento terra, <i>good morning</i>, elevação de quadril, agachamento com pausa e leg press (que, no estudo de 28 de novembro, fez crescer glúteo máximo e adutor magno).",
+    "Se o objetivo é hipertrofia do quadríceps, lembre que um agachamento que se apoia muito no quadril pode exigir menos do joelho; posição mais vertical do tronco, barra alta, agachamento frontal ou exercícios de joelho complementam.",
+    "Ao analisar vídeo de alunos, pense em braço de momento: a posição de quadril e joelho em relação à linha da barra mostra para onde a demanda está indo."
+   ],
+   "glossario": [
+    [
+     "Região de travamento (sticking region)",
+     "Trecho da subida em que a velocidade da barra cai até um mínimo; costuma ser onde o levantamento falha."
+    ],
+    [
+     "Torque (momento de força)",
+     "Tendência de uma força girar um segmento em torno de uma articulação: força × braço de momento, em N·m."
+    ],
+    [
+     "Braço de momento",
+     "Distância perpendicular entre o eixo da articulação e a linha de ação da força."
+    ],
+    [
+     "Torque articular líquido",
+     "Soma de todos os torques (músculos, ligamentos, contato) numa articulação, calculada a partir do movimento e das forças externas."
+    ],
+    [
+     "Dinâmica inversa",
+     "Método que calcula forças e torques nas articulações a partir do movimento medido (cinemática) e das forças de reação do solo."
+    ],
+    [
+     "1RM",
+     "Uma repetição máxima: a maior carga levantada uma vez com técnica válida."
+    ],
+    [
+     "Teste de equivalência",
+     "Teste que verifica se uma diferença é pequena o bastante, dentro de limites definidos antes, para ser considerada sem importância prática."
+    ],
+    [
+     "Medidas repetidas",
+     "Desenho em que os mesmos participantes são medidos em todas as condições, cada um servindo de controle para si mesmo."
+    ],
+    [
+     "Adutor magno",
+     "Grande músculo medial da coxa; sua parte posterior (isquiocondilar) estende o quadril com força, sobretudo com o quadril flexionado."
+    ]
+   ],
+   "perguntas": [
+    "Por que inclinar o tronco para a frente transfere demanda do joelho para o quadril? Desenhe a linha da força e os dois braços de momento.",
+    "Se a razão quadril/joelho passa de 3 para 1, o que isso sugere sobre o agachamento como exercício principal para o quadríceps?",
+    "Com 8 atletas, por que “sem diferença” e “equivalente” não são a mesma coisa?"
+   ],
+   "post": "https://www.instagram.com/p/DgxckWgDHJy/"
   }
  ],
  "questoes": [
@@ -758,6 +1132,127 @@
    "correta": 0,
    "resposta": "A alternativa A está certa. No ensaio randomizado, a mudança de dieta precisa de tempo para alterar a aterosclerose e, depois, a mortalidade; com média de 4,7 anos, um IC de 0,80 a 1,12 para morte cardiovascular é compatível com benefício, nada ou pequeno dano, então mostra ausência de evidência de efeito, não evidência de ausência. Nas coortes, o efeito é o oposto: quem já tem uma doença ainda não diagnosticada perde músculo e morre pouco depois, o que infla o RR nos seguimentos curtos (7,62) e some nos longos (1,02). (B) Nas coortes, o seguimento curto inflou o RR, não o subestimou. (C) IC que inclui 1 não prova ausência de efeito; os autores lembram que ensaios curtos dão pouco tempo para diferenças aparecerem. (D) RR de 1,02 com IC passando por 1 indica ausência de associação clara, não proteção. (E) Eventos e mortes são desfechos diferentes; o composto de eventos inclui casos não fatais, e o RR de morte (0,95) tem IC que inclui 1, então não dá para afirmar queda de 17% nas mortes.",
    "releia": "Gordura saturada: “O que encontraram”, parágrafo dos ensaios randomizados, e “O que os autores discutem”. Massa muscular e mortalidade: “O que encontraram”, análise por tempo de seguimento."
+  },
+  {
+   "id": "q9",
+   "tipo": "multipla",
+   "estilo": "Leitura crítica de ensaio clínico",
+   "banca": "EF referência · Metodologia científica",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-10-menno-lisa-forca-idosos"
+   ],
+   "enunciado": "No estudo LISA (451 pessoas perto da aposentadoria sorteadas para treino pesado, treino moderado ou controle por 1 ano, com avaliação aos 4 anos), os autores corrigiram a significância para p < 0,006 (8 testes). Resultados aos 4 anos:\n• Potência dos extensores da perna (<b>desfecho principal</b>): interação grupo × tempo p = 0,39.\n• Força isométrica do quadríceps (secundário): interação p < 0,001; treino pesado 149,7 → 151,5 N·m; controle 144,4 → 134,5 N·m.\n• Gordura visceral (secundário): interação p = 0,005; no controle, 1.099,6 → 1.184,4 g (post hoc p = 0,04).\nQual é a leitura mais adequada?",
+   "alternativas": [
+    "O estudo mostra que o treino pesado preserva a força isométrica, mas como o desfecho principal não diferiu e os achados positivos são secundários, eles devem ser vistos como fortes indícios a confirmar, e o aumento da gordura visceral do controle não passa do limite corrigido.",
+    "Como o desfecho principal não teve diferença, todos os outros resultados devem ser descartados, e o estudo prova que um ano de treino pesado não tem nenhum efeito depois de 4 anos.",
+    "Como a força isométrica teve p < 0,001, o estudo prova que o treino pesado também preservou a potência, já que potência é força multiplicada por velocidade e a força se manteve.",
+    "O aumento de 84,8 g de gordura visceral no controle é o resultado mais confiável do estudo, porque a interação grupo × tempo dessa medida teve p menor que 0,006.",
+    "O treino pesado manteve a força porque a ausência de queda no próprio grupo (p = 1,00) já basta para mostrar efeito, sem necessidade de comparar com o controle."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa. O estudo foi planejado para a potência, que caiu igual nos três grupos (p = 0,39). Os resultados positivos (força isométrica, massa magra, gordura visceral) são secundários, mais sujeitos a acaso quando há muitos testes; são consistentes e plausíveis, mas pedem confirmação. Além disso, a interação da gordura visceral passa no limite (0,005 < 0,006), mas o aumento dentro do controle tem p = 0,04, acima de 0,006. (B) Descartar tudo é o erro oposto: “sem diferença no principal” não prova ausência de efeito em outras medidas. (C) Força isométrica não garante potência; a potência depende também da velocidade e, de fato, caiu em todos. (D) A interação da gordura visceral passa por pouco, mas o post hoc do controle não passa do limite corrigido, então não é o achado mais confiável. (E) Efeito de intervenção se mostra pela comparação entre grupos (interação), não pela mudança dentro de um grupo só.",
+   "releia": "LISA: ficha (Desfechos e Estatística), “O que encontraram” e “Limitações”."
+  },
+  {
+   "id": "q10",
+   "tipo": "multipla",
+   "estilo": "Asserção-razão (integradora)",
+   "banca": "ENADE · Leitura crítica (integradora)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-10-menno-lisa-forca-idosos",
+    "2026-12-05-falha-intensidade-idosos"
+   ],
+   "enunciado": "Compare dois ensaios randomizados já resumidos no app:\n• LISA: treino pesado (academia, 3 vezes por semana, sempre supervisionado, 6 a 12 repetições a ~70% a 85% do 1RM) manteve a força do quadríceps 4 anos depois; o treino moderado (elásticos, 1 sessão supervisionada e 2 em casa por semana, 10 a 18 repetições a ~50% a 60% do 1RM) não deixou efeito duradouro. O texto não informa quão perto da falha as séries chegavam.\n• TEAMS (edição de 5 de dezembro): idosos frágeis sorteados para cargas de 25% a 80% do 1RM, <b>todas até a falha</b> e supervisionadas, ganharam força de forma parecida no leg press em 12 semanas.\n\nI. O LISA mostra que a carga alta é necessária para o efeito duradouro da musculação em idosos.\nPORQUE\nII. No LISA, o grupo pesado e o moderado diferiam em carga, mas também em supervisão, local do treino e, possivelmente, na proximidade da falha.\n\nA respeito dessas asserções, assinale a opção correta.",
+   "alternativas": [
+    "As asserções I e II são verdadeiras, e a II é uma justificativa correta da I.",
+    "As asserções I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+    "A asserção I é verdadeira, e a II é falsa.",
+    "A asserção I é falsa, e a II é verdadeira.",
+    "As asserções I e II são falsas."
+   ],
+   "correta": 3,
+   "resposta": "A alternativa D está certa. A asserção II é verdadeira: os programas do LISA diferiam em várias coisas ao mesmo tempo (carga, supervisão 3 vezes por semana na academia × 1 vez no hospital e 2 em casa, equipamento, faixa de repetições), e o esforço relativo das séries não foi informado. Justamente por isso a asserção I é falsa: com tantas diferenças misturadas, o LISA não consegue isolar a carga como causa; os próprios autores falam que carga alta “pode” ser importante. O TEAMS reforça a dúvida: quando o esforço é igualado (todas as séries até a falha), cargas baixas renderam ganhos de força parecidos com os das altas, pelo menos em 12 semanas e em idosos frágeis. A ressalva honesta é que o TEAMS não mediu o efeito anos depois, então a pergunta do efeito duradouro com carga baixa até a falha continua aberta. (A), (B) e (C) aceitam a asserção I. (E) nega a II, que descreve fielmente os dois protocolos.",
+   "releia": "LISA: ficha (Intervenções) e “Limitações”. TEAMS: “O que encontraram” e “O que os autores discutem”."
+  },
+  {
+   "id": "q11",
+   "tipo": "multipla",
+   "estilo": "Cálculo e interpretação (morfofuncional)",
+   "banca": "Bahiana · Morfofuncional (osteomioarticular)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-10-menno-lisa-forca-idosos"
+   ],
+   "enunciado": "No LISA, no grupo de treino pesado, do início aos 4 anos: torque isométrico do quadríceps 149,7 → 151,5 N·m; área de secção transversa do vasto lateral (ressonância) 1.403,7 → 1.306,2 mm². No controle: 144,4 → 134,5 N·m e 1.359,5 → 1.243,1 mm².\nDado novo: dividir o torque pela área de um músculo dá um índice grosseiro de “torque por área” (quanto torque cada mm² consegue gerar).\nCalcule a variação desse índice nos dois grupos e escolha a interpretação mais coerente.",
+   "alternativas": [
+    "O índice subiu cerca de 9% no treino pesado e cerca de 2% no controle; isso é compatível com adaptações neurais e da junção neuromuscular que persistem, mas o índice usa só um dos quatro ventres do quadríceps e não mede a força por fibra.",
+    "O índice subiu cerca de 9% no treino pesado, o que prova hipertrofia das fibras do tipo II, já que mais torque por área só pode vir de fibras maiores.",
+    "O índice caiu cerca de 9% no treino pesado, porque a área diminuiu mais do que a força; isso mostra que o treino acelerou a perda de fibras musculares.",
+    "O índice ficou igual nos dois grupos, porque torque e área sempre variam na mesma proporção; a diferença de força entre os grupos se deve só ao acaso.",
+    "O índice subiu cerca de 2% no treino pesado e cerca de 9% no controle, sinal de que parar de treinar melhora a qualidade do músculo de quem nunca treinou."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa. Treino pesado: 149,7/1.403,7 ≈ 0,107 N·m/mm² no início e 151,5/1.306,2 ≈ 0,116 aos 4 anos, aumento de cerca de 9%. Controle: 144,4/1.359,5 ≈ 0,106 e 134,5/1.243,1 ≈ 0,108, aumento de cerca de 2%. A força se manteve mesmo com o músculo menor, o que os autores atribuem a adaptações neurais (melhor recrutamento e frequência de disparo das unidades motoras) e citam mais receptores de acetilcolina na junção neuromuscular com anos de treino. Cuidados: o vasto lateral é só um dos quatro ventres do quadríceps (reto femoral, vastos lateral, medial e intermédio), o torque depende também do braço de momento do tendão patelar, e o índice não é a força específica da fibra. (B) Hipertrofia aumentaria a área, que caiu; mais torque por área não “prova” fibra maior. (C) e (E) erram a conta. (D) Torque e área não variam sempre na mesma proporção; é justamente isso que o cálculo mostra.",
+   "releia": "LISA: “O que encontraram”, “O que os autores discutem” e glossário (junção neuromuscular). Base: fisiologia da contração e unidade motora."
+  },
+  {
+   "id": "q12",
+   "tipo": "multipla",
+   "estilo": "Cálculo de torque (biomecânica)",
+   "banca": "EF referência · Biomecânica (cálculo)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-10-menno-agachamento-elite"
+   ],
+   "enunciado": "Use um modelo estático simplificado do agachamento no plano sagital: o torque líquido em cada articulação é a força vertical de reação do solo (2.000 N) multiplicada pela distância horizontal entre o centro da articulação e a linha dessa força (que passa pelo meio do pé).\nPosição 1 (tronco mais vertical): quadril a 0,25 m da linha; joelho a 0,10 m.\nPosição 2 (tronco mais inclinado, como no fim da região de travamento a 100% do 1RM): quadril a 0,28 m; joelho a 0,07 m.\nQual afirmação está correta?",
+   "alternativas": [
+    "Na posição 2, o torque no quadril sobe de 500 para 560 N·m e o do joelho cai de 200 para 140 N·m; a razão quadril/joelho vai de 2,5 para 4, transferindo a demanda para os extensores do quadril.",
+    "Na posição 2, o torque no quadril cai de 560 para 500 N·m e o do joelho sobe de 140 para 200 N·m; inclinar o tronco transfere a demanda para o quadríceps.",
+    "Os torques não mudam entre as posições, porque a força de 2.000 N é a mesma; só a velocidade da barra é afetada pela inclinação.",
+    "Na posição 2, os dois torques sobem na mesma proporção, porque o tronco inclinado aumenta todas as distâncias até a linha da força.",
+    "Na posição 2, o torque no joelho cai para 140 N·m, o que significa que os extensores do joelho deixam de trabalhar e o reto femoral passa a flexionar o joelho."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa. Torque = força × braço de momento. Posição 1: quadril 2.000 × 0,25 = 500 N·m; joelho 2.000 × 0,10 = 200 N·m; razão 2,5. Posição 2: quadril 2.000 × 0,28 = 560 N·m; joelho 2.000 × 0,07 = 140 N·m; razão 4,0. Inclinar o tronco leva o quadril para longe da linha da força e aproxima o joelho dela: é a lógica que o estudo dos levantadores de elite usa para explicar a razão maior que 3:1 na região de travamento. (B) inverte os valores. (C) ignora que o torque depende do braço de momento, não só da força. (D) As distâncias mudam em sentidos opostos. (E) Torque menor não é zero: os extensores do joelho continuam trabalhando, e o reto femoral é extensor do joelho. O modelo é didático: ignora a aceleração e o peso dos segmentos, que a dinâmica inversa do estudo considera.",
+   "releia": "Agachamento de elite: “O que os autores discutem” (leitura biomecânica) e glossário (torque, braço de momento). Base: alavancas e torque (Susan Hall)."
+  },
+  {
+   "id": "q13",
+   "tipo": "multipla",
+   "estilo": "Cinesiologia aplicada (integradora)",
+   "banca": "Fisioterapia · Cinesiologia clínica",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-10-menno-agachamento-elite",
+    "2026-11-28-extensora-legpress"
+   ],
+   "enunciado": "Um levantador costuma falhar no meio da subida do agachamento. O estudo com levantadores de elite mostrou que, na região de travamento, o torque no quadril é mais de 3 vezes o do joelho. Em outro estudo do app (28 de novembro), o leg press fez crescer o glúteo máximo (+15,4%) e o quadríceps, mas quase não fez crescer o reto femoral (+1,1%), que cresceu bem na cadeira extensora (+13,2%).\nQual raciocínio sobre os músculos envolvidos está correto?",
+   "alternativas": [
+    "Os principais candidatos a reforço são os extensores do quadril, como glúteo máximo e a parte posterior do adutor magno; o reto femoral, que é flexor do quadril e extensor do joelho, muda pouco de comprimento quando quadril e joelho estendem juntos, o que ajuda a entender seu pequeno ganho no leg press.",
+    "O principal candidato a reforço é o reto femoral, porque, sendo biarticular, ele estende o quadril e o joelho ao mesmo tempo e por isso é o motor principal da subida no agachamento.",
+    "Os isquiotibiais devem ser descartados, porque são apenas flexores do joelho e trabalhariam contra a subida do agachamento.",
+    "O adutor magno não participa da extensão do quadril, porque músculos adutores só movem a coxa no plano frontal, e por isso não deve ser considerado.",
+    "Como o torque no quadril é maior, o glúteo máximo é o único extensor do quadril ativo, e reforçar outros músculos do quadril é inútil."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa. Se a maior parte da demanda na região de travamento é de extensão do quadril, os músculos a reforçar são os extensores do quadril: glúteo máximo, parte posterior (isquiocondilar) do adutor magno e isquiotibiais. O reto femoral cruza o quadril (flexor) e o joelho (extensor); na subida, o quadril e o joelho estendem juntos, então ele encurta no joelho e alonga no quadril, mudando pouco de comprimento, um dos motivos discutidos para seu baixo ganho em exercícios multiarticulares. (B) inverte a ação do reto femoral no quadril: ele é flexor, não extensor. (C) Os isquiotibiais também estendem o quadril (exceto a cabeça curta do bíceps femoral). (D) A parte posterior do adutor magno é um extensor potente do quadril, sobretudo com o quadril flexionado, como no fundo do agachamento; o próprio estudo do leg press viu esse músculo crescer. (E) A extensão do quadril é feita por vários músculos ao mesmo tempo; o torque articular líquido não separa a contribuição de cada um.",
+   "releia": "Agachamento de elite: “O que os autores discutem” e glossário (adutor magno). Extensora × leg press: “O que encontraram”. Base: músculos biarticulares e insuficiência ativa."
+  },
+  {
+   "id": "q14",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Crítica de estudo e conduta",
+   "banca": "Ortopedia · Biomecânica da lesão (discursiva)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-10-menno-agachamento-elite",
+    "2026-12-10-menno-lisa-forca-idosos"
+   ],
+   "enunciado": "Caso: Rafael, 27 anos, levantador de nível estadual, agacha 200 kg. Nos vídeos das tentativas acima de 95% do 1RM, o tronco inclina bastante para a frente no meio da subida. Ele não sente dor. Um treinador quer “proibir” essa inclinação e baixar a carga para 80% até ele subir “com o peito para cima”. Rafael leu no Instagram que “até os melhores do mundo agacham assim”.\nResponda:\na) O que o estudo com 8 levantadores de elite permite afirmar sobre essa inclinação, e o que ele NÃO permite afirmar? Cite pelo menos três limites.\nb) Explique, em termos de torque e braço de momento, por que a inclinação tende a aumentar perto da carga máxima.\nc) Que estruturas recebem mais demanda quando o tronco inclina, e que sinais indicariam que a inclinação deixou de ser estratégia e virou um problema?\nd) Proponha dois ajustes de treino coerentes com o estudo, sem proibir a inclinação.\ne) O pai de Rafael, de 63 anos, quer começar a treinar e pergunta se “vale a pena começar tão tarde”. Use o estudo LISA para responder em 2 ou 3 frases, sem exagerar o que ele mostra.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\na) Permite afirmar: em levantadores de elite, o agachamento pesado é dominado pelo quadril (razão de torque quadril/joelho acima de 3:1 na região de travamento) e a inclinação do tronco aumenta no fim do travamento quando a carga sobe, ou seja, é um padrão comum, não necessariamente erro. Não permite (três entre): dizer que a inclinação é segura ou que reduz lesões (não mediu dor, lesão nem carga na coluna); generalizar para outros níveis, mulheres ou outros estilos de agachamento (8 atletas de elite, provavelmente homens); afirmar equivalência com segurança com 8 pessoas; detalhes de técnica (posição da barra, cinto), que não estão no resumo; dizer qual estratégia é melhor para hipertrofia.\nb) Inclinar o tronco leva o quadril para trás, aumentando seu braço de momento em relação à linha da força, e aproxima o joelho dessa linha, diminuindo o braço de momento do joelho. Perto da falha, isso desloca a demanda para os extensores do quadril, o grupo mais forte, permitindo passar pela região de travamento quando o quadríceps está no limite.\nc) Mais demanda nos extensores do quadril (glúteo máximo, adutor magno, isquiotibiais) e nos extensores da coluna (eretores da espinha), que precisam segurar um tronco mais inclinado, com maior torque de flexão na coluna lombar. Sinais de problema: perda da posição neutra da coluna (lombar arredondando), quadril subindo muito antes da barra (“bom-dia” que vira outro levantamento), assimetria, dor lombar ou no quadril durante ou depois, e queda de técnica em cargas que antes eram fáceis. Diante de dor persistente, encaminhar para avaliação; conduta médica não é papel do profissional de Educação Física.\nd) Exemplos: reforçar extensores do quadril e do tronco (terra, good morning, elevação de quadril, agachamento com pausa no ponto de travamento); manter a técnica de competição nas cargas altas e usar variações de joelho mais dominante (barra alta, frontal, leg press) para o quadríceps; controlar volume perto do máximo e acompanhar vídeo e sintomas.\ne) Sim: no LISA, pessoas saudáveis perto da aposentadoria que treinaram pesado e supervisionado por 1 ano ainda tinham, 4 anos depois, a força do quadríceps do início, enquanto quem não treinou perdeu cerca de 7%. Mas o benefício não impediu a queda de potência e de massa das pernas, então o ideal é começar e não parar, com progressão supervisionada.",
+   "releia": "Agachamento de elite: “O que encontraram”, “O que os autores discutem”, “Limitações” e “Aplicação prática”. LISA: “Conclusão”."
   }
  ]
 }

@@ -208,9 +208,9 @@
    "numero": null,
    "data": "2026-12-10",
    "titulo": "Indicados pelo Menno · 10 dez 2026",
-   "chamada": "Desinformação de nutrição nas redes, gordura saturada e coração, e musculação na gestação",
+   "chamada": "Desinformação de nutrição nas redes, gordura saturada e coração, musculação na gestação, força que dura após parar de treinar e o agachamento dos levantadores de elite",
    "dica": "",
-   "questoes": 8,
+   "questoes": 14,
    "artigos": [
     {
      "id": "2026-12-10-menno-influenciadores-nutricao",
@@ -253,6 +253,34 @@
      "doi": "10.1111/aogs.15122",
      "tipo": "Revisão sistemática de ensaios randomizados, sem meta-análise (9 ensaios)",
      "post": "https://www.instagram.com/p/DgashWyFN-9/"
+    },
+    {
+     "id": "2026-12-10-menno-lisa-forca-idosos",
+     "area": "fisiologia",
+     "titulo": "Um ano de treino de força pesado perto da aposentadoria deixa efeitos na força que duram 4 anos: seguimento de longo prazo de um ensaio randomizado",
+     "umaLinha": "451 adultos saudáveis perto da aposentadoria, na Dinamarca, foram sorteados para 1 ano de musculação pesada, 1 ano de treino moderado com elásticos ou nenhum treino, e depois seguidos sem intervenção. Quatro anos depois do início, só o grupo do treino pesado tinha a força isométrica do quadríceps igual à inicial (149,7 → 151,5 N·m), enquanto o controle perdeu cerca de 7%. O desfecho principal do estudo (potência dos extensores da perna), porém, caiu igual nos três grupos.",
+     "nota": "Moderada",
+     "nivel": 2,
+     "minutos": 11,
+     "revista": "BMJ Open Sport & Exercise Medicine",
+     "ano": 2024,
+     "doi": "10.1136/bmjsem-2024-001899",
+     "tipo": "Seguimento de longo prazo (análise interina) de um ensaio clínico randomizado com 3 grupos paralelos (estudo LISA)",
+     "post": "https://www.instagram.com/p/Dgx3vU6iGAA/"
+    },
+    {
+     "id": "2026-12-10-menno-agachamento-elite",
+     "area": "biomecanica",
+     "titulo": "O agachamento de levantadores de elite: análise biomecânica de levantamentos máximos e quase máximos",
+     "umaLinha": "Oito levantadores de elite da Noruega fizeram agachamentos de 1 repetição a 90%, 95% e 100% do 1RM. Em todas as fases da subida, o torque no quadril foi maior que no joelho, passando de 3 para 1 na região de travamento, e o tronco inclinou mais para a frente no fim dessa região quando a carga subiu. É uma amostra muito pequena e de atletas muito específicos, e só o resumo está acessível.",
+     "nota": "Baixa a moderada",
+     "nivel": 1,
+     "minutos": 7,
+     "revista": "Journal of Strength and Conditioning Research",
+     "ano": 2026,
+     "doi": "10.1519/JSC.0000000000005532",
+     "tipo": "Estudo transversal de laboratório com medidas repetidas (os mesmos 8 levantadores em 3 cargas)",
+     "post": "https://www.instagram.com/p/DgxckWgDHJy/"
     }
    ]
   },
