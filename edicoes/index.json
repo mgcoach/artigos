@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08",
+ "atualizado": "2026-12-10",
  "edicoes": [
   {
    "id": "2026-12-05",
@@ -203,6 +203,59 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-10-menno",
+   "numero": null,
+   "data": "2026-12-10",
+   "titulo": "Indicados pelo Menno · 10 dez 2026",
+   "chamada": "Desinformação de nutrição nas redes, gordura saturada e coração, e musculação na gestação",
+   "dica": "",
+   "questoes": 8,
+   "artigos": [
+    {
+     "id": "2026-12-10-menno-influenciadores-nutricao",
+     "area": "bioquimica",
+     "titulo": "Nutrição na era dos influenciadores: análise do conteúdo sobre nutrição publicado por macro e megainfluenciadores no Instagram e no TikTok",
+     "umaLinha": "Nutricionistas australianas avaliaram 1.000 posts sorteados dos 100 influenciadores de nutrição com mais seguidores no Instagram e no TikTok e classificaram 78,5% como desinformação. Só 24 dos 100 tinham formação em nutrição verificável, e 76 vendiam ou divulgavam suplementos. É um retrato descritivo, com critérios de qualidade em parte subjetivos e uma amostra de influenciadores escolhida por indicação e busca, não por sorteio.",
+     "nota": "Moderada",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "JMIR Formative Research",
+     "ano": 2026,
+     "doi": "10.2196/95982",
+     "tipo": "Estudo transversal de análise de conteúdo, com métodos mistos (quantitativo seguido de análise temática)",
+     "post": "https://www.instagram.com/p/Dgu2i7Pl3WH/"
+    },
+    {
+     "id": "2026-12-10-menno-gordura-saturada",
+     "area": "bioquimica",
+     "titulo": "Revendo as evidências por trás das recomendações sobre gordura saturada e doença cardiovascular: síntese narrativa de revisões sistemáticas e meta-análises",
+     "umaLinha": "Reunindo 32 análises de revisões publicadas de 2001 a 2025, os autores mostram que a maioria não encontrou associação significativa entre comer mais gordura saturada e ter mais doença cardiovascular ou morrer mais. O resultado mais consistente foi outro: trocar gordura saturada por gordura poli-insaturada se associou a menos risco. É uma contagem de resultados, sem nova meta-análise, sem medir a sobreposição de estudos e com financiamento parcial de uma organização crítica das diretrizes.",
+     "nota": "Baixa",
+     "nivel": 1,
+     "minutos": 14,
+     "revista": "Advances in Nutrition",
+     "ano": 2026,
+     "doi": "10.1016/j.advnut.2026.100746",
+     "tipo": "Revisão de revisões (síntese narrativa de 31 revisões sistemáticas e meta-análises, com 32 análises)",
+     "post": "https://www.instagram.com/p/Dgc1tb5jf4i/"
+    },
+    {
+     "id": "2026-12-10-menno-musculacao-gestacao",
+     "area": "fisiologia",
+     "titulo": "Efeitos do treino de força na qualidade de vida de gestantes: revisão sistemática",
+     "umaLinha": "Em 9 ensaios randomizados com gestantes saudáveis, programas supervisionados com treino de força (quase sempre junto de aeróbio), 2 a 3 vezes por semana por 12 semanas ou mais, se associaram a menos ganho de peso excessivo, menos dor lombar, mais energia e melhor qualidade de vida em parte dos estudos, sem efeitos adversos relatados. Os resultados são mistos, não foram combinados numericamente e quase nunca isolam o treino de força.",
+     "nota": "Baixa a moderada",
+     "nivel": 1,
+     "minutos": 11,
+     "revista": "Acta Obstetricia et Gynecologica Scandinavica",
+     "ano": 2025,
+     "doi": "10.1111/aogs.15122",
+     "tipo": "Revisão sistemática de ensaios randomizados, sem meta-análise (9 ensaios)",
+     "post": "https://www.instagram.com/p/DgashWyFN-9/"
+    }
+   ]
+  },
   {
    "id": "2026-12-08-menno",
    "numero": null,

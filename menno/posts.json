@@ -1,9 +1,18 @@
 {
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
- "ultimoLoteAntigos": "2026-12-07",
- "ultimaVerificacao": "2026-12-08T20:53",
+ "ultimoLoteAntigos": "2026-12-10",
+ "ultimaVerificacao": "2026-12-10T09:05",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/Dgu2i7Pl3WH/",
+   "data": "2026-12-09",
+   "tema": "Desinformação de nutrição em 1.000 posts dos 100 maiores influenciadores",
+   "status": "publicado",
+   "doi": "10.2196/95982",
+   "pmid": "43063485",
+   "lote": "2026-12-10-menno"
+  },
   {
    "post": "https://www.instagram.com/p/DgsuGjiFX1N/",
    "data": "2026-12-08",
@@ -67,26 +76,27 @@
   {
    "post": "https://www.instagram.com/p/DgfagEXDRI3/",
    "data": "2026-12-03",
-   "tema": "Potencialização tardia após treino de força pela manhã (meta-análise de 18 estudos)",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Potencialização tardia após treino de força (meta-análise de 18 estudos)",
+   "status": "nao-achado",
+   "motivo": "O estudo parece ser Yan Z, Wu J, Lin S, Zhang D, Liu R. Journal of Science in Sport and Exercise, 2026 (DOI 10.1007/s42978-026-00394-8; 18 estudos, g = 0,18), mas a revista não é indexada no PubMed, não há texto completo acessível e a página da revista mostra um aviso de retratação sem data, então não deu para confirmar o artigo com segurança."
   },
   {
    "post": "https://www.instagram.com/p/Dgc1tb5jf4i/",
    "data": "2026-12-02",
-   "tema": "Diretrizes alimentares (conferir qual estudo)",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Gordura saturada e doença cardiovascular (revisão de 32 análises)",
+   "status": "publicado",
+   "doi": "10.1016/j.advnut.2026.100746",
+   "pmid": "42843567",
+   "lote": "2026-12-10-menno"
   },
   {
    "post": "https://www.instagram.com/p/DgashWyFN-9/",
    "data": "2026-12-01",
-   "tema": "Musculação na gestação",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Musculação na gestação (revisão de 9 ensaios)",
+   "status": "publicado",
+   "doi": "10.1111/aogs.15122",
+   "pmid": "40230063",
+   "lote": "2026-12-10-menno"
   },
   {
    "post": "https://www.instagram.com/p/DgaQYHUFLQi/",

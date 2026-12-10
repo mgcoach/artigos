@@ -1,0 +1,763 @@
+{
+ "id": "2026-12-10-menno",
+ "tipo": "menno",
+ "data": "2026-12-10",
+ "titulo": "Indicados pelo Menno · 10 dez 2026",
+ "chamada": "Desinformação de nutrição nas redes, gordura saturada e coração, e musculação na gestação",
+ "artigos": [
+  {
+   "id": "2026-12-10-menno-influenciadores-nutricao",
+   "area": "bioquimica",
+   "titulo": "Nutrição na era dos influenciadores: análise do conteúdo sobre nutrição publicado por macro e megainfluenciadores no Instagram e no TikTok",
+   "original": "Nutrition in the Influencer Era: Content Analysis of Nutrition Information Shared by Macro- and Mega-Influencers on Instagram and TikTok",
+   "autores": "Shine D, Knight-Agarwal C, O'Neil M, Fujita M, Minehan M",
+   "revista": "JMIR Formative Research",
+   "ano": 2026,
+   "ref": "10: e95982",
+   "doi": "10.2196/95982",
+   "pmid": "43063485",
+   "pmc": "PMC13839259",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Estudo transversal de análise de conteúdo, com métodos mistos (quantitativo seguido de análise temática)",
+   "minutos": 12,
+   "nota": "Moderada",
+   "nivel": 2,
+   "umaLinha": "Nutricionistas australianas avaliaram 1.000 posts sorteados dos 100 influenciadores de nutrição com mais seguidores no Instagram e no TikTok e classificaram 78,5% como desinformação. Só 24 dos 100 tinham formação em nutrição verificável, e 76 vendiam ou divulgavam suplementos. É um retrato descritivo, com critérios de qualidade em parte subjetivos e uma amostra de influenciadores escolhida por indicação e busca, não por sorteio.",
+   "porque": "O Menno Henselmans destacou que quase 8 em cada 10 posts dos grandes influenciadores de nutrição foram considerados desinformação, brincou que ele mesmo talvez esteja na amostra e aproveitou para recomendar que cada um faça uma limpeza no próprio feed. Vale ler porque mostra, com números e exemplos, as estratégias que mais enganam (medo, moralismo, regras absolutas e venda de produto), e isso ajuda tanto a filtrar o que se consome quanto a se comunicar melhor com alunos.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Transversal, de análise de conteúdo, com métodos mistos em sequência: primeiro uma classificação quantitativa de cada post (qualidade alta, neutra ou baixa) e depois uma análise temática reflexiva só dos posts de baixa qualidade, para descrever como a desinformação é construída."
+    ],
+    [
+     "Amostra de influenciadores",
+     "100 contas individuais em inglês, com mais de 100 mil seguidores e que postavam nutrição com frequência. Vieram de dois caminhos: indicações num questionário divulgado no Instagram da própria autora principal (174 pessoas, 222 contas diferentes) e buscas por hashtags e no Google. Das 162 elegíveis, ficaram as 100 com mais seguidores (todas com pelo menos 250 mil; 83 dos EUA)."
+    ],
+    [
+     "Amostra de posts",
+     "37.364 posts publicados de março de 2024 a março de 2025, coletados por raspagem automática (Apify). Foram sorteados 10 posts por influenciador, totalizando 1.000 (81,5% vídeos). Stories ficaram de fora."
+    ],
+    [
+     "Medida principal",
+     "Três perguntas, cada uma de 1 a 5 pontos: (1) a mensagem segue a nutrição baseada em evidência? (2) ajuda a entender comida e saúde de forma útil? (3) propaga desinformação? Total de 3 a 15. Até 7 = baixa qualidade (“desinformação”); 8 = neutro; 9 ou mais = alta qualidade."
+    ],
+    [
+     "Confiabilidade",
+     "✓ Teste piloto com 10 nutricionistas avaliando 20 posts: concordância substancial (kappa de Fleiss = 0,62). ✓ Os 1.000 posts foram avaliados de forma independente por duas pesquisadoras, com consenso e uma terceira para desempatar. ⚠️ As avaliadoras sabiam de quem era cada post (não havia como cegar)."
+    ],
+    [
+     "Registro prévio",
+     "✗ Não informado no texto. ✓ O relato segue o guia GRAMMS para métodos mistos e o estudo foi aprovado por comitê de ética."
+    ],
+    [
+     "Cálculo amostral",
+     "✗ Não informado. O número de 10 posts por influenciador foi definido pelos autores, sem justificativa estatística no texto."
+    ],
+    [
+     "Estatística",
+     "Apenas descritiva (frequências e porcentagens). ⚠️ Não houve comparação entre plataformas nem teste de associação entre a formação do influenciador e a qualidade dos posts."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠️ O texto completo que consegui ler no PubMed Central não trouxe as seções de financiamento e de conflitos de interesse, então não foi possível avaliá-las. As autoras declaram que a autora principal é nutricionista e produz conteúdo de nutrição no Instagram."
+    ],
+    [
+     "Revista",
+     "JMIR Formative Research, de acesso aberto, voltada a estudos iniciais e formativos em saúde digital."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "78,5%",
+     "l": "dos 1.000 posts classificados como desinformação (785 posts com escore de 7 ou menos, numa escala de 3 a 15)"
+    },
+    {
+     "v": "31,5%",
+     "l": "dos posts tiveram o escore mínimo possível (3), ou seja, nota 1 nos três critérios"
+    },
+    {
+     "v": "24 de 100",
+     "l": "influenciadores com formação em nutrição verificável; só 9 tinham registro de nutricionista confirmado"
+    },
+    {
+     "v": "76 de 100",
+     "l": "influenciadores divulgavam suplementos; na maioria dos posts, a propaganda não era identificada como tal"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "As autoras definem <b>desinformação</b> como qualquer afirmação que contraria o peso das evidências científicas disponíveis, levando em conta a qualidade e a quantidade delas. A definição olha para o conteúdo, não para a intenção: quem espalha um erro sem saber também está espalhando desinformação. Quando há intenção de enganar, o termo é outro (desinformação deliberada, ou <i>disinformation</i>), mas intenção é difícil de provar, então o estudo não tenta separar as duas.",
+      "Elas lembram que as redes favorecem conteúdo que provoca emoções fortes, como raiva e medo; que o selo de verificado pode ser comprado; e que, em vários países, o título de “nutricionista” não exige formação regulamentada. Influenciadores são classificados pelo tamanho do público: <b>macro</b> (100 mil a 1 milhão de seguidores) e <b>mega</b> (mais de 1 milhão).",
+      "Estudos anteriores olhavam temas isolados (uma dieta, uma doença), buscavam posts por hashtag ou estudavam outras redes. Faltava medir o que publicam, ao longo de um ano, os influenciadores de nutrição de maior alcance no Instagram e no TikTok.",
+      "A pergunta: que proporção dos posts de nutrição desses influenciadores pode ser classificada como desinformação, e como essas mensagens são construídas?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "<b>Escolha dos influenciadores:</b> em abril de 2024, um questionário divulgado no Instagram da autora principal pediu que usuários indicassem até 5 influenciadores de nutrição com mais de 100 mil seguidores. 174 pessoas responderam e indicaram 222 contas diferentes, das quais 92 eram elegíveis. Buscas por hashtags (como #nutrition e #diet) e no Google acrescentaram outras. Das 162 elegíveis, entraram as 100 com mais seguidores (60 vindas das indicações e 40 só da busca). Contas de empresas e contas só de receitas ou de treino ficaram de fora.",
+      "<b>Coleta:</b> uma ferramenta de raspagem (Apify) baixou os posts públicos de março de 2024 a março de 2025: 37.364 no total. Para cada influenciador, foi usada a conta com mais seguidores (98 tinham perfil nas duas redes) e foram sorteados 10 posts, chegando a 1.000.",
+      "<b>Nota de qualidade:</b> cada post recebeu de 1 a 5 pontos em três critérios (estar de acordo com a nutrição baseada em evidência; ajudar a entender comida e saúde de forma útil, sem medo, moralismo ou restrição desnecessária; não propagar desinformação). A soma vai de 3 a 15. Até 7, o post foi classificado como de baixa qualidade, que o estudo chama de desinformação; 8 é neutro; 9 ou mais, alta qualidade.",
+      "<b>Confiabilidade:</b> antes da avaliação completa, 10 nutricionistas aplicaram os critérios a 20 posts e concordaram de forma substancial (kappa de Fleiss = 0,62). Depois, duas pesquisadoras avaliaram os 1.000 posts separadamente, discutiram as discordâncias, e uma terceira desempatou quando necessário.",
+      "<b>Formação:</b> as qualificações de cada influenciador foram tiradas da biografia e dos sites ligados ao perfil. “Verificável” era graduação em nutrição ou registro profissional reconhecido (por exemplo, o conselho de nutricionistas dos EUA).",
+      "<b>Análise temática:</b> os posts de baixa qualidade foram lidos várias vezes, incluindo imagem, texto, música e fala, para identificar padrões de mensagem. As autoras descrevem a própria posição: a autora principal é nutricionista e cria conteúdo no Instagram, o que influencia o olhar sobre os posts."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Qualidade dos posts:</b> 785 dos 1.000 (78,5%) ficaram com escore de 7 ou menos e foram classificados como desinformação; 47 (4,7%) ficaram neutros; e 168 (16,8%), com alta qualidade. Chama atenção que 315 posts (31,5%) receberam o escore mínimo (3), e só 1 recebeu o máximo (15).",
+      "<b>Quem eram os influenciadores:</b> 52 homens e 48 mulheres; 83 dos EUA, 13 do Reino Unido, 3 da Austrália e 1 da Alemanha. 44 tinham mais de 1 milhão de seguidores.",
+      "<b>Formação:</b> só 24 tinham formação em nutrição verificável, e, desses, só 9 tinham registro de nutricionista confirmado. 34 não tinham nenhuma graduação identificada. 23 usavam títulos não reconhecidos (como “nutricionista holístico certificado” ou “coach de nutrição”), e 29 se apresentavam ligados à chamada medicina funcional. Também havia médicos (14), quiropraxistas (6), naturopatas (4) e outros.",
+      "<b>Tema 1, alarmismo:</b> palavras como “tóxico”, “veneno” e “lixo”, riscos exagerados, estudos fracos (em animais, antigos ou sem revisão por pares) citados como prova, e discurso de conspiração (“eles não querem que você saiba”). Destaque para a <b>quimiofobia</b>, o medo de qualquer “química” na comida, e para alvos frequentes como óleos de sementes, glifosato, corantes e flúor. Muitos posts miravam pais e mães.",
+      "<b>Tema 2, “saudismo”:</b> a saúde apresentada como pura responsabilidade e mérito individual, com escolhas alimentares tratadas como virtude moral. Inclui a ideia de que o “natural” é sempre melhor e mais seguro, o uso do termo “limpo” e a comida vendida como substituta de tratamento médico, inclusive para câncer (houve quem divulgasse sementes de damasco).",
+      "<b>Tema 3, ideologia absolutista:</b> alimentos “bons” ou “ruins”, sem meio-termo, ordens como “nunca beba leite” e uma dieta única (carnívora, cetogênica) apresentada como a única certa para todos.",
+      "<b>Tema 4, informação insuficiente:</b> posts parcialmente corretos, mas sem a explicação ou o contexto necessários para a pessoa decidir bem; às vezes até em tentativas de corrigir outros posts.",
+      "<b>Tema 5, venda de produtos:</b> 76 dos 100 divulgavam suplementos, 71 produtos alimentícios, 63 livros próprios e 46 consultorias pagas. Na maioria dos posts, a propaganda não era identificada como anúncio, apesar das regras de transparência dos órgãos de defesa do consumidor."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para as autoras, a proporção é preocupante, mas não surpreendente. Muitos influenciadores assumem o papel de quem “revela a verdade escondida”, o que gera confiança e, ao mesmo tempo, mina a confiança na ciência e nos profissionais.",
+      "Elas lembram que emoções intensas, como medo e raiva, fazem as pessoas processarem a informação de forma mais rápida e menos crítica, e que conteúdo com carga moral e emocional é mais compartilhado. Música dramática, imagens fortes e rostos sérios reforçam esse efeito.",
+      "Discutem também o viés do “natural”: a tendência a achar que o natural é mais seguro e virtuoso, mesmo quando a substância é quimicamente idêntica à sintética. E a propaganda disfarçada de recomendação pessoal, que reduz a percepção de que há interesse comercial.",
+      "Por fim, defendem regras mais fortes para títulos profissionais e para as plataformas (citam, como exemplo, a lei de serviços digitais da União Europeia), educação do público para ler mídia de forma crítica e mais presença de profissionais qualificados nas redes.",
+      "<b>Um cuidado na leitura:</b> o estudo mostra que a desinformação é comum e que poucos têm formação verificável, mas não testou se quem tem formação posta conteúdo melhor. As duas coisas aparecem lado a lado, sem análise que as relacione."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Entre os posts sorteados dos 100 influenciadores de nutrição com mais seguidores no Instagram e no TikTok, cerca de 8 em cada 10 foram classificados como desinformação, com uso frequente de medo, moralismo, regras absolutas e venda de produtos sem aviso. O resultado é um alerta importante, mas descreve esse grupo específico de contas e depende de critérios de avaliação em parte subjetivos; não é uma estimativa de todo o conteúdo de nutrição das redes."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Os influenciadores não foram sorteados: vieram de indicações num questionário divulgado no Instagram da autora principal e de buscas. O resultado vale para esse grupo (com 83% dos EUA e só em inglês), não para “o Instagram” como um todo.",
+    "Cada influenciador contribuiu com 10 posts, tenha publicado 50 ou 2.000 no ano. Isso dá o mesmo peso a todas as contas, mas não reflete o que o público efetivamente mais vê.",
+    "Os critérios misturam exatidão científica com tom e utilidade (“ajuda a entender de forma positiva?”). Um post correto, mas alarmista, pode cair em baixa qualidade. Além disso, o corte de “alta qualidade” começa no ponto médio da escala (9 de 15).",
+    "As avaliadoras sabiam quem era o autor de cada post, e a concordância do piloto (kappa 0,62) é boa, mas não perfeita; foi testada em só 20 posts do Instagram.",
+    "A análise temática só olhou os posts de baixa qualidade, então não dá para saber se medo ou venda de produtos também aparecem nos posts bons.",
+    "Não houve teste de associação entre formação e qualidade dos posts, nem comparação entre Instagram e TikTok.",
+    "Sem registro prévio, sem cálculo amostral e sem as seções de financiamento e conflitos no texto lido."
+   ],
+   "aplicacao": [
+    "Ao consumir conteúdo, desconfie de sinais que o estudo associou à desinformação: palavras como “tóxico” e “veneno”, “nunca” e “sempre”, promessa de cura, “eles escondem isso de você” e link de produto com cupom.",
+    "Ao produzir conteúdo (como consultor), faça o contrário: diga o tamanho e a qualidade da evidência, mostre o que ainda é incerto, evite moralizar a comida e deixe claro quando há patrocínio ou produto seu.",
+    "Respeite o escopo profissional: orientações gerais de hábitos saudáveis cabem ao profissional de Educação Física, mas plano alimentar individual é atribuição do nutricionista. Encaminhar também é uma forma de combater desinformação.",
+    "Quando um aluno chegar com uma “descoberta” das redes, use as perguntas do próprio estudo: isso bate com o conjunto das evidências? ajuda a entender ou só dá medo? quem ganha se eu acreditar?",
+    "Para o próprio feed, a sugestão do Menno é prática: deixar de seguir ou silenciar contas que não educam nem divertem de forma positiva e usar as ferramentas de “não tenho interesse” para treinar o algoritmo."
+   ],
+   "glossario": [
+    [
+     "Desinformação (misinformation)",
+     "Afirmação que contraria o peso das evidências científicas disponíveis, com ou sem intenção de enganar."
+    ],
+    [
+     "Desinformação deliberada (disinformation)",
+     "Informação falsa divulgada de propósito para enganar."
+    ],
+    [
+     "Macro e megainfluenciador",
+     "Quem tem de 100 mil a 1 milhão de seguidores (macro) ou mais de 1 milhão (mega)."
+    ],
+    [
+     "Raspagem de dados (scraping)",
+     "Coleta automática, por programa, de informações públicas de páginas e perfis."
+    ],
+    [
+     "Escala Likert",
+     "Escala de respostas graduadas (aqui, de 1 a 5) para medir o grau de concordância ou de qualidade."
+    ],
+    [
+     "Kappa de Fleiss",
+     "Medida de concordância entre vários avaliadores que desconta a concordância esperada por acaso. Valores de 0,61 a 0,80 costumam ser chamados de concordância substancial."
+    ],
+    [
+     "Análise temática reflexiva",
+     "Método qualitativo em que os pesquisadores leem o material várias vezes, criam códigos e os agrupam em temas, assumindo que a própria experiência influencia a interpretação."
+    ],
+    [
+     "Quimiofobia",
+     "Medo exagerado de qualquer substância chamada de “química” ou sintética, sem considerar dose e evidência de risco."
+    ],
+    [
+     "Saudismo (healthism)",
+     "Visão que trata a saúde como responsabilidade e mérito apenas individuais, transformando escolhas alimentares em questão moral."
+    ],
+    [
+     "Viés do natural",
+     "Tendência a considerar o que é “natural” mais seguro, saudável e virtuoso do que o equivalente fabricado."
+    ],
+    [
+     "Métodos mistos",
+     "Desenho que combina análise quantitativa (números) e qualitativa (significados) no mesmo estudo."
+    ]
+   ],
+   "perguntas": [
+    "Por que 78,5% dos posts sorteados desses 100 influenciadores não é o mesmo que “78,5% do conteúdo de nutrição do Instagram é falso”?",
+    "Um post cientificamente correto, mas escrito com tom de medo, poderia cair em “baixa qualidade” pelos critérios do estudo? Isso é um problema ou uma qualidade do método?",
+    "Que análise faltou para afirmar que influenciadores sem formação postam mais desinformação do que os com formação?"
+   ],
+   "post": "https://www.instagram.com/p/Dgu2i7Pl3WH/"
+  },
+  {
+   "id": "2026-12-10-menno-gordura-saturada",
+   "area": "bioquimica",
+   "titulo": "Revendo as evidências por trás das recomendações sobre gordura saturada e doença cardiovascular: síntese narrativa de revisões sistemáticas e meta-análises",
+   "original": "Revisiting the Evidence Underlying Dietary Recommendations on Saturated Fats and Cardiovascular Disease: A Narrative Synthesis of Systematic Reviews and Meta-Analyses",
+   "autores": "Mansfeldt JM, Abodi M, Brenna JT, Ordovás JM, King JC, Astrup A, Micha R, Teicholz N, Eckel RH, Hill JO, Krauss RM, Agostoni C, Magkos F",
+   "revista": "Advances in Nutrition",
+   "ano": 2026,
+   "ref": "17(11): 100746",
+   "doi": "10.1016/j.advnut.2026.100746",
+   "pmid": "42843567",
+   "pmc": "PMC13737732",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Revisão de revisões (síntese narrativa de 31 revisões sistemáticas e meta-análises, com 32 análises)",
+   "minutos": 14,
+   "nota": "Baixa",
+   "nivel": 1,
+   "umaLinha": "Reunindo 32 análises de revisões publicadas de 2001 a 2025, os autores mostram que a maioria não encontrou associação significativa entre comer mais gordura saturada e ter mais doença cardiovascular ou morrer mais. O resultado mais consistente foi outro: trocar gordura saturada por gordura poli-insaturada se associou a menos risco. É uma contagem de resultados, sem nova meta-análise, sem medir a sobreposição de estudos e com financiamento parcial de uma organização crítica das diretrizes.",
+   "porque": "O Menno Henselmans destacou que a maioria das revisões não ligou a gordura saturada a mais doença cardiovascular ou morte, mas frisou que o que entra no lugar dela faz muita diferença, com vantagem para a gordura poli-insaturada, e que os ensaios randomizados são curtos demais para falar de mortalidade. Vale ler porque o tema é polêmico, mexe com bioquímica de lipídios que cai em prova e é um ótimo exercício para separar “sem associação significativa” de “provado que não faz mal”.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão de revisões (o que muitos chamam de revisão guarda-chuva), com síntese narrativa. Os autores não juntaram os números numa nova meta-análise: classificaram a conclusão de cada revisão como prejudicial, neutra, benéfica ou mista para a gordura saturada e contaram."
+    ],
+    [
+     "O que entrou",
+     "31 publicações (32 análises, porque uma delas tinha uma parte de estudos observacionais e outra de ensaios randomizados): 23 análises de estudos observacionais e 9 de ensaios randomizados, publicadas de 2001 a 2025. Desfechos “duros”: infarto e doença coronariana, AVC, doença cardiovascular em geral e mortalidade. Ficaram de fora revisões sobre marcadores (como o LDL), sobre padrões de dieta inteiros (como a mediterrânea) e sobre gestantes e crianças."
+    ],
+    [
+     "Busca",
+     "PubMed, Scopus, Web of Science e Cochrane até 7 de março de 2025, mais referências de revisões anteriores. 3.285 registros únicos triados por 3 pessoas; textos completos e extração de dados feitos por 2 pessoas de forma independente, com uma terceira para desempatar. Só artigos em inglês."
+    ],
+    [
+     "Risco de viés",
+     "✓ Cada revisão foi avaliada pela ferramenta ROBIS: risco baixo em 23 (71,9%), incerto em 4 (12,5%) e alto em 5 (15,6%). Os autores mostram que o predomínio de resultados neutros se manteve entre as revisões de baixo risco."
+    ],
+    [
+     "Sobreposição",
+     "✗ Não foi medida. Muitas revisões usam os mesmos estudos primários; os próprios autores avisam que 32 análises não são 32 evidências independentes."
+    ],
+    [
+     "Registro prévio",
+     "✗ Não informado no texto (não há protocolo citado). ✓ Segue o guia PRISMA."
+    ],
+    [
+     "Estatística",
+     "Nenhuma síntese numérica nova. ⚠️ A classificação em prejudicial, neutro ou benéfico é simplificada e mistura comparações muito diferentes (dose-resposta, alto × baixo consumo e modelos de substituição)."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠️ Financiado em parte pelo Ministério da Saúde da Itália e, em parte, pela The Nutrition Coalition, organização que critica as diretrizes alimentares dos EUA. Uma coautora é diretora dessa organização e recebe direitos autorais de um livro sobre gorduras saturadas. Mesmo assim, o artigo declara não haver conflitos “relevantes”. Os autores também informam que usaram o ChatGPT para revisar o inglês."
+    ],
+    [
+     "Revista",
+     "Advances in Nutrition, revista de revisões da Sociedade Americana de Nutrição, bem estabelecida na área."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "19 de 32",
+     "l": "análises sem associação significativa entre gordura saturada e desfechos cardiovasculares ou morte (contagem a partir das Tabelas 1 e 2); 8 mistas, 2 prejudiciais e 3 benéficas"
+    },
+    {
+     "v": "6 de 9",
+     "l": "revisões de ensaios randomizados sem efeito; 3 mostraram menos eventos cardiovasculares ao reduzir a gordura saturada, e nenhuma mostrou menos mortes"
+    },
+    {
+     "v": "RR 0,85",
+     "l": "risco de morte ao trocar 5% das calorias de gordura saturada por poli-insaturada, na maior meta-análise de coortes incluída (IC 95%: 0,75 a 0,97)"
+    },
+    {
+     "v": "71,9%",
+     "l": "das análises com risco de viés baixo pela ferramenta ROBIS (23 de 32)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Limitar a <b>gordura saturada</b> (ácidos graxos sem duplas ligações na cadeia, como o palmítico e o esteárico) é uma das recomendações mais antigas das diretrizes alimentares. Os autores citam alguns limites atuais: menos de 10% das calorias nas diretrizes dos EUA de 2025–2030, 11% no Reino Unido e 6% na Associação Americana do Coração.",
+      "A base é que a gordura saturada eleva o <b>colesterol LDL</b>, e o LDL participa da formação da placa de aterosclerose. Mas a recomendação é discutida há anos: a maior parte dos dados vem de estudos observacionais; os ensaios randomizados são poucos e com pouco poder; o efeito parece depender do alimento (a chamada matriz alimentar) e do tamanho da cadeia do ácido graxo; e há o receio de que cortar gordura saturada leve as pessoas a comer mais carboidrato refinado.",
+      "A pergunta: o que dizem, em conjunto, as revisões sistemáticas e meta-análises já publicadas sobre o consumo de gordura saturada e a ocorrência de doença cardiovascular, de morte cardiovascular e de morte por qualquer causa?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "<b>O que valia:</b> revisões sistemáticas e meta-análises (não estudos isolados) de estudos observacionais ou de ensaios randomizados, que medissem a gordura saturada pela dieta (não por exames de sangue) e olhassem desfechos clínicos. Também entraram comparações de versões integrais e desnatadas do mesmo alimento, como leite integral e desnatado.",
+      "<b>Três jeitos de comparar:</b> (1) <b>dose-resposta</b>, o risco a cada aumento de consumo; (2) <b>alto × baixo</b>, quem come mais contra quem come menos; e (3) <b>substituição</b>, o risco estimado ao trocar uma parte das calorias de gordura saturada por outro nutriente, mantendo o total de calorias.",
+      "<b>Busca e seleção:</b> quatro bases de dados até março de 2025. De 3.285 registros únicos, 46 foram lidos na íntegra e 24 entraram; outros 7 vieram das referências e de outras fontes. Total: 31 publicações e 32 análises.",
+      "<b>Síntese:</b> os autores extraíram os resultados de cada revisão (sem voltar aos estudos primários) e classificaram cada conclusão em prejudicial, neutra, benéfica ou mista para a gordura saturada. A qualidade de cada revisão foi avaliada pela ferramenta ROBIS."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Panorama:</b> as 32 análises tinham 34 avaliações de ocorrência de doença e 39 de mortalidade. A maioria (19 de 32, pela contagem das tabelas) foi neutra, isto é, sem associação estatisticamente significativa. Duas foram prejudiciais: uma de ensaios randomizados para doença coronariana e uma de estudos observacionais para doença arterial periférica. Três foram benéficas, todas para AVC e em populações do leste da Ásia.",
+      "<b>Exemplos de números:</b> numa meta-análise de 26 coortes com quase 690 mil pessoas, o risco de doença coronariana por aumento de consumo foi RR 1,03 (IC 95%: 0,99 a 1,08). Na maior meta-análise de coortes incluída (112 estudos, cerca de 3,7 milhões de pessoas), a gordura saturada total teve RR 1,08 para morte por qualquer causa (IC 95%: 1,00 a 1,17).",
+      "<b>Substituição:</b> foi onde apareceu o padrão mais consistente. Nessa mesma meta-análise, trocar 5% das calorias de gordura saturada por gordura <b>poli-insaturada</b> se associou a RR 0,85 para morte (0,75 a 0,97) e 0,89 para doença coronariana (0,81 a 0,98). Trocar por monoinsaturada de origem vegetal também pareceu favorável, por monoinsaturada animal não. Trocar por proteína animal se associou a <b>mais</b> doença coronariana (RR 1,31; 1,14 a 1,50), e por proteína vegetal ficou neutro.",
+      "<b>Ensaios randomizados:</b> das 9 revisões, 6 não acharam efeito de reduzir a gordura saturada; 3 acharam menos eventos cardiovasculares (ocorrência), mas nenhuma achou menos mortes. Na revisão Cochrane de 2020, com 15 ensaios e cerca de 57 mil pessoas, reduzir a gordura saturada se associou a RR 0,83 para eventos cardiovasculares (0,70 a 0,98), mas a 0,95 para morte cardiovascular (0,80 a 1,12) e 0,96 para morte por qualquer causa (0,90 a 1,03).",
+      "<b>Qualidade das revisões:</b> 23 de 32 com risco de viés baixo. Das 9 com risco alto ou incerto, 8 foram neutras, então o predomínio de resultados neutros não se explica só pelas revisões mais fracas."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para os autores, a relação entre gordura saturada e doença cardiovascular é mais complexa do que um limite numérico único consegue representar. Eles levantam três razões para tantos resultados neutros: a gordura saturada vem junto de outros nutrientes em alimentos muito diferentes (laticínios, carnes, chocolate); as pessoas respondem de forma diferente (genética, microbiota, atividade física); e os estudos usam modelos de análise muito variados.",
+      "Sobre os ensaios randomizados, lembram que são curtos (de meses a menos de 10 anos), com poucas mulheres e poucas pessoas saudáveis, e que alguns têm problemas de desenho. Na revisão Cochrane de 2020, o benefício apareceu num desfecho composto amplo, só quando a gordura saturada foi trocada por poli-insaturada e só em ensaios de 2 a 4 anos; ao analisar apenas os ensaios que de fato conseguiram reduzir a gordura saturada, o efeito deixou de ser significativo. Por outro lado, quanto mais o colesterol caiu, maior foi a redução de eventos, o que sugere que o tamanho da mudança importa.",
+      "Sobre o LDL, reconhecem que a gordura saturada o eleva e que baixar o LDL é um dos principais caminhos para reduzir o risco, mas argumentam que quedas modestas de LDL obtidas com dieta nem sempre se traduziram em menos eventos. Citam ainda que os ácidos graxos saturados não agem todos igual: o palmítico, por exemplo, parece mais ligado a inflamação e a outras vias de risco do que outros.",
+      "A conclusão prática deles: as recomendações ficam mais bem sustentadas quando falam em <b>trocar</b> gordura saturada por poli-insaturada (óleos vegetais, castanhas, sementes, peixes) e em padrões alimentares, e não em reduzir a gordura saturada a qualquer custo. Comparações por alimento indicam, por exemplo, que trocar carne vermelha por proteínas vegetais, grãos integrais ou vegetais se associa a menos risco.",
+      "<b>O que pesa contra a síntese:</b> contar revisões não é somar evidência independente (eles não mediram a sobreposição); “neutro” significa “sem associação significativa”, o que não prova ausência de efeito; e o financiamento parcial pela The Nutrition Coalition, ligada a uma coautora, é um conflito que o leitor deve levar em conta."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "As revisões publicadas até 2025 não mostram uma associação consistente entre a quantidade de gordura saturada da dieta e a ocorrência de doença cardiovascular ou de morte; o resultado mais estável é que trocar gordura saturada por poli-insaturada se associa a menos risco. Isso favorece recomendações centradas no que substitui a gordura saturada e no padrão alimentar como um todo. Mas, por ser uma contagem narrativa, sem medir a sobreposição dos estudos, com ensaios curtos e com conflito de interesses, o artigo não demonstra que a gordura saturada seja inofensiva."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Síntese por contagem (“votos”): cada revisão vale um, seja ela de 2 ou de 112 estudos, e o tamanho e a precisão dos efeitos ficam em segundo plano.",
+    "Sobreposição não medida: as mesmas coortes e os mesmos ensaios aparecem em várias revisões, então 19 resultados neutros não são 19 evidências independentes.",
+    "“Neutro” quer dizer intervalo de confiança passando por 1. Vários intervalos incluem aumentos de risco de 10% a 20% (por exemplo, RR 1,08 com IC de 1,00 a 1,17), compatíveis com um efeito pequeno.",
+    "Os ensaios randomizados duraram no máximo cerca de 9 anos, tiveram poucas mulheres e, em alguns, a dieta mudou mais coisas além da gordura saturada.",
+    "Estudos observacionais medem a dieta por questionário, com erro de medida e risco de confundimento.",
+    "Só artigos em inglês, sem protocolo registrado citado, e a busca parou em março de 2025.",
+    "Financiamento parcial por organização crítica das diretrizes, com uma coautora diretora dela e com direitos autorais de livro sobre o tema."
+   ],
+   "aplicacao": [
+    "Para alunos e clientes, a mensagem mais bem apoiada não é “gordura saturada liberada” nem “gordura saturada é veneno”: é que o que entra no lugar importa. Trocar parte da manteiga e das carnes processadas por azeite, óleos vegetais, castanhas, sementes e peixes é a direção mais consistente.",
+    "Plano alimentar individual é atribuição do nutricionista. O profissional de Educação Física pode reforçar o padrão alimentar saudável e encaminhar.",
+    "Quem tem colesterol alto, história familiar de doença cardiovascular precoce ou já tem doença cardíaca deve seguir a orientação do médico; a síntese fala de médias populacionais, e a resposta da gordura saturada no LDL varia de pessoa para pessoa.",
+    "Ao ver um post dizendo que “a ciência inocentou a gordura saturada”, lembre: ausência de associação significativa não é prova de que não faz mal, ensaios curtos não respondem sobre mortalidade em décadas, e vale checar quem financiou."
+   ],
+   "glossario": [
+    [
+     "Ácido graxo saturado",
+     "Ácido graxo sem duplas ligações entre carbonos na cadeia (ex.: palmítico, 16 carbonos; esteárico, 18). Predomina em gorduras animais, coco e palma."
+    ],
+    [
+     "Ácido graxo poli-insaturado (PUFA)",
+     "Ácido graxo com duas ou mais duplas ligações (ex.: linoleico, ômega-6; ácidos ômega-3). Presente em óleos vegetais, castanhas, sementes e peixes."
+    ],
+    [
+     "Ácido graxo monoinsaturado (MUFA)",
+     "Ácido graxo com uma dupla ligação (ex.: oleico, do azeite). Pode vir de fontes vegetais ou animais."
+    ],
+    [
+     "LDL e apoB",
+     "Lipoproteína que leva colesterol do fígado aos tecidos. Cada partícula de LDL carrega uma molécula de apolipoproteína B-100, por isso a apoB conta o número de partículas aterogênicas."
+    ],
+    [
+     "Revisão de revisões (guarda-chuva)",
+     "Estudo que reúne e avalia revisões sistemáticas e meta-análises já publicadas sobre um tema."
+    ],
+    [
+     "Modelo de substituição",
+     "Análise que estima o risco ao trocar uma fração das calorias de um nutriente por outro, mantendo as calorias totais."
+    ],
+    [
+     "Dose-resposta",
+     "Relação entre a quantidade consumida e o risco, por exemplo, o risco a cada 5% a mais de calorias de gordura saturada."
+    ],
+    [
+     "ROBIS",
+     "Ferramenta que avalia o risco de viés de revisões sistemáticas (critérios de inclusão, busca, coleta de dados e síntese)."
+    ],
+    [
+     "Sobreposição (overlap)",
+     "Quando várias revisões incluem os mesmos estudos primários, o que faz a mesma evidência ser contada mais de uma vez."
+    ],
+    [
+     "Desfecho composto",
+     "Desfecho que soma vários eventos diferentes (ex.: infarto, AVC, doença vascular periférica) num só."
+    ],
+    [
+     "Matriz alimentar",
+     "A estrutura física do alimento e a combinação de nutrientes nele, que mudam como eles são digeridos e agem no corpo."
+    ]
+   ],
+   "perguntas": [
+    "Por que 19 de 32 análises neutras não significam que a gordura saturada foi “inocentada”?",
+    "No modelo de substituição, o benefício de trocar gordura saturada por poli-insaturada pode vir do que sai, do que entra ou dos dois. Como isso muda a forma de orientar alguém?",
+    "Os ensaios randomizados mostraram menos eventos, mas não menos mortes. Que explicações isso pode ter?"
+   ],
+   "post": "https://www.instagram.com/p/Dgc1tb5jf4i/"
+  },
+  {
+   "id": "2026-12-10-menno-musculacao-gestacao",
+   "area": "fisiologia",
+   "titulo": "Efeitos do treino de força na qualidade de vida de gestantes: revisão sistemática",
+   "original": "Effects of strength training on quality of life in pregnant women: A systematic review",
+   "autores": "Redondo-Delgado P, Blanco-Giménez P, López-Ortiz S, García-Chico C, Vicente-Mampel J, Maroto-Izquierdo S",
+   "revista": "Acta Obstetricia et Gynecologica Scandinavica",
+   "ano": 2025,
+   "ref": "104(7): 1231–1243",
+   "doi": "10.1111/aogs.15122",
+   "pmid": "40230063",
+   "pmc": "PMC12144601",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Revisão sistemática de ensaios randomizados, sem meta-análise (9 ensaios)",
+   "minutos": 11,
+   "nota": "Baixa a moderada",
+   "nivel": 1,
+   "umaLinha": "Em 9 ensaios randomizados com gestantes saudáveis, programas supervisionados com treino de força (quase sempre junto de aeróbio), 2 a 3 vezes por semana por 12 semanas ou mais, se associaram a menos ganho de peso excessivo, menos dor lombar, mais energia e melhor qualidade de vida em parte dos estudos, sem efeitos adversos relatados. Os resultados são mistos, não foram combinados numericamente e quase nunca isolam o treino de força.",
+   "porque": "O Menno Henselmans usou a revisão para argumentar que gestantes costumam ser desencorajadas a treinar, quando a pesquisa aponta o contrário: musculação na gestação traz benefícios e, com bom senso e alguns ajustes, muitas mulheres podem treinar até perto do parto. Vale ler porque é um tema que um profissional de Educação Física vai encontrar na prática, porque liga a fisiologia cardiovascular que já caiu em prova com a gestação (que vem em Biomorfofuncional II) e porque a revisão tem bons exemplos de conclusões mais otimistas que os dados.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática de ensaios randomizados, sem meta-análise: os resultados de cada ensaio são descritos lado a lado, sem cálculo de um efeito combinado."
+    ],
+    [
+     "Participantes",
+     "9 publicações de ensaios randomizados (Espanha 4, Noruega 3, EUA 1, Suécia 1), com 1.581 gestantes saudáveis, idade média de 31,6 anos e IMC pré-gestacional médio de 23,8 kg/m². Três publicações norueguesas analisam o mesmo grupo de 105 mulheres, e um único ensaio espanhol tem 962 participantes."
+    ],
+    [
+     "Intervenção",
+     "Programas supervisionados de 12 semanas ou mais, 2 a 3 sessões por semana, de 50 a 60 min, com treino de força em circuito (por séries e repetições ou por tempo), intensidade moderada a vigorosa pela escala de Borg (6 a 20). ⚠️ 7 dos 9 ensaios combinaram força com aeróbio."
+    ],
+    [
+     "Comparação",
+     "Cuidado pré-natal habitual, às vezes com palestras sobre atividade física e alimentação."
+    ],
+    [
+     "Desfechos",
+     "Qualidade de vida relacionada à saúde (questionário SF-36 em 4 estudos) e fatores ligados a ela: ganho de peso, dor lombar e pélvica, força, sono, humor, fadiga e nível de atividade física."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no PROSPERO (CRD42024511477). Segue o PRISMA 2020."
+    ],
+    [
+     "Busca e seleção",
+     "PubMed, Web of Science e EBSCO até 10 de dezembro de 2024, só em inglês. Triagem e extração feitas por 2 pessoas de forma independente, com uma terceira para desempatar."
+    ],
+    [
+     "Risco de viés",
+     "✓ Avaliado com a ferramenta RoB 2 e com a escala TESTEX (própria para estudos de exercício): 6 dos 9 ensaios com mais de 10 de 15 pontos. ⚠️ Problemas no processo de randomização e nos desvios da intervenção (falta de cegamento), o que pesa em desfechos autorrelatados como qualidade de vida."
+    ],
+    [
+     "Estatística",
+     "✗ Sem meta-análise, sem tamanho de efeito combinado e sem avaliação da certeza da evidência (como o GRADE). A síntese é por descrição de cada estudo."
+    ],
+    [
+     "Financiamento e conflitos",
+     "✓ Bolsas do Ministério da Educação da Espanha e apoio de universidades; os autores declaram não ter conflitos de interesse."
+    ],
+    [
+     "Revista",
+     "Acta Obstetricia et Gynecologica Scandinavica, revista tradicional de ginecologia e obstetrícia."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "9 ensaios",
+     "l": "randomizados, com 1.581 gestantes; 3 publicações são do mesmo grupo de 105 mulheres"
+    },
+    {
+     "v": "7 de 9",
+     "l": "ensaios combinaram treino de força com aeróbio, então o efeito da força sozinha não fica isolado"
+    },
+    {
+     "v": "10,9 × 12,8 kg",
+     "l": "ganho de peso médio na gestação nos grupos de exercício × controle (média descritiva dos 5 estudos que mediram, sem teste combinado)"
+    },
+    {
+     "v": "RPE 12–16",
+     "l": "faixa de esforço percebido usada na maioria dos programas (escala de Borg de 6 a 20: de “um pouco difícil” a “difícil”)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "As diretrizes da Organização Mundial da Saúde e das sociedades de obstetrícia dos EUA e do Canadá recomendam que gestantes sem contraindicações façam pelo menos 150 min por semana de exercício aeróbio moderado e incluam treino de força. Mesmo assim, muitas gestantes ficam mais sedentárias, o que se associa a problemas metabólicos e a hipertensão na gestação.",
+      "A gestação traz mudanças físicas e psicológicas que mexem com a <b>qualidade de vida relacionada à saúde</b>: a percepção de bem-estar físico, mental e social. Dor lombar, ansiedade, cansaço e ganho de peso são queixas comuns e, ao mesmo tempo, barreiras para se exercitar.",
+      "Já havia revisões sobre exercício em geral na gestação, mas nenhuma focada no treino de força. A pergunta: que efeitos os programas de treino de força têm sobre a qualidade de vida das gestantes e sobre os fatores ligados a ela, e como esses programas foram montados?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "<b>Critérios:</b> ensaios randomizados (ou análises secundárias deles) com gestantes saudáveis; treino de força ou combinado por pelo menos 6 semanas, 2 vezes por semana ou mais, supervisionado; comparação com grupo sem intervenção ou com outro tipo de exercício; e algum desfecho ligado à qualidade de vida.",
+      "<b>Busca:</b> em três bases de dados, sem limite de data, até dezembro de 2024, além das referências dos artigos e dos registros de ensaios clínicos. De 625 títulos, 9 publicações entraram.",
+      "<b>Avaliação da qualidade:</b> duas ferramentas. A <b>RoB 2</b> avalia o risco de viés de ensaios randomizados em cinco domínios (randomização, desvios da intervenção, dados faltantes, medida do desfecho e seleção do resultado relatado). A <b>TESTEX</b>, específica para estudos de exercício, dá até 15 pontos para qualidade do estudo e do relato.",
+      "<b>Síntese:</b> como os desfechos e os questionários variavam muito, os autores não fizeram meta-análise; descreveram os resultados de cada ensaio numa tabela."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Quem participou:</b> 1.581 gestantes, com idade média de 31,6 anos e peso pré-gestacional na faixa saudável. O maior ensaio (espanhol, 962 mulheres) começou na 5ª–6ª semana; os outros começaram entre a 12ª e a 24ª semana e iam até a 25ª–38ª.",
+      "<b>Como eram os programas:</b> 12 semanas ou mais, 2 a 3 sessões semanais de 50 a 60 min, com aquecimento, parte principal de força em circuito e volta à calma. Exercícios citados: agachamento, avanço, levantamento terra ou dobradiça de quadril, remadas, flexão de braço adaptada, leg press, cadeira extensora e flexora, puxada, além de core e assoalho pélvico. Intensidade controlada pela escala de Borg, quase sempre entre 12 e 14 (“um pouco difícil”) e às vezes até 15–16. Sete dos nove programas também tinham aeróbio (dança, step, circuitos).",
+      "<b>Peso:</b> nos 5 estudos que mediram, o ganho médio foi de 10,9 kg nos grupos de exercício e 12,8 kg nos controles. No maior ensaio, o grupo de exercício ganhou menos peso e teve menos chance de passar do ganho recomendado. Num ensaio norueguês, a diferença só apareceu entre as mulheres que foram a todas as sessões.",
+      "<b>Dor:</b> num ensaio espanhol, a dor lombar e a dor ciática caíram no grupo de exercício. Em outros dois, não houve diferença na frequência de dor lombar ou pélvica entre os grupos.",
+      "<b>Qualidade de vida e humor:</b> resultados mistos. Num ensaio sueco, a qualidade de vida pelo SF-36 não diferiu entre os grupos. Num norueguês, o grupo de exercício relatou melhor estado de saúde, menos cansaço e, entre as mais assíduas, menos tristeza e ansiedade. No americano, só com treino de força (leg press, extensora, flexora, puxada, extensão lombar e abdominal; 2 séries de 15), houve mais vitalidade e menos fadiga.",
+      "<b>Outros:</b> um ensaio mostrou melhora da capacidade cardiorrespiratória, da força de membros superiores e da duração do sono. Nenhum relatou efeitos negativos do programa.",
+      "<b>Qualidade dos ensaios:</b> 6 dos 9 tiveram mais de 10 de 15 pontos na TESTEX. Pela RoB 2, as principais preocupações foram a randomização e a falta de cegamento; o risco foi baixo para dados faltantes, medida dos desfechos e seleção dos resultados."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Os autores entendem que o treino de força ajuda a gestante a se manter ativa, preserva força e capacidade funcional para as tarefas do dia a dia (carregar peso, subir escadas, equilibrar-se), ajuda a controlar o ganho de peso e melhora humor, energia e sono. Ganho de peso excessivo na gestação se associa a diabetes gestacional, hipertensão e mais cesáreas.",
+      "Eles mesmos apontam limites: poucos estudos mediram força de verdade (só um usou preensão manual); o ganho de peso não separa gordura de músculo; só um ensaio incluiu o primeiro trimestre; a maior parte dos programas misturava força e aeróbio; e a variedade de desfechos impediu a meta-análise. Também notam que a falta de cegamento pode ter inflado os resultados autorrelatados.",
+      "Na prática, sugerem programas supervisionados por profissionais do exercício, 1 a 2 vezes por semana, cerca de 60 min, em circuito com exercícios de membros superiores e inferiores (agachamento, avanço, levantamento terra, desenvolvimento, remada), ênfase em core e assoalho pélvico, intensidade moderada (Borg 12 a 14) e mais mobilidade no último trimestre.",
+      "<b>Onde a conclusão vai além dos dados:</b> a frase de que esses programas “melhoram significativamente” a qualidade de vida não vem de um teste combinado, e vários ensaios não acharam diferença. Há também uma inconsistência: o texto diz que o maior ensaio representa 44% da amostra, mas 962 de 1.581 são cerca de 61%. Por fim, o resumo cita melhora de flexibilidade, mas nenhum dos ensaios da tabela lista flexibilidade como desfecho medido.",
+      "<b>O que o post acrescenta:</b> o Menno cita também um estudo transversal de 2022 com atletas (principalmente de CrossFit e levantamento olímpico) que seguiram treinando pesado na gestação. Esse estudo não faz parte desta revisão, que só incluiu programas de intensidade moderada a vigorosa supervisionados."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em gestantes saudáveis, programas supervisionados que incluem treino de força, 2 a 3 vezes por semana e em intensidade moderada, parecem seguros e se associam a menos ganho de peso excessivo, menos dor lombar e mais energia em parte dos ensaios. A evidência apoia incluir força na rotina da gestante, mas é pequena, heterogênea, quase sempre misturada com aeróbio e não diz quanto o treino de força sozinho melhora a qualidade de vida, nem nada sobre cargas altas."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Sem meta-análise e sem avaliação da certeza (GRADE): não há tamanho de efeito, e a conclusão “melhora significativamente” é uma leitura geral de resultados mistos.",
+    "7 dos 9 ensaios combinaram força e aeróbio; não dá para atribuir os efeitos só ao treino de força.",
+    "Na prática são 7 ensaios diferentes, porque 3 publicações vêm do mesmo grupo de 105 mulheres; e um ensaio sozinho tem cerca de 61% da amostra (o texto diz 44%).",
+    "Falta de cegamento e problemas de randomização pesam em desfechos autorrelatados, como qualidade de vida e dor.",
+    "Só um ensaio começou no primeiro trimestre; só gestantes saudáveis e de peso adequado; nenhum testou cargas altas ou levantamento olímpico.",
+    "Ganho de peso não separa gordura de massa magra, e só um estudo mediu força.",
+    "Busca só em inglês e em três bases de dados."
+   ],
+   "aplicacao": [
+    "Para gestante saudável e liberada pelo obstetra, a evidência apoia um programa supervisionado com força 2 a 3 vezes por semana, em circuito, com exercícios globais, core e assoalho pélvico, intensidade moderada (Borg 12 a 14, “um pouco difícil”), somado ao aeróbio recomendado.",
+    "Use a percepção de esforço e os sintomas para ajustar a carga ao longo das semanas, e acompanhe sinais de alerta (sangramento, dor, tontura, falta de ar desproporcional, contrações), interrompendo e encaminhando ao médico quando aparecerem.",
+    "Para quem já treinava, a revisão não dá base para cargas máximas; o post do Menno se apoia em outro tipo de estudo (transversal) e na experiência dele. Individualize e combine com a equipe de pré-natal.",
+    "Na segunda metade da gestação, evite longos períodos deitada de costas e prefira variações inclinadas ou sentadas, por causa da compressão da veia cava inferior pelo útero.",
+    "Ao conversar com a aluna, mostre que o objetivo é manter força, função, energia e controlar o ganho de peso; não é emagrecer na gestação."
+   ],
+   "glossario": [
+    [
+     "Qualidade de vida relacionada à saúde",
+     "Percepção da pessoa sobre o próprio bem-estar físico, mental e social, medida por questionários."
+    ],
+    [
+     "SF-36",
+     "Questionário de 36 itens sobre saúde física e mental, muito usado para medir qualidade de vida."
+    ],
+    [
+     "Escala de Borg (6–20)",
+     "Escala de percepção de esforço: 12 a 14 é “um pouco difícil”; 15 a 16, “difícil”."
+    ],
+    [
+     "Treino concorrente ou combinado",
+     "Programa que junta treino de força e treino aeróbio, na mesma sessão ou em dias diferentes."
+    ],
+    [
+     "RoB 2",
+     "Ferramenta da Cochrane para avaliar o risco de viés de ensaios randomizados em cinco domínios."
+    ],
+    [
+     "TESTEX",
+     "Escala de 15 pontos para avaliar a qualidade e o relato de estudos de treinamento físico."
+    ],
+    [
+     "PROSPERO",
+     "Registro internacional de protocolos de revisões sistemáticas, feito antes de a revisão começar."
+    ],
+    [
+     "Análise secundária",
+     "Novo artigo feito com os dados de um ensaio já publicado, olhando outros desfechos."
+    ],
+    [
+     "Assoalho pélvico",
+     "Conjunto de músculos que fecha a pelve por baixo e sustenta bexiga, útero e reto."
+    ],
+    [
+     "Compressão aortocava",
+     "Compressão da veia cava inferior (e da aorta) pelo útero aumentado quando a gestante fica deitada de costas, que reduz o retorno do sangue ao coração."
+    ],
+    [
+     "Ganho de peso gestacional",
+     "Diferença entre o peso no fim da gestação e o peso antes de engravidar."
+    ]
+   ],
+   "perguntas": [
+    "Por que 7 dos 9 ensaios terem aeróbio junto impede dizer quanto o treino de força sozinho melhora a qualidade de vida?",
+    "Num ensaio norueguês, o ganho de peso só foi menor entre as mulheres que foram a todas as sessões. Que cuidado isso exige na interpretação?",
+    "O que a revisão permite e o que não permite dizer sobre gestantes que querem continuar treinando com cargas altas?"
+   ],
+   "post": "https://www.instagram.com/p/DgashWyFN-9/"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Bioquímica (lipídios e lipoproteínas)",
+   "banca": "Medicina · Bioquímica (lipídios)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-10-menno-gordura-saturada"
+   ],
+   "enunciado": "Na maior meta-análise de coortes incluída na revisão sobre gordura saturada, com 5% das calorias como unidade de troca e as calorias totais mantidas, os riscos relativos (IC 95%) foram:\n• trocar gordura saturada por poli-insaturada: morte por qualquer causa, RR 0,85 (0,75 a 0,97);\n• trocar gordura saturada por carboidrato: morte por qualquer causa, RR 0,92 (0,86 a 0,99);\n• trocar gordura saturada por proteína animal: doença coronariana, RR 1,31 (1,14 a 1,50).\nSabe-se que dietas ricas em gordura saturada elevam o colesterol LDL em grande parte por reduzir a atividade dos receptores de LDL no fígado, e que cada partícula de LDL carrega uma molécula de apolipoproteína B-100. Qual interpretação é correta?",
+   "alternativas": [
+    "O RR de 0,85 indica menor risco associado à troca, mas o modelo não separa se o benefício vem de tirar a gordura saturada, de pôr a poli-insaturada ou de ambos.",
+    "O RR de 1,31 mostra que trocar gordura saturada por proteína animal reduziu em 31% o risco de doença coronariana, por diminuir a apoB circulante.",
+    "A gordura poli-insaturada baixa o LDL porque reduz o número de receptores de LDL no fígado, aumentando a captação de partículas com apoB-100.",
+    "Como os modelos de substituição são randomizados, os RR de 0,85 e 0,92 provam que reduzir gordura saturada diminui a mortalidade.",
+    "Se a troca por poli-insaturada baixa o LDL, toda queda de LDL obtida com dieta se traduz em menos eventos, como mostraram os ensaios curtos."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa. No modelo de substituição, o risco compara dietas com a mesma energia que diferem pela troca de 5% das calorias; um RR de 0,85 diz que essa troca se associou a 15% menos risco de morte, mas, como os próprios autores discutem, isso é compatível com a gordura saturada ser prejudicial, com a poli-insaturada ser benéfica, ou com as duas coisas. (B) Inverte o sentido: RR 1,31 é <b>aumento</b> de 31% no risco quando a proteína animal entra no lugar da gordura saturada, e o estudo não mediu apoB. (C) Inverte o mecanismo: a gordura saturada é que reduz a atividade dos receptores hepáticos de LDL; a poli-insaturada favorece a retirada do LDL do sangue, e menos receptores significariam menos captação, não mais. (D) Esses dados vêm de coortes observacionais, não de randomização; mostram associação. (E) A revisão discute justamente que quedas modestas de LDL obtidas com dieta nem sempre se traduziram em menos eventos nos ensaios.",
+   "releia": "Gordura saturada: “O que encontraram (resultados)”, parágrafo da substituição, e “O que os autores discutem”, parágrafo sobre o LDL; glossário (modelo de substituição, LDL e apoB)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Metodologia científica",
+   "banca": "EF referência · Metodologia científica",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-10-menno-gordura-saturada"
+   ],
+   "enunciado": "Um post afirma: “A ciência inocentou a gordura saturada: 19 de 32 revisões não acharam relação com doença do coração, e 72% delas tinham baixo risco de viés”. Sobre a revisão de revisões de 2026, sabe-se que: (1) os autores classificaram a conclusão de cada revisão como prejudicial, neutra, benéfica ou mista e contaram; (2) não mediram a sobreposição de estudos primários entre as revisões; (3) “neutra” significa associação sem significância estatística, como o RR de 1,08 (IC 95%: 1,00 a 1,17) para morte; (4) os ensaios randomizados duraram de meses a cerca de 9 anos; (5) o trabalho foi financiado em parte por uma organização dirigida por uma das coautoras. Qual é a crítica mais completa ao post?",
+   "alternativas": [
+    "A contagem trata revisões que repetem os mesmos estudos como evidências independentes, e IC como 1,00 a 1,17 não excluem dano pequeno; além disso, ensaios curtos e o conflito de interesses limitam a conclusão.",
+    "O post está correto, porque o baixo risco de viés em 72% das revisões garante que a ausência de associação seja prova de ausência de efeito.",
+    "O erro do post é só citar revisões observacionais; se contasse apenas os ensaios randomizados, ficaria provado que a gordura saturada aumenta a mortalidade.",
+    "A crítica principal é que a revisão deveria ter recalculado os 32 resultados numa meta-análise única; com isso, a sobreposição de estudos deixaria de ser um problema.",
+    "O conflito de interesses invalida todos os números da revisão, que devem ser descartados, e por isso o certo é concluir que a gordura saturada faz mal."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa porque junta os três problemas reais. Contar “votos” dá o mesmo peso a revisões pequenas e grandes e, sem medir a sobreposição, conta a mesma coorte várias vezes (os próprios autores avisam que 32 análises não são 32 evidências independentes). “Neutro” significa IC passando por 1; um IC de 1,00 a 1,17 é compatível com até 17% a mais de risco. Ensaios de no máximo ~9 anos não respondem sobre mortalidade de décadas, e o financiamento ligado a uma coautora é um conflito a pesar. (B) Baixo risco de viés não transforma “sem significância” em “sem efeito”. (C) Das 9 revisões de ensaios, nenhuma mostrou aumento de mortalidade; 3 mostraram menos eventos ao reduzir a gordura saturada. (D) Uma meta-análise única com estudos repetidos também contaria duas vezes os mesmos dados; o caminho seria tirar as duplicatas ou medir a sobreposição. (E) Conflito de interesses pede leitura cuidadosa e checagem, não descarte automático, e não autoriza a conclusão oposta.",
+   "releia": "Gordura saturada: ficha (sobreposição, estatística, financiamento) e “Limitações”."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Caso clínico (cadeia de causas)",
+   "banca": "Bahiana · Morfofuncional (cardiovascular)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-10-menno-musculacao-gestacao"
+   ],
+   "enunciado": "Uma aluna de 30 anos, na 30ª semana de gestação, liberada pelo obstetra, faz supino com halteres deitada em decúbito dorsal (de costas) num banco reto. Na terceira série, que dura mais por causa do descanso deitada entre as repetições, relata tontura e sensação de desmaio, que melhoram quando ela se vira de lado. Dado novo: na segunda metade da gestação, o útero aumentado pode comprimir a veia cava inferior quando a mulher fica de costas. Qual sequência explica o quadro?",
+   "alternativas": [
+    "Menor retorno venoso → menor volume diastólico final (pré-carga) → menor volume sistólico (Frank-Starling) → menor débito cardíaco e pressão arterial → menos fluxo cerebral.",
+    "Maior retorno venoso → maior estiramento dos ventrículos → aumento do volume sistólico → hipertensão arterial súbita → tontura por excesso de fluxo cerebral.",
+    "Compressão da veia cava → aumento da pós-carga do ventrículo esquerdo → bradicardia reflexa pelos barorreceptores → aumento da pressão arterial média.",
+    "Menor retorno venoso → maior pré-carga do ventrículo direito → maior débito cardíaco → vasodilatação cerebral reflexa → tontura por hiperfluxo.",
+    "Compressão da aorta abdominal → menor resistência vascular periférica → aumento do volume sistólico → queda da frequência cardíaca → síncope por bradicardia."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa. Com a veia cava inferior comprimida, chega menos sangue ao átrio direito (menor retorno venoso), o ventrículo enche menos (menor pré-carga) e, pelo mecanismo de Frank-Starling, ejeta menos sangue por batimento; o débito cardíaco (volume sistólico × frequência) e a pressão arterial caem, o cérebro recebe menos fluxo e surge a tontura. Virar de lado alivia a compressão. Os barorreceptores tendem a aumentar a frequência cardíaca para compensar. (B) e (D) invertem o primeiro elo: o retorno venoso cai, não sobe, e a pré-carga diminui. (C) A compressão é venosa; a pós-carga depende da resistência à ejeção (aorta e arteríolas), e o reflexo diante de pressão baixa é taquicardia, não bradicardia com pressão subindo. (E) Menor resistência periférica não aumentaria o volume sistólico nessa situação, e o problema central é a falta de enchimento. Por isso a aplicação do artigo sugere, na segunda metade da gestação, evitar longos períodos de costas e preferir banco inclinado ou exercícios sentados.",
+   "releia": "Musculação na gestação: “Aplicação prática” e glossário (compressão aortocava). Base: fisiologia cardiovascular (retorno venoso, pré-carga, Frank-Starling, barorreflexo)."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Fisioterapia na saúde da mulher (leitura de revisão)",
+   "banca": "Fisioterapia · Saúde da mulher",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-10-menno-musculacao-gestacao"
+   ],
+   "enunciado": "A revisão sobre treino de força na gestação conclui que programas de 12 semanas ou mais “melhoram significativamente” a qualidade de vida. Dados do próprio artigo:\n• 9 publicações de ensaios randomizados, 1.581 gestantes; 3 publicações analisam as mesmas 105 mulheres;\n• o maior ensaio tem 962 participantes (o texto diz que isso é 44% da amostra);\n• 7 dos 9 programas combinavam força e aeróbio;\n• não houve meta-análise;\n• no ensaio sueco, a qualidade de vida (SF-36) não diferiu entre os grupos; num norueguês, a dor lombar e pélvica também não.\nQual avaliação é a mais adequada?",
+   "alternativas": [
+    "A conclusão é mais forte que os dados: sem efeito combinado, com resultados mistos e programas quase sempre mistos, não dá para afirmar quanto o treino de força sozinho melhora a qualidade de vida; e 962 de 1.581 são cerca de 61%.",
+    "A conclusão é sólida, porque ensaios randomizados eliminam qualquer viés e 1.581 gestantes garantem poder estatístico, mesmo sem meta-análise.",
+    "O resultado nulo do ensaio sueco prova que o treino de força não muda a qualidade de vida das gestantes e anula os achados dos outros ensaios.",
+    "Como o maior ensaio representa 44% da amostra, ele pesa pouco, e o principal problema da revisão é ter incluído gestantes no primeiro trimestre.",
+    "A combinação com aeróbio é uma vantagem metodológica, porque permite atribuir com segurança cada efeito ao treino de força."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa. Sem meta-análise não há tamanho de efeito nem teste combinado, então “melhora significativa” é uma leitura geral de resultados que foram mistos (ensaios com e sem diferença). Como 7 dos 9 programas tinham aeróbio, não dá para separar o efeito da força. E a conta: 962 ÷ 1.581 ≈ 0,61, ou 61%, não 44%; um único ensaio domina a amostra (e, na prática, são 7 grupos diferentes de mulheres). (B) Randomização reduz confundimento, mas a própria revisão aponta falta de cegamento e problemas de randomização, que pesam em desfechos autorrelatados; somar participantes sem meta-análise não gera poder. (C) “Sem diferença significativa” num ensaio de 72 mulheres não prova ausência de efeito. (D) A conta está errada e só um ensaio começou no primeiro trimestre; a falta de dados nessa fase é uma limitação, não um excesso. (E) Misturar intervenções impede, e não permite, atribuir o efeito a uma delas.",
+   "releia": "Musculação na gestação: ficha (participantes, intervenção, estatística), “O que encontraram” e o parágrafo “Onde a conclusão vai além dos dados”."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Educação alimentar e nutricional (método de pesquisa)",
+   "banca": "Nutrição · Educação alimentar e nutricional",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-10-menno-influenciadores-nutricao"
+   ],
+   "enunciado": "No estudo sobre influenciadores de nutrição: os 100 influenciadores foram os de mais seguidores entre 162 contas elegíveis, vindas de indicações num questionário divulgado no Instagram da autora principal e de buscas por hashtag e no Google (83 eram dos EUA). De cada um, foram sorteados 10 posts de um ano. Cada post recebeu de 1 a 5 pontos em três critérios (total de 3 a 15), e escores de 7 ou menos foram chamados de desinformação. Resultado: 785 de 1.000 posts (78,5%); 315 (31,5%) com escore 3. Qual afirmação é correta?",
+   "alternativas": [
+    "O escore 3 corresponde à nota mínima nos três critérios; e 78,5% estimam a desinformação nesses 100 perfis escolhidos, não em todo o conteúdo de nutrição das redes.",
+    "Como os posts foram sorteados, o resultado estima que 78,5% de todo o conteúdo de nutrição publicado no Instagram e no TikTok é desinformação.",
+    "Sortear 10 posts por influenciador dá a cada conta um peso proporcional ao número de posts que ela publicou no ano, o que reflete o que o público vê.",
+    "Um escore 8 indica que o post teve nota máxima em um critério e mínima nos outros dois, por isso foi chamado de neutro.",
+    "Como só 24 dos 100 tinham formação verificável, o estudo demonstrou que a falta de formação causou a maior parte da desinformação."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa. Com 1 a 5 pontos em três critérios, o mínimo possível é 3 (nota 1 em todos), então 31,5% dos posts foram avaliados com a pior nota em tudo. O sorteio foi feito dentro dos perfis escolhidos, e os perfis vieram de indicação e busca (não de sorteio), com 83% dos EUA; logo, 78,5% descrevem esse grupo, não as redes inteiras. (B) Confunde o sorteio dos posts com representatividade de toda a plataforma. (C) É o contrário: 10 posts de cada conta dão o mesmo peso a quem postou 50 ou 2.000 vezes. (D) Um escore 8 pode surgir de várias combinações (por exemplo, 3 + 3 + 2 ou 4 + 2 + 2); 5 + 1 + 1 daria 7, não 8. (E) O estudo apenas descreveu as duas coisas; não testou associação entre formação e qualidade, e um estudo descritivo não demonstra causa.",
+   "releia": "Influenciadores: “Como fizeram (métodos)” (escolha dos influenciadores, coleta, nota de qualidade) e “Limitações”."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Questão de afirmativas (I, II e III)",
+   "banca": "ENADE · Leitura crítica",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-10-menno-influenciadores-nutricao",
+    "2026-12-08-menno-musculacao-telomeros",
+    "2026-12-07-menno-proteina-rins",
+    "2026-12-10-menno-gordura-saturada"
+   ],
+   "enunciado": "Um professor de Educação Física recebe três posts de alunos e quer classificá-los com os temas do estudo sobre influenciadores (alarmismo, “saudismo”, ideologia absolutista, informação insuficiente e venda de produtos), conferindo com os artigos do app.\nI. Post A: “Proteína acima de 2 g/kg destrói os rins: um estudo de 2026 mostrou a cistatina C subindo com 3,2 g/kg.” No estudo, a cistatina C subiu dentro do grupo de 3,2 g/kg, mas a diferença em relação ao grupo de 1,6 g/kg não foi significativa (p = 0,18), com 11 pessoas por grupo; o post é alarmista e confunde mudança dentro do grupo com diferença entre grupos.\nII. Post B: “Musculação dá 8 anos a mais de vida, comprovado.” No estudo dos telômeros, os 7,8 anos eram “anos de telômero” extrapolados para 180 min por semana num estudo transversal; o post transforma um marcador em expectativa de vida, um exagero típico, mas não chega a ser desinformação pelos critérios do estudo, porque cita um artigo real.\nIII. Post C: “Gordura saturada liberada: 19 de 32 revisões não acharam relação. Coma à vontade.” O post ignora que o achado mais consistente da revisão foi o benefício de trocar gordura saturada por poli-insaturada e transforma “sem associação significativa” numa regra absoluta.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "III, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 2,
+   "resposta": "I está correta: no estudo de proteína, o teste que importa (a interação, que compara as mudanças entre os grupos) deu p = 0,18 para a cistatina C, com só 11 pessoas por grupo; o estudo não confirma nem descarta um efeito pequeno, e “destrói os rins” é alarmismo. II está errada na conclusão: pelo estudo dos influenciadores, desinformação é afirmar algo que contraria o peso das evidências, independentemente de citar um artigo real; transformar “anos de envelhecimento no telômero” (marcador de leucócitos, extrapolado, estudo transversal) em “8 anos de vida comprovados” contraria o que o próprio estudo permite dizer, e citar um artigo verdadeiro de forma distorcida é justamente um dos padrões descritos (“informações deturpadas”). III está correta: a revisão concluiu que as recomendações se apoiam melhor na troca por poli-insaturada e no padrão alimentar; “coma à vontade” é absolutismo e ignora que “neutro” não é prova de ausência de efeito.",
+   "releia": "Influenciadores: “O que encontraram”, temas 1 e 3, e a definição de desinformação em “A pergunta”. Proteína e rins: “O que encontraram”. Telômeros: “O que os autores discutem”. Gordura saturada: “Conclusão”."
+  },
+  {
+   "id": "q7",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Caso tutorial e prescrição",
+   "banca": "Bahiana · Caso tutorial (discursiva)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-10-menno-musculacao-gestacao",
+    "2026-12-10-menno-influenciadores-nutricao",
+    "2026-12-10-menno-gordura-saturada"
+   ],
+   "enunciado": "Caso: Júlia, 31 anos, 16 semanas de gestação, faz musculação há 3 anos (3 vezes por semana) e foi liberada pelo obstetra para continuar treinando. Ela chega preocupada com dois posts de uma influenciadora com 2 milhões de seguidores: “Grávida não pode fazer agachamento nem pegar peso: você está colocando seu bebê em risco” e “Corte toda gordura saturada: é veneno para o coração do bebê”. A influenciadora vende um “protocolo de gestação limpa”.\nResponda:\na) Com base na revisão sobre treino de força na gestação, proponha a estrutura do programa de Júlia para as próximas semanas (frequência, duração da sessão, tipo de treino, intensidade e como controlá-la, ênfases) e diga dois pontos que a revisão NÃO permite afirmar.\nb) Proponha um ajuste para depois da 20ª semana e justifique-o pela fisiologia cardiovascular.\nc) Usando o estudo sobre influenciadores, identifique nos posts pelo menos três padrões de desinformação e escreva uma resposta curta e respeitosa para Júlia.\nd) Sobre a gordura saturada, diga o que a revisão de 2026 apoia e qual é o limite da sua atuação profissional nesse ponto.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\na) Programa supervisionado com treino de força 2 a 3 vezes por semana (a revisão propõe pelo menos 1 a 2 sessões de força), sessões de cerca de 50 a 60 min com aquecimento, parte principal e volta à calma; circuito com exercícios globais de membros inferiores e superiores (agachamento, avanço, dobradiça de quadril ou terra, remada, desenvolvimento, flexão adaptada), mais core e assoalho pélvico; intensidade moderada controlada pela escala de Borg (6 a 20), em torno de 12 a 14 (“um pouco difícil”), ajustando pela percepção de esforço e pelos sintomas; manter também o aeróbio recomendado. Pontos que a revisão não permite afirmar (dois entre): o efeito do treino de força isolado (7 de 9 programas tinham aeróbio); o tamanho do efeito na qualidade de vida (sem meta-análise e com resultados mistos); a segurança de cargas altas ou máximas (nenhum ensaio testou); efeitos no primeiro trimestre (só um ensaio); efeitos em gestantes com doenças ou obesidade.\nb) Evitar ficar muito tempo deitada de costas (trocar supino reto por inclinado, exercícios sentados ou de lado). Justificativa: o útero comprime a veia cava inferior → menor retorno venoso → menor pré-carga → menor volume sistólico (Frank-Starling) → menor débito cardíaco e pressão → tontura ou mal-estar. Também vale citar observar sinais de alerta (sangramento, dor, tontura, contrações) e interromper e encaminhar.\nc) Padrões (três entre): alarmismo (“colocando seu bebê em risco”, “veneno”); ideologia absolutista (“não pode”, “corte toda”); “saudismo”/moralização (culpa pela escolha); venda de produto sem transparência (“protocolo de gestação limpa”); informação insuficiente (nenhuma evidência citada). Resposta sugerida: acolher a preocupação, explicar que ensaios randomizados com gestantes saudáveis usaram exercícios como agachamento e levantamento com supervisão e intensidade moderada, sem efeitos negativos relatados, que o obstetra a liberou e que o treino será ajustado semana a semana.\nd) A revisão não sustenta “veneno”: a maioria das análises não achou associação significativa entre gordura saturada e doença cardiovascular, e o resultado mais consistente é que trocar gordura saturada por poli-insaturada (azeite, óleos vegetais, castanhas, peixes) se associa a menos risco, dentro de um padrão alimentar saudável; também não sustenta “coma à vontade”. Limite: a revisão é de adultos em geral (excluiu gestantes) e plano alimentar na gestação é atribuição do nutricionista e da equipe de pré-natal; o profissional de Educação Física orienta de forma geral e encaminha.",
+   "releia": "Musculação na gestação: “O que encontraram”, “O que os autores discutem” e “Aplicação prática”. Influenciadores: os cinco temas em “O que encontraram”. Gordura saturada: “Conclusão” e ficha (o que entrou)."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Epidemiologia clínica (tempo de seguimento)",
+   "banca": "Medicina · Epidemiologia clínica",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-10-menno-gordura-saturada",
+    "2026-12-07-menno-massa-muscular-mortalidade"
+   ],
+   "enunciado": "Compare dois resultados do app:\n• Gordura saturada (revisão Cochrane de 2020, 15 ensaios randomizados de 2 a 9 anos, média de 4,7 anos): reduzir gordura saturada → eventos cardiovasculares RR 0,83 (IC 95%: 0,70 a 0,98); morte cardiovascular RR 0,95 (0,80 a 1,12); morte por qualquer causa RR 0,96 (0,90 a 1,03).\n• Massa muscular e mortalidade (49 coortes): morte cardiovascular na categoria de menor massa muscular, RR 7,62 em estudos com menos de 5 anos de seguimento e 1,02 em estudos com 10 anos ou mais.\nQual afirmação interpreta corretamente o papel do tempo de seguimento nos dois casos?",
+   "alternativas": [
+    "Nos ensaios curtos, a falta de efeito na mortalidade pode refletir pouco tempo para mortes evitadas aparecerem; nas coortes curtas, o RR alto pode refletir doença já presente reduzindo o músculo (causalidade reversa).",
+    "Nos dois casos, seguimento curto subestima o efeito real, então o risco verdadeiro da pouca massa muscular é maior que 7,62.",
+    "Os ensaios provam que reduzir gordura saturada não muda a mortalidade, porque os intervalos de confiança das mortes incluem 1 em seguimentos de até 9 anos.",
+    "Nas coortes, o RR de 1,02 com 10 anos ou mais prova que ter pouca massa muscular protege o coração a longo prazo.",
+    "Como o RR de eventos (0,83) foi significativo, a morte cardiovascular também caiu 17%, e a diferença de IC é só um problema de arredondamento."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa. No ensaio randomizado, a mudança de dieta precisa de tempo para alterar a aterosclerose e, depois, a mortalidade; com média de 4,7 anos, um IC de 0,80 a 1,12 para morte cardiovascular é compatível com benefício, nada ou pequeno dano, então mostra ausência de evidência de efeito, não evidência de ausência. Nas coortes, o efeito é o oposto: quem já tem uma doença ainda não diagnosticada perde músculo e morre pouco depois, o que infla o RR nos seguimentos curtos (7,62) e some nos longos (1,02). (B) Nas coortes, o seguimento curto inflou o RR, não o subestimou. (C) IC que inclui 1 não prova ausência de efeito; os autores lembram que ensaios curtos dão pouco tempo para diferenças aparecerem. (D) RR de 1,02 com IC passando por 1 indica ausência de associação clara, não proteção. (E) Eventos e mortes são desfechos diferentes; o composto de eventos inclui casos não fatais, e o RR de morte (0,95) tem IC que inclui 1, então não dá para afirmar queda de 17% nas mortes.",
+   "releia": "Gordura saturada: “O que encontraram”, parágrafo dos ensaios randomizados, e “O que os autores discutem”. Massa muscular e mortalidade: “O que encontraram”, análise por tempo de seguimento."
+  }
+ ]
+}
