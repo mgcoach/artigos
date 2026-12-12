@@ -1,6 +1,56 @@
 {
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-12",
  "edicoes": [
+  {
+   "id": "2026-12-12",
+   "numero": 5,
+   "data": "2026-12-12",
+   "titulo": "Edição nº 5",
+   "chamada": "O que de fato previne lesão de isquiotibiais no futebol, o que o treino faz com os fascículos musculares e se a proteína vegetal estimula o músculo como a animal",
+   "dica": "Meta-análise em rede: o ranking não é o resultado",
+   "questoes": 12,
+   "artigos": [
+    {
+     "id": "2026-12-12-isquiotibiais-prevencao-futebol",
+     "area": "cinesiologia",
+     "titulo": "Comparação da eficácia de programas de exercício para prevenir lesões de isquiotibiais em jogadores de futebol: revisão sistemática e meta-análise em rede",
+     "umaLinha": "Juntando 11 ensaios randomizados com 9.282 jogadores de futebol, o aquecimento FIFA 11+ foi o único programa que reduziu de forma significativa as lesões de isquiotibiais por hora de exposição (cerca de 45% menos que o treino habitual). O nórdico teve estimativa favorável, mas muito imprecisa, e a certeza de toda a evidência é baixa ou muito baixa.",
+     "nota": "Moderada (certeza GRADE baixa a muito baixa)",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "Sports Medicine – Open",
+     "ano": 2026,
+     "doi": "10.1186/s40798-026-01087-w",
+     "tipo": "Revisão sistemática com meta-análise em rede de ensaios randomizados (11 ensaios)"
+    },
+    {
+     "id": "2026-12-12-geometria-fasciculos",
+     "area": "biomecanica",
+     "titulo": "Efeitos do treino físico na geometria dos fascículos musculares na saúde e na doença: revisão sistemática com meta-análises",
+     "umaLinha": "Em 66 ensaios randomizados com 2.090 pessoas, o treino físico aumentou um pouco o comprimento e o ângulo dos fascículos musculares (efeito pequeno, g ≈ 0,45). O treino de força foi o que mais alongou os fascículos, o tipo de contração (excêntrica ou concêntrica) não fez diferença no comprimento, e o alongamento não mudou nem o comprimento nem o ângulo. Parte do efeito pode vir do jeito de medir no ultrassom.",
+     "nota": "Moderada",
+     "nivel": 2,
+     "minutos": 14,
+     "revista": "Journal of Cachexia, Sarcopenia and Muscle",
+     "ano": 2026,
+     "doi": "10.1002/jcsm.70451",
+     "tipo": "Revisão sistemática com meta-análises de ensaios randomizados controlados (66 ensaios)"
+    },
+    {
+     "id": "2026-12-12-fontes-proteina-sintese",
+     "area": "bioquimica",
+     "titulo": "Efeito de diferentes fontes de proteína na síntese de proteína muscular logo após o treino de força: revisão sistemática com meta-análises em rede padrão e de dose–resposta",
+     "umaLinha": "Em 51 estudos com biópsia muscular, proteínas animais (soro do leite, ovo inteiro) e não animais (ervilha e micoproteína, que vem de um fungo) ficaram no topo do ranking para estimular a síntese de proteína muscular nas horas depois de uma sessão de treino, mas só o soro do leite teve efeito estatisticamente claro. As vegetais só apareceram entre as melhores em doses um pouco maiores (25 g, contra 18 a 20 g das animais).",
+     "nota": "Moderada (certeza GRADE baixa a moderada)",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "Journal of the International Society of Sports Nutrition",
+     "ano": 2026,
+     "doi": "10.1080/15502783.2026.2740224",
+     "tipo": "Revisão sistemática com meta-análise em rede (padrão e de dose–resposta) de ensaios randomizados e cruzados (51 estudos)"
+    }
+   ]
+  },
   {
    "id": "2026-12-05",
    "numero": 4,

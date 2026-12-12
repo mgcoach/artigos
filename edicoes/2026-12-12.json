@@ -1,0 +1,828 @@
+{
+ "id": "2026-12-12",
+ "numero": 5,
+ "data": "2026-12-12",
+ "titulo": "Edição nº 5",
+ "chamada": "O que de fato previne lesão de isquiotibiais no futebol, o que o treino faz com os fascículos musculares e se a proteína vegetal estimula o músculo como a animal",
+ "dica": {
+  "titulo": "Meta-análise em rede: o ranking não é o resultado",
+  "texto": [
+   "Duas revisões desta edição usam <b>meta-análise em rede</b>. Ela resolve um problema comum: quase ninguém testa A contra B diretamente, mas muitos testam A contra o controle e B contra o controle. Com esses dois lados, a rede calcula uma comparação <b>indireta</b> de A com B. Quando há também ensaios A × B, ela junta a evidência direta e a indireta.",
+   "Isso só vale se a <b>transitividade</b> for razoável: os estudos de A e os de B precisam ser parecidos em tudo que muda o efeito (idade, nível, dose, definição do desfecho). Se A foi testado em crianças e B em veteranos, a comparação indireta mistura programa com população. Quando a rede tem “triângulos” fechados, dá para conferir se a evidência direta e a indireta concordam (<b>inconsistência</b>); numa rede em estrela, como a dos isquiotibiais, isso nem pode ser testado.",
+   "O resultado mais chamativo é o <b>ranking</b> (P-score ou SUCRA, de 0 a 1). Ele diz onde o tratamento provavelmente fica na fila, mas não quanto ele funciona nem com quanta evidência. Um tratamento com um único estudo e um intervalo enorme pode ficar em 1º ou 2º lugar justamente porque a incerteza deixa espaço para um efeito grande.",
+   "Ordem para ler: primeiro o efeito de cada tratamento contra o controle, com o intervalo de confiança; depois quantos estudos sustentam cada nó; depois a certeza (GRADE ou CINeMA); só no fim o ranking. Exercício desta semana: compare o FIFA 11+ Kids (2º lugar, 1 ensaio, IRR de 0,08 a 2,32) com o FIFA 11+ (1º, 4 ensaios), e o soro nativo (1º, 1 braço) com o soro comum (5º, 37 braços, o único com efeito claro)."
+  ]
+ },
+ "artigos": [
+  {
+   "id": "2026-12-12-isquiotibiais-prevencao-futebol",
+   "area": "cinesiologia",
+   "titulo": "Comparação da eficácia de programas de exercício para prevenir lesões de isquiotibiais em jogadores de futebol: revisão sistemática e meta-análise em rede",
+   "original": "Comparative Effectiveness of Exercise Interventions for Hamstring Injury Prevention in Football Players: A Systematic Review and Network Meta-analysis",
+   "autores": "Hong B, Hong X, Lin H, Yang Z, Feng J",
+   "revista": "Sports Medicine – Open",
+   "ano": 2026,
+   "ref": "12(1)",
+   "doi": "10.1186/s40798-026-01087-w",
+   "pmid": "42742879",
+   "pmc": "PMC13578199",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Revisão sistemática com meta-análise em rede de ensaios randomizados (11 ensaios)",
+   "minutos": 13,
+   "nota": "Moderada (certeza GRADE baixa a muito baixa)",
+   "nivel": 2,
+   "umaLinha": "Juntando 11 ensaios randomizados com 9.282 jogadores de futebol, o aquecimento FIFA 11+ foi o único programa que reduziu de forma significativa as lesões de isquiotibiais por hora de exposição (cerca de 45% menos que o treino habitual). O nórdico teve estimativa favorável, mas muito imprecisa, e a certeza de toda a evidência é baixa ou muito baixa.",
+   "porque": "A lesão de isquiotibiais é a lesão muscular que mais tira jogador de campo, e ela acontece no fim da fase de balanço da corrida (a mesma fase que você estudou na marcha), quando a cabeça longa do bíceps femoral, músculo biarticular, está no maior comprimento e freia a perna. O artigo compara programas que nunca foram testados lado a lado (nórdico, FIFA 11+, saltos) usando uma ferramenta que você vai ver cada vez mais: a meta-análise em rede. Também complementa o artigo da Edição nº 2 (nórdico × flexora) e a revisão sobre alongamento e lesões dos indicados pelo Menno.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise em rede (modelo de efeitos aleatórios), seguindo o PRISMA. Busca em PubMed, Cochrane, Embase e Web of Science até 5 de janeiro de 2026. Só entraram ensaios randomizados (por pessoa ou por time) com jogadores de futebol."
+    ],
+    [
+     "Participantes",
+     "11 ensaios publicados de 2008 a 2023, com 9.282 jogadores: 9 ensaios com homens e 2 com mulheres; de crianças de 7 a 13 anos até veteranos com cerca de 45 anos."
+    ],
+    [
+     "Programas comparados",
+     "Nórdico (3 ensaios), FIFA 11+ (4), FIFA 11 (2), FIFA 11+ Kids (1), programa de saltos em corrida (<i>bounding</i>, 1) e treino habitual (o grupo controle de todos)."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no PROSPERO (CRD420251243576). Os autores corrigem no texto um erro do protocolo (o programa estatístico citado não foi o usado)."
+    ],
+    [
+     "Seleção e extração",
+     "✓ Triagem e extração feitas por dois revisores independentes, com um terceiro para desempatar."
+    ],
+    [
+     "Risco de viés",
+     "✓ Avaliado com RoB 2: nenhum ensaio com risco baixo, 8 com algumas preocupações e 3 com risco alto (problemas mais comuns: randomização, dados perdidos e desvios da intervenção)."
+    ],
+    [
+     "Certeza da evidência",
+     "✓ Avaliada com GRADE/CINeMA: baixa para FIFA 11+ e FIFA 11 contra o treino habitual; muito baixa para nórdico, FIFA 11+ Kids e saltos."
+    ],
+    [
+     "Estatística",
+     "✓ Razão de taxas de incidência (IRR) com intervalo de confiança de 95%, que leva em conta as horas de exposição; heterogeneidade (I²), análises de sensibilidade (sem o ensaio com veteranos; só com a definição de lesão por tempo perdido), análise retirando um estudo de cada vez, funil e teste de Egger. ✗ A rede é em estrela (sem nenhuma comparação direta entre dois programas), então a inconsistência entre evidência direta e indireta não pôde ser testada."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ Na tabela dos estudos, as horas de exposição de dois ensaios (Steffen 2008 e van de Hoef 2019) são idênticas, e dois ensaios (van Beijsterveldt 2012 e Hammes 2014) têm cerca de 10 a 12 lesões por 1.000 horas, contra menos de 2 por 1.000 horas nos outros nove, o que sugere que podem ter sido contadas todas as lesões, não só as de isquiotibiais. Não consegui conferir nos estudos originais."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflito de interesses no texto disponível no PMC; confira no PDF da revista."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "0,55 (0,31–0,98)",
+     "l": "IRR do FIFA 11+ contra o treino habitual: cerca de 45% menos lesões de isquiotibiais por hora de exposição"
+    },
+    {
+     "v": "0,78 (0,34–1,78)",
+     "l": "IRR do nórdico contra o treino habitual: favorável, mas o intervalo vai de grande redução a aumento do risco"
+    },
+    {
+     "v": "9.282",
+     "l": "jogadores em 11 ensaios randomizados, de crianças a veteranos"
+    },
+    {
+     "v": "72% → 27%",
+     "l": "heterogeneidade (I²) da análise principal e depois de retirar o ensaio com veteranos de cerca de 45 anos"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "A lesão por estiramento dos isquiotibiais é uma das mais frequentes do futebol e uma das que mais afastam o atleta. Mesmo com a popularização dos programas de prevenção, os registros de longo prazo do futebol de elite não mostram queda consistente dessas lesões.",
+      "A maioria acontece em ações de alta velocidade, como o sprint. Estudos de coorte mostram que fascículos curtos da cabeça longa do bíceps femoral e pouca força excêntrica dos flexores do joelho aumentam várias vezes o risco. Como os dois fatores mudam com treino, faz sentido prevenir com exercício.",
+      "Há dois caminhos principais. O <b>nórdico</b> é um exercício específico, de força excêntrica dos flexores do joelho, e tem os melhores ensaios isolados (alguns mostram metade das lesões ou menos). O <b>FIFA 11+</b> é um aquecimento completo para o time, com corrida, força, equilíbrio, controle de tronco e quadril, saltos e aterrissagens. Existem ainda o FIFA 11 (versão anterior), o FIFA 11+ Kids (para crianças) e um programa de saltos em corrida.",
+      "O problema: quase nenhum ensaio comparou esses programas entre si; cada um foi comparado com o treino habitual. A pergunta dos autores foi qual programa reduz mais as lesões de isquiotibiais por hora de exposição, usando uma meta-análise em rede, que estima comparações indiretas a partir desse controle comum."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Buscaram em quatro bases de dados ensaios randomizados com jogadores de futebol de qualquer idade, sexo e nível, que testassem um programa de exercício para prevenir lesão de isquiotibiais contra um grupo controle e informassem o número de lesões e as horas de exposição (treinos e jogos). Lesão foi definida, idealmente, como a que impede o atleta de participar do treino ou jogo seguinte (definição por tempo perdido).",
+      "Dois revisores selecionaram os estudos e extraíram os dados de forma independente. O risco de viés foi avaliado com o RoB 2, e a certeza de cada comparação com uma adaptação do GRADE para redes (CINeMA), que olha viés, imprecisão, heterogeneidade, evidência indireta e viés de publicação.",
+      "Cada programa virou um <b>nó</b> da rede. O efeito foi a <b>razão de taxas de incidência</b> (IRR): a taxa de lesão por hora no programa dividida pela taxa no treino habitual. IRR abaixo de 1 favorece o programa. Os programas foram ordenados pelo <b>P-score</b>, que vai de 0 a 1 e resume a chance de um programa estar entre os melhores.",
+      "Fizeram ainda análises exploratórias só com homens e por faixa etária, e análises de sensibilidade: sem o ensaio com veteranos (média de idade perto dos 45 anos) e só com os estudos que usaram a definição de lesão por tempo perdido."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Estudos:</b> de 654 registros, 68 foram lidos por completo e 11 ensaios entraram. A rede ficou em estrela: todos os programas foram comparados só com o treino habitual, nunca entre si.",
+      "<b>Efeitos contra o treino habitual:</b> FIFA 11+ IRR 0,55 (IC 95% 0,31 a 0,98), o único significativo; FIFA 11+ Kids 0,43 (0,08 a 2,32), favorável mas muito impreciso (um só ensaio, com crianças); nórdico 0,78 (0,34 a 1,78), favorável e não significativo; FIFA 11 0,99 (0,82 a 1,19) e saltos 1,18 (0,70 a 1,99), sem benefício claro.",
+      "<b>Ranking (P-score):</b> FIFA 11+ 0,84; FIFA 11+ Kids 0,78; nórdico 0,56; treino habitual 0,34; FIFA 11 0,27; saltos 0,21. A heterogeneidade entre os estudos foi alta (I² = 72%).",
+      "<b>Subgrupos:</b> só com homens, o FIFA 11+ continuou significativo (IRR 0,56; 0,34 a 0,91). Em crianças e adolescentes, o FIFA 11 foi o único significativo (0,38; 0,20 a 0,76); em adultos, nenhum programa foi significativo, e o FIFA 11+ teve a melhor estimativa (0,60; 0,22 a 1,64).",
+      "<b>Sensibilidade:</b> sem o ensaio com veteranos, o FIFA 11+ ficou mais forte (IRR 0,43; 0,30 a 0,64) e a heterogeneidade caiu para 27%. Só com a definição de lesão por tempo perdido, o FIFA 11+ continuou favorável, mas deixou de ser significativo (0,65; 0,37 a 1,12), e o nórdico ficou em 1,32 (0,71 a 2,48). O funil e o teste de Egger não mostraram assimetria (p = 0,34), mas com só 11 estudos isso diz pouco."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O resultado do FIFA 11+ deve ser lido como um sinal médio, ajustado pela exposição, e não como prova de que ele é superior ao nórdico: as duas estratégias nunca foram comparadas diretamente. A vantagem pode vir do formato (o time todo faz, como aquecimento padronizado) e não de um mecanismo melhor.",
+      "Eles retomam o mecanismo da lesão: no fim do balanço da corrida, o quadril está flexionado e o joelho estendendo, e os isquiotibiais trabalham excentricamente para frear a perna. A cabeça longa do bíceps femoral, biarticular, é a mais lesionada, e a tensão pode se concentrar perto da junção musculotendínea e da aponeurose proximal. O controle de tronco e pelve também pode mudar a carga sobre os isquiotibiais, o que justificaria programas com equilíbrio, desaceleração e aterrissagem.",
+      "A posição do nórdico no ranking não significa que ele seja fraco. Ele age em força excêntrica e na arquitetura do músculo, e pode ajudar mais quem tem lesão prévia, pouca força excêntrica, fascículos curtos ou mecânica de sprint de risco. Como os ensaios aplicaram o programa no time todo, sem separar esses atletas, um benefício nesse grupo pode ter sido diluído. A adesão também pesou: um dos ensaios com nórdico teve adesão baixa, e no FIFA 11+ quem usou mais o programa teve menos lesões.",
+      "Os autores sugerem, como hipótese ainda não testada, uma estratégia em camadas: o FIFA 11+ para todos e o nórdico progressivo para os atletas de maior risco."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Na rede disponível, o FIFA 11+ foi o programa com o sinal mais consistente de redução das lesões de isquiotibiais por hora de exposição. Como a certeza é baixa ou muito baixa, a rede não tem comparações diretas e os estudos são muito diferentes entre si, o ranking é um resumo provável para populações, não uma prescrição definitiva. Faltam ensaios que comparem os programas cara a cara, com boa descrição de dose e adesão."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Rede em estrela: todas as comparações entre programas são indiretas, passando pelo treino habitual, e dependem de os estudos serem comparáveis (transitividade), o que é duvidoso com populações de crianças a veteranos.",
+    "Vários programas têm um ou dois ensaios só (FIFA 11+ Kids e saltos com um cada). Um P-score alto nesses casos reflete incerteza, não superioridade.",
+    "Heterogeneidade alta (I² 72%) e resultados que mudam conforme os estudos incluídos: o FIFA 11+ deixa de ser significativo quando só entram estudos com a definição de lesão por tempo perdido.",
+    "Nenhum ensaio teve risco de viés baixo, e só 2 estudaram mulheres, com programas diferentes; os resultados não valem automaticamente para o futebol feminino.",
+    "Os ensaios não mediram os mecanismos (força excêntrica, comprimento dos fascículos, mecânica do sprint) nem separaram os atletas de maior risco.",
+    "Possíveis erros de extração na tabela dos estudos (horas de exposição repetidas entre dois ensaios e taxas de lesão muito altas em dois outros), que não consegui conferir nos originais.",
+    "Não consegui ler as declarações de financiamento e conflitos no texto disponível."
+   ],
+   "aplicacao": [
+    "Num time, um aquecimento estruturado como o FIFA 11+, feito 2 a 3 vezes por semana como nos ensaios, é a base com o sinal mais consistente. O que mais pesa é a adesão: um programa bom feito de vez em quando não protege.",
+    "Não abandone o nórdico por causa deste ranking. O intervalo do nórdico vai de 66% menos a 78% mais lesões: é falta de precisão, não prova de que não funciona. Ele faz mais sentido como reforço para quem já se lesionou ou tem pouca força excêntrica dos flexores do joelho.",
+    "Para alunos de musculação que correm ou jogam, combine o nórdico com a flexora com o quadril flexionado, de forma progressiva: a Edição nº 2 mostrou que eles fazem crescer partes diferentes dos isquiotibiais (e lá o stiff aparece como sugestão para a cabeça longa, embora não tenha sido testado).",
+    "Se você trabalha com um time, registre lesões e horas de treino e jogo: só assim dá para calcular a taxa por 1.000 horas e saber se o programa está funcionando."
+   ],
+   "glossario": [
+    [
+     "Meta-análise em rede",
+     "Meta-análise que junta comparações diretas (A × controle, B × controle) para estimar também comparações que nunca foram testadas (A × B), de forma indireta."
+    ],
+    [
+     "Comparação indireta",
+     "Estimativa de A × B calculada a partir de A × C e B × C, quando não há ensaio comparando A com B diretamente."
+    ],
+    [
+     "Transitividade",
+     "Suposição de que os estudos de cada comparação são parecidos o bastante (idade, nível, definição de lesão) para que a comparação indireta seja justa."
+    ],
+    [
+     "Rede em estrela",
+     "Rede em que todos os tratamentos se ligam só ao controle, sem comparações diretas entre eles. Não permite testar se a evidência direta e a indireta concordam."
+    ],
+    [
+     "Razão de taxas de incidência (IRR)",
+     "Taxa de lesão por hora de exposição no programa dividida pela do controle. 0,55 significa 45% menos lesões por hora."
+    ],
+    [
+     "Exposição",
+     "Total de horas de treino e jogo do grupo. Dividir lesões por exposição corrige grupos que jogaram mais ou menos."
+    ],
+    [
+     "P-score",
+     "Número de 0 a 1 que resume a chance de um tratamento estar entre os melhores da rede. Não diz o tamanho do efeito nem quanta evidência há."
+    ],
+    [
+     "Heterogeneidade (I²)",
+     "Parte da variação entre os estudos que vai além do acaso. Por volta de 25%, 50% e 75% é lida como baixa, moderada e substancial; aqui foi 72%, perto de substancial."
+    ],
+    [
+     "FIFA 11+",
+     "Aquecimento de cerca de 20 minutos para o time inteiro, com corrida, força (inclusive nórdico), equilíbrio, saltos e mudanças de direção."
+    ],
+    [
+     "Nórdico",
+     "Exercício em que a pessoa, ajoelhada e com os tornozelos presos, deixa o tronco cair à frente freando com os flexores do joelho."
+    ],
+    [
+     "Lesão por tempo perdido",
+     "Lesão que impede o atleta de participar do treino ou jogo seguinte. Definições mais amplas (qualquer queixa) contam mais lesões."
+    ],
+    [
+     "Balanço terminal",
+     "Final da fase de balanço da marcha ou da corrida: o joelho estende e o quadril está flexionado antes de o pé tocar o chão. Os isquiotibiais freiam a perna nesse momento."
+    ]
+   ],
+   "perguntas": [
+    "Por que um P-score alto não basta para recomendar um programa? Compare o FIFA 11+ (4 ensaios) com o FIFA 11+ Kids (1 ensaio).",
+    "O nórdico teve IRR de 0,78 com intervalo de 0,34 a 1,78. Que tipo de estudo resolveria a dúvida entre nórdico e FIFA 11+?",
+    "Por que tirar o ensaio com veteranos de 45 anos mudou tanto a heterogeneidade? O que isso diz sobre transitividade?"
+   ]
+  },
+  {
+   "id": "2026-12-12-geometria-fasciculos",
+   "area": "biomecanica",
+   "titulo": "Efeitos do treino físico na geometria dos fascículos musculares na saúde e na doença: revisão sistemática com meta-análises",
+   "original": "Effects of Exercise Training on Fascicle Geometry in Health and Disease: A Systematic Review With Meta-Analyses",
+   "autores": "Hortobágyi T, Blazevich AJ, Emam MA, La Greca S, Kovács B, Csizmadia B, Ye J, Jandova T, Vetrovsky T",
+   "revista": "Journal of Cachexia, Sarcopenia and Muscle",
+   "ano": 2026,
+   "ref": "17(6): e70451",
+   "doi": "10.1002/jcsm.70451",
+   "pmid": "43139663",
+   "pmc": "PMC13838652",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Revisão sistemática com meta-análises de ensaios randomizados controlados (66 ensaios)",
+   "minutos": 14,
+   "nota": "Moderada",
+   "nivel": 2,
+   "umaLinha": "Em 66 ensaios randomizados com 2.090 pessoas, o treino físico aumentou um pouco o comprimento e o ângulo dos fascículos musculares (efeito pequeno, g ≈ 0,45). O treino de força foi o que mais alongou os fascículos, o tipo de contração (excêntrica ou concêntrica) não fez diferença no comprimento, e o alongamento não mudou nem o comprimento nem o ângulo. Parte do efeito pode vir do jeito de medir no ultrassom.",
+   "porque": "A arquitetura do músculo é o elo entre a histologia que você estudou (fibra, sarcômero, perimísio) e a biomecânica: fascículos mais longos têm mais sarcômeros em série e encurtam mais rápido; fascículos mais inclinados (penados) permitem mais fibras em paralelo e mais força. Circulam muitas ideias prontas, como “excêntrico alonga o fascículo” e “alongamento adiciona sarcômeros”. Esta revisão, só com ensaios randomizados com grupo controle, testa essas ideias e ainda mostra como o método de medida pode inflar resultados.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análises, seguindo o PRISMA. Busca em Medline, Web of Science, Scopus e Cinahl até 1º de março de 2026. Só ensaios randomizados com grupo controle; ensaios cruzados foram excluídos (a adaptação estrutural passaria de um período para o outro)."
+    ],
+    [
+     "Participantes",
+     "66 ensaios, 2.090 pessoas (30% mulheres, média de 36 anos): 46 ensaios com adultos jovens saudáveis, 15 com idosos saudáveis, 4 com pessoas após AVC e 1 com esclerose múltipla."
+    ],
+    [
+     "Intervenções",
+     "Treino de força e potência, alongamento, aeróbio e outros (pliometria, dança, vibração), por pelo menos 3 semanas e 2 vezes por semana. Mediana de 8 semanas e 24 sessões."
+    ],
+    [
+     "Registro prévio",
+     "✓ PROSPERO (CRD420251180974). Os autores avisam que as meta-regressões multivariáveis não estavam no registro e devem ser vistas como exploratórias."
+    ],
+    [
+     "Seleção e risco de viés",
+     "✓ Triagem, extração e RoB 2 feitos em dupla. 4 ensaios com risco baixo, 53 com algumas preocupações e 9 com risco alto."
+    ],
+    [
+     "Estatística",
+     "✓ Tamanho de efeito g de Hedges calculado a partir das mudanças (intervenção menos controle), efeitos aleatórios com variância robusta (vários desfechos do mesmo estudo), intervalo de confiança e intervalo de predição, análise de casos influentes, sensibilidade com outra correlação pré-pós e teste de Egger. ✗ Não houve avaliação da certeza pelo GRADE."
+    ],
+    [
+     "Viés de publicação",
+     "⚠ Efeito de estudos pequenos nos dois desfechos (Egger: p < 0,001 no comprimento e p = 0,003 no ângulo), que pode ser viés de publicação ou heterogeneidade."
+    ],
+    [
+     "Financiamento e conflitos",
+     "✓ Financiamento acadêmico (Universidade Semmelweis, fundo nacional de pesquisa da Hungria, Fundo Internacional de Visegrád e Universidade Charles), sem papel dos financiadores no estudo. Os autores declaram não ter conflitos de interesse."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "g = 0,45 (0,30–0,60)",
+     "l": "aumento do comprimento do fascículo com o treino, contra o controle (55 estudos, 1.620 pessoas)"
+    },
+    {
+     "v": "g = 0,47 (0,29–0,66)",
+     "l": "aumento do ângulo de penação com o treino, contra o controle (58 estudos, 1.677 pessoas)"
+    },
+    {
+     "v": "0,63 × 0,17",
+     "l": "comprimento do fascículo: treino de força × alongamento (o do alongamento não foi significativo)"
+    },
+    {
+     "v": "−0,56 a 1,46",
+     "l": "intervalo de predição do comprimento: o que um estudo novo pode encontrar, de nenhum efeito a efeito grande"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "O fascículo é um feixe de fibras musculares envolvido pelo perimísio. Seu <b>comprimento</b> serve como estimativa do número de sarcômeros em série; seu <b>ângulo</b> (ângulo de penação) é a inclinação em relação à aponeurose, onde as fibras se prendem. Para o mesmo volume, músculos de fascículos longos e pouco penados favorecem a velocidade; músculos de fascículos curtos e mais penados favorecem a força, porque cabem mais fibras em paralelo (maior área de secção transversa fisiológica).",
+      "Estudos transversais citados pelos autores associam o envelhecimento a fascículos mais curtos e ângulos menores (embora os dados descritivos da própria revisão não confirmem fascículos mais curtos no vasto lateral dos idosos), e que doenças neurológicas também mexem nessa arquitetura. Treino, destreino, alongamento e imobilização mudam a geometria do fascículo, mas as revisões anteriores tinham falhas: estudos sem grupo controle, uma só modalidade ou um só músculo, e efeitos calculados dentro do grupo, o que infla o resultado.",
+      "Os autores perguntaram: quanto o treino muda o comprimento e o ângulo dos fascículos, e isso depende do tipo de treino, do tipo de contração, da dose, do músculo, da idade, da saúde e do jeito de medir no ultrassom?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Incluíram ensaios randomizados com grupo controle (passivo ou ativo) em adultos saudáveis, jovens e idosos, e em pessoas com esclerose múltipla, Parkinson ou AVC. Para reduzir a variação, usaram, em cada estudo, a medida com a posição articular e o local do transdutor mais comuns (no quadríceps e no tríceps sural, o meio do músculo).",
+      "Registraram detalhes de medida que importam no ultrassom. Quando menos de 80% do fascículo cabe na imagem, o resto é <b>extrapolado</b> por cálculo, o que é comum no quadríceps e nos isquiotibiais (fascículos de 7 a 11 cm, maiores que a janela do transdutor, de 4 a 7 cm). Também registraram se a <b>curvatura</b> do fascículo foi considerada.",
+      "O efeito de cada estudo foi a diferença entre a mudança do grupo treinado e a do controle, dividida pelo desvio-padrão (g de Hedges). Quando o estudo não informava o desvio-padrão da mudança, ele foi estimado supondo uma correlação de 0,8 entre o antes e o depois; depois testaram 0,5, uma suposição mais conservadora.",
+      "Fizeram subgrupos (só com 5 estudos ou mais) e meta-regressões para ver o que muda o efeito: população, tipo e intensidade do treino, tipo de contração, músculo, extrapolação, curvatura, idade e IMC. Por fim, testaram se os estudos com mais mudança no fascículo também tinham mais ganho de tamanho, força e mobilidade."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Efeito geral:</b> de 11.046 registros, entraram 66 ensaios. O comprimento do fascículo aumentou com g = 0,45 (IC 95% 0,30 a 0,60; I² 53%) e o ângulo com g = 0,47 (0,29 a 0,66; I² 65%), ambos efeitos pequenos. O intervalo de predição do comprimento foi de −0,56 a 1,46, e o do ângulo, de −0,85 a 1,79.",
+      "<b>Sensibilidade:</b> tirar o único caso muito influente (um efeito de 4,7) mudou pouco (de 0,45 para 0,42). Com a correlação de 0,5, os efeitos caíram cerca de um terço, mas continuaram significativos (comprimento 0,31; ângulo 0,34). O teste de Egger mostrou assimetria nos dois desfechos.",
+      "<b>Comprimento do fascículo:</b> treino de força g = 0,63 (0,40 a 0,87); alongamento 0,17 (−0,04 a 0,38), não significativo. Jovens 0,52; idosos 0,26 (−0,05 a 0,57), não significativo. Contrações concêntricas (0,47) e excêntricas (0,33) aumentaram o comprimento, e o tipo de contração não mudou o efeito. Na meta-regressão, a força superou o aeróbio (+0,51) e o alongamento (+0,42). Os estudos que extrapolaram o fascículo acharam efeitos maiores (0,62 contra 0,25), mas essa diferença perdeu a significância quando o tipo de treino entrou no modelo.",
+      "<b>Ângulo de penação:</b> treino de força 0,59; alongamento −0,03 (sem efeito). Idosos 1,05 contra jovens 0,31; destreinados 0,54 contra treinados 0,22 (não significativo). Treino com contrações concêntricas aumentou o ângulo (0,80), o excêntrico não (−0,07). Depois do ajuste, só o tipo de contração continuou significativo.",
+      "<b>Associações:</b> nos estudos em que o fascículo mudou mais, o músculo também cresceu mais (comprimento: β = 0,49; ângulo: β = 0,50) e a força subiu mais (β = 0,47 e 0,78), mesmo com ajuste para o tipo de treino. Não houve relação com testes de mobilidade."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O efeito do treino de força no comprimento (0,63) é cerca de quatro vezes menor que o de uma revisão anterior sobre o nórdico (2,58). Para os autores, a diferença vem do método: eles só usaram estudos randomizados com controle e efeitos entre grupos, o que dá uma estimativa mais conservadora e mais realista.",
+      "O aumento do comprimento provavelmente reflete mais sarcômeros em série ou sarcômeros mais longos, mas isso é especulação: a revisão não mede mecanismos. O alongamento não mudou o fascículo, o que apoia a ideia de que ele age sobretudo na sensação (mais tolerância ao estiramento), e não pela criação de novos sarcômeros em série.",
+      "A ideia de que “excêntrico alonga o fascículo e concêntrico aumenta o ângulo” só se confirmou pela metade: o tipo de contração não mudou o comprimento. Eles lembram que o nórdico, classificado como excêntrico, faz os fascículos dos isquiotibiais trabalharem quase isometricamente. E as diferenças entre músculos (quadríceps e isquiotibiais respondendo mais que o tríceps sural) podem ser artefato: são justamente os músculos cujos fascículos precisam ser extrapolados.",
+      "O aumento do ângulo acompanha a hipertrofia (mais material contrátil preso à aponeurose), mas pode estar superestimado, porque poucos estudos consideram a curvatura, que aumenta em músculos maiores. O efeito maior do concêntrico no ângulo se mistura com a idade: quase todos os grupos de idosos fizeram treino concêntrico, e todos os grupos excêntricos eram de jovens."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "O treino de força produz aumentos pequenos, mas significativos, no comprimento e no ângulo dos fascículos, principalmente em adultos saudáveis. O método de ultrassom (extrapolar o fascículo e ignorar a curvatura) pode aumentar os efeitos medidos. Faltam ensaios de boa qualidade em idosos e em pessoas com doenças neurológicas para saber o peso funcional dessas mudanças."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Quase tudo foi medido por ultrassom, que depende da posição e da pressão do transdutor, do campo de visão e do avaliador. Ressonância com tensor de difusão seria mais precisa.",
+    "Intervenções curtas (mediana de 8 semanas): não se sabe se as mudanças continuam ou se estabilizam.",
+    "Categorias simplificadas (intensidade alta ou baixa, contração dominante) e moderadores misturados entre si (músculo × método de medida; tipo de contração × idade), o que limita conclusões sobre cada um.",
+    "As associações entre fascículo, tamanho e força comparam estudos, não pessoas: não mostram que, no mesmo indivíduo, quem alonga mais o fascículo ganha mais força.",
+    "Os efeitos dependem da correlação pré-pós suposta (com 0,5, ficam um terço menores) e há sinal de efeito de estudos pequenos.",
+    "Sem avaliação GRADE, poucos estudos em idosos e quase nenhum em doenças neurológicas; adaptações do tendão ficaram de fora."
+   ],
+   "aplicacao": [
+    "Se o objetivo é alongar os fascículos (por exemplo, em velocistas ou na prevenção de lesão de isquiotibiais), o treino de força funciona e o alongamento estático, sozinho, não. Use o alongamento pelo ganho de amplitude e conforto, não para “criar sarcômeros”.",
+    "Não precisa ser só excêntrico: concêntrico e excêntrico alongaram o fascículo de forma parecida. Escolha o exercício pelo músculo, pela amplitude e pela tolerância do aluno.",
+    "Em idosos, o treino físico (quase sempre de força) aumentou bastante o ângulo de penação (g = 1,05), o que combina com hipertrofia. É mais um argumento para treinar força no envelhecimento.",
+    "Ao ler um estudo de arquitetura muscular, confira se o fascículo cabia inteiro na imagem ou foi extrapolado: efeitos medidos com extrapolação tendem a ser maiores."
+   ],
+   "glossario": [
+    [
+     "Fascículo",
+     "Feixe de fibras musculares envolvido pelo perimísio. No ultrassom, aparece como linhas oblíquas entre as aponeuroses."
+    ],
+    [
+     "Comprimento do fascículo",
+     "Distância entre as duas aponeuroses ao longo do fascículo. Serve de estimativa do número de sarcômeros em série."
+    ],
+    [
+     "Ângulo de penação",
+     "Ângulo entre o fascículo e a aponeurose profunda. Maior ângulo permite mais fibras em paralelo, mas cada fibra puxa o tendão de forma mais inclinada."
+    ],
+    [
+     "Sarcômeros em série × em paralelo",
+     "Em série (um atrás do outro) somam encurtamento e velocidade; em paralelo (lado a lado) somam força."
+    ],
+    [
+     "Área de secção transversa fisiológica",
+     "Área perpendicular às fibras, e não ao músculo. É ela que define a força máxima; em músculos penados é maior que a área anatômica."
+    ],
+    [
+     "Aponeurose",
+     "Lâmina de tecido conjuntivo denso onde as fibras de um músculo penado se prendem, continuando-se com o tendão."
+    ],
+    [
+     "Extrapolação",
+     "Cálculo da parte do fascículo que não cabe na imagem do ultrassom, a partir da inclinação e da espessura do músculo."
+    ],
+    [
+     "g de Hedges",
+     "Tamanho de efeito padronizado (diferença dividida pelo desvio-padrão), com correção para amostras pequenas. Abaixo de 0,5 é pequeno."
+    ],
+    [
+     "Intervalo de predição",
+     "Faixa onde deve cair o efeito de um estudo novo, parecido com os incluídos. É mais largo que o intervalo de confiança da média, porque inclui a heterogeneidade."
+    ],
+    [
+     "Variância robusta",
+     "Método que corrige o erro-padrão quando um mesmo estudo contribui com vários desfechos ou grupos."
+    ],
+    [
+     "Efeito de estudos pequenos",
+     "Quando estudos pequenos mostram efeitos maiores que os grandes. Pode ser viés de publicação ou diferença real entre estudos."
+    ],
+    [
+     "Meta-regressão",
+     "Análise que testa se uma característica dos estudos (tipo de treino, idade, método) explica a diferença entre os efeitos."
+    ]
+   ],
+   "perguntas": [
+    "Por que o efeito do nórdico no fascículo foi 2,58 numa revisão anterior e o do treino de força só 0,63 nesta? Que escolhas de método explicam isso?",
+    "Se o alongamento não muda o fascículo, como ele aumenta a amplitude de movimento?",
+    "Como a extrapolação pode criar uma diferença falsa entre o quadríceps e o tríceps sural?"
+   ]
+  },
+  {
+   "id": "2026-12-12-fontes-proteina-sintese",
+   "area": "bioquimica",
+   "titulo": "Efeito de diferentes fontes de proteína na síntese de proteína muscular logo após o treino de força: revisão sistemática com meta-análises em rede padrão e de dose–resposta",
+   "original": "Impact of different protein sources on acute muscle protein synthesis following resistance training: a systematic review with standard and dose–response network meta-analyses",
+   "autores": "Bischof K, Kripp AM, Petropoulou M, Stubbs B, König D",
+   "revista": "Journal of the International Society of Sports Nutrition",
+   "ano": 2026,
+   "ref": "23(1): 2740224",
+   "doi": "10.1080/15502783.2026.2740224",
+   "pmid": "42862730",
+   "pmc": "PMC13660545",
+   "acesso": "Texto completo grátis no PubMed Central (licença CC BY 4.0)",
+   "tipo": "Revisão sistemática com meta-análise em rede (padrão e de dose–resposta) de ensaios randomizados e cruzados (51 estudos)",
+   "minutos": 13,
+   "nota": "Moderada (certeza GRADE baixa a moderada)",
+   "nivel": 2,
+   "umaLinha": "Em 51 estudos com biópsia muscular, proteínas animais (soro do leite, ovo inteiro) e não animais (ervilha e micoproteína, que vem de um fungo) ficaram no topo do ranking para estimular a síntese de proteína muscular nas horas depois de uma sessão de treino, mas só o soro do leite teve efeito estatisticamente claro. As vegetais só apareceram entre as melhores em doses um pouco maiores (25 g, contra 18 a 20 g das animais).",
+   "porque": "É a bioquímica por trás de uma dúvida que você vai ouvir sempre: proteína vegetal serve para ganhar músculo? O artigo junta os estudos que mediram a síntese de proteína dentro do músculo, com traçadores e biópsias, e compara 19 fontes de proteína e suas doses. Liga o que você leu no Lehninger (aminoácidos essenciais, leucina, mTORC1) ao estudo da dieta vegana em idosos da Edição nº 4 e mostra, de novo, como ler um ranking de meta-análise em rede sem cair em armadilha.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise em rede padrão (análise principal) e de dose–resposta (secundária), seguindo o PRISMA para redes. Busca em PubMed, EBSCOhost (MEDLINE, SPORTDiscus, CINAHL) e Scopus em 20 de fevereiro de 2025, mais Google Acadêmico e listas de referências; teses e resumos de congresso podiam entrar."
+    ],
+    [
+     "Participantes",
+     "51 estudos (2007 a 2024), 1.128 pessoas (906 homens e 222 mulheres), adultos saudáveis: 34 estudos com jovens (18 a 40 anos) e 19 com pessoas de 41 a 80 anos. 117 braços de tratamento e 19 fontes de proteína."
+    ],
+    [
+     "Intervenção e medida",
+     "Uma sessão de treino de força seguida de uma dose de proteína (de 5 a cerca de 69 g). A síntese foi medida com aminoácido marcado (traçador) e biópsias do vasto lateral, num período de 2 a 7 horas, sem outra comida entre as biópsias."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no Open Science Framework. Desvios declarados: a síntese de colágeno sozinha e os estudos de síntese diária com água deuterada foram retirados (poucos estudos e desenhos muito diferentes)."
+    ],
+    [
+     "Risco de viés",
+     "✓ RoB 2 em dupla: 18% dos estudos com risco baixo, 72% com algumas preocupações e 10% com risco alto. Os problemas mais comuns: não dizer se a sequência da randomização era sigilosa e não ter plano de análise registrado."
+    ],
+    [
+     "Certeza da evidência",
+     "✓ GRADE para meta-análise em rede: moderada para proteína do soro nativa, ervilha, ovo inteiro e micoproteína; baixa para a proteína do soro comum (por viés e inconsistência)."
+    ],
+    [
+     "Estatística",
+     "✓ Diferença média com IC 95%, efeitos aleatórios, avaliação de transitividade, teste global de inconsistência e comparação direta × indireta (<i>node-splitting</i>), P-scores e funil. ⚠ Heterogeneidade muito alta (I² 92,7%) e inconsistência significativa na rede (Q = 35,70; p < 0,001), concentrada nas comparações com caseína."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflito de interesses no texto disponível no PMC; confira no PDF da revista."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+0,02 %/h (0,01–0,04)",
+     "l": "proteína do soro do leite contra controle: único efeito estatisticamente significativo da rede padrão"
+    },
+    {
+     "v": "+0,05 %/h (−0,02–0,11)",
+     "l": "proteína de ervilha contra controle: 2º lugar no ranking (P-score 0,77), com apenas 2 braços de estudo"
+    },
+    {
+     "v": "18–25 g",
+     "l": "doses com maior síntese prevista: soro nativo 20 g, ovo inteiro 18 g, ervilha e micoproteína 25 g"
+    },
+    {
+     "v": "I² = 92,7%",
+     "l": "heterogeneidade da rede padrão: os estudos variam muito entre si"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Treino de força e proteína juntos estimulam a síntese de proteína muscular. Os autores citam que o treino sozinho eleva essa síntese para cerca de 0,03% por hora e que, com proteína, ela chega a cerca de 0,05% por hora, de forma dependente da dose, mas não linear: num estudo com ovo, 20 g e 40 g deram resultados parecidos. As recomendações citadas são de 0,4 a 0,6 g/kg por refeição, ou 1,6 a 2,2 g/kg por dia, para maximizar massa e força.",
+      "As proteínas vegetais costumam ser vistas como menos anabólicas por três motivos: digerem menos (escore de digestibilidade abaixo de 0,9 na maioria), são mais retidas pelo intestino e pelo fígado (extração esplâncnica, que vira ureia) e têm menos aminoácidos essenciais, sobretudo leucina. A hipótese do “gatilho da leucina” diz que a síntese depois da refeição acompanha, em parte, a leucina no sangue, porque ela ativa o mTORC1.",
+      "A pergunta: combinadas ao treino de força, as proteínas ricas em leucina e aminoácidos essenciais estimulam mais a síntese que as mais pobres (como as vegetais)? E qual dose de cada uma dá o maior efeito?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Incluíram ensaios randomizados e cruzados com adultos saudáveis que fizeram uma sessão de treino de força e depois tomaram uma dose única de proteína (isolada, concentrada, hidrolisada ou alimento como leite ou queijo, mas não uma refeição completa). Misturas com creatina ou aminoácidos adicionados ficaram de fora, para o efeito poder ser atribuído à proteína. Carboidrato junto foi aceito.",
+      "O desfecho foi a <b>taxa de síntese fracional</b> (FSR) em % por hora: quanto do aminoácido marcado é incorporado à proteína do músculo por hora. Podiam entrar as frações miofibrilar, sarcoplasmática, mitocondrial, mista e de colágeno, medidas com duas biópsias (antes e horas depois), sem comida entre elas.",
+      "Dois autores selecionaram os estudos e avaliaram o risco de viés de forma independente. A análise principal foi uma meta-análise em rede padrão, com cada fonte de proteína como um nó e o controle (água, carboidrato ou placebo) como referência. A secundária foi uma rede de <b>dose–resposta</b>: testaram vários formatos de curva e ficaram com o que melhor equilibrava ajuste e simplicidade (um polinômio fracionário com potência 0,5).",
+      "Ordenaram as fontes pelo P-score, testaram a inconsistência entre evidência direta e indireta e fizeram subgrupos por idade, sexo e tipo de síntese, além de uma sensibilidade sem os estudos de risco alto e sem os cruzados."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Estudos:</b> 51 estudos, 1.128 pessoas e 117 braços (77 com síntese miofibrilar, 28 mista e 12 de colágeno). A proteína do soro do leite foi a mais estudada (37 braços); várias fontes tinham um ou dois braços só. As biópsias foram sempre do vasto lateral.",
+      "<b>Rede padrão (contra o controle):</b> proteína do soro nativa +0,05%/h (IC 0,00 a 0,10), ervilha +0,05%/h (−0,02 a 0,11), ovo inteiro +0,04%/h (−0,01 a 0,09), micoproteína +0,03%/h (−0,02 a 0,08) e soro do leite comum +0,02%/h (0,01 a 0,04). Só o soro comum teve intervalo que não toca o zero. Fava e larva-da-farinha (<i>mealworm</i>) ficaram em 0,00.",
+      "<b>Ranking (P-score):</b> soro nativo 0,81 (um único braço), ervilha 0,77 (dois braços), ovo inteiro 0,72, micoproteína 0,66 e soro comum 0,58.",
+      "<b>Dose–resposta:</b> nas doses mais usadas de cada fonte, a maior síntese prevista foi a do soro nativo com 20 g (+0,06%/h; 0,02 a 0,09), seguido do ovo inteiro com 18 g (+0,04; 0,03 a 0,06) e da ervilha com 25 g (+0,04; 0,02 a 0,06). Esse modelo explicou melhor a variação entre os estudos que a rede padrão e deu intervalos mais estreitos. Soro nativo, ovo, ervilha e micoproteína mostraram síntese subindo com a dose; fava e larva-da-farinha, curvas quase planas.",
+      "<b>Qualidade da rede:</b> heterogeneidade muito alta (I² 92,7%), inconsistência significativa ligada à caseína, funil simétrico. Os subgrupos por idade, sexo e fração tinham dados demais esparsos para conclusões."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Ao contrário da hipótese inicial, algumas proteínas não animais (ervilha e micoproteína, agrupadas pelos autores como “vegetais”) ficaram no ranking ao lado das animais, mas só em doses de 25 g, enquanto as animais chegavam lá com 18 a 20 g. Eles explicam essa diferença pela digestibilidade menor das vegetais (inibidores de protease, matriz de fibras, estrutura menos flexível) e pelo teor menor de aminoácidos essenciais e de leucina. Lembram, porém, que não compararam diretamente “vegetal × animal” como categorias nem testaram doses equivalentes: é uma hipótese a confirmar.",
+      "Síntese aguda não é hipertrofia. A medida cobre só 2 a 7 horas depois de uma sessão, sem contar a degradação nem o resto do dia. Os autores citam estudos de 1 a 10 semanas em que suplementar soro, colágeno, amendoim ou batata não aumentou a síntese diária, talvez porque os participantes já comiam bastante proteína. Se a síntese de algumas horas prevê o crescimento do músculo em meses ainda é debatido.",
+      "Sobre sexo, os dados por subgrupo não sugerem diferença entre homens e mulheres, mas eram poucos. Sobre idade, a maioria dos estudos foi com jovens, e idosos têm resistência anabólica, o que pode mudar o ranking nessa população.",
+      "Por fim, alertam que fontes com P-score alto, como o soro nativo (um braço) e a ervilha (dois), têm pouquíssima evidência, e que ranking não pode ser lido sem olhar a quantidade e a qualidade dos estudos."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Combinadas ao treino de força, proteínas animais (soro nativo, soro, ovo inteiro) e não animais (ervilha; micoproteína, de fungo) ficaram em posições parecidas no ranking de síntese de proteína muscular aguda, mas só o soro do leite teve efeito estatisticamente significativo. As vegetais precisaram de doses um pouco maiores (25 g) para aparecer entre as melhores, o que ainda precisa ser confirmado em comparações diretas."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Desfecho substituto: síntese de proteína em 2 a 7 horas depois de uma sessão, não hipertrofia medida em semanas ou meses, e sem medir a degradação.",
+    "Heterogeneidade muito alta (I² 92,7%) e inconsistência significativa na rede: as estimativas diretas e indiretas nem sempre concordam.",
+    "As fontes no topo do ranking têm pouquíssimos dados (soro nativo com um braço, ervilha com dois), e a comparação vegetal × animal e a equivalência de doses não foram testadas diretamente.",
+    "A maioria dos estudos foi com homens jovens; os resultados podem não valer para idosos, que têm resistência anabólica.",
+    "Frações diferentes de síntese (miofibrilar, mista e de colágeno) foram analisadas juntas, e as biópsias foram só do vasto lateral.",
+    "A busca terminou em fevereiro de 2025, e não consegui ler as declarações de financiamento e conflitos."
+   ],
+   "aplicacao": [
+    "Para um aluno que come proteína vegetal, a meta por refeição pode ser um pouco maior: cerca de 25 g de ervilha ou micoproteína ficou no mesmo patamar de 18 a 20 g de soro ou ovo. Em idosos, que têm resistência anabólica, faz sentido ir além disso.",
+    "Ranking não é resultado: não troque o soro comum pelo “nativo” por causa do 1º lugar. O nativo tinha um único braço de estudo; o soro comum, 37, e foi o único com efeito claro.",
+    "Para hipertrofia, o que pesa mais é a proteína total do dia, distribuída nas refeições, e as calorias suficientes. A fonte importa menos quando a quantidade é adequada (lembre o estudo vegano da Edição nº 4: o problema foi a quantidade, que caiu para cerca de 0,7 g/kg/dia).",
+    "Prescrição de dieta e de suplemento é com o nutricionista; seu papel é reconhecer o problema e encaminhar."
+   ],
+   "glossario": [
+    [
+     "Síntese de proteína muscular",
+     "Construção de novas proteínas no músculo. Junto com a degradação, define se a massa muscular aumenta ou diminui."
+    ],
+    [
+     "Taxa de síntese fracional (FSR)",
+     "Porcentagem da proteína do músculo renovada por unidade de tempo (aqui, % por hora)."
+    ],
+    [
+     "Traçador isotópico estável",
+     "Aminoácido marcado com um isótopo não radioativo (como o carbono-13). Medindo quanto dele entra na proteína do músculo, calcula-se a síntese."
+    ],
+    [
+     "Leucina e mTORC1",
+     "A leucina, aminoácido essencial, é o principal sinal nutricional que ativa o complexo mTORC1, que libera o início da tradução de proteínas."
+    ],
+    [
+     "Digestibilidade (PDCAAS/DIAAS)",
+     "Escores que combinam o teor de aminoácidos essenciais e quanto deles é absorvido. A maioria das proteínas vegetais fica abaixo das animais."
+    ],
+    [
+     "Extração esplâncnica",
+     "Parte dos aminoácidos absorvidos que o intestino e o fígado usam ou transformam em ureia antes de chegarem ao músculo."
+    ],
+    [
+     "Resistência anabólica",
+     "Resposta menor da síntese de proteína muscular à proteína e ao treino, típica do envelhecimento."
+    ],
+    [
+     "Meta-análise em rede de dose–resposta",
+     "Rede que, além de comparar fontes, estima como o efeito muda com a dose de cada uma, ajustando uma curva."
+    ],
+    [
+     "P-score",
+     "Número de 0 a 1 que resume a chance de um tratamento estar entre os melhores da rede. Não diz o tamanho do efeito nem quanta evidência há."
+    ],
+    [
+     "Inconsistência",
+     "Desacordo entre a evidência direta (A × B testados juntos) e a indireta (A × C e B × C) dentro da rede."
+    ],
+    [
+     "Proteína do soro nativa",
+     "Proteína do soro separada por filtração direta do leite, e não do soro que sobra da fabricação de queijo."
+    ],
+    [
+     "Micoproteína",
+     "Proteína produzida a partir de um fungo (<i>Fusarium venenatum</i>), usada em análogos de carne."
+    ]
+   ],
+   "perguntas": [
+    "Por que a ervilha ficou à frente do soro comum no ranking se só o soro teve efeito significativo? O que isso ensina sobre P-score?",
+    "Que cadeia bioquímica explicaria a necessidade de uma dose maior de proteína vegetal? Onde ela pode falhar?",
+    "Se a síntese aguda subiu, por que isso ainda não prova mais hipertrofia em 12 semanas?"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Caso tutorial · Osteomioarticular e marcha",
+   "banca": "Bahiana · Biomorfofuncional (osteomioarticular)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-12-isquiotibiais-prevencao-futebol"
+   ],
+   "enunciado": "Um atacante de 22 anos sente uma dor súbita na parte de trás da coxa direita durante um sprint. O vídeo mostra que a dor surgiu no fim da fase de balanço: o quadril ainda flexionado e o joelho se estendendo rápido, pouco antes de o pé tocar o chão. A ressonância mostra lesão perto da junção musculotendínea proximal da cabeça longa do bíceps femoral.\nQual explicação liga melhor a anatomia, a fase do movimento e o tipo de contração?",
+   "alternativas": [
+    "A cabeça longa cruza o quadril e o joelho: flexão do quadril somada à extensão do joelho a deixa no maior comprimento, enquanto ela se contrai excentricamente para frear a perna.",
+    "A cabeça longa só cruza o joelho: a extensão do joelho a alonga, e a lesão ocorre na contração concêntrica que começa a flexionar o joelho para o apoio.",
+    "No balanço terminal os isquiotibiais estão encurtados ao máximo, em insuficiência ativa, e a lesão ocorre por cãibra ao tentar gerar força nessa posição.",
+    "O quadríceps, antagonista, está relaxado nessa fase e deixa o joelho hiperestender sem freio, o que lesiona os isquiotibiais por impacto direto.",
+    "A cabeça curta é a mais lesionada nesse movimento porque cruza duas articulações, e a imagem da cabeça longa indica um achado secundário."
+   ],
+   "correta": 0,
+   "resposta": "A cabeça longa do bíceps femoral nasce na tuberosidade isquiática e se insere na cabeça da fíbula: cruza o quadril (extensora) e o joelho (flexora). No balanço terminal, a flexão do quadril e a extensão do joelho alongam o músculo pelas duas pontas ao mesmo tempo, e ele trabalha excentricamente para desacelerar a perna: força alta com o músculo longo, a combinação de maior risco. O artigo cita justamente essa fase, a cabeça longa como a mais lesionada e a possibilidade de a tensão se concentrar perto da junção musculotendínea e da aponeurose proximal. B erra a anatomia (quem só cruza o joelho é a cabeça curta) e o tipo de contração. C inverte o comprimento: o músculo está alongado, não encurtado. D inventa um mecanismo de impacto; a lesão por estiramento é sem contato. E troca as cabeças: a curta é monoarticular.",
+   "releia": "Isquiotibiais: “A pergunta” e “O que os autores discutem” (mecanismo da lesão) e o glossário (balanço terminal)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Epidemiologia aplicada · Cálculo de taxa",
+   "banca": "EF referência · Metodologia e estatística",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-12-isquiotibiais-prevencao-futebol"
+   ],
+   "enunciado": "Dois ensaios do nó do nórdico, como aparecem na tabela da meta-análise em rede:\n• van der Horst 2015: nórdico, 11 lesões em 30.564 h de exposição; controle, 25 lesões em 29.635 h.\n• Engebretsen 2008 (adesão baixa ao programa): nórdico, 23 lesões em 41.856 h; controle, 17 lesões em 40.913 h.\nA razão de taxas de incidência (IRR) é a taxa de lesão por hora no programa dividida pela do controle. Na rede, o nórdico ficou com IRR 0,78 (IC 95% 0,34 a 1,78).\nQual alternativa traz os valores corretos e a interpretação adequada?",
+   "alternativas": [
+    "Cerca de 0,43 e 1,32: estudos em direções opostas (57% menos e 32% mais lesões por hora) aumentam a heterogeneidade e alargam o intervalo do efeito combinado, que passa a incluir 1.",
+    "Cerca de 0,43 e 1,32: como a média simples dos dois é 0,88, a rede prova que o nórdico não reduz as lesões de isquiotibiais em jogadores de futebol.",
+    "Cerca de 2,33 e 0,76: o nórdico aumentou as lesões no primeiro estudo e reduziu no segundo, por isso a estimativa combinada ficou próxima de 1.",
+    "Cerca de 0,43 e 1,32: o efeito combinado não foi significativo porque o modelo de efeitos aleatórios descarta os estudos que vão na direção contrária.",
+    "Cerca de 0,36 e 0,55: são as taxas por 1.000 horas do grupo nórdico, que mostram que o programa funcionou nos dois estudos e o intervalo está errado."
+   ],
+   "correta": 0,
+   "resposta": "van der Horst: (11 ÷ 30.564) ÷ (25 ÷ 29.635) = 0,36 ÷ 0,84 por 1.000 h ≈ 0,43 (57% menos lesões por hora). Engebretsen: (23 ÷ 41.856) ÷ (17 ÷ 40.913) = 0,55 ÷ 0,42 por 1.000 h ≈ 1,32 (32% mais). Com estudos em direções opostas (e o terceiro, Hasebe 2019, perto de 0,85), a variação entre eles é grande, e o intervalo do efeito combinado (0,34 a 1,78) fica largo e cruza 1. Os autores lembram que a adesão pesou: no estudo de Engebretsen, ela foi baixa. B confunde “sem diferença significativa” com “provado que não funciona” e combina os estudos por média simples, o que a meta-análise não faz. C inverte a razão (controle ÷ programa). D erra o modelo: efeitos aleatórios não descarta estudos, só incorpora a variação entre eles. E mostra taxas de um só grupo, que não dizem nada sem o controle (no Engebretsen, a taxa do controle era menor).",
+   "releia": "Isquiotibiais: a tabela dos estudos (ficha “Conferência dos dados”), “O que encontraram” e “O que os autores discutem” (adesão)."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Leitura crítica · Análise de sensibilidade",
+   "banca": "Ortopedia · Prevenção de lesão muscular",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-12-isquiotibiais-prevencao-futebol"
+   ],
+   "enunciado": "Na meta-análise em rede, o FIFA 11+ teve IRR 0,55 (IC 95% 0,31 a 0,98) contra o treino habitual, com heterogeneidade I² = 72%. Um dos quatro ensaios do FIFA 11+ foi feito com veteranos de cerca de 45 anos (51 lesões em 4.172 h no programa; 37 em 2.937 h no controle, IRR ≈ 0,97).\n• Sem esse ensaio: IRR 0,43 (0,30 a 0,64); I² = 27%.\n• Só com estudos que usaram a definição de lesão por tempo perdido: IRR 0,65 (0,37 a 1,12).\nQual avaliação é a mais adequada?",
+   "alternativas": [
+    "A direção favorável ao FIFA 11+ se mantém, mas o tamanho e a significância dependem dos estudos incluídos: a população de veteranos explica boa parte da heterogeneidade e a definição de lesão muda o resultado, o que justifica a certeza baixa.",
+    "Tirar o ensaio com veteranos é manipular os dados depois de vê-los; só a análise principal é válida, e ela mostra um efeito robusto que dispensa cautela na recomendação do programa.",
+    "Como a análise só com lesões por tempo perdido não foi significativa, fica provado que o FIFA 11+ não previne lesões graves e só reduz queixas leves sem afastamento.",
+    "A queda do I² para 27% sem o ensaio dos veteranos mostra que o FIFA 11+ funciona melhor em atletas mais velhos, que deveriam ser a prioridade dos programas.",
+    "A IRR de cerca de 0,97 no ensaio dos veteranos mostra que, depois dos 40 anos, o FIFA 11+ aumenta o risco de lesão de isquiotibiais e deve ser evitado."
+   ],
+   "correta": 0,
+   "resposta": "As análises de sensibilidade (que os autores chamam de exploratórias) servem para testar a robustez do resultado. Sem os veteranos, população muito diferente das demais (o que fere a transitividade), o efeito ficou maior e a heterogeneidade despencou: esse ensaio explicava boa parte da variação. Restringindo à definição por tempo perdido, o efeito continuou favorável, mas o intervalo passou a incluir 1. Conclusão: sinal consistente na direção, tamanho incerto, certeza baixa, como os autores classificaram. B confunde testar a robustez, feito de forma transparente e relatada, com manipulação, e ignora que a própria análise principal tem certeza baixa. C trata “não significativo” como prova de ausência de efeito. D inverte: o I² caiu ao tirar os veteranos, em quem o efeito foi nulo (≈ 0,97). E lê 0,97 como aumento de risco; é praticamente 1, sem diferença, e vem de um ensaio só (note ainda a taxa de cerca de 12 lesões por 1.000 h, muito acima dos outros estudos, o que sugere contagem de outras lesões).",
+   "releia": "Isquiotibiais: “O que encontraram” (sensibilidade), a ficha (“Certeza da evidência” e “Conferência dos dados”) e as limitações."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Estilo ENADE · Afirmativas e integração",
+   "banca": "ENADE · Integração de estudos",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-12-isquiotibiais-prevencao-futebol",
+    "2026-12-12-geometria-fasciculos",
+    "2026-11-28-isquiotibiais-nordico-flexora",
+    "2026-12-08-menno-alongamento-lesoes"
+   ],
+   "enunciado": "Considere os artigos desta edição sobre prevenção de lesão de isquiotibiais e sobre geometria dos fascículos, o artigo da Edição nº 2 (nórdico × flexora sentada) e a revisão sobre alongamento e lesões dos indicados pelo Menno.\nI. Na meta-análise de fascículos, o treino de força aumentou o comprimento do fascículo mais que o alongamento, que não teve efeito significativo; isso combina com a revisão do Menno, em que programas de alongamento não reduziram o risco de lesão.\nII. Como o nórdico é excêntrico, a meta-análise de fascículos confirmou que contrações excêntricas aumentam o comprimento do fascículo mais que as concêntricas.\nIII. Na rede de prevenção, o nórdico teve IRR 0,78 (0,34 a 1,78); isso não prova que ele seja inútil, porque o intervalo é compatível tanto com grande redução quanto com aumento do risco.\nIV. Na Edição nº 2, o nórdico fez crescer mais a cabeça longa do bíceps femoral que a flexora sentada, o que explica seu papel na prevenção da lesão nessa cabeça.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e IV, apenas.",
+    "III e IV, apenas.",
+    "I, II e III, apenas."
+   ],
+   "correta": 1,
+   "resposta": "I está correta: treino de força g = 0,63 contra alongamento 0,17 (−0,04 a 0,38) no comprimento; na meta-regressão, a força superou o alongamento em 0,42. A revisão do Menno não achou redução de lesões com alongamento (certeza muito baixa). III está correta: o intervalo vai de 66% menos a 78% mais lesões; é imprecisão, não ausência de efeito. II está errada: o tipo de contração não mudou o comprimento (concêntrico 0,47; excêntrico 0,33), e os autores lembram que, no nórdico, os fascículos dos isquiotibiais trabalham quase isometricamente. IV está errada: na Edição nº 2, a flexora sentada com quadril flexionado fez crescer mais a cabeça longa (+19% × +5%); o nórdico fez crescer mais a cabeça curta (+22% × +6%).",
+   "releia": "Fascículos: “O que encontraram” e “O que os autores discutem”. Isquiotibiais: “O que encontraram”. Edição nº 2: números do artigo do nórdico. Menno: “umaLinha” da revisão sobre alongamento."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Biomecânica com cálculo",
+   "banca": "EF referência · Biomecânica (cálculo)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-12-geometria-fasciculos"
+   ],
+   "enunciado": "Na meta-análise de geometria dos fascículos, o fascículo do vasto lateral de adultos jovens mediu, em média, 8,8 cm. Imagine que, depois de um programa de força, ele passe a medir 9,3 cm na mesma posição articular.\nConsidere que: o comprimento do fascículo reflete o número de sarcômeros em série (como sugerem os autores); cada sarcômero mede 2,5 µm nessa posição, antes e depois; a área de secção transversa fisiológica não mudou; e cada sarcômero encurta na mesma velocidade máxima antes e depois.\nQual alternativa está correta?",
+   "alternativas": [
+    "Cerca de 35.200 → 37.200 sarcômeros em série (+5,7%): a velocidade máxima de encurtamento do fascículo sobe na mesma proporção, sem mudar a força isométrica máxima.",
+    "Cerca de 3.520 → 3.720 sarcômeros em série (+5,7%): a força isométrica máxima sobe 5,7%, porque sarcômeros em série somam as forças uns dos outros.",
+    "Cerca de 35.200 → 37.200 sarcômeros em série (+5,7%): a força isométrica máxima sobe 5,7% e a velocidade de encurtamento continua a mesma.",
+    "Cerca de 352.000 → 372.000 sarcômeros em série: a velocidade máxima cai, porque um fascículo mais longo leva mais tempo para encurtar.",
+    "Cerca de 35.200 → 37.200 sarcômeros em série: a velocidade máxima sobe só 0,5%, o mesmo valor em centímetros do aumento do fascículo."
+   ],
+   "correta": 0,
+   "resposta": "8,8 cm = 88.000 µm; 88.000 ÷ 2,5 = 35.200 sarcômeros. 9,3 cm = 93.000 µm; 93.000 ÷ 2,5 = 37.200. Aumento de 2.000 (93 ÷ 88 = 1,057, ou +5,7%). Sarcômeros em série somam encurtamento: se cada um encurta na mesma velocidade, o fascículo inteiro encurta 5,7% mais rápido. A força máxima depende de quantos sarcômeros (miofibrilas e fibras) há em paralelo, isto é, da área de secção transversa fisiológica, que não mudou. B erra a conversão de unidades e atribui à série o que é do paralelo. C inverte série e paralelo. D erra a conversão por um fator de 10 e a lógica (mais sarcômeros em série = mais velocidade). E confunde a variação absoluta em centímetros com a variação relativa.",
+   "releia": "Fascículos: “A pergunta” e o glossário (comprimento do fascículo; sarcômeros em série × em paralelo; área de secção transversa fisiológica)."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Fisiologia muscular · Arquitetura e força",
+   "banca": "Medicina · Fisiologia do músculo esquelético",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-12-geometria-fasciculos"
+   ],
+   "enunciado": "Num idoso de 70 anos, o ângulo de penação do vasto lateral foi de 15° para 18° depois de 12 semanas de treino de força, e a força isométrica dos extensores do joelho aumentou.\nConsidere que a parte da força de cada fibra que é transmitida na direção do tendão é proporcional ao cosseno do ângulo de penação (cos 15° ≈ 0,966; cos 18° ≈ 0,951).\nCom base nesses dados e na meta-análise de geometria dos fascículos, qual explicação é a mais coerente?",
+   "alternativas": [
+    "Cada fibra transmite cerca de 1,5% menos força ao tendão, mas o ângulo maior acompanha fibras mais grossas (sarcômeros em paralelo), o que aumenta a área fisiológica; na meta-análise, o ângulo subiu mais com treino concêntrico que excêntrico.",
+    "O ângulo maior aumenta a força transmitida ao tendão porque o cosseno cresce com o ângulo; por isso o treino excêntrico, que mais aumentou o ângulo na meta-análise, é o mais indicado para idosos.",
+    "O ângulo maior reflete sarcômeros adicionados em série, o que aumenta a força máxima; por isso, na meta-análise, o ângulo subiu mais com o treino excêntrico que com o concêntrico.",
+    "O ângulo maior reflete espessamento do perimísio, que transmite força ao tendão sem participar da contração; assim, o ganho de força independe do tamanho das fibras musculares.",
+    "Com o ângulo maior, cada fibra perde cerca de 15% da força transmitida ao tendão; portanto, todo o ganho de força do idoso veio de adaptações neurais, e não do músculo."
+   ],
+   "correta": 0,
+   "resposta": "0,951 ÷ 0,966 ≈ 0,985: cada fibra transmite cerca de 1,5% menos força na direção do tendão. Mas o aumento do ângulo acompanha a hipertrofia: fibras mais grossas (mais miofibrilas, isto é, sarcômeros em paralelo) presas à aponeurose ficam mais inclinadas, e cabe mais material contrátil, o que aumenta a área de secção transversa fisiológica muito mais do que os 1,5% perdidos. A meta-análise mostra ângulo com g = 1,05 em idosos, associação entre mudança no ângulo e no tamanho do músculo (β = 0,50) e efeito do concêntrico (0,80) maior que o do excêntrico (−0,07), embora isso se misture com a idade. B erra a trigonometria (o cosseno diminui quando o ângulo cresce) e o tipo de contração. C confunde série (velocidade, comprimento) com paralelo (força, ângulo) e inverte o achado. D atribui ao tecido conjuntivo a geração de força; o perimísio transmite, mas quem gera força são as fibras. E erra a conta (a perda é ~1,5%, não 15%).",
+   "releia": "Fascículos: “O que encontraram” (ângulo de penação) e “O que os autores discutem” (aumento do ângulo e hipertrofia); glossário (ângulo de penação, aponeurose)."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Leitura crítica · Meta-análise",
+   "banca": "EF referência · Metodologia científica",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-12-geometria-fasciculos"
+   ],
+   "enunciado": "Sobre o comprimento do fascículo, a meta-análise informa: g = 0,45 (IC 95% 0,30 a 0,60); intervalo de predição de −0,56 a 1,46; teste de Egger com p < 0,001; com correlação pré-pós suposta de 0,5 (em vez de 0,8), g = 0,31; estudos que extrapolaram o fascículo além da imagem do ultrassom, g = 0,62, contra 0,25 nos que não extrapolaram.\nQual leitura é a mais adequada?",
+   "alternativas": [
+    "O efeito médio é pequeno e positivo, mas um estudo novo pode achar de nenhum efeito a efeito grande; o efeito de estudos pequenos, a dependência da correlação suposta e o efeito maior com extrapolação sugerem que o valor real pode ser menor que 0,45.",
+    "Como o IC 95% não inclui zero, todo programa de força aumenta o comprimento do fascículo em todas as pessoas, e o intervalo de predição serve apenas para identificar os estudos de baixa qualidade.",
+    "Como o intervalo de predição inclui valores negativos, a meta-análise não encontrou efeito do treino no comprimento do fascículo, e o resultado de 0,45 deve ser descartado.",
+    "O teste de Egger significativo prova que houve publicação seletiva dos resultados, o que invalida toda a meta-análise e torna os 66 ensaios inúteis para a prática.",
+    "A extrapolação deu efeitos maiores, o que mostra que ela é o método mais sensível para detectar adaptações e deve ser preferida nas próximas pesquisas sobre fascículos."
+   ],
+   "correta": 0,
+   "resposta": "O IC 95% (0,30 a 0,60) mostra onde provavelmente está o efeito médio; o intervalo de predição (−0,56 a 1,46) mostra a faixa esperada para um estudo novo, que inclui a heterogeneidade. Os três sinais de alerta apontam para baixo: assimetria no funil (estudos pequenos com efeitos maiores), efeito um terço menor com a correlação mais conservadora e efeitos maiores quando o fascículo foi extrapolado. B confunde efeito médio com efeito em cada pessoa e inverte o papel do intervalo de predição. C confunde a dispersão entre estudos com a ausência de efeito médio. D trata Egger como prova: a assimetria pode vir de viés de publicação ou de heterogeneidade, como dizem os autores. E inverte a interpretação: maior efeito com extrapolação sugere erro de medida, não sensibilidade (e a diferença perdeu a significância depois do ajuste).",
+   "releia": "Fascículos: “Como fizeram” (extrapolação e correlação pré-pós), “O que encontraram” (efeito geral e sensibilidade) e o glossário (intervalo de predição, efeito de estudos pequenos)."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Bioquímica do metabolismo proteico com cálculo",
+   "banca": "Biomedicina · Bioquímica",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-12-fontes-proteina-sintese"
+   ],
+   "enunciado": "Na meta-análise em rede de dose–resposta, as maiores sínteses previstas foram com 20 g de proteína do soro nativa, 18 g de ovo inteiro e 25 g de ervilha ou de micoproteína.\nConsidere que a leucina representa cerca de 11% da proteína do soro e cerca de 8% da proteína de ervilha, que a leucina é um aminoácido essencial e que ela é o principal sinal nutricional de ativação do mTORC1, que libera o início da tradução de proteínas.\nQual alternativa explica melhor por que a ervilha precisou de uma dose maior?",
+   "alternativas": [
+    "25 g de ervilha dão cerca de 2,0 g de leucina, contra 2,2 g em 20 g de soro; somando a digestibilidade menor e a maior retenção pelo intestino e pelo fígado, sobe menos leucina no sangue, o mTORC1 é menos ativado e a dose maior compensa.",
+    "25 g de ervilha dão cerca de 2,75 g de leucina, mais que os 2,2 g de 20 g de soro; a dose maior foi necessária porque o excesso de leucina vegetal inibe o mTORC1 e freia a síntese.",
+    "A leucina é produzida pelo próprio músculo a partir de outros aminoácidos; a diferença entre as fontes depende só da velocidade de esvaziamento do estômago, e não da quantidade de leucina.",
+    "A proteína vegetal ativa mais a AMPK, que estimula o mTORC1; como essa ativação é muito forte, a dose de ervilha precisa ser maior para equilibrar a síntese e a degradação.",
+    "As fibras da ervilha bloqueiam o mTORC1 de forma permanente, então nenhuma dose de proteína vegetal consegue igualar a síntese produzida pelas proteínas de origem animal."
+   ],
+   "correta": 0,
+   "resposta": "Conta: 25 × 0,08 = 2,0 g de leucina; 20 × 0,11 = 2,2 g. Para igualar 2,2 g só pela leucina, seriam cerca de 27,5 g de ervilha. A cadeia proposta pelos autores: digestibilidade menor (inibidores de protease, matriz de fibras) + extração esplâncnica maior + menos aminoácidos essenciais e leucina → menor elevação de leucina e aminoácidos essenciais no sangue → menor ativação do mTORC1 → menos início da tradução. Aumentar a dose compensa em parte. Os autores avisam que isso é uma hipótese: a equivalência de doses não foi testada diretamente. B erra a conta e inverte o papel da leucina. C erra a bioquímica: leucina é essencial, não é produzida pelo organismo. D inverte a AMPK, que inibe o mTORC1. E contradiz os dados: com 25 g, a ervilha ficou entre as melhores.",
+   "releia": "Proteína: “A pergunta” (gatilho da leucina) e “O que os autores discutem” (por que as vegetais precisaram de dose maior); glossário (leucina e mTORC1, extração esplâncnica)."
+  },
+  {
+   "id": "q9",
+   "tipo": "multipla",
+   "estilo": "Dica da edição · Ranking em meta-análise em rede",
+   "banca": "EF referência · Metodologia",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-12-fontes-proteina-sintese",
+    "2026-12-12-isquiotibiais-prevencao-futebol"
+   ],
+   "enunciado": "As duas meta-análises em rede desta edição ordenaram os tratamentos pelo P-score:\n• Proteína: soro nativo P = 0,81, +0,05%/h (0,00 a 0,10), 1 braço; ervilha P = 0,77, +0,05%/h (−0,02 a 0,11), 2 braços; soro comum P = 0,58, +0,02%/h (0,01 a 0,04), 37 braços.\n• Isquiotibiais: FIFA 11+ P = 0,84, IRR 0,55 (0,31 a 0,98), 4 ensaios; FIFA 11+ Kids P = 0,78, IRR 0,43 (0,08 a 2,32), 1 ensaio.\nQual conclusão é a mais adequada?",
+   "alternativas": [
+    "O P-score resume a posição provável no ranking, mas não informa o tamanho do efeito nem a quantidade de evidência: tratamentos com um ou dois estudos e intervalos enormes podem ficar no topo, e só o soro comum e o FIFA 11+ têm intervalo que exclui o efeito nulo.",
+    "A proteína de ervilha é superior ao soro comum para a síntese de proteína muscular, porque o P-score dela (0,77) é maior que o do soro (0,58), o que deve orientar a escolha do suplemento.",
+    "Um P-score de 0,81 significa 81% de probabilidade de que 20 g de soro nativo aumentem a síntese de proteína muscular em qualquer pessoa que treine força.",
+    "Como os dois estudos usaram ranking por P-score, a certeza da evidência é alta em ambos, e as posições do ranking podem ser usadas diretamente como recomendação de prática.",
+    "O FIFA 11+ Kids teve a menor IRR de todas (0,43), por isso deveria ser o programa usado também com adultos e veteranos, já que ficou à frente dos outros programas."
+   ],
+   "correta": 0,
+   "resposta": "O P-score leva em conta a estimativa e a incerteza para dizer onde o tratamento provavelmente fica na ordem, mas não quanto ele funciona nem com quanta evidência. Soro nativo (um braço) e FIFA 11+ Kids (um ensaio, IC de 0,08 a 2,32) ficaram no alto com dados mínimos; o soro comum, em 5º lugar, foi o único da rede de proteína com intervalo acima de zero, e o FIFA 11+ foi o único programa significativo. Os próprios autores das duas revisões pedem para não ler o ranking sozinho. B toma ranking como superioridade e ignora o intervalo que cruza zero. C interpreta o P-score como probabilidade de efeito individual, o que ele não é. D confunde método de ranking com certeza: a certeza foi baixa a muito baixa nos isquiotibiais e baixa a moderada na proteína. E generaliza um ensaio com crianças de 7 a 13 anos e lê uma estimativa imprecisa como a melhor.",
+   "releia": "A dica da edição. Proteína: “O que encontraram” (ranking) e “O que os autores discutem”. Isquiotibiais: “O que encontraram” (ranking) e as limitações."
+  },
+  {
+   "id": "q10",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Caso de prescrição",
+   "banca": "Nutrição · Discursiva (nutrição esportiva)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-12-fontes-proteina-sintese",
+    "2026-12-05-dieta-vegana-idosos"
+   ],
+   "enunciado": "Um aluno de 66 anos, vegano há 10 anos, saudável, treina força 3 vezes por semana e quer ganhar massa muscular. Ele pesa 70 kg e conta que faz 3 refeições com cerca de 12 a 15 g de proteína cada (feijão e arroz) e toma 20 g de proteína de ervilha depois do treino.\nUsando a meta-análise em rede de fontes de proteína desta edição e o ensaio da dieta vegana em idosos (Edição nº 4), escreva: (a) o que você identifica de problema; (b) que ajustes você sugeriria discutir com o nutricionista; (c) quais são os limites da evidência para esse caso.",
+   "resposta": "Padrão de resposta (a resposta completa contém):\n(a) Problema: cerca de 56 a 65 g/dia, ou 0,8 a 0,9 g/kg/dia, abaixo das faixas citadas pela meta-análise para maximizar massa e força (1,6 a 2,2 g/kg/dia; 0,4 a 0,6 g/kg por refeição, isto é, 28 a 42 g por refeição para 70 kg). As refeições com 12 a 15 g ficam longe disso, e os 20 g de ervilha ficam abaixo dos 25 g com que a ervilha apareceu entre as melhores. No ensaio da Edição nº 4, idosos que passaram a cerca de 0,7 g/kg/dia em dieta vegana perderam cerca de 5% do volume da coxa, e o treino só reduziu a perda pela metade.\n(b) Ajustes: subir a proteína total e distribuí-la em 3 a 4 refeições, com pelo menos ~25 g de proteína vegetal de boa qualidade por refeição (ervilha, soja, micoproteína ou misturas), provavelmente mais por ser idoso (resistência anabólica); garantir calorias suficientes (no estudo vegano o peso caiu ~3 kg); manter o treino de força progressivo. A prescrição é do nutricionista: o papel do profissional de Educação Física é identificar e encaminhar.\n(c) Limites: a meta-análise mede síntese aguda (2 a 7 h), não hipertrofia; a maioria dos estudos foi com jovens; a heterogeneidade foi de 92,7%; a comparação vegetal × animal e a equivalência de doses não foram testadas diretamente; ervilha tinha só 2 braços. O ensaio vegano foi em idosos que mudaram de dieta sem meta de quantidade de proteína, não em veganos antigos.",
+   "releia": "Proteína: “A pergunta” (recomendações), “O que encontraram” (dose–resposta) e as limitações. Edição nº 4, dieta vegana: “O que encontraram” e a aplicação prática."
+  },
+  {
+   "id": "q11",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Planejamento de prevenção",
+   "banca": "Fisioterapia · Discursiva (prevenção de lesões)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-12-isquiotibiais-prevencao-futebol",
+    "2026-12-12-geometria-fasciculos",
+    "2026-11-28-isquiotibiais-nordico-flexora"
+   ],
+   "enunciado": "Você assume a preparação física de um time amador masculino adulto de futebol (25 atletas, 2 treinos por semana e 1 jogo). Na temporada passada, 3 atletas tiveram lesão de isquiotibiais. O técnico só aceita 20 minutos por treino para prevenção.\nUsando a meta-análise em rede desta edição, a meta-análise de geometria dos fascículos e o artigo do nórdico × flexora sentada (Edição nº 2), proponha uma estratégia, justifique cada escolha e diga o que você não pode afirmar com base nesses estudos.",
+   "resposta": "Padrão de resposta (a resposta completa contém):\n1. Camada para todos: um aquecimento estruturado tipo FIFA 11+ nos 2 treinos semanais (cerca de 20 minutos), por ser o programa com sinal mais consistente (IRR 0,55; IC 0,31 a 0,98), com certeza baixa. Enfatizar adesão: os efeitos dependem de o time realmente fazer.\n2. Camada direcionada para os 3 atletas com lesão prévia (e para quem tiver pouca força excêntrica): nórdico progressivo (poucas séries no início, para limitar a dor muscular tardia) e flexora com o quadril flexionado ou stiff, para trabalhar a cabeça longa em posição alongada (Edição nº 2: a flexora sentada fez crescer mais a cabeça longa, +19% × +5%). Justificativa: fascículos curtos e pouca força excêntrica aumentam o risco, e o treino de força alonga o fascículo (g = 0,63), independentemente do tipo de contração.\n3. Não usar o alongamento estático como estratégia para alongar o fascículo (g = 0,17, não significativo).\n4. Monitorar: registrar lesões e horas de treino e jogo, para calcular a taxa por 1.000 horas.\nO que não posso afirmar: que o FIFA 11+ é melhor que o nórdico (não há comparação direta; a rede é em estrela); que o nórdico não funciona (IC 0,34 a 1,78); que a estratégia em camadas reduz lesões (é uma hipótese dos autores, não testada); que alongar o fascículo previne lesão (a meta-análise de fascículos não mediu lesões); e que os resultados valem para mulheres (só 2 ensaios).",
+   "releia": "Isquiotibiais: “O que encontraram”, “O que os autores discutem” e aplicação prática. Fascículos: “O que encontraram” (tipo de treino e de contração). Edição nº 2: aplicação prática do artigo do nórdico."
+  },
+  {
+   "id": "q12",
+   "tipo": "multipla",
+   "estilo": "Leitura crítica · Desfecho substituto",
+   "banca": "Nutrição · Avaliação crítica de evidência",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-12-fontes-proteina-sintese"
+   ],
+   "enunciado": "Um aluno mostra a manchete: “Meta-análise prova que 20 g de proteína do soro nativa maximizam a hipertrofia”. Na meta-análise de fontes de proteína desta edição, a síntese de proteína muscular foi medida com traçador e biópsias do vasto lateral, em 2 a 7 horas depois de uma única sessão de treino e uma dose de proteína; a maioria dos estudos foi com jovens; a heterogeneidade foi de 92,7%; e o soro nativo tinha um único braço de estudo.\nQual crítica à manchete é a mais adequada?",
+   "alternativas": [
+    "A revisão mediu a síntese aguda de algumas horas, um desfecho substituto que não inclui a degradação nem o resto do dia; não mediu hipertrofia, e o soro nativo tinha um único braço, então não sustenta “prova” nem “maximiza”.",
+    "A manchete está correta, porque a síntese de proteína muscular aguda e a hipertrofia são a mesma medida, apenas avaliadas em tempos diferentes depois do treino.",
+    "A manchete está correta para todos os músculos do corpo, porque a biópsia do vasto lateral representa a resposta de qualquer músculo a qualquer tipo de treino.",
+    "A manchete erra apenas a dose: a revisão mostrou que 40 g de qualquer proteína é a dose que maximiza a síntese em todas as fontes e populações estudadas.",
+    "A manchete erra porque a revisão mediu a síntese diária com água deuterada ao longo de semanas, e não a síntese de algumas horas depois do treino."
+   ],
+   "correta": 0,
+   "resposta": "A revisão usou a taxa de síntese fracional em % por hora, em 2 a 7 h depois de uma sessão: é um desfecho substituto. Hipertrofia depende do saldo entre síntese e degradação ao longo de semanas, e os autores lembram que estudos de 1 a 10 semanas com suplemento não aumentaram a síntese diária e que a relação entre síntese aguda e crescimento ainda é debatida. Além disso, o soro nativo tinha um braço só, e a heterogeneidade era enorme. B confunde substituto com desfecho final. C generaliza um músculo e um protocolo para o corpo todo. D inventa um resultado: a revisão não testou 40 g para todas as fontes; as doses com maior síntese prevista foram de 18 a 25 g. E inverte o método: os estudos com água deuterada (síntese diária) foram justamente excluídos.",
+   "releia": "Proteína: “Como fizeram” (desfecho e critérios) e “O que os autores discutem” (síntese aguda × hipertrofia)."
+  }
+ ]
+}
