@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12",
+ "atualizado": "2026-12-13",
  "edicoes": [
   {
    "id": "2026-12-12",
@@ -253,6 +253,73 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-13-menno",
+   "numero": null,
+   "data": "2026-12-13",
+   "titulo": "Indicados pelo Menno · 13 dez 2026",
+   "chamada": "Horário do café e mortalidade, musculação e cognição, massa livre de gordura e longevidade, e a rosca só na descida em iniciantes",
+   "dica": "",
+   "questoes": 10,
+   "artigos": [
+    {
+     "id": "2026-12-13-menno-cafe-horario",
+     "area": "bioquimica",
+     "titulo": "Horário do café e mortalidade em adultos dos Estados Unidos",
+     "umaLinha": "Em 40.725 adultos acompanhados por cerca de 10 anos, quem tomava café concentrado de manhã teve risco de morte 16% menor e de morte cardiovascular 31% menor do que quem não tomava café; quem tomava café espalhado pelo dia não teve diferença dos não bebedores. É uma associação: o horário veio de 1 ou 2 dias de recordatório, e o padrão matinal pode ser só um marcador de rotina mais saudável.",
+     "nota": "Baixa a moderada",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "European Heart Journal",
+     "ano": 2025,
+     "doi": "10.1093/eurheartj/ehae871",
+     "tipo": "Estudo de coorte prospectivo (NHANES 1999–2018), com análise de agrupamento para definir padrões de horário e validação dos padrões em duas amostras de Harvard",
+     "post": "https://www.instagram.com/p/Dg5KnFhFejg/"
+    },
+    {
+     "id": "2026-12-13-menno-musculacao-cognicao",
+     "area": "fisiologia",
+     "titulo": "Efeitos do treino de força de várias sessões na função cognitiva de adultos saudáveis: revisão sistemática e meta-análise",
+     "umaLinha": "Em 17 ensaios com 1.270 adultos sem doença neurocognitiva (média de 67 anos), 8 a 24 semanas de musculação melhoraram a função executiva, a memória de trabalho e a velocidade de processamento, com efeitos pequenos a moderados, mas não a memória episódica. O efeito grande na cognição global vem de poucos estudos, muito diferentes entre si, e várias análises somaram mais de um resultado do mesmo estudo.",
+     "nota": "Baixa a moderada",
+     "nivel": 2,
+     "minutos": 11,
+     "revista": "Ageing Research Reviews",
+     "ano": 2026,
+     "doi": "10.1016/j.arr.2026.103277",
+     "tipo": "Revisão sistemática com meta-análise de ensaios randomizados (17 estudos)",
+     "post": "https://www.instagram.com/p/Dg2lAkkDNOZ/"
+    },
+    {
+     "id": "2026-12-13-menno-massa-livre-gordura",
+     "area": "fisiologia",
+     "titulo": "Associação entre massa livre de gordura e mortalidade: revisão sistemática e meta-análise",
+     "umaLinha": "Juntando 49 coortes com mais de 1,1 milhão de adultos da comunidade (sem hospitalizados), quem estava na menor categoria de massa livre de gordura teve risco de morte 42% maior do que quem estava na maior. A associação aparece em homens e mulheres, em todas as regiões e com todos os métodos de medida, mas a certeza é baixa: os estudos são observacionais, muito diferentes entre si e há sinal de viés de publicação.",
+     "nota": "Moderada (certeza GRADE baixa)",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "Journal of Cachexia, Sarcopenia and Muscle",
+     "ano": 2026,
+     "doi": "10.1002/jcsm.70331",
+     "tipo": "Revisão sistemática com meta-análise de estudos de coorte (49 estudos)",
+     "post": "https://www.instagram.com/p/DgaQYHUFLQi/"
+    },
+    {
+     "id": "2026-12-13-menno-rosca-excentrica",
+     "area": "cinesiologia",
+     "titulo": "Rosca com halteres só na descida × subida e descida: comparação dos efeitos nas adaptações neuromusculares",
+     "umaLinha": "Em 34 universitários iniciantes, 6 semanas de rosca só na descida com carga ajustada à força excêntrica deram aumento de espessura dos flexores do cotovelo e de força parecido com o da rosca normal, com menos esforço percebido. Já a rosca só na descida com a mesma carga da rosca normal melhorou a força excêntrica e isométrica, mas não aumentou a espessura do músculo.",
+     "nota": "Baixa a moderada",
+     "nivel": 2,
+     "minutos": 9,
+     "revista": "Journal of Strength and Conditioning Research",
+     "ano": 2026,
+     "doi": "10.1519/JSC.0000000000005685",
+     "tipo": "Estudo de intervenção com três grupos paralelos (6 semanas), em universitários sem treino de flexores do cotovelo",
+     "post": "https://www.instagram.com/p/DgYMXgEDcOg/"
+    }
+   ]
+  },
   {
    "id": "2026-12-10-menno",
    "numero": null,

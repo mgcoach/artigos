@@ -1,9 +1,34 @@
 {
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
- "ultimoLoteAntigos": "2026-12-10",
- "ultimaVerificacao": "2026-12-10T19:30",
+ "ultimoLoteAntigos": "2026-12-13",
+ "ultimaVerificacao": "2026-12-13T14:35",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/Dg5KnFhFejg/",
+   "data": "2026-12-13",
+   "tema": "Horário do café e mortalidade (NHANES, 40 mil adultos)",
+   "status": "publicado",
+   "doi": "10.1093/eurheartj/ehae871",
+   "pmid": "39776171",
+   "lote": "2026-12-13-menno"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dg2lAkkDNOZ/",
+   "data": "2026-12-12",
+   "tema": "Musculação e cognição em adultos saudáveis (meta-análise de 17 estudos)",
+   "status": "publicado",
+   "doi": "10.1016/j.arr.2026.103277",
+   "pmid": "42508500",
+   "lote": "2026-12-13-menno"
+  },
+  {
+   "post": "https://www.instagram.com/reel/Dg0AwfCspyQ/",
+   "data": "2026-12-11",
+   "tema": "Vídeo: as células de gordura são permanentes?",
+   "status": "sem-artigo",
+   "motivo": "trecho de vídeo do YouTube; a legenda não cita um estudo específico"
+  },
   {
    "post": "https://www.instagram.com/p/Dgx3vU6iGAA/",
    "data": "2026-12-10",
@@ -120,17 +145,19 @@
    "post": "https://www.instagram.com/p/DgaQYHUFLQi/",
    "data": "2026-12-01",
    "tema": "Massa livre de gordura e mortalidade (meta-análise de 49 coortes)",
-   "status": "fila",
+   "status": "publicado",
    "doi": "10.1002/jcsm.70331",
-   "pmid": "42430205"
+   "pmid": "42430205",
+   "lote": "2026-12-13-menno"
   },
   {
    "post": "https://www.instagram.com/p/DgYMXgEDcOg/",
    "data": "2026-11-30",
-   "tema": "Recomposição corporal em estudo novo",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Rosca só na descida (excêntrica) × subida e descida em iniciantes (6 semanas)",
+   "status": "publicado",
+   "doi": "10.1519/JSC.0000000000005685",
+   "pmid": "42831759",
+   "lote": "2026-12-13-menno"
   },
   {
    "post": "https://www.instagram.com/p/DgVKUHQDvUA/",

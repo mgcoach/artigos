@@ -1,0 +1,949 @@
+{
+ "id": "2026-12-13-menno",
+ "tipo": "menno",
+ "data": "2026-12-13",
+ "titulo": "Indicados pelo Menno · 13 dez 2026",
+ "chamada": "Horário do café e mortalidade, musculação e cognição, massa livre de gordura e longevidade, e a rosca só na descida em iniciantes",
+ "artigos": [
+  {
+   "id": "2026-12-13-menno-cafe-horario",
+   "area": "bioquimica",
+   "titulo": "Horário do café e mortalidade em adultos dos Estados Unidos",
+   "original": "Coffee drinking timing and mortality in US adults",
+   "autores": "Wang X, Ma H, Sun Q, Li J, Heianza Y, Van Dam RM, Hu FB, Rimm E, Manson JE, Qi L",
+   "revista": "European Heart Journal",
+   "ano": 2025,
+   "ref": "46(8): 749-759",
+   "doi": "10.1093/eurheartj/ehae871",
+   "pmid": "39776171",
+   "pmc": "PMC11843000",
+   "acesso": "Texto completo grátis no PubMed Central (o material suplementar, com várias tabelas citadas, fica só no site da revista).",
+   "tipo": "Estudo de coorte prospectivo (NHANES 1999–2018), com análise de agrupamento para definir padrões de horário e validação dos padrões em duas amostras de Harvard",
+   "minutos": 12,
+   "nota": "Baixa a moderada",
+   "nivel": 2,
+   "umaLinha": "Em 40.725 adultos acompanhados por cerca de 10 anos, quem tomava café concentrado de manhã teve risco de morte 16% menor e de morte cardiovascular 31% menor do que quem não tomava café; quem tomava café espalhado pelo dia não teve diferença dos não bebedores. É uma associação: o horário veio de 1 ou 2 dias de recordatório, e o padrão matinal pode ser só um marcador de rotina mais saudável.",
+   "porque": "No post, o Menno Henselmans destacou que quem bebia café tinha menor mortalidade, que a quantidade importou pouco e que o melhor resultado ficou com quem tomava de manhã; ele ligou isso à cafeína atrapalhando o sono e lembrou que, por ser observacional, o estudo mostra correlação, não causa. Vale ler com atenção a parte da quantidade: no artigo, mais café se associou a menos mortes, mas só no padrão matinal. O estudo também é ótimo para treinar a leitura de razão de riscos (HR), confundimento e ritmo circadiano, que você vai ver no sistema endócrino.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Coorte prospectiva com dados do NHANES (inquérito nacional de saúde e nutrição dos EUA, amostra representativa da população), ciclos de 1999–2000 a 2017–18, com mortes identificadas por cruzamento com o registro nacional de óbitos até 31/12/2019."
+    ],
+    [
+     "Participantes",
+     "40.725 adultos (18 anos ou mais). Foram excluídos antes da análise quem já tinha doença cardiovascular ou câncer (8.077), gestantes (1.478) e quem relatou energia implausível (2.105). Para validar os padrões de horário, os autores usaram outras 1.463 pessoas (772 mulheres e 691 homens) de dois estudos de validação de Harvard, com diário alimentar de 7 dias."
+    ],
+    [
+     "Exposição",
+     "Horário e quantidade de café de 1 recordatório de 24 horas (ciclos de 1999 a 2002) ou da média de 2 recordatórios (a partir de 2003). Manhã = 4h às 11h59; tarde = 12h às 16h59; noite = 17h às 3h59. ⚠ Um ou dois dias de relato são usados para representar o hábito de anos."
+    ],
+    [
+     "Estatística",
+     "✓ Agrupamento em duas etapas (análise de cluster) para achar os padrões; modelo de Cox com razão de riscos (HR) e IC 95%, ajustado por idade, sexo, raça, renda, escolaridade, IMC, diabetes, hipertensão, colesterol alto, tabagismo, atividade física, qualidade da dieta, calorias, quantidade de café com e sem cafeína, chá, refrigerante com cafeína, sono curto e dificuldade para dormir. ✓ Teste da premissa de riscos proporcionais, análise com riscos competitivos e repetição com cada dia de recordatório."
+    ],
+    [
+     "Comparação",
+     "⚠ Os dois padrões foram comparados com os não bebedores, não um com o outro. O artigo não traz um HR direto de “manhã × dia todo”."
+    ],
+    [
+     "Grupos na linha de base",
+     "⚠ Os não bebedores eram bem mais jovens (média de 38,5 anos, contra 50,6 e 51,2) e diferiam em raça, renda, tabagismo e doenças. Tudo isso entrou no ajuste, mas diferenças tão grandes aumentam o risco de confundimento residual."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ O resumo diz que 14% tinham o padrão o dia todo; a tabela mostra 6.489 de 40.725 (16%). Nos métodos, o código de morte por câncer aparece como I20–I25, que é o código de doença isquêmica do coração; deve ser erro de digitação."
+    ],
+    [
+     "Registro prévio",
+     "Não se aplica da mesma forma que num ensaio; não há menção a protocolo registrado."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflito de interesses no texto do PMC; confira no PDF da revista."
+    ],
+    [
+     "Revista",
+     "European Heart Journal, da Sociedade Europeia de Cardiologia, uma das principais revistas de cardiologia. O artigo saiu com um editorial comentando o achado."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "0,84 (0,74–0,95)",
+     "l": "HR de morte por qualquer causa no padrão matinal × não bebedores, no modelo com ajuste por sono"
+    },
+    {
+     "v": "0,96 (0,83–1,12)",
+     "l": "HR de morte por qualquer causa no padrão o dia todo × não bebedores: sem diferença clara"
+    },
+    {
+     "v": "0,69 (0,55–0,87)",
+     "l": "HR de morte cardiovascular no padrão matinal × não bebedores (câncer: 0,97, sem diferença)"
+    },
+    {
+     "v": "40.725",
+     "l": "adultos, com seguimento mediano de 9,8 anos e 4.295 mortes"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Muitos estudos de coorte associam o café em quantidade moderada a menos diabetes tipo 2, menos doença cardiovascular e menor mortalidade. Já para quem toma muito (mais de 3 a 5 xícaras por dia), os resultados são contraditórios, e fatores como tabagismo, açúcar e a velocidade com que cada pessoa metaboliza a cafeína não explicaram de forma consistente essa diferença.",
+      "Os autores trouxeram uma variável que quase ninguém tinha olhado: o <b>horário</b>. O relógio biológico (ritmo circadiano) regula fome, metabolismo e sono, e a cafeína é um estimulante do sistema nervoso central. Tomar café à tarde ou à noite poderia atrapalhar esse ritmo e mudar a relação entre o café e a saúde.",
+      "As perguntas foram duas: existem padrões de horário de café na população? E esses padrões se associam à mortalidade, independentemente da quantidade tomada?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Usaram o NHANES, um inquérito que entrevista e examina uma amostra representativa dos EUA. No recordatório de 24 horas, a pessoa conta tudo que comeu e bebeu no dia anterior, com o horário. Os pesquisadores separaram o café com e sem cafeína e contaram quantas vezes cada pessoa tomou café de manhã, à tarde e à noite.",
+      "Com essas frequências, rodaram uma <b>análise de agrupamento</b> (cluster), um método estatístico que junta as pessoas com comportamento parecido sem que o pesquisador defina os grupos antes. Para ver se os grupos eram estáveis, repetiram a análise com só o primeiro ou só o segundo dia de recordatório, só com café com cafeína ou sem, e em duas amostras de Harvard que registraram a dieta por 7 dias, pesando os alimentos.",
+      "Depois relacionaram os padrões à morte (por qualquer causa, cardiovascular e por câncer) com o <b>modelo de Cox</b>, que compara a velocidade com que os eventos acontecem nos grupos ao longo do tempo, ajustando por muitas características (idade, sexo, renda, tabagismo, atividade física, qualidade da dieta, doenças, quantidade de café, chá, refrigerante e sono).",
+      "Por fim, cruzaram horário e quantidade: dentro de cada padrão, compararam quem tomava até 1, de 1 a 2, de 2 a 3 e mais de 3 xícaras por dia (1 xícara = 8 onças, cerca de 237 g) com os não bebedores."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Padrões:</b> apareceram dois. O <b>matinal</b> (14.643 pessoas, 36%), com o café quase todo entre 4h e meio-dia, e o <b>dia todo</b> (6.489, cerca de 16%), com café de manhã, à tarde e à noite. Os outros 19.593 (48%) não tomavam café. Nas amostras de Harvard, os mesmos dois padrões apareceram (cerca de 61% matinal, 18 a 19% dia todo e 20% sem café).",
+      "<b>Quem eram:</b> os bebedores de café eram mais velhos, mais vezes brancos, com renda maior e com mais diabetes, hipertensão e colesterol alto que os não bebedores. Entre os bebedores, o grupo do dia todo tomava mais café (mediana de cerca de 483 g por dia, contra 355 g no matinal).",
+      "<b>Mortalidade:</b> em um seguimento mediano de 9,8 anos, houve 4.295 mortes (1.268 cardiovasculares e 934 por câncer). No modelo principal, o padrão matinal teve HR 0,88 (IC 95% 0,81 a 0,96) para morte por qualquer causa, e o padrão dia todo 0,99 (0,90 a 1,10). Ajustando também por sono curto e dificuldade para dormir, ficou em 0,84 (0,74 a 0,95) e 0,96 (0,83 a 1,12).",
+      "<b>Por causa:</b> o padrão matinal se associou a menos morte cardiovascular (HR 0,81 no modelo principal; 0,69, com IC de 0,55 a 0,87, no modelo com sono), mas não a menos morte por câncer (0,97; 0,75 a 1,25). O padrão dia todo não se associou a nenhuma das duas.",
+      "<b>Quantidade dentro de cada padrão:</b> no padrão matinal, os HR de morte foram 0,85 (até 1 xícara), 0,84 (1 a 2), 0,72 (2 a 3) e 0,79 (mais de 3), com tendência significativa; no padrão dia todo, nenhuma faixa de quantidade se associou à mortalidade. O horário modificou a relação entre quantidade e morte (p de interação = 0,031). Resultados parecidos apareceram analisando separadamente o café com e sem cafeína."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Eles propõem dois mecanismos. O primeiro é o <b>ritmo circadiano</b>: um ensaio anterior mostrou que muito café à tarde e à noite reduziu em cerca de 30% o pico noturno de melatonina, o hormônio que sinaliza a noite ao corpo; melatonina baixa se associa a mais estresse oxidativo, pressão arterial mais alta e mais doença cardiovascular. Esse mecanismo só vale para o café com cafeína.",
+      "O segundo é a <b>inflamação</b>: os marcadores inflamatórios do sangue seguem um ritmo diário, mais altos de manhã e mais baixos por volta das 17h. Os compostos bioativos do café (como os polifenóis) têm efeito anti-inflamatório, que seria mais útil quando a inflamação está no pico. Esse mecanismo valeria também para o descafeinado.",
+      "Os autores sugerem que o horário pode ajudar a explicar por que os estudos sobre muito café discordam entre si. Ao mesmo tempo, reconhecem que o padrão matinal pode ser marcador de um estilo de vida mais saudável (quem toma café só de manhã pode dormir melhor, se exercitar mais ou comer menos ultraprocessados) e que fatores como trabalho em turnos e horário de acordar não foram medidos."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Nesta coorte, tomar café concentrado de manhã se associou a menor mortalidade por qualquer causa e cardiovascular, independentemente da quantidade, enquanto tomar café ao longo do dia não se associou. Os autores tratam o resultado como hipótese a ser testada: o estudo não mostra que mudar o horário do café mude o risco de morrer."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Estudo observacional: mostra associação, não causa. Confundimento residual (trabalho em turnos, horário de acordar, estilo de vida) não pode ser descartado.",
+    "A exposição veio de 1 ou 2 dias de recordatório de 24 horas, usados para representar o hábito de anos, e não foi medida de novo durante o seguimento.",
+    "Os não bebedores eram em média 12 anos mais jovens e diferentes em várias características; o ajuste estatístico reduz, mas não elimina, esse problema.",
+    "Os dois padrões não foram comparados diretamente entre si: “o matinal foi significativo e o do dia todo não” não é o mesmo que “os dois são diferentes”.",
+    "Os padrões foram validados em outras amostras, mas a associação com a mortalidade só foi testada no NHANES.",
+    "Só população dos EUA; não sabemos se vale para países com outros hábitos (como o cafezinho ao longo do dia no Brasil).",
+    "Pequenas inconsistências no texto (14% × 16%; código de câncer trocado) e declarações de financiamento e conflitos que não consegui ler."
+   ],
+   "aplicacao": [
+    "Para alunos que dormem mal ou treinam à noite, concentrar o café com cafeína de manhã é uma recomendação de baixo custo, que se apoia mais na fisiologia do sono do que neste estudo de mortalidade.",
+    "Se a pessoa gosta de café à tarde, o descafeinado é uma troca razoável; neste estudo, o padrão de horário apareceu também com o descafeinado.",
+    "Para quem usa cafeína como pré-treino à noite, vale testar o desempenho sem ela ou com dose menor e acompanhar a qualidade do sono, em vez de seguir uma regra fixa.",
+    "Na conversa com alunos, use o estudo para mostrar a diferença entre associação e causa: “quem toma café de manhã vive mais” não é o mesmo que “passe seu café para a manhã e você vai viver mais”."
+   ],
+   "glossario": [
+    [
+     "NHANES",
+     "Inquérito nacional de saúde e nutrição dos EUA, com entrevistas, exames e coleta de sangue numa amostra que representa a população."
+    ],
+    [
+     "Recordatório de 24 horas",
+     "Entrevista em que a pessoa relata tudo o que comeu e bebeu no dia anterior, com quantidades e horários."
+    ],
+    [
+     "Análise de agrupamento (cluster)",
+     "Método estatístico que junta pessoas com comportamento parecido sem que os grupos sejam definidos antes pelo pesquisador."
+    ],
+    [
+     "Razão de riscos (HR)",
+     "Compara a taxa de eventos ao longo do tempo entre dois grupos. HR 0,84 = taxa de morte 16% menor no grupo comparado, em qualquer momento do seguimento."
+    ],
+    [
+     "Modelo de Cox",
+     "Modelo estatístico que estima a HR ajustando por outras variáveis (idade, sexo, tabagismo etc.)."
+    ],
+    [
+     "Confundimento residual",
+     "Distorção que sobra depois do ajuste, porque alguma variável não foi medida ou foi medida mal."
+    ],
+    [
+     "Interação",
+     "Quando o efeito de um fator muda conforme o nível de outro. Aqui, a relação entre quantidade de café e morte mudou conforme o horário."
+    ],
+    [
+     "Ritmo circadiano",
+     "Ciclo de cerca de 24 horas do corpo, comandado por um relógio central no hipotálamo e sincronizado pela luz, que regula sono, hormônios e metabolismo."
+    ],
+    [
+     "Melatonina",
+     "Hormônio produzido pela glândula pineal à noite; sinaliza ao corpo que é hora de dormir."
+    ],
+    [
+     "Riscos competitivos",
+     "Quando um evento (morrer de câncer) impede outro (morrer de doença cardiovascular); a análise que leva isso em conta evita superestimar o risco."
+    ]
+   ],
+   "perguntas": [
+    "Por que os não bebedores serem 12 anos mais jovens é um problema, mesmo com ajuste por idade?",
+    "Que estudo seria preciso para saber se mudar o café para a manhã muda alguma coisa? Que desfecho você mediria, já que mortalidade leva décadas?",
+    "Se o mecanismo fosse só a cafeína atrapalhando o sono, o que você esperaria encontrar no descafeinado? O que os autores acharam?"
+   ],
+   "post": "https://www.instagram.com/p/Dg5KnFhFejg/"
+  },
+  {
+   "id": "2026-12-13-menno-musculacao-cognicao",
+   "area": "fisiologia",
+   "titulo": "Efeitos do treino de força de várias sessões na função cognitiva de adultos saudáveis: revisão sistemática e meta-análise",
+   "original": "The effects of multi-session resistance exercise on cognitive function in healthy adults: A systematic research review and meta-analysis",
+   "autores": "Molloy G, Somani Y, Delvenne JF, Burke M",
+   "revista": "Ageing Research Reviews",
+   "ano": 2026,
+   "ref": "121: 103277",
+   "doi": "10.1016/j.arr.2026.103277",
+   "pmid": "42508500",
+   "pmc": null,
+   "acesso": "Acesso aberto (licença CC BY) no repositório White Rose, da Universidade de Leeds; não está no PubMed Central. Li o texto completo por lá, mas não consegui conferir com segurança as declarações de financiamento e de conflitos.",
+   "tipo": "Revisão sistemática com meta-análise de ensaios randomizados (17 estudos)",
+   "minutos": 11,
+   "nota": "Baixa a moderada",
+   "nivel": 2,
+   "umaLinha": "Em 17 ensaios com 1.270 adultos sem doença neurocognitiva (média de 67 anos), 8 a 24 semanas de musculação melhoraram a função executiva, a memória de trabalho e a velocidade de processamento, com efeitos pequenos a moderados, mas não a memória episódica. O efeito grande na cognição global vem de poucos estudos, muito diferentes entre si, e várias análises somaram mais de um resultado do mesmo estudo.",
+   "porque": "No post, o Menno Henselmans destacou que treinar força deixa pessoas saudáveis cognitivamente melhores, com efeitos relevantes em quase todos os domínios menos a memória episódica, e ele mesmo avisou que o número da cognição global parecia inflado por contar mais de uma vez estudos pequenos. Para você, o artigo junta duas coisas: a fisiologia do exercício (lactato, fluxo sanguíneo cerebral, formação de vasos) e um treino de leitura crítica de meta-análise (tamanho de efeito, heterogeneidade, quem estava nos estudos).",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise de ensaios randomizados, seguindo o PRISMA 2020 e o manual Cochrane. Busca em maio de 2026 no MEDLINE, PubMed, CENTRAL, PsycINFO, EMBASE e Google Scholar, só em inglês."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no PROSPERO (CRD42024508949)."
+    ],
+    [
+     "Participantes",
+     "17 estudos com 1.270 adultos com cognição normal ou sem diagnóstico de doença neurocognitiva. ⚠ Média de idade de 67 anos (desvio de 13); só alguns estudos tinham jovens (o mais jovem, média perto de 22 anos). Na prática, o resultado fala mais de adultos mais velhos."
+    ],
+    [
+     "Intervenções",
+     "Treino de força supervisionado de 8 a 24 semanas, 2 ou 3 vezes por semana, com carga por %1RM (de 60 a 90%), por velocidade ou escolhida pela pessoa; um estudo usou carga baixa com restrição do fluxo sanguíneo."
+    ],
+    [
+     "Grupos controle",
+     "⚠ Muito variados: sem exercício, rotina habitual, palestras de saúde, alongamento, treino de equilíbrio e até um controle ativo com outro tipo de treino. Comparar com alongamento é diferente de comparar com nada."
+    ],
+    [
+     "Seleção e risco de viés",
+     "✓ Dois revisores independentes; RoB 2 com 14 estudos de risco baixo, 2 com algumas preocupações e 1 de risco alto."
+    ],
+    [
+     "Estatística",
+     "Meta-análise de efeitos aleatórios (variância inversa genérica, RevMan 5.3), com g de Hedges e I². ⚠ A função executiva somou 26 estimativas e a velocidade de processamento 24, mais que os 17 estudos: o mesmo estudo entrou mais de uma vez, sem modelo multinível nem análise de sensibilidade descrita. Isso faz o intervalo de confiança parecer mais estreito do que é."
+    ],
+    [
+     "Viés de publicação",
+     "⚠ Avaliado só olhando os gráficos de funil, sem teste formal; não encontrei avaliação de certeza (GRADE) no texto."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui conferir as declarações com segurança no texto que li."
+    ],
+    [
+     "Revista",
+     "Ageing Research Reviews, revista de revisões sobre envelhecimento, com boa reputação na área."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "g = 0,37 (0,19–0,55)",
+     "l": "memória de trabalho, com heterogeneidade baixa (I² 12%)"
+    },
+    {
+     "v": "g = 0,29 / 0,27",
+     "l": "função executiva (I² 50%) e velocidade de processamento (I² 7%)"
+    },
+    {
+     "v": "g = 0,76 (0,32–1,21)",
+     "l": "cognição global, com só 8 estimativas e heterogeneidade alta (I² 68%)"
+    },
+    {
+     "v": "g = −0,19 (−0,73 a 0,34)",
+     "l": "memória episódica: sem efeito claro e com heterogeneidade muito alta (I² 83%)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "O declínio cognitivo com a idade preocupa cada vez mais, e mudanças de estilo de vida são vistas como prevenção. O exercício aeróbio é o mais estudado, mas o treino de força tem vantagens próprias (preserva massa e força) e mecanismos que poderiam agir no cérebro.",
+      "As revisões anteriores misturavam uma sessão só com programas longos, ou juntavam pessoas saudáveis com doentes. Os autores quiseram responder: em adultos saudáveis, um programa de várias sessões de musculação melhora a cognição? E melhora todos os domínios por igual?",
+      "Para separar os domínios, usaram uma teoria da psicologia que organiza a inteligência em capacidades amplas (modelo de Cattell-Horn-Carroll). Assim, cada teste foi classificado como cognição global, função executiva, memória de trabalho, velocidade de processamento ou memória episódica."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Buscaram ensaios randomizados com adultos de 18 anos ou mais, sem doença neurocognitiva diagnosticada, que fizeram musculação por várias sessões, com grupo controle e algum teste cognitivo antes e depois. Dois revisores fizeram a seleção e a extração de forma independente.",
+      "Cada resultado foi convertido em <b>g de Hedges</b>, um tamanho de efeito que mede a diferença entre os grupos em unidades de desvio-padrão (por convenção, perto de 0,2 é pequeno, 0,5 moderado e 0,8 grande). Os resultados foram juntados em meta-análises de efeitos aleatórios, uma para cada domínio, e a variação entre os estudos foi medida pelo I².",
+      "O risco de viés de cada ensaio foi avaliado com a ferramenta RoB 2, e o viés de publicação pela inspeção visual dos gráficos de funil."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Estudos:</b> entraram 17 ensaios, com 1.270 participantes e média de idade de 67 anos. Os programas duraram de 8 a 24 semanas (alguns 3 e 6 meses), 2 ou 3 vezes por semana. A maioria teve risco de viés baixo (14 de 17).",
+      "<b>Domínios com melhora:</b> função executiva (g = 0,29; IC 95% 0,14 a 0,44; I² 50%; 26 estimativas), memória de trabalho (g = 0,37; 0,19 a 0,55; I² 12%; 11 estimativas) e velocidade de processamento (g = 0,27; 0,15 a 0,39; I² 7%; 24 estimativas).",
+      "<b>Cognição global:</b> g = 0,76 (IC 95% 0,32 a 1,21), o maior efeito da revisão, mas com heterogeneidade alta (I² 68%) e só 8 estimativas. Medidas de cognição global costumam vir de testes de rastreio, feitos para detectar declínio, e não de testes de um domínio específico.",
+      "<b>Memória episódica</b> (lembrar acontecimentos e listas): g = −0,19 (−0,73 a 0,34), sem efeito claro e com heterogeneidade muito alta (I² 83%). O funil desse domínio mostrou leve assimetria, que os autores atribuem à heterogeneidade."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O efeito do treino de força seria <b>específico por domínio</b>: ajuda mais o controle executivo, a memória de trabalho e a rapidez de processar informação, e menos a memória episódica, que depende mais do hipocampo.",
+      "Entre os mecanismos, destacam o <b>lactato</b>, produzido em grande quantidade nas séries de musculação: além de combustível, ele age como molécula sinalizadora e, por um receptor chamado HCAR1, aumenta o VEGF, um fator que estimula a formação de novos vasos (angiogênese) no cérebro. Citam também a ativação de genes ligados à angiogênese, mudanças na pressão arterial e na autorregulação do fluxo sanguíneo cerebral, e a própria demanda de atenção e planejamento de levantar peso.",
+      "Eles pedem cautela: a heterogeneidade é grande em alguns domínios, há poucos estudos em outros, e duração, intensidade e testes cognitivos variam muito. Sugerem estudos maiores, com medidas padronizadas por domínio."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em adultos saudáveis, principalmente mais velhos, programas de musculação de algumas semanas a meses se associaram a melhoras pequenas a moderadas na função executiva, na memória de trabalho e na velocidade de processamento, mas não na memória episódica. O tamanho do efeito na cognição global deve ser lido com cuidado."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "O mesmo estudo contribuiu com várias estimativas em alguns domínios (26 efeitos de função executiva vindos de 17 estudos), o que trata dados dependentes como independentes e superestima a precisão.",
+    "A cognição global (o maior efeito) tem só 8 estimativas e heterogeneidade alta; é o número mais frágil, não o mais forte.",
+    "Média de 67 anos: o resultado vale sobretudo para adultos mais velhos; há pouca informação sobre jovens.",
+    "Grupos controle muito diferentes (de nada a outro tipo de treino), o que muda o que cada efeito significa.",
+    "Viés de publicação avaliado só visualmente, sem teste formal nem avaliação de certeza da evidência (GRADE) que eu tenha encontrado no texto.",
+    "Programas curtos (8 a 24 semanas): não dizem se o efeito se mantém ou se previne demência.",
+    "Não consegui conferir as declarações de financiamento e conflitos."
+   ],
+   "aplicacao": [
+    "Para alunos mais velhos, a musculação 2 a 3 vezes por semana, supervisionada e progressiva, pode ser apresentada como treino também para o cérebro, com efeito modesto e mais claro em atenção, planejamento e rapidez de raciocínio.",
+    "Não prometa melhora da memória de “onde deixei a chave”: a memória episódica não melhorou nesta revisão.",
+    "Exercícios que exigem atenção e coordenação (movimentos livres, unilaterais, com controle de tempo) talvez somem estímulo cognitivo, mas isso ainda é hipótese.",
+    "Para avaliar um aluno, testes simples de tempo de reação ou de trilhas (ligar números e letras em ordem) dão mais informação sobre esses domínios do que perguntar se ele “se sente mais esperto”."
+   ],
+   "glossario": [
+    [
+     "g de Hedges",
+     "Tamanho de efeito: diferença entre grupos em desvios-padrão, com correção para amostras pequenas. Cerca de 0,2 pequeno, 0,5 moderado, 0,8 grande."
+    ],
+    [
+     "Heterogeneidade (I²)",
+     "Parte da variação entre os estudos que vai além do acaso. Mede inconsistência, não tamanho do efeito."
+    ],
+    [
+     "Função executiva",
+     "Conjunto de capacidades de controle: planejar, inibir respostas automáticas e alternar entre tarefas."
+    ],
+    [
+     "Memória de trabalho",
+     "Capacidade de manter e manipular informação por alguns segundos, como fazer uma conta de cabeça."
+    ],
+    [
+     "Velocidade de processamento",
+     "Rapidez para perceber, decidir e responder a estímulos simples."
+    ],
+    [
+     "Memória episódica",
+     "Lembrança de acontecimentos e informações aprendidas (uma lista de palavras, o que aconteceu ontem)."
+    ],
+    [
+     "Estimativas dependentes",
+     "Vários resultados do mesmo estudo, com as mesmas pessoas. Contá-los como independentes exagera a precisão."
+    ],
+    [
+     "Lactato",
+     "Produto da glicólise que, além de combustível, funciona como sinal para vários tecidos, inclusive o cérebro."
+    ],
+    [
+     "VEGF",
+     "Fator de crescimento do endotélio vascular: estimula a formação de novos capilares."
+    ],
+    [
+     "Angiogênese",
+     "Formação de novos vasos sanguíneos a partir de vasos já existentes."
+    ]
+   ],
+   "perguntas": [
+    "Por que o maior efeito (cognição global) é o menos confiável da revisão?",
+    "Se a média de idade fosse 22 anos, você esperaria efeitos maiores ou menores? Por quê?",
+    "Como o lactato produzido no músculo pode chegar a ter efeito no cérebro? Desenhe a cadeia de passos."
+   ],
+   "post": "https://www.instagram.com/p/Dg2lAkkDNOZ/"
+  },
+  {
+   "id": "2026-12-13-menno-massa-livre-gordura",
+   "area": "fisiologia",
+   "titulo": "Associação entre massa livre de gordura e mortalidade: revisão sistemática e meta-análise",
+   "original": "Association Between Fat-Free Mass and Mortality: A Systematic Review and Meta-Analysis",
+   "autores": "Haas VL, Fromherz P, Jochem C, Baurecht H, Alt V, Leitzmann MF, Sedlmeier AM",
+   "revista": "Journal of Cachexia, Sarcopenia and Muscle",
+   "ano": 2026,
+   "ref": "17(4): e70331",
+   "doi": "10.1002/jcsm.70331",
+   "pmid": "42430205",
+   "pmc": "PMC13353355",
+   "acesso": "Texto completo grátis no PubMed Central.",
+   "tipo": "Revisão sistemática com meta-análise de estudos de coorte (49 estudos)",
+   "minutos": 12,
+   "nota": "Moderada (certeza GRADE baixa)",
+   "nivel": 2,
+   "umaLinha": "Juntando 49 coortes com mais de 1,1 milhão de adultos da comunidade (sem hospitalizados), quem estava na menor categoria de massa livre de gordura teve risco de morte 42% maior do que quem estava na maior. A associação aparece em homens e mulheres, em todas as regiões e com todos os métodos de medida, mas a certeza é baixa: os estudos são observacionais, muito diferentes entre si e há sinal de viés de publicação.",
+   "porque": "No post, o Menno Henselmans destacou que adultos com menos massa livre de gordura tiveram risco de morte 42% maior, que a maior parte dessa massa é músculo (o maior local de captação de glicose do corpo) e que o resultado se manteve sem pessoas hospitalizadas; ele lembrou que é difícil separar o efeito do músculo do efeito do exercício que o constrói. O artigo conversa diretamente com a meta-análise sobre massa muscular dos indicados de 7/12, mas com outro recorte e algumas conclusões diferentes, e é uma ótima aula sobre os métodos de composição corporal que você vai usar com alunos.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise de coortes (prospectivas ou retrospectivas), seguindo o PRISMA. Busca no PubMed até 25/10/2025 e no Web of Science e Embase até 31/07/2025, em inglês e alemão."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no PROSPERO (321722)."
+    ],
+    [
+     "Participantes",
+     "49 estudos, 1.149.807 adultos da comunidade e pelo menos 83.798 mortes, de 18 a 105 anos. ✓ Excluídos hospitalizados e moradores de instituições de longa permanência. Três coortes são brasileiras."
+    ],
+    [
+     "Exposição",
+     "Massa livre de gordura medida por tomografia, DXA, bioimpedância, circunferências (braço, panturrilha, coxa) ou equações. Comparou-se a menor categoria com a maior. Quando um estudo tinha vários métodos, valia o mais preciso (tomografia > DXA > bioimpedância > circunferência > equação)."
+    ],
+    [
+     "Seleção e extração",
+     "✓ Três revisores independentes, com um quarto para desempatar."
+    ],
+    [
+     "Risco de viés",
+     "✓ Avaliado com ROBINS-E: 7 estudos com risco baixo, 39 moderado e 3 alto. O principal problema é confundimento residual."
+    ],
+    [
+     "Certeza da evidência",
+     "✓ GRADE avaliado: certeza <b>baixa</b> (risco de viés e inconsistência)."
+    ],
+    [
+     "Estatística",
+     "✓ Efeitos aleatórios (REML, com ajuste de Knapp-Hartung), I², meta-regressão, subgrupos, comparação dentro dos mesmos estudos, retirada de um estudo por vez, funil, Egger, Begg, trim-and-fill e E-valor. ⚠ Os pontos de corte de “baixa” massa variam entre os estudos, então o RR é um efeito médio de direção, não um número para usar num aluno."
+    ],
+    [
+     "Financiamento e conflitos",
+     "✓ Os autores declaram não ter financiamento específico a relatar e nenhum conflito de interesses."
+    ],
+    [
+     "Revista",
+     "Journal of Cachexia, Sarcopenia and Muscle, uma das principais revistas sobre perda de massa muscular."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "RR 1,42 (1,30–1,55)",
+     "l": "risco de morte por qualquer causa: menor × maior massa livre de gordura, com I² de 86%"
+    },
+    {
+     "v": "1,31 (1,20–1,44)",
+     "l": "mesmo RR depois de corrigir o viés de publicação (trim-and-fill, 9 estudos imputados)"
+    },
+    {
+     "v": "1,56 × 1,25",
+     "l": "RR em homens × mulheres (diferença confirmada dentro dos mesmos estudos)"
+    },
+    {
+     "v": "1,52 / 1,23 / 2,19",
+     "l": "RR medindo por DXA, por bioimpedância e pela circunferência da panturrilha"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "A composição corporal costuma ser dividida em dois compartimentos: <b>massa gorda</b> e <b>massa livre de gordura</b>. Esta inclui músculo esquelético (a maior parte), osso, água corporal e órgãos. O IMC, usado no dia a dia, não separa os dois, e por isso esconde o papel de cada um.",
+      "A massa gorda já foi muito estudada e se associa a mais mortalidade. Com a massa livre de gordura, os estudos discordavam: muitos achavam menos mortalidade com mais massa, outros nenhuma relação, e um até o contrário. As meta-análises anteriores tinham poucos estudos ou misturavam pacientes graves, em quem a doença consome músculo e distorce a associação.",
+      "A pergunta foi: em adultos da comunidade, sem doença que leve à internação, ter pouca massa livre de gordura se associa a maior mortalidade? E isso muda com sexo, idade, região, método de medida e causa da morte?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Buscaram coortes com adultos da comunidade que mediram massa livre de gordura, massa magra ou massa muscular apendicular (braços e pernas) e acompanharam a mortalidade. Excluíram hospitalizados, moradores de instituições e estudos que só analisavam a mudança da massa ao longo do tempo.",
+      "De cada estudo, pegaram uma única estimativa, a do modelo mais ajustado, comparando a menor categoria de massa com a maior. Juntaram os resultados num modelo de efeitos aleatórios e mediram a heterogeneidade.",
+      "Testaram se o resultado mudava por sexo, método, região, idade (menos ou mais de 65 anos) e causa da morte, tanto comparando estudos diferentes quanto <b>dentro dos mesmos estudos</b> (que é uma comparação mais justa, porque mantém a população e o método). Para lidar com a <b>causalidade reversa</b> (doença ainda não diagnosticada que consome o músculo e mata pouco depois), repetiram a análise só com estudos que excluíram as mortes dos 2 primeiros anos.",
+      "Calcularam ainda o <b>E-valor</b>: o tamanho que um fator de confusão não medido precisaria ter para explicar sozinho a associação."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Estudos:</b> de 7.741 registros, 102 foram lidos por completo e 49 entraram, com 1.149.807 pessoas e pelo menos 83.798 mortes. Os ajustes mais comuns foram idade, sexo, tabagismo, álcool, atividade física, IMC, escolaridade e doenças.",
+      "<b>Resultado principal:</b> a menor massa livre de gordura se associou a risco de morte 42% maior (RR 1,42; IC 95% 1,30 a 1,55), com heterogeneidade alta (I² 86%). Dos estudos, 28 acharam associação significativa nessa direção, 19 não acharam diferença significativa (14 deles com a mesma tendência) e 1, o UK Biobank com cerca de 357 mil pessoas, achou o contrário.",
+      "<b>Robustez:</b> retirando um estudo por vez, o RR ficou entre 1,39 e 1,43. O funil foi assimétrico (Egger p = 0,002), e a correção por trim-and-fill reduziu o RR para 1,31 (1,20 a 1,44). O E-valor foi 2,19: um fator não medido teria de se associar 2,19 vezes tanto à massa quanto à morte para anular o resultado.",
+      "<b>Sexo e idade:</b> associação mais forte em homens (1,56) do que em mulheres (1,25), diferença que se confirmou dentro dos mesmos estudos (16% mais forte nos homens). Entre estudos, foi mais forte abaixo dos 65 anos (1,96) do que a partir dos 65 (1,45), mas, nos 4 estudos que tinham as duas faixas, a diferença não foi significativa.",
+      "<b>Método:</b> panturrilha 2,19; DXA 1,52; circunferência do braço 1,43; equações 1,34; bioimpedância 1,23. <b>Região:</b> associação presente em todas, sem diferença significativa (América do Sul 1,66; Europa 1,53; Ásia-Pacífico 1,44; América do Norte 1,29).",
+      "<b>Causa de morte:</b> cardiovascular, RR 1,51 (1,29 a 1,77); câncer, 1,17 (0,83 a 1,65), sem significância. <b>Sem mortes precoces:</b> nos 6 estudos que excluíram os 2 primeiros anos, o RR caiu para 1,22 (0,97 a 1,54), mas a comparação com a análise principal dentro dos mesmos estudos não mostrou diferença. Ano, sexo e método juntos explicaram só 19% da heterogeneidade."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Esta é a síntese mais ampla até agora e, por excluir pacientes, serve melhor para a prevenção. A associação mais forte em homens poderia ocorrer porque, neles, a massa livre de gordura pesa mais no controle do metabolismo.",
+      "As diferenças entre métodos refletem a validade de cada medida: as circunferências tendem a superestimar a massa livre de gordura e deram os maiores RR; a bioimpedância depende da hidratação, da idade e da adiposidade e deu o menor; o DXA, mais preciso, ficou no meio, o que reforça o resultado geral. A diferença por idade também pode ser efeito de método, porque as circunferências eram mais usadas nas coortes mais jovens.",
+      "Como mecanismo, o músculo é tratado como órgão metabólico e endócrino: capta glicose, oxida gordura e libera miocinas, com efeitos em sensibilidade à insulina, inflamação e até no crescimento de tumores. Os autores lembram que a atividade física pode confundir a associação, mas que a maioria dos estudos ajustou por ela.",
+      "Eles reconhecem que a causalidade reversa contribui, mas não parece explicar tudo, e pedem ensaios com treino de força, proteína ou intervenções combinadas para testar se aumentar a massa livre de gordura reduz eventos."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em adultos da comunidade, ter pouca massa livre de gordura se associa a risco 42% maior de morrer, de forma consistente entre idades, sexos e regiões. Os autores defendem medir a composição corporal de rotina, junto com o IMC, para identificar quem tem mais risco. A certeza é baixa e o desenho não prova causa."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Estudos observacionais: a associação pode ser em parte explicada por confundimento (exercício, nutrição, doença) que não foi bem medido.",
+    "Heterogeneidade alta (I² 86%) e pontos de corte diferentes de “baixa massa” entre os estudos; o número 1,42 indica direção, não um limiar para usar com alunos.",
+    "Sinal de viés de publicação (Egger p = 0,002); corrigido, o RR cai para 1,31.",
+    "Causalidade reversa possível: sem as mortes dos 2 primeiros anos, o RR caiu para 1,22 e perdeu a significância (só 6 estudos).",
+    "A massa foi medida uma vez só, no início, e a maioria dos estudos era de idosos.",
+    "Massa livre de gordura não é só músculo: inclui água, osso e órgãos, e a bioimpedância é sensível à hidratação.",
+    "Certeza GRADE baixa, segundo os próprios autores."
+   ],
+   "aplicacao": [
+    "Avaliar composição corporal de rotina, e não só peso e IMC, faz sentido, principalmente em adultos mais velhos e em quem está emagrecendo.",
+    "Na falta de DXA, a circunferência da panturrilha e a bioimpedância são úteis para triagem e acompanhamento, desde que padronizadas (mesmo horário, hidratação, jejum e técnica).",
+    "Para alunos que querem emagrecer, priorize preservar a massa livre de gordura: treino de força, proteína adequada e déficit calórico moderado.",
+    "Ao conversar com alunos, apresente o dado como associação forte e consistente, não como prova de que cada quilo de músculo compra anos de vida."
+   ],
+   "glossario": [
+    [
+     "Massa livre de gordura",
+     "Tudo que não é gordura: músculo, osso, água, órgãos. O músculo é a maior parte."
+    ],
+    [
+     "DXA",
+     "Absorciometria de raios X de dupla energia: separa massa gorda, massa magra e osso por região do corpo."
+    ],
+    [
+     "Bioimpedância (BIA)",
+     "Estima a composição corporal pela resistência à passagem de uma corrente elétrica fraca, que depende da água corporal."
+    ],
+    [
+     "Risco relativo (RR)",
+     "Razão entre o risco de um grupo e o de outro. 1,42 = 42% maior."
+    ],
+    [
+     "Causalidade reversa",
+     "Quando o desfecho (ou a doença que leva a ele) causa a exposição: aqui, doença ainda escondida que consome músculo e mata cedo."
+    ],
+    [
+     "E-valor",
+     "Força mínima que um fator de confusão não medido precisaria ter, com a exposição e com o desfecho, para explicar a associação."
+    ],
+    [
+     "Trim-and-fill",
+     "Método que estima quantos estudos “faltam” num lado do funil e recalcula o efeito como se eles existissem."
+    ],
+    [
+     "Comparação dentro do estudo",
+     "Comparar subgrupos (homens × mulheres) só em estudos que trazem os dois, com mesma população e método; é mais justa que comparar estudos diferentes."
+    ],
+    [
+     "Miocinas",
+     "Moléculas liberadas pelo músculo, principalmente durante a contração, que agem em outros tecidos (fígado, gordura, osso, sistema imune)."
+    ],
+    [
+     "ROBINS-E",
+     "Ferramenta Cochrane para avaliar o risco de viés em estudos observacionais de exposição."
+    ]
+   ],
+   "perguntas": [
+    "A meta-análise de 7/12 achou associação mais forte nos idosos; esta achou mais forte nos mais jovens. Como as duas podem estar “certas”?",
+    "Por que um erro de medida que acontece igual em quem morreu e em quem não morreu tende a deixar o RR mais perto de 1?",
+    "Que ensaio você desenharia para testar se aumentar a massa livre de gordura reduz eventos? Que desfecho intermediário você mediria?"
+   ],
+   "post": "https://www.instagram.com/p/DgaQYHUFLQi/"
+  },
+  {
+   "id": "2026-12-13-menno-rosca-excentrica",
+   "area": "cinesiologia",
+   "titulo": "Rosca com halteres só na descida × subida e descida: comparação dos efeitos nas adaptações neuromusculares",
+   "original": "Comparison Between Eccentric-Concentric and Eccentric-Only Dumbbell Arm Curl Exercise Training for Their Effects on Neuromuscular Adaptations",
+   "autores": "Shibata K, Yamaguchi T, Takizawa K, Nosaka K",
+   "revista": "Journal of Strength and Conditioning Research",
+   "ano": 2026,
+   "ref": "publicação antecipada on-line (5 out 2026)",
+   "doi": "10.1519/JSC.0000000000005685",
+   "pmid": "42831759",
+   "pmc": null,
+   "acesso": "Só o resumo no PubMed; texto completo pago na revista. Este resumo foi escrito apenas a partir do resumo do artigo.",
+   "tipo": "Estudo de intervenção com três grupos paralelos (6 semanas), em universitários sem treino de flexores do cotovelo",
+   "minutos": 9,
+   "nota": "Baixa a moderada",
+   "nivel": 2,
+   "umaLinha": "Em 34 universitários iniciantes, 6 semanas de rosca só na descida com carga ajustada à força excêntrica deram aumento de espessura dos flexores do cotovelo e de força parecido com o da rosca normal, com menos esforço percebido. Já a rosca só na descida com a mesma carga da rosca normal melhorou a força excêntrica e isométrica, mas não aumentou a espessura do músculo.",
+   "porque": "No post, o Menno Henselmans destacou que o grupo que só fazia a descida da rosca não cresceu menos que o grupo da rosca completa, mesmo treinando com menos esforço, e defendeu que a fase excêntrica é essencial para a hipertrofia por gerar tensão ativa e passiva; ele mesmo lembrou que era um estudo curto, em iniciantes. O resumo do artigo mostra um detalhe importante: só o grupo com carga excêntrica mais pesada cresceu. É uma aula prática de tipos de contração, da relação força–velocidade e de como ler “sem diferença” num estudo pequeno.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Intervenção de 6 semanas com três grupos: rosca excêntrica-concêntrica (ECC-CON, n = 11), só excêntrica com carga baixa (ECC-Low, n = 11) e só excêntrica com carga alta (ECC-High, n = 12). ⚠ O resumo diz que os participantes foram “colocados” nos grupos, sem descrever sorteio."
+    ],
+    [
+     "Participantes",
+     "34 homens universitários que não treinavam os flexores do cotovelo regularmente. Não vale automaticamente para mulheres, idosos ou treinados."
+    ],
+    [
+     "Protocolo",
+     "Rosca com halteres 2 vezes por semana. A carga subiu de 30% para 90% do 1RM concêntrico no ECC-CON e no ECC-Low, e de 30% para 90% do 1RM excêntrico no ECC-High. ⚠ O resumo não detalha séries, repetições, duração da descida, nem como a fase de subida foi eliminada nos grupos só excêntricos."
+    ],
+    [
+     "Medidas",
+     "Esforço percebido (escala de 0 a 10) depois de cada série; 1RM concêntrico e excêntrico; força isométrica máxima a 30°, 60° e 90° de flexão do cotovelo; potência concêntrica a 30% da força isométrica; espessura do bíceps braquial e do braquial por ultrassom."
+    ],
+    [
+     "Estatística",
+     "ANOVA de modelo misto (grupo × tempo). ⚠ O resumo não informa cálculo amostral. Com 11 ou 12 por grupo, só diferenças grandes entre grupos têm boa chance de aparecer."
+    ],
+    [
+     "Registro prévio",
+     "⚠ Não mencionado no resumo."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ Não foi possível avaliar: as declarações estão no texto completo, que é pago."
+    ],
+    [
+     "Revista",
+     "Journal of Strength and Conditioning Research, revista da NSCA, a mais tradicional em treinamento de força. O último autor (Nosaka) é referência internacional em exercício excêntrico."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "6,2 / 5,1 / 4,0",
+     "l": "esforço percebido médio: rosca completa / só descida pesada / só descida leve"
+    },
+    {
+     "v": "+3,9% × +5,4%",
+     "l": "espessura muscular na rosca completa × só descida pesada (sem diferença); a só descida leve não aumentou"
+    },
+    {
+     "v": "+11,8% × +9,9%",
+     "l": "1RM concêntrico na rosca completa × só descida pesada; a só descida leve não aumentou"
+    },
+    {
+     "v": "≈ +10 a 13%",
+     "l": "1RM excêntrico, com aumento parecido nos três grupos"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Toda repetição tem duas fases: a <b>concêntrica</b>, em que o músculo encurta enquanto produz força (na rosca, a subida), e a <b>excêntrica</b>, em que o músculo alonga enquanto produz força, freando o peso (a descida). O músculo consegue produzir mais força na excêntrica do que na concêntrica, e com menor custo de energia.",
+      "Por isso, a excêntrica pura é atraente: dá para treinar com menos esforço e menos gasto, o que interessa a iniciantes, idosos e pessoas em reabilitação. A dúvida é se a excêntrica sozinha gera as mesmas adaptações da repetição completa, e se para isso ela precisa de carga maior.",
+      "A hipótese dos autores era que a excêntrica com carga baixa (a mesma da rosca normal) daria adaptações parecidas com as da rosca completa e da excêntrica pesada."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Trinta e quatro universitários sem treino regular de flexores do cotovelo foram divididos em três grupos e treinaram rosca com halteres duas vezes por semana por 6 semanas.",
+      "A carga subiu progressivamente de 30% a 90% do 1RM. No grupo da rosca completa e no grupo só excêntrico com carga baixa, a referência foi o 1RM concêntrico (o máximo que a pessoa consegue subir). No grupo só excêntrico com carga alta, a referência foi o 1RM excêntrico (o máximo que consegue descer de forma controlada), que é maior.",
+      "Depois de cada série, os participantes deram nota ao esforço percebido. Antes e depois, os pesquisadores mediram 1RM concêntrico e excêntrico, força isométrica máxima em três ângulos do cotovelo, potência e a espessura do bíceps braquial e do braquial por ultrassom."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Esforço:</b> o esforço percebido foi menor nos dois grupos só excêntricos (4,0 no de carga baixa e 5,1 no de carga alta) do que na rosca completa (6,2).",
+      "<b>Adaptações iguais nos três grupos:</b> 1RM excêntrico (+9,8% na rosca completa, +10,3% na excêntrica leve, +12,8% na excêntrica pesada), força isométrica nos três ângulos e potência concêntrica aumentaram de forma parecida.",
+      "<b>Adaptações só em dois grupos:</b> o 1RM concêntrico e a espessura muscular só aumentaram na rosca completa (+11,8% e +3,9%) e na excêntrica pesada (+9,9% e +5,4%), sem diferença entre esses dois. A excêntrica leve não mostrou aumento significativo nessas duas medidas.",
+      "No total, a excêntrica leve melhorou 6 das 8 medidas, de forma parecida com os outros grupos, com o menor esforço."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Os resultados não confirmaram totalmente a hipótese: a excêntrica com carga baixa não fez o músculo engrossar em 6 semanas nem aumentou a força de subir o peso. Mesmo assim, ela foi eficaz para várias medidas de força com menos esforço percebido.",
+      "Os autores concluem que o treino só excêntrico pode ser útil para quem está começando a treinar os flexores do cotovelo.",
+      "Uma leitura possível dos números (minha, não dos autores no resumo): para o músculo engrossar, a carga da excêntrica parece precisar acompanhar a força excêntrica, que é maior do que a concêntrica. Com a mesma carga da rosca normal, a descida fica fácil demais (esforço médio de 4 em 10)."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em iniciantes, 6 semanas de rosca só na descida com carga ajustada ao 1RM excêntrico produziram ganhos de força e de espessura muscular parecidos com os da rosca completa, com menos esforço. Com a mesma carga da rosca completa, a excêntrica pura melhorou a força, mas não a espessura do músculo."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só tive acesso ao resumo: séries, repetições, duração da descida, forma de sorteio, cálculo amostral, financiamento e conflitos não puderam ser conferidos.",
+    "Amostra pequena (11 a 12 por grupo): “sem diferença” entre a rosca completa e a excêntrica pesada não prova que sejam iguais.",
+    "Apenas 6 semanas, em homens jovens iniciantes; parte do ganho inicial de força é neural.",
+    "Hipertrofia medida por espessura no ultrassom, que, como mostrou um artigo da edição de 28/11, pode subestimar o crescimento e acompanhar mal o ganho de cada pessoa.",
+    "Os grupos não tiveram o mesmo esforço, então o estudo mistura o efeito do tipo de contração com o do esforço."
+   ],
+   "aplicacao": [
+    "A fase excêntrica importa: na hora de escolher exercícios, prefira os que têm descida controlada pelo músculo, em vez de soltar o peso.",
+    "Excêntrica pura pode servir para iniciantes, idosos ou quem está voltando de lesão, que precisam de força com menos esforço, mas a carga precisa ser maior do que a da rosca normal para gerar hipertrofia.",
+    "Aumentar muito a carga excêntrica em quem não está acostumado provoca bastante dor muscular tardia nos primeiros treinos; comece leve e progrida, como o estudo fez (de 30% a 90%).",
+    "Para quem treina há anos, não troque a repetição completa por só excêntrica com base neste estudo: ele foi feito com iniciantes e por 6 semanas."
+   ],
+   "glossario": [
+    [
+     "Contração concêntrica",
+     "O músculo produz força e encurta (na rosca, a subida)."
+    ],
+    [
+     "Contração excêntrica",
+     "O músculo produz força e alonga, freando o movimento (na rosca, a descida)."
+    ],
+    [
+     "1RM concêntrico",
+     "Maior carga que a pessoa consegue levantar uma vez."
+    ],
+    [
+     "1RM excêntrico",
+     "Maior carga que a pessoa consegue descer de forma controlada uma vez. É maior que o 1RM concêntrico."
+    ],
+    [
+     "Esforço percebido (PSE)",
+     "Nota de 0 a 10 que a pessoa dá a quanto o exercício foi difícil."
+    ],
+    [
+     "Contração isométrica voluntária máxima",
+     "Maior força produzida contra uma resistência que não se move, num ângulo fixo."
+    ],
+    [
+     "Espessura muscular",
+     "Distância entre a gordura e o osso medida no ultrassom; usada como índice de hipertrofia."
+    ],
+    [
+     "Relação força–velocidade",
+     "Na concêntrica, quanto mais rápido, menos força o músculo produz; na excêntrica, a força pode passar da isométrica máxima."
+    ],
+    [
+     "Braquial",
+     "Músculo monoarticular que flexiona o cotovelo, localizado embaixo do bíceps braquial."
+    ]
+   ],
+   "perguntas": [
+    "Por que a mesma carga absoluta é “leve” na excêntrica e “pesada” na concêntrica?",
+    "Se o grupo de excêntrica leve tivesse treinado até a falha da fase excêntrica, o que você esperaria?",
+    "Que dado do texto completo você mais gostaria de ver antes de recomendar a excêntrica pesada a um aluno?"
+   ],
+   "post": "https://www.instagram.com/p/DgYMXgEDcOg/"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Epidemiologia clínica (residência)",
+   "banca": "Medicina · Epidemiologia clínica",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-13-menno-cafe-horario"
+   ],
+   "enunciado": "No estudo sobre o horário do café (NHANES, 40.725 adultos, seguimento mediano de 9,8 anos), com os não bebedores como referência e ajuste por idade, sexo, tabagismo, atividade física, dieta, doenças, quantidade de café, sono curto e dificuldade para dormir, as razões de riscos (HR) de morte por qualquer causa foram:\n• padrão matinal: 0,84 (IC 95% 0,74 a 0,95);\n• padrão o dia todo: 0,96 (IC 95% 0,83 a 1,12).\nNa linha de base, a idade média era 38,5 anos nos não bebedores, 50,6 no padrão matinal e 51,2 no padrão o dia todo.\nUm colega conclui: “Está provado que o café da tarde anula o benefício do café; quem toma o dia todo deve passar tudo para a manhã.” Qual análise é correta?",
+   "alternativas": [
+    "Como o intervalo do padrão o dia todo contém o 1, fica demonstrado que o café da tarde tem efeito nulo, e mudar o horário reduziria o risco de morte em 16%.",
+    "A grande diferença de idade entre os grupos invalida o resultado, porque o modelo de Cox não admite ajuste por idade quando os grupos diferem tanto.",
+    "Os dois padrões não foram comparados entre si e os intervalos se sobrepõem; além disso, sendo observacional, o estudo não mostra que mudar o horário mude o risco.",
+    "Um HR de 0,84 significa que 84% dos bebedores matinais viveram mais do que os não bebedores durante os 9,8 anos de seguimento do estudo.",
+    "Como quem já tinha doença cardiovascular ou câncer foi excluído antes, não pode haver confundimento, e o HR de 0,84 equivale a um efeito causal."
+   ],
+   "correta": 2,
+   "resposta": "A alternativa C está certa. Os dois padrões foram comparados com o mesmo grupo de referência (não bebedores), mas não um com o outro; “um é significativo e o outro não” não prova que eles diferem, e os intervalos (0,74–0,95 e 0,83–1,12) se sobrepõem bastante. E, por ser uma coorte, o estudo mostra associação: os próprios autores admitem que o padrão matinal pode ser marcador de rotina mais saudável. (A) Intervalo que contém 1 indica ausência de evidência de efeito, não prova de efeito nulo; e os 16% vêm do HR do padrão matinal contra não bebedores, não de uma mudança de horário. (B) O modelo de Cox ajusta por idade sem problema (a idade entrou no ajuste); o que a diferença de idade levanta é o risco de confundimento residual, não a invalidação do método. (D) HR compara a taxa de morte ao longo do tempo: 0,84 significa taxa 16% menor, não “84% viveram mais”. (E) Excluir doentes reduz a causalidade reversa, mas não elimina o confundimento (trabalho em turnos, horário de acordar e estilo de vida não foram medidos).",
+   "releia": "Café: “Como fizeram”, “O que encontraram” (parágrafos da mortalidade) e “Limitações”; glossário (razão de riscos, confundimento residual)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Cálculo e cadeia de mecanismos (fisiologia e farmacologia)",
+   "banca": "Medicina · Fisiologia (ritmo circadiano)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-13-menno-cafe-horario"
+   ],
+   "enunciado": "A cafeína bloqueia os receptores de adenosina no sistema nervoso central; a adenosina se acumula durante a vigília e favorece o sono. Num adulto saudável, suponha que a meia-vida da cafeína seja de 5 horas e que a eliminação seja de primeira ordem (a cada meia-vida, sai metade do que resta).\nUm aluno toma 200 mg de cafeína às 15h e se deita às 23h.\nNo estudo sobre o horário do café, os autores propõem dois mecanismos para o padrão matinal se associar a menor mortalidade:\n(1) café à tarde e à noite reduz o pico noturno de melatonina (um ensaio citado mostrou queda de cerca de 30%) e desregula o ritmo circadiano;\n(2) os marcadores inflamatórios são mais altos de manhã e mais baixos por volta das 17h, e os compostos anti-inflamatórios do café agiriam melhor no pico da inflamação.\nQual alternativa combina corretamente o cálculo e o raciocínio?",
+   "alternativas": [
+    "Restam cerca de 100 mg ao deitar, porque 8 horas correspondem a uma meia-vida; como os dois mecanismos dependem da cafeína, o descafeinado não deveria mostrar padrão algum.",
+    "Restam cerca de 66 mg ao deitar; o mecanismo 2 depende do bloqueio da adenosina, enquanto o mecanismo 1 vale também para o descafeinado, que tem os mesmos polifenóis.",
+    "Restam cerca de 66 mg ao deitar; o mecanismo 1 vale só para o café com cafeína, e o 2 valeria também para o descafeinado, coerente com o padrão parecido achado no descafeinado.",
+    "Restam cerca de 34 mg ao deitar, pois sai 20% do que resta a cada hora; e, como a cafeína aumenta a melatonina, o café à noite deveria ser o mais protetor.",
+    "Restam cerca de 66 mg ao deitar, mas isso é irrelevante, porque o estudo mostrou que tomar café à tarde aumenta a mortalidade em relação a não tomar café."
+   ],
+   "correta": 2,
+   "resposta": "A alternativa C está certa. Das 15h às 23h passam 8 horas = 8/5 = 1,6 meia-vida. Quantidade restante = 200 × 0,5^1,6 ≈ 200 × 0,33 ≈ 66 mg, cerca de um terço da dose, com potencial de atrapalhar o sono. O mecanismo 1 (melatonina e ritmo circadiano) depende da cafeína e só vale para o café com cafeína, como os autores escrevem; o mecanismo 2 (anti-inflamatório no pico da inflamação matinal) depende dos compostos bioativos e valeria também para o descafeinado, e de fato os padrões de horário mostraram associações parecidas quando café com e sem cafeína foram analisados separadamente. (A) 8 horas são 1,6 meia-vida, não uma; e o mecanismo 2 não depende da cafeína. (B) Inverte os mecanismos. (D) Usa o modelo errado (o enunciado manda supor metade por meia-vida; 0,8^8 ≈ 0,17 dá cerca de 34 mg, que não é a eliminação descrita) e inverte o efeito: o estudo citado mostrou <b>queda</b> da melatonina. (E) O padrão o dia todo teve HR perto de 1 (0,96 a 0,99), ou seja, sem diferença dos não bebedores, não aumento de mortalidade.",
+   "releia": "Café: “O que os autores discutem” (os dois mecanismos) e “O que encontraram” (último parágrafo); glossário (ritmo circadiano, melatonina)."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Avaliação nutricional (composição corporal)",
+   "banca": "Nutrição · Avaliação da composição corporal",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-13-menno-massa-livre-gordura"
+   ],
+   "enunciado": "Na meta-análise sobre massa livre de gordura e mortalidade, o risco relativo (RR) de morte da menor × maior categoria variou com o método de medida:\n• circunferência da panturrilha: 2,19 (1,50 a 3,20; 6 estudos);\n• DXA: 1,52 (1,29 a 1,79; 15 estudos);\n• circunferência do braço: 1,43 (1,27 a 1,63; 9 estudos);\n• equações de predição: 1,34 (1,10 a 1,64; 8 estudos);\n• bioimpedância (BIA): 1,23 (1,07 a 1,41; 15 estudos).\nSabe-se que a BIA estima a massa livre de gordura pela resistência à passagem de uma corrente elétrica fraca, que depende sobretudo da água corporal. Qual interpretação é a mais adequada?",
+   "alternativas": [
+    "Variações de hidratação classificam mal parte das pessoas na BIA; esse erro, igual em quem morre e em quem sobrevive, aproxima o RR de 1, e o DXA, mais preciso, fica no meio.",
+    "O RR da panturrilha prova que o músculo da perna é o tecido que mais protege contra a morte, e por isso a avaliação deveria se limitar a ele.",
+    "Como a BIA mede diretamente o músculo esquelético, o RR de 1,23 é o valor verdadeiro, e os métodos com RR maiores superestimam o risco.",
+    "Como o DXA mede só o músculo esquelético, sem água, osso ou órgãos, ele é o único método que permite falar em associação com a massa muscular.",
+    "A diferença entre os métodos mostra que a associação é um artefato de medida e que, com um método perfeito, não haveria relação com a mortalidade."
+   ],
+   "correta": 0,
+   "resposta": "A alternativa A está certa. A BIA depende da água corporal e é sensível à hidratação, à idade e à adiposidade (como os autores discutem); assim, parte das pessoas cai na categoria errada. Quando esse erro acontece por igual em quem morre e em quem sobrevive (erro não diferencial), a comparação entre as categorias fica “diluída” e o RR se aproxima de 1. O DXA, mais preciso, deu um RR intermediário, que os autores usam para dar credibilidade ao resultado geral. (B) O RR da panturrilha vem de só 6 estudos, com intervalo largo, e as circunferências tendem a superestimar a massa livre de gordura (incluem pele, gordura e osso); não provam que um músculo protege mais. (C) A BIA não mede o músculo diretamente: estima a massa livre de gordura a partir da água. (D) Massa magra no DXA não é só músculo esquelético: inclui água, órgãos e o tecido mole sem gordura (o osso é separado). (E) A associação aparece com todos os métodos e na mesma direção; o método muda o tamanho, não a existência da associação.",
+   "releia": "Massa livre de gordura: “O que encontraram” (parágrafo do método) e “O que os autores discutem” (validade de cada medida); glossário (DXA, bioimpedância)."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Leitura crítica de meta-análises observacionais (integradora)",
+   "banca": "Medicina · Epidemiologia clínica (integradora)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-13-menno-massa-livre-gordura",
+    "2026-12-07-menno-massa-muscular-mortalidade"
+   ],
+   "enunciado": "Compare duas meta-análises de coortes do app sobre massa corporal sem gordura e mortalidade:\n<b>Massa muscular (2023, indicados de 7/12):</b> RR 1,36 (1,28 a 1,44). Associação maior em estudos com pessoas de 65 anos ou mais (1,47) do que de 45 a 65 anos (1,11). Na morte cardiovascular, RR 7,62 em estudos com menos de 5 anos de seguimento e 1,02 (0,88 a 1,16) com 10 anos ou mais.\n<b>Massa livre de gordura (2026):</b> RR 1,42 (1,30 a 1,55). Entre estudos, maior abaixo dos 65 anos (1,96) do que a partir dos 65 (1,45); nos 4 estudos com as duas faixas, sem diferença (0,78; 0,55 a 1,10). Sem as mortes dos 2 primeiros anos (6 estudos), RR 1,22 (0,97 a 1,54), mas sem diferença em relação à análise principal dentro dos mesmos estudos (0,97; p = 0,43). E-valor de 2,19.\nQual conclusão é a mais bem apoiada pelos dados?",
+   "alternativas": [
+    "O E-valor de 2,19 prova que não existe nenhum fator de confusão não medido, de modo que a associação de 1,42 pode ser tratada como causal.",
+    "Como o RR sem as mortes precoces (1,22) perdeu a significância, a associação de 1,42 é inteiramente explicada por causalidade reversa.",
+    "As duas revisões concordam que a associação é mais forte em idosos, o que prova que o músculo protege mais na velhice do que na meia-idade.",
+    "Há sinais de causalidade reversa nas duas revisões, mas eles não explicam toda a associação; e as diferenças por idade vêm de comparações entre estudos e são frágeis.",
+    "O risco cai com o seguimento longo porque, com o tempo, as pessoas ganham massa muscular, o que confirma que o músculo é a causa da proteção."
+   ],
+   "correta": 3,
+   "resposta": "A alternativa D está certa. Os dois artigos mostram sinais de <b>causalidade reversa</b> (doença ainda escondida que consome músculo e mata cedo): em 2023, o RR cardiovascular enorme nos seguimentos curtos some nos longos; em 2026, excluir as mortes precoces atenua o RR para 1,22. Mas, em 2026, a comparação dentro dos mesmos estudos não mostrou diferença, e o próprio texto conclui que a causalidade reversa contribui, mas não explica tudo. Quanto à idade, as revisões apontam em direções opostas, e nas duas a comparação é entre estudos diferentes (populações e métodos diferentes); quando a comparação foi feita dentro dos mesmos estudos (2026), não houve diferença. (A) O E-valor só diz que um confundidor precisaria ser forte (2,19 vezes, com a exposição e com o desfecho) para anular o resultado; não prova que ele não exista. (B) O RR de 1,22 vem de só 6 estudos, com intervalo largo, e não diferiu da análise principal; perder a significância não é o mesmo que o efeito desaparecer. (C) As revisões discordam sobre a idade. (E) A massa foi medida uma vez só, no início; a queda do RR com o tempo é o padrão esperado da causalidade reversa, não prova de ganho de músculo.",
+   "releia": "Massa livre de gordura: “O que encontraram” (parágrafos de sexo e idade e de causa de morte) e “O que os autores discutem”. Massa muscular (7/12): “O que encontraram” (idade e tempo de seguimento)."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Estilo prova de Metodologia científica (meta-análise)",
+   "banca": "EF referência · Metodologia científica e estatística",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-13-menno-musculacao-cognicao"
+   ],
+   "enunciado": "A meta-análise sobre musculação e cognição incluiu 17 ensaios randomizados com 1.270 adultos sem doença neurocognitiva (média de idade de 67 anos; um estudo com média perto de 22 anos e outro perto de 82). Resultados (g de Hedges, IC 95%, I² e número de estimativas):\n• cognição global: 0,76 (0,32 a 1,21); I² 68%; 8 estimativas;\n• função executiva: 0,29 (0,14 a 0,44); I² 50%; 26 estimativas;\n• memória de trabalho: 0,37 (0,19 a 0,55); I² 12%; 11 estimativas;\n• velocidade de processamento: 0,27 (0,15 a 0,39); I² 7%; 24 estimativas;\n• memória episódica: −0,19 (−0,73 a 0,34); I² 83%; 8 estimativas.\n(O número de estimativas foi deduzido dos graus de liberdade do teste de heterogeneidade informados no artigo.)\nQual crítica é a mais pertinente?",
+   "alternativas": [
+    "A cognição global é o resultado mais confiável da revisão, por ter o maior efeito e o limite inferior do intervalo acima de 0,3.",
+    "Somar 26 estimativas de 17 estudos trata dados das mesmas pessoas como independentes e estreita o intervalo; e a média de 67 anos limita a extrapolação para jovens.",
+    "O I² de 7% na velocidade de processamento indica que o efeito da musculação nesse domínio é pequeno e sem importância prática.",
+    "O g negativo da memória episódica mostra que a musculação piora a memória, e por isso o treino deveria ser evitado por quem tem queixas de memória.",
+    "Como 14 dos 17 estudos tiveram risco de viés baixo pelo RoB 2, o viés de publicação fica descartado, e o funil seria dispensável."
+   ],
+   "correta": 1,
+   "resposta": "A alternativa B está certa. Quando o mesmo estudo contribui com várias estimativas (vários testes de função executiva nas mesmas pessoas), elas são correlacionadas; tratá-las como independentes faz a meta-análise “achar” que tem mais informação do que tem e estreita o intervalo de confiança. Um modelo multinível ou uma estimativa por estudo seria mais adequado (o Menno fez crítica parecida no post). Além disso, com média de 67 anos, a revisão fala sobretudo de adultos mais velhos. (A) A cognição global tem o efeito maior, mas a menor base (8 estimativas), heterogeneidade alta e o intervalo mais largo: é o número mais frágil. (C) I² mede inconsistência entre os estudos, não o tamanho do efeito; o tamanho é o g (0,27, pequeno a moderado). (D) O intervalo vai de −0,73 a 0,34 e cruza o zero: não há evidência de piora nem de melhora. (E) RoB 2 avalia cada ensaio por dentro; viés de publicação é sobre estudos que nunca foram publicados, e aqui foi avaliado só visualmente.",
+   "releia": "Musculação e cognição: ficha (estatística, viés de publicação), “O que encontraram” e “Limitações”; glossário (g de Hedges, I², estimativas dependentes)."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Caso tutorial com cadeia de causas (morfofuncional)",
+   "banca": "Bahiana · Morfofuncional (muscular e cardiovascular)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-13-menno-musculacao-cognicao",
+    "2026-12-13-menno-massa-livre-gordura"
+   ],
+   "enunciado": "Dona Lúcia, 68 anos, sedentária, começa musculação 3 vezes por semana, com séries de 10 a 12 repetições. Informações para a questão:\n• durante as séries, a glicólise é intensa e o músculo libera lactato no sangue; no cérebro, o lactato pode ativar um receptor chamado HCAR1, que aumenta a produção de VEGF, um fator que estimula a formação de capilares;\n• no músculo, a captação de glicose depende do transportador GLUT4, que vai do interior da célula para a membrana quando a insulina age e também quando o músculo contrai.\nQual alternativa descreve uma cadeia coerente com os mecanismos discutidos nas duas revisões (musculação e cognição; massa livre de gordura e mortalidade)?",
+   "alternativas": [
+    "Lactato liberado → é tratado apenas como resíduo da fadiga → reduz a atividade cerebral; mais massa muscular → produz insulina → glicemia mais baixa e menos inflamação.",
+    "Lactato liberado → age no receptor HCAR1 → menos VEGF e vasoconstrição cerebral; mais massa muscular → menos GLUT4 → maior captação de glicose pelo músculo.",
+    "Lactato liberado → é convertido em glicogênio no cérebro → mais memória episódica; mais massa muscular → mais gordura armazenada no músculo → mais sensibilidade à insulina.",
+    "Lactato liberado → age no receptor HCAR1 → mais VEGF → angiogênese cerebral; mais massa muscular → mais tecido com GLUT4 → maior captação de glicose e menos inflamação.",
+    "Lactato liberado → aumenta a pressão arterial de forma permanente → mais fluxo cerebral; mais massa muscular → mais massa gorda → mais miocinas anti-inflamatórias."
+   ],
+   "correta": 3,
+   "resposta": "A alternativa D está certa. Na revisão de cognição, o lactato aparece como molécula sinalizadora: pelo HCAR1, aumenta o VEGF, que estimula a angiogênese, um caminho para melhorar a irrigação cerebral. Na revisão de massa livre de gordura, o músculo é tratado como órgão metabólico: é o maior local de captação de glicose do corpo (via GLUT4, translocado pela insulina e pela contração) e libera miocinas, o que se associa a melhor sensibilidade à insulina e menos inflamação. (A) O lactato não é só resíduo, e a insulina é produzida pelas células beta do pâncreas, não pelo músculo. (B) Inverte o efeito no VEGF e no GLUT4. (C) O cérebro não armazena o lactato como glicogênio para melhorar a memória, e a revisão não achou melhora da memória episódica; acúmulo de gordura no músculo se associa a menos sensibilidade à insulina. (E) O treino não aumenta a pressão de forma permanente (o efeito agudo passa), e ganhar massa gorda não é o que o treino de força busca nem o que a revisão associa à proteção.",
+   "releia": "Musculação e cognição: “O que os autores discutem” (lactato, VEGF). Massa livre de gordura: “O que os autores discutem” (músculo como órgão metabólico); glossário dos dois artigos."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Cinesiologia aplicada com cálculo de carga relativa",
+   "banca": "Fisioterapia · Cinesiologia clínica",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-13-menno-rosca-excentrica"
+   ],
+   "enunciado": "No estudo da rosca só na descida, imagine um participante com 1RM concêntrico de 20 kg e 1RM excêntrico de 28 kg (valores hipotéticos; o músculo produz mais força ao frear do que ao levantar). Numa semana com carga de 60%:\n• rosca completa (ECC-CON): sobe e desce 12 kg (60% do 1RM concêntrico);\n• só descida leve (ECC-Low): só desce 12 kg (60% do 1RM concêntrico);\n• só descida pesada (ECC-High): só desce 16,8 kg (60% do 1RM excêntrico).\nResultados do estudo após 6 semanas: esforço percebido médio de 6,2 (ECC-CON), 4,0 (ECC-Low) e 5,1 (ECC-High); espessura muscular +3,9% (ECC-CON) e +5,4% (ECC-High), sem aumento significativo no ECC-Low; 1RM excêntrico com aumento parecido nos três grupos.\nQual afirmativa está correta?",
+   "alternativas": [
+    "No ECC-High, 16,8 kg são 84% do 1RM concêntrico, uma carga relativa maior que a da rosca completa, o que explica ele ter o maior esforço percebido.",
+    "Na descida da rosca, o bíceps braquial e o braquial encurtam enquanto o cotovelo flexiona, por isso a fase excêntrica gasta menos energia.",
+    "No ECC-Low, 12 kg são só cerca de 43% do 1RM excêntrico, o que explica o menor esforço; sem a subida, a carga parece precisar seguir a força excêntrica para gerar espessamento.",
+    "O ECC-Low cresceu tanto quanto os outros grupos com o menor esforço, o que prova que o esforço não importa para a hipertrofia nas primeiras semanas.",
+    "Como o 1RM concêntrico só aumentou na rosca completa, o estudo mostra que treinar só a descida não melhora a força de levantar o peso."
+   ],
+   "correta": 2,
+   "resposta": "A alternativa C está certa. 12 / 28 ≈ 0,43: para quem só desce o peso, 12 kg equivalem a cerca de 43% da força excêntrica máxima, por isso o esforço percebido do ECC-Low foi o menor (4,0). Com essa carga, ele melhorou força excêntrica, isométrica e potência, mas não a espessura muscular; o grupo que desceu carga calculada pelo 1RM excêntrico (ECC-High) engrossou o músculo de forma parecida com a rosca completa. (A) 16,8 / 20 = 84% do 1RM concêntrico, mas o que importa para a fase excêntrica é o 1RM excêntrico (60%), e o esforço do ECC-High (5,1) foi <b>menor</b> que o da rosca completa (6,2). (B) Na descida o cotovelo estende e os flexores alongam enquanto produzem força: isso é a contração excêntrica. (D) O ECC-Low não teve aumento significativo de espessura. (E) O 1RM concêntrico também aumentou no ECC-High (+9,9%), sem diferença da rosca completa.",
+   "releia": "Rosca excêntrica: “Como fizeram”, “O que encontraram” e “O que os autores discutem”; glossário (contração excêntrica, 1RM excêntrico, relação força–velocidade)."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Leitura crítica de ensaio (integradora com edição anterior)",
+   "banca": "EF referência · Metodologia científica (integradora)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-13-menno-rosca-excentrica",
+    "2026-11-28-ultrassom-ressonancia"
+   ],
+   "enunciado": "Um post afirma: “Rosca só na descida dá a mesma hipertrofia que a rosca completa”. Os dados do estudo de 6 semanas são: espessura dos flexores do cotovelo no ultrassom +3,9 ± 3,1% na rosca completa (n = 11) e +5,4 ± 4,4% na só descida pesada (n = 12), “sem diferença entre os grupos”; na só descida leve (n = 11), sem aumento significativo.\nNo app, a edição de 28/11 mostrou, no quadríceps, que após 15 semanas a espessura no ultrassom aumentou 4,3%, enquanto o volume na ressonância aumentou 12,4%, e o ganho de cada pessoa no ultrassom não teve relação com o ganho na ressonância (r ≈ −0,1).\nQual avaliação do post é a mais adequada?",
+   "alternativas": [
+    "Como os desvios-padrão são menores que as médias, todos os participantes cresceram praticamente igual, e a afirmação do post está demonstrada.",
+    "Como o ultrassom superestima a hipertrofia, o crescimento real nos dois grupos seria nulo, e o post estaria errado por outro motivo.",
+    "Como a média da só descida pesada (5,4%) foi maior que a da rosca completa (3,9%), o estudo mostra que a excêntrica pura é superior.",
+    "Grupos de 11 e 12, com desvios perto da média, só detectam diferenças grandes, e a espessura num ponto mede mal a hipertrofia; e o post não vale para a descida leve.",
+    "O p maior que 0,05 entre a rosca completa e a só descida pesada indica que os efeitos são idênticos, e o post pode ser generalizado para pessoas treinadas."
+   ],
+   "correta": 3,
+   "resposta": "A alternativa D está certa. Com 11 ou 12 pessoas por grupo e desvios-padrão de 3 a 4 pontos percentuais (perto do tamanho das médias), o estudo só tinha boa chance de detectar diferenças grandes: “sem diferença” não é o mesmo que “igual”. Além disso, a espessura no ultrassom em um ponto é um índice limitado da hipertrofia: no estudo do quadríceps, ela mostrou menos da metade do crescimento visto na ressonância e não acompanhou o ganho de cada pessoa (com a ressalva de que foi outro músculo). E o post omite que a só descida com a mesma carga da rosca normal não aumentou a espessura. A conclusão adequada é “hipótese plausível em iniciantes”, não “demonstrado”. (A) Desvio menor que a média não quer dizer resposta uniforme; aqui o desvio é grande em relação à média. (B) O estudo de 28/11 mostrou que o ultrassom <b>subestimou</b>, não superestimou. (C) Diferença de médias sem significância, com essa variabilidade, não mostra superioridade. (E) Mesmo erro de ler p > 0,05 como prova de igualdade, e os participantes eram iniciantes, não treinados.",
+   "releia": "Rosca excêntrica: “O que encontraram” e “Limitações”. Ultrassom × ressonância (28/11): “O que encontraram” e “Conclusão”."
+  },
+  {
+   "id": "q9",
+   "tipo": "multipla",
+   "estilo": "Questão de afirmativas (I, II e III) · integradora",
+   "banca": "ENADE · Leitura crítica de estudos (integradora)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-13-menno-cafe-horario",
+    "2026-12-13-menno-musculacao-cognicao",
+    "2026-12-13-menno-massa-livre-gordura"
+   ],
+   "enunciado": "Um profissional de Educação Física quer usar três estudos do app numa palestra para alunos de uma academia: o do horário do café (coorte de 40 mil adultos), o da musculação e cognição (meta-análise de 17 ensaios randomizados) e o da massa livre de gordura (meta-análise de 49 coortes).\nAvalie as afirmativas:\nI. O estudo do café e o da massa livre de gordura são observacionais; os autores do primeiro admitem que o padrão matinal pode ser marcador de estilo de vida mais saudável, e os do segundo calculam o E-valor e reconhecem possível confundimento residual.\nII. Por reunir ensaios randomizados, a revisão sobre cognição permite inferir efeito do treino sobre a cognição, dentro dos limites da heterogeneidade, dos controles diferentes e de uma população em média de 67 anos.\nIII. Como a maioria das coortes de massa livre de gordura ajustou por atividade física, o estudo demonstra que ganhar músculo com treino reduz a mortalidade, independentemente do exercício.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 2,
+   "resposta": "A alternativa C está certa. I está correta: os dois estudos são observacionais e os próprios autores reconhecem o problema (no café, o padrão matinal como marcador de rotina saudável e fatores não medidos; na massa livre de gordura, confundimento residual, E-valor de 2,19 e certeza GRADE baixa). II está correta: a randomização permite falar em efeito do treino, mas com cautela, por causa da heterogeneidade, dos grupos controle muito diferentes, de estimativas repetidas do mesmo estudo e da média de idade de 67 anos. III está errada por três motivos: as coortes mediram a massa uma vez só, sem intervenção, então não mostram o efeito de <b>ganhar</b> músculo; ajustar por atividade física (geralmente autorrelatada) não elimina o confundimento, como os autores reconhecem; e eles próprios pedem ensaios com treino de força para testar a causalidade.",
+   "releia": "Café: “O que os autores discutem” e “Limitações”. Cognição: ficha e “Limitações”. Massa livre de gordura: “O que os autores discutem” e “Limitações”."
+  },
+  {
+   "id": "q10",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Caso tutorial e prescrição",
+   "banca": "Bahiana · Caso tutorial (discursiva)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-13-menno-cafe-horario",
+    "2026-12-13-menno-musculacao-cognicao",
+    "2026-12-13-menno-massa-livre-gordura",
+    "2026-12-13-menno-rosca-excentrica"
+   ],
+   "enunciado": "Caso: Sr. Antônio, 66 anos, aposentado, sedentário, procura você numa academia. Na avaliação, a bioimpedância mostra massa livre de gordura baixa para a idade e a circunferência da panturrilha está abaixo do ponto de corte usado pela academia. Ele toma 4 cafezinhos ao longo do dia, o último por volta das 20h, dorme mal e diz que anda “mais lento para pensar”. Ele leu no Instagram que “rosca só na descida dá o mesmo resultado e cansa menos” e quer começar só com isso.\nResponda:\na) O que a meta-análise de massa livre de gordura permite dizer a ele sobre o resultado da avaliação, e o que ela NÃO permite? Cite o cuidado com o método usado.\nb) O que você recomendaria sobre o café, e com que grau de certeza? Separe o que vem da fisiologia do que vem do estudo de mortalidade.\nc) Proponha um programa inicial de 12 semanas (frequência, exercícios, intensidade e progressão), justificando com a revisão sobre cognição e a de massa livre de gordura.\nd) Responda ao pedido de “só descida” usando o estudo da rosca excêntrica. Como a fase excêntrica pode entrar no programa dele com segurança?\ne) Que medidas você acompanharia nas 12 semanas para saber se o programa está funcionando?",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\na) Permite dizer: em adultos da comunidade, a menor massa livre de gordura se associa a risco de morte cerca de 42% maior (RR 1,42), de forma consistente entre idades, sexos e regiões, e nos homens a associação foi mais forte (1,56). Não permite: dizer que ele vai morrer mais cedo nem que a massa baixa é a causa (estudo observacional, certeza baixa, possível causalidade reversa e confundimento); usar o 1,42 como risco individual (pontos de corte variam). Cuidado com o método: a bioimpedância depende da hidratação (repetir em condições padronizadas) e a circunferência da panturrilha também inclui gordura e pele; os dois servem para triagem e acompanhamento, não como diagnóstico.\nb) Concentrar o café com cafeína de manhã e trocar os da tarde e da noite por descafeinado. A base mais firme é fisiológica: a cafeína bloqueia a adenosina e tem meia-vida de horas, então o café das 20h ainda age na hora de dormir e piora o sono. O estudo de mortalidade só mostra associação (padrão matinal com HR 0,84 contra não bebedores), não prova que mudar o horário reduz o risco; os próprios autores tratam como hipótese.\nc) Exemplo coerente: 2 a 3 sessões por semana, supervisionadas, com 6 a 8 exercícios multiarticulares e monoarticulares para os grandes grupos (leg press ou agachamento assistido, cadeira extensora, remada, supino ou flexão inclinada, elevação de quadril, panturrilha, rosca), 1 a 3 séries; começar perto de 50 a 60% de 1RM estimado (ou esforço moderado) e progredir para 70 a 80% ao longo das semanas, aumentando primeiro repetições e depois carga. Justificativa: a revisão de cognição usou programas supervisionados de 8 a 24 semanas, 2 a 3 vezes por semana, com cargas de cerca de 60 a 90% de 1RM, com melhora pequena a moderada em função executiva, memória de trabalho e velocidade de processamento (sem prometer memória episódica); a revisão de massa livre de gordura justifica priorizar o ganho e a manutenção de massa, com proteína adequada (encaminhar a nutricionista se necessário).\nd) O estudo foi feito em homens jovens iniciantes, por 6 semanas: só a descida com a mesma carga da rosca normal melhorou a força, mas não engrossou o músculo; só a descida com carga ajustada ao 1RM excêntrico cresceu de forma parecida com a rosca completa, com menos esforço. Logo, “só descida” não é equivalente em qualquer carga e não vale automaticamente para ele. A excêntrica pode entrar como ênfase (descida controlada de 2 a 3 segundos, ou subir com as duas pernas e descer com uma no leg press), começando leve e progredindo devagar, porque excêntrica intensa em quem não está acostumado causa muita dor muscular tardia; não como único estímulo do programa.\ne) Força (repetições máximas ou 1RM estimado em 2 ou 3 exercícios), testes funcionais (sentar e levantar da cadeira, velocidade de marcha, preensão manual), circunferência da panturrilha e bioimpedância padronizadas, horas e qualidade de sono, adesão aos treinos e, se possível, um teste simples de atenção ou de tempo de reação antes e depois.",
+   "releia": "Massa livre de gordura: “O que encontraram” e “Limitações”. Café: “O que os autores discutem” e “Aplicação prática”. Cognição: ficha (intervenções) e “Conclusão”. Rosca excêntrica: “O que encontraram” e “Aplicação prática”."
+  }
+ ]
+}
