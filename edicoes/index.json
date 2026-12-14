@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-14",
  "edicoes": [
   {
    "id": "2026-12-12",
@@ -253,6 +253,31 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-14-menno",
+   "numero": null,
+   "data": "2026-12-14",
+   "titulo": "Indicados pelo Menno · 14 dez 2026",
+   "chamada": "Terra sumô × convencional nos Mundiais da IPF: quem usa cada estilo e se o sumô dá mesmo vantagem",
+   "dica": "",
+   "questoes": 5,
+   "artigos": [
+    {
+     "id": "2026-12-14-menno-terra-sumo",
+     "area": "biomecanica",
+     "titulo": "Terra sumô × terra convencional em levantadores de competição: o que mostram os Campeonatos Mundiais da Federação Internacional de Powerlifting",
+     "umaLinha": "Os autores classificaram pelo vídeo o estilo do levantamento terra em 2.110 participações (1.257 atletas) dos Mundiais Classic da IPF de 2017 a 2025. O sumô foi o mais usado (57%), sobretudo por atletas mais leves, mais jovens e homens. Depois dos ajustes, o sumô não levantou mais quilos em termos absolutos (+1,75 kg no terra, sem significância), mas se associou a mais força relativa ao peso corporal e a uma colocação um pouco melhor, principalmente nos homens.",
+     "nota": "Baixa a moderada",
+     "nivel": 1,
+     "minutos": 8,
+     "revista": "Journal of Strength and Conditioning Research",
+     "ano": 2026,
+     "doi": "10.1519/JSC.0000000000005770",
+     "tipo": "Estudo observacional retrospectivo (análise de vídeos e resultados oficiais de competições)",
+     "post": "https://www.instagram.com/p/Dg7utJgDt3L/"
+    }
+   ]
+  },
   {
    "id": "2026-12-13-menno",
    "numero": null,

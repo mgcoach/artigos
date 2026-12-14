@@ -1,0 +1,294 @@
+{
+ "id": "2026-12-14-menno",
+ "tipo": "menno",
+ "data": "2026-12-14",
+ "titulo": "Indicados pelo Menno · 14 dez 2026",
+ "chamada": "Terra sumô × convencional nos Mundiais da IPF: quem usa cada estilo e se o sumô dá mesmo vantagem",
+ "artigos": [
+  {
+   "id": "2026-12-14-menno-terra-sumo",
+   "area": "biomecanica",
+   "titulo": "Terra sumô × terra convencional em levantadores de competição: o que mostram os Campeonatos Mundiais da Federação Internacional de Powerlifting",
+   "original": "Comparing Sumo and Conventional Deadlift Techniques in Competitive Powerlifters: Insights From International Powerlifting Federation World Championships",
+   "autores": "Meisterl P, Pedersen AV",
+   "revista": "Journal of Strength and Conditioning Research",
+   "ano": 2026,
+   "ref": "Publicado online em 01/12/2026 (ainda sem volume e páginas)",
+   "doi": "10.1519/JSC.0000000000005770",
+   "pmid": "43117932",
+   "pmc": null,
+   "acesso": "Só o resumo no PubMed e na página da revista; o texto completo é pago e não está no PubMed Central. Este resumo foi escrito apenas a partir do resumo do artigo.",
+   "tipo": "Estudo observacional retrospectivo (análise de vídeos e resultados oficiais de competições)",
+   "minutos": 8,
+   "nota": "Baixa a moderada",
+   "nivel": 1,
+   "umaLinha": "Os autores classificaram pelo vídeo o estilo do levantamento terra em 2.110 participações (1.257 atletas) dos Mundiais Classic da IPF de 2017 a 2025. O sumô foi o mais usado (57%), sobretudo por atletas mais leves, mais jovens e homens. Depois dos ajustes, o sumô não levantou mais quilos em termos absolutos (+1,75 kg no terra, sem significância), mas se associou a mais força relativa ao peso corporal e a uma colocação um pouco melhor, principalmente nos homens.",
+   "porque": "O Menno destacou que, embora o sumô encurte o caminho da barra, a vantagem dele nos Mundiais foi pequena e pouco consistente (no máximo 1 a 2% da carga), que a correção pelo peso corporal usada foi grosseira e que os atletas provavelmente já escolhem o estilo em que são mais fortes; ele citou ainda um estudo do próprio grupo em que iniciantes ensinados nos dois estilos não foram mais fortes em nenhum. Vale ler porque obriga a separar trabalho mecânico de força máxima, e força absoluta de força relativa, dois erros comuns na discussão sobre técnica.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Observacional e retrospectivo: os autores usaram dados que já existiam (vídeos oficiais e resultados das competições). Ninguém foi sorteado para um estilo; cada atleta escolheu o seu."
+    ],
+    [
+     "Dados",
+     "Campeonatos Mundiais Classic (sem equipamento de suporte) da Federação Internacional de Powerlifting (IPF), de 2017 a 2025: 2.110 participações de 1.257 atletas, homens e mulheres. O mesmo atleta pode aparecer em mais de um campeonato."
+    ],
+    [
+     "Exposição e desfechos",
+     "Estilo (sumô ou convencional) codificado a partir do vídeo oficial, unido aos resultados do banco OpenPowerlifting: total, terra, pontuação Dots, colocação e terra relativo ao peso corporal. ⚠️ O resumo não diz quantas pessoas codificaram os vídeos nem a concordância entre elas."
+    ],
+    [
+     "Estatística",
+     "Regressão logística de efeitos mistos para saber quem escolhe o sumô (o efeito misto lida com o mesmo atleta em vários anos) e análise de variância multivariada (MANOVA) com modelos de seguimento corrigidos por Holm para os desfechos de desempenho, com ajuste para fatores como peso corporal, sexo e idade. ⚠️ O resumo não detalha como o peso corporal entrou no ajuste."
+    ],
+    [
+     "Cálculo amostral",
+     "Não se aplica da mesma forma: a amostra foi a de todos os campeonatos do período. Mesmo assim, com mais de 2 mil participações, diferenças pequenas tendem a aparecer como significativas, e o contrário vale para as mulheres, em menor número."
+    ],
+    [
+     "Registro prévio",
+     "O resumo não menciona protocolo registrado."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠️ Não foi possível avaliar: as declarações estão no texto completo, que é pago."
+    ],
+    [
+     "Revista",
+     "Journal of Strength and Conditioning Research, revista da NSCA, a mais tradicional em treinamento de força. Autores da Universidade Norueguesa de Ciência e Tecnologia (NTNU)."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "57,1%",
+     "l": "das participações usaram o terra sumô (2.110 participações, 1.257 atletas)"
+    },
+    {
+     "v": "+1,75 kg (p = 0,34)",
+     "l": "diferença ajustada no terra absoluto a favor do sumô: não significativa"
+    },
+    {
+     "v": "+0,07 kg/kg (p < 0,001)",
+     "l": "terra relativo ao peso corporal maior no sumô, concentrado nos homens"
+    },
+    {
+     "v": "−0,68 posição (p = 0,038)",
+     "l": "colocação média um pouco melhor com o sumô (menos é melhor)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "No terra <b>sumô</b>, o atleta afasta muito os pés, gira as coxas para fora e pega a barra por dentro das pernas; no <b>convencional</b>, os pés ficam mais ou menos na largura do quadril e as mãos por fora das pernas. Com a base larga, a barra sobe uma distância vertical menor e, por isso, o trabalho mecânico (força × deslocamento) é menor. Daí vem a fama de que o sumô é “mais fácil” ou até “trapaça”.",
+      "Trabalho menor, porém, não garante carga máxima maior. Se o sumô desse uma vantagem clara, seria de esperar que ele dominasse as competições e que quem o usa levantasse mais. Faltavam dados de atletas de nível mundial, levantando de verdade, em competição.",
+      "Os autores perguntaram: quantos levantadores de elite usam cada estilo, quem escolhe o sumô e se o estilo se associa a melhor desempenho, olhando também as diferenças entre homens e mulheres."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "<b>Atenção:</b> só o resumo está acessível, então esta seção traz apenas o que ele informa.",
+      "Usaram os Campeonatos Mundiais Classic da IPF de 2017 a 2025 (Classic é a categoria sem macacão ou camisa de suporte; cinto e joelheira de neoprene são permitidos). Assistiram aos vídeos oficiais e classificaram o estilo de cada participação. Depois, uniram essa informação aos resultados do <b>OpenPowerlifting</b>, um banco público de resultados de competições. Ao todo, 2.110 participações de 1.257 atletas.",
+      "Primeiro, uma <b>regressão logística de efeitos mistos</b> mostrou quais características (peso corporal, idade, sexo, força relativa no terra) aumentam a chance de alguém usar o sumô. O “efeito misto” serve porque o mesmo atleta aparece em vários campeonatos e suas participações não são independentes.",
+      "Depois, testaram a associação entre estilo e cinco desfechos: total (agachamento + supino + terra), terra, pontuação <b>Dots</b> (fórmula que compara atletas de pesos diferentes), colocação no campeonato e terra dividido pelo peso corporal (kg/kg). Usaram uma MANOVA e, em seguida, modelos para cada desfecho com correção de Holm para várias comparações. Significância em p ≤ 0,05."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Quem usa sumô:</b> o sumô foi o estilo predominante (57,1% das participações). Atletas mais leves (p < 0,0001), mais jovens (p = 0,0003), homens (p < 0,0001) e com mais força relativa no terra (p = 0,018) tinham mais chance de usá-lo.",
+      "<b>Força absoluta:</b> depois dos ajustes, o sumô não se associou a um total maior (β = 3,42 kg; p = 0,32) nem a um terra maior (β = 1,75 kg; p = 0,34). Em atletas que levantam perto de 200 a 300 kg, esses valores são pequenos, e nem foram significativos.",
+      "<b>Força relativa e colocação:</b> o sumô se associou a uma pontuação Dots maior (β = 6,38; p = 0,038), a uma colocação melhor (β = −0,68 posição; p = 0,038) e a um terra relativo ao peso corporal maior (β = 0,07 kg/kg; p < 0,001). Essas associações ficaram concentradas nos homens."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para os autores, o sumô traz uma vantagem <b>relativa</b>, e não absoluta: ele não faz o atleta levantar mais quilos, mas aparece ligado a mais força em relação ao peso corporal e a uma colocação um pouco melhor, sobretudo entre os homens.",
+      "Eles recomendam que o técnico escolha o estilo de forma individual, levando em conta o peso corporal, o sexo, a mobilidade e os objetivos de força relativa de cada atleta.",
+      "<b>Leitura biomecânica (explicação de base, não está no resumo):</b> trabalho menor não significa carga máxima maior. Para tirar a barra do chão, a força vertical precisa superar o peso da barra nos dois estilos; o que limita o 1RM é se os músculos conseguem produzir o torque exigido no ponto mais difícil do movimento. No sumô, o tronco costuma ficar mais vertical e o quadril mais perto da barra, o que reduz o braço de momento no quadril e na coluna lombar e passa parte da demanda para os extensores do joelho; a base larga exige mais abdução e rotação lateral do quadril. No convencional, o tronco inclina mais e a demanda cai mais sobre os extensores do quadril e da coluna.",
+      "<b>Leitura crítica (não está no resumo):</b> como o estudo é observacional, não dá para separar o efeito do estilo do fato de cada atleta já ter escolhido o estilo em que é mais forte. E a medida em kg/kg favorece quem é mais leve, porque a força cresce menos que proporcionalmente ao peso corporal; como os atletas de sumô são mais leves, parte da vantagem relativa pode refletir o peso, e não o estilo, se o ajuste não captar essa relação."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Nos Mundiais Classic da IPF, a maioria dos atletas usa o sumô, mais comum entre os mais leves, os mais jovens e os homens. O sumô não se associou a mais quilos levantados, mas sim a mais força relativa ao peso corporal e a uma colocação um pouco melhor, principalmente nos homens. Os autores sugerem escolher o estilo atleta por atleta; como o estudo não sorteou o estilo, ele não mostra que trocar de estilo melhora o desempenho."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só o resumo está acessível: não foi possível conferir as tabelas, os modelos completos, a confiabilidade da classificação dos vídeos, os resultados por sexo nem as declarações de financiamento e conflitos.",
+    "Estudo observacional: o atleta escolhe o estilo, provavelmente aquele em que já é mais forte (autosseleção). A associação não mostra que mudar de estilo muda o resultado.",
+    "A força relativa em kg/kg favorece atletas leves, e os atletas de sumô eram mais leves: se o ajuste pelo peso corporal for linear, pode sobrar confusão pelo peso.",
+    "As vantagens relativas tiveram p perto do limite (0,038) num estudo com vários desfechos, e as diferenças absolutas foram pequenas e não significativas.",
+    "Atletas de nível mundial, na categoria sem equipamento: os resultados não valem automaticamente para iniciantes, para praticantes de academia ou para quem treina com outros objetivos.",
+    "Não mede biomecânica, lesões nem dor: nada diz sobre qual estilo é mais seguro ou melhor para hipertrofia."
+   ],
+   "aplicacao": [
+    "Não trate o sumô como “trapaça” nem como atalho: nos Mundiais, ele não rendeu mais quilos. A escolha deve ser individual.",
+    "Para um atleta que vai competir, ensine os dois estilos, dê algumas semanas de prática a cada um e compare cargas submáximas e a percepção de esforço antes de decidir. O estudo do próprio grupo do Menno, citado por ele no post, sugere que, sem prática, ninguém começa já mais forte num deles.",
+    "Avalie a mobilidade do quadril (abdução e rotação lateral) antes de propor o sumô: a base larga exige essa amplitude.",
+    "Ao comparar atletas de pesos diferentes, prefira fórmulas como a Dots, que corrigem a relação não linear entre força e peso, em vez de kg/kg."
+   ],
+   "glossario": [
+    [
+     "Terra sumô",
+     "Levantamento terra com base bem larga, coxas giradas para fora e mãos por dentro das pernas. O tronco tende a ficar mais vertical e a barra sobe menos."
+    ],
+    [
+     "Terra convencional",
+     "Levantamento terra com os pés perto da largura do quadril e mãos por fora das pernas. O tronco inclina mais e a barra sobe mais."
+    ],
+    [
+     "Classic (IPF)",
+     "Categoria da Federação Internacional de Powerlifting sem macacão nem camisa de suporte; cinto e joelheira de neoprene são permitidos."
+    ],
+    [
+     "Trabalho mecânico",
+     "Força × deslocamento na direção da força. Para levantar uma barra, trabalho ≈ peso da barra × altura subida (em joules)."
+    ],
+    [
+     "Braço de momento",
+     "Distância perpendicular entre a linha de ação de uma força e o eixo da articulação. Torque = força × braço de momento."
+    ],
+    [
+     "Força relativa",
+     "Carga levantada dividida pelo peso corporal (kg/kg). Favorece os mais leves, porque a força cresce menos que o peso."
+    ],
+    [
+     "Pontuação Dots",
+     "Fórmula usada no powerlifting para comparar atletas de pesos corporais diferentes, com um coeficiente que depende do peso e do sexo."
+    ],
+    [
+     "Escala alométrica",
+     "Ajuste em que a força é comparada ao peso corporal elevado a um expoente menor que 1 (por exemplo, 2/3), porque a área do músculo cresce com o quadrado do tamanho e a massa com o cubo."
+    ],
+    [
+     "Regressão logística de efeitos mistos",
+     "Modelo que estima a chance de um evento (aqui, usar o sumô) e leva em conta que o mesmo atleta aparece várias vezes."
+    ],
+    [
+     "MANOVA",
+     "Análise de variância com vários desfechos ao mesmo tempo, usada antes de testar cada desfecho separadamente."
+    ],
+    [
+     "Correção de Holm",
+     "Ajuste dos valores de p quando se fazem vários testes, para reduzir falsos positivos."
+    ],
+    [
+     "Autosseleção",
+     "Quando as pessoas escolhem o próprio grupo (aqui, o estilo); as diferenças entre grupos podem vir de quem escolheu, e não do que foi escolhido."
+    ]
+   ],
+   "perguntas": [
+    "Se o sumô reduz o trabalho mecânico, por que isso não se traduziu em mais quilos levantados no terra?",
+    "Por que a força em kg/kg pode criar uma vantagem aparente para o estilo usado pelos atletas mais leves?",
+    "Que desenho de estudo responderia se trocar de estilo muda a carga máxima de um mesmo atleta?"
+   ],
+   "post": "https://www.instagram.com/p/Dg7utJgDt3L/"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Biomecânica com cálculo · Trabalho, força e carga máxima",
+   "banca": "EF referência · Biomecânica (cálculo)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-14-menno-terra-sumo"
+   ],
+   "enunciado": "Um levantador puxa 250 kg no terra. Na análise de vídeo, a barra subiu 0,55 m no estilo convencional e 0,45 m no sumô. Use g = 9,81 m/s² e considere só a subida da barra do chão até o travamento.\nUm colega conclui: “Como o sumô exige menos trabalho, ele permite levantar mais carga máxima. Por isso é trapaça.”\nQual alternativa traz os valores corretos e a análise mais adequada, à luz do estudo dos Mundiais da IPF?",
+   "alternativas": [
+    "Cerca de 1,35 kJ e 1,10 kJ; a força mínima na barra (cerca de 2,45 kN) é a mesma nos dois, e o 1RM depende do torque no ponto mais difícil, o que combina com +1,75 kg sem significância.",
+    "Cerca de 1,35 kJ e 1,10 kJ; como o 1RM é proporcional ao trabalho, o sumô deveria permitir cerca de 18% a mais de carga, ou seja, perto de 295 kg nesse atleta.",
+    "Cerca de 137 e 112 J; a diferença de 25 J é pequena demais para mudar a carga máxima, o que explica a ausência de vantagem absoluta do sumô no estudo.",
+    "Cerca de 1,35 kJ e 1,10 kJ; como força = trabalho ÷ deslocamento, a força média exigida na barra no sumô é cerca de 18% menor do que no convencional.",
+    "Cerca de 1,35 kJ e 1,10 kJ; como potência = trabalho ÷ tempo, o sumô exige necessariamente menos potência e por isso a barra passa mais rápido no travamento."
+   ],
+   "correta": 0,
+   "resposta": "Trabalho = peso × altura = (250 × 9,81) × 0,55 ≈ 1.349 J (≈ 1,35 kJ) no convencional e 2.452,5 × 0,45 ≈ 1.104 J (≈ 1,10 kJ) no sumô: cerca de 18% menos, exatamente a redução do deslocamento, porque a carga é a mesma. Mas a força vertical para levantar a barra (pelo menos o peso dela, ≈ 2,45 kN) é igual nos dois estilos: o sumô encurta o caminho, não deixa a barra mais leve. O que limita o 1RM é a capacidade dos músculos de gerar o torque exigido no ponto mais difícil (região de travamento), e isso depende das posições articulares e dos braços de momento, não do trabalho total. O estudo combina com isso: sem vantagem absoluta significativa no terra (β = 1,75 kg; p = 0,34). B supõe que o 1RM é proporcional ao trabalho, o que não é verdade e foi contrariado pelos dados. C esquece de multiplicar por g (kg·m não é joule). D faz a conta de força média e erra o resultado: 1.104 ÷ 0,45 = 1.349 ÷ 0,55 ≈ 2.452 N, a mesma força. E confunde: potência depende do tempo, que o enunciado não dá, e nada obriga a barra a ser mais rápida.",
+   "releia": "Terra sumô: “A pergunta”, “O que encontraram” (força absoluta) e o trecho “Leitura biomecânica” em “O que os autores discutem”; glossário (trabalho mecânico)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Cinesiologia clínica · Distribuição do torque entre articulações (integradora)",
+   "banca": "Fisioterapia · Cinesiologia clínica",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-14-menno-terra-sumo",
+    "2026-12-10-menno-agachamento-elite"
+   ],
+   "enunciado": "No estudo do agachamento de levantadores de elite, o torque extensor do quadril passou de 3 vezes o do joelho na região de travamento, e o tronco inclinou mais para a frente quando a carga subiu. No terra, os dois estilos mudam a posição do tronco: no sumô ele costuma ficar mais vertical e o quadril mais perto da barra; no convencional ele inclina mais.\nUma atleta tem força de extensão do quadril e da coluna lombar como ponto fraco, com quadríceps forte e boa abdução e rotação lateral do quadril. Qual análise é a mais coerente?",
+   "alternativas": [
+    "O tronco mais vertical do sumô aproxima o quadril e a lombar da linha de ação da carga, reduz o braço de momento ali e passa parte da demanda ao quadríceps, o que pode favorecê-la.",
+    "O tronco mais vertical do sumô afasta o quadril da linha de ação da carga, aumenta o braço de momento no quadril e exige ainda mais glúteo máximo, o que a desfavorece.",
+    "Como o sumô reduz o trabalho total, ele reduz na mesma proporção o torque exigido em todas as articulações, e por isso seria vantajoso para qualquer atleta.",
+    "Com a base larga, o adutor magno passa a agir como flexor do quadril e freia a subida, de modo que o sumô aumenta a demanda dos extensores do quadril.",
+    "A base larga encurta o quadríceps até a insuficiência ativa já na saída do chão, e por isso o sumô deve transferir quase toda a demanda para a coluna lombar."
+   ],
+   "correta": 0,
+   "resposta": "Torque = força × braço de momento. Com o tronco mais vertical, o quadril e a coluna lombar ficam mais perto da linha de ação do peso da barra; o braço de momento nessas articulações diminui e, com ele, o torque extensor exigido. Em troca, os extensores do joelho (quadríceps) assumem uma parte maior da demanda. É a mesma lógica do agachamento de elite, só que ao contrário: lá, inclinar o tronco aumenta a demanda do quadril. Para essa atleta, com quadríceps forte e boa abdução e rotação lateral (que a base larga exige), o sumô pode encaixar melhor, e isso precisa ser testado nela, porque o estudo dos Mundiais é observacional. B inverte a geometria. C confunde trabalho total com torque em cada articulação. D inverte a ação: a porção posterior (isquiocondilar) do adutor magno é extensora do quadril. E erra o comprimento: na saída do chão os joelhos estão flexionados e o quadríceps está alongado, não encurtado ao máximo.",
+   "releia": "Terra sumô: “Leitura biomecânica” em “O que os autores discutem”. Agachamento de elite: “O que encontraram” e “O que os autores discutem” (torque quadril × joelho e inclinação do tronco)."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Metodologia e estatística · Normalização pelo peso corporal",
+   "banca": "EF referência · Metodologia e estatística",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-14-menno-terra-sumo"
+   ],
+   "enunciado": "A força de um músculo depende da sua área de secção transversa (que cresce com o quadrado do tamanho do corpo), enquanto a massa corporal cresce com o cubo. Por isso, um modelo comum é: carga máxima ∝ (peso corporal)^(2/3).\nDois atletas têm a mesma “qualidade” de força segundo esse modelo. O atleta A pesa 60 kg e puxa 200 kg. O atleta B pesa 120 kg. Considere 2^(2/3) ≈ 1,59.\nNo estudo dos Mundiais, quem usa sumô era mais leve, e o sumô teve +0,07 kg/kg no terra relativo (p < 0,001), mas só +1,75 kg no terra absoluto (p = 0,34). Qual julgamento é o mais adequado?",
+   "alternativas": [
+    "B puxaria cerca de 318 kg; A teria 3,33 kg/kg e B 2,65 kg/kg com a mesma qualidade. O kg/kg favorece os leves, e parte da vantagem relativa do sumô pode refletir o peso, se o ajuste for linear.",
+    "B puxaria cerca de 318 kg; A teria 3,33 kg/kg e B 2,65 kg/kg. Logo A é de fato mais forte, e a vantagem em kg/kg do sumô confirma que o estilo aumenta a força.",
+    "B puxaria 400 kg, porque a força dobra quando o peso dobra; os dois teriam 3,33 kg/kg, e o kg/kg é a forma mais justa de comparar atletas de pesos diferentes.",
+    "B puxaria cerca de 318 kg; como o valor de p do kg/kg é muito menor que o do terra absoluto, a vantagem relativa do sumô é a evidência causal mais confiável do estudo.",
+    "B puxaria cerca de 252 kg; como o peso cresce mais devagar que a força, o kg/kg favorece os mais pesados e subestima a vantagem real do sumô nos atletas leves."
+   ],
+   "correta": 0,
+   "resposta": "Pelo modelo, B = 200 × (120/60)^(2/3) = 200 × 1,59 ≈ 318 kg. Em kg/kg: A = 200 ÷ 60 ≈ 3,33; B = 318 ÷ 120 ≈ 2,65. Com a mesma “qualidade”, o mais leve parece 26% mais forte no kg/kg. Como os atletas de sumô eram mais leves, uma vantagem em kg/kg pode aparecer só por causa do peso corporal; o resumo diz que houve ajuste, mas não como ele foi feito, e o Menno critica justamente a correção linear. O resultado absoluto (+1,75 kg; p = 0,34) e a vantagem Dots no limite (p = 0,038) são compatíveis com uma vantagem pequena ou nenhuma. B tira a conclusão errada da conta: a diferença em kg/kg vem da escala, não de mais qualidade. C usa escala linear, contrariada pela geometria do músculo. D confunde p pequeno com causalidade e com tamanho de efeito; p muito pequeno também aparece em associações confundidas. E erra a conta (usou 1,26, a raiz cúbica de 2) e inverte o raciocínio: é a força que cresce mais devagar que o peso.",
+   "releia": "Terra sumô: “O que encontraram” (força absoluta × relativa), “Leitura crítica” em “O que os autores discutem”, “Limitações” e glossário (força relativa, Dots, escala alométrica)."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Leitura crítica de estudo · Afirmativas I, II e III",
+   "banca": "ENADE · Leitura crítica de estudos",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-14-menno-terra-sumo"
+   ],
+   "enunciado": "Um treinador leu o estudo dos Mundiais Classic da IPF (2.110 participações de 1.257 atletas, estilo classificado pelo vídeo, 57,1% de sumô) e escreveu três afirmações para a equipe:\nI. Como cada atleta escolheu o próprio estilo, a associação entre sumô e mais força relativa pode refletir que os atletas já adotam o estilo em que são mais fortes, e não um efeito do estilo.\nII. Como o mesmo atleta pode aparecer em vários campeonatos, as participações não são independentes, o que justifica o uso de modelos de efeitos mistos.\nIII. Como a diferença no terra absoluto não foi significativa (p = 0,34), o estudo demonstra que os dois estilos permitem levantar a mesma carga.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I, apenas.",
+    "III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 0,
+   "resposta": "I está correta: o estudo é observacional e ninguém foi sorteado para um estilo. Quem tem alavancas e mobilidade que favorecem o sumô tende a escolhê-lo; a diferença pode vir de quem escolheu (autosseleção). O Menno levantou exatamente esse ponto e citou um estudo do grupo dele em que iniciantes ensinados nos dois estilos não eram mais fortes em nenhum. II está correta: 2.110 participações vêm de 1.257 atletas, então há atletas repetidos; tratar essas linhas como independentes subestimaria o erro, e o modelo de efeitos mistos leva isso em conta. III está errada: “sem diferença significativa” não é “provado que é igual”. O intervalo de confiança pode incluir diferenças que importam, e, para afirmar equivalência, seria preciso um teste de equivalência com uma margem definida antes (como o estudo do agachamento de elite fez). Além disso, um estudo observacional não testa o que aconteceria se um mesmo atleta trocasse de estilo.",
+   "releia": "Terra sumô: ficha (tipo de estudo e estatística), “Como fizeram”, “Limitações” e glossário (autosseleção, regressão logística de efeitos mistos)."
+  },
+  {
+   "id": "q5",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Caso tutorial, anatomia aplicada e prescrição",
+   "banca": "Bahiana · Caso tutorial (discursiva)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-14-menno-terra-sumo",
+    "2026-12-10-menno-agachamento-elite"
+   ],
+   "enunciado": "Caso: Lucas, 24 anos, 74 kg, treina força há 2 anos e vai estrear numa competição de powerlifting na categoria sem equipamento (Classic). Ele puxa no convencional e diz que “sumô é trapaça”, mas um colega de 59 kg tira bem mais em relação ao próprio peso puxando sumô. Na avaliação, a abdução e a rotação lateral do quadril dele são boas, e ele sente a lombar “carregar” no fim das séries pesadas de terra.\nResponda:\na) O que o estudo dos Mundiais da IPF permite dizer a Lucas sobre o sumô, e o que ele NÃO permite? Explique por que comparar a força em kg/kg com o colega é enganoso.\nb) Compare a demanda muscular dos dois estilos: quais músculos extensores do quadril, do joelho e da coluna trabalham mais em cada um, e por quê (use torque e braço de momento)? Ligue com o que o estudo do agachamento de elite mostrou sobre o quadril.\nc) Proponha um protocolo de 8 a 12 semanas para decidir o estilo de Lucas antes da competição (aprendizagem, volume, testes e critérios de decisão).\nd) Cite dois cuidados para não interpretar mal o resultado do seu próprio teste.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\na) Permite dizer: entre atletas de elite, o sumô é o estilo mais usado (57,1%), mais comum nos leves, jovens e homens, e não se associou a mais quilos no terra (+1,75 kg; p = 0,34) nem no total, só a mais força relativa, Dots e colocação um pouco melhores, sobretudo nos homens. Não permite: dizer que o sumô é “trapaça” nem que trocar de estilo vai aumentar a carga dele, porque o estudo é observacional e os atletas escolhem o estilo em que já são fortes (autosseleção); só o resumo está acessível. Kg/kg é enganoso porque a força cresce menos que o peso (área do músculo ∝ tamanho², massa ∝ tamanho³): o colega de 59 kg tende a parecer mais forte em kg/kg mesmo com a mesma “qualidade”; para comparar, use Dots ou escala alométrica.\nb) Convencional: tronco mais inclinado, quadril e lombar mais longe da linha de ação da barra → maior braço de momento e maior torque extensor no quadril (glúteo máximo, porção posterior do adutor magno, isquiotibiais) e na coluna (eretores da espinha). Sumô: tronco mais vertical, quadril mais perto da barra → menos torque no quadril e na lombar e mais nos extensores do joelho (quadríceps), com mais exigência de abdução e rotação lateral do quadril (e dos adutores, que ficam alongados). Ligação com o agachamento de elite: lá o torque do quadril passou de 3 vezes o do joelho no travamento e o tronco inclinou com cargas máximas; em ambos, inclinar o tronco desloca a demanda para o quadril e a lombar. Como Lucas sente a lombar e tem boa mobilidade de quadril, o sumô é uma hipótese razoável a testar, não uma certeza.\nc) Exemplo coerente: semanas 1 a 4, aprender o sumô com cargas leves a moderadas (por exemplo, 2 sessões de terra por semana, uma de cada estilo, com volume parecido), filmar e corrigir a técnica; semanas 5 a 8 (ou até 10), progredir os dois com o mesmo número de séries e repetições e intensidades parecidas (por exemplo, 70 a 85% do máximo estimado); semanas finais, testar nos dois estilos, em dias separados e na mesma ordem trocada, uma carga submáxima comum (velocidade da barra, repetições na reserva) e um máximo estimado ou de 3 repetições. Critérios: a maior carga estimada de forma consistente, a técnica mais estável sob fadiga, o conforto lombar e no quadril e o tempo que falta até a competição (se a diferença for pequena, ficar com o estilo mais treinado).\nd) Cuidados: o efeito de aprendizagem (o estilo novo melhora rápido no começo, então diferenças cedo enganam); o erro de medida e a variação de um dia para o outro (testar mais de uma vez); manter volume e intensidade iguais nos dois estilos; considerar fadiga e ordem dos testes; lembrar que dor lombar persistente pede avaliação por um profissional de saúde, e não só troca de estilo.",
+   "releia": "Terra sumô: “O que encontraram”, “O que os autores discutem” (leituras biomecânica e crítica), “Limitações” e “Aplicação prática”. Agachamento de elite: “O que encontraram” e “O que os autores discutem”."
+  }
+ ]
+}
