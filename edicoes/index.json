@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-15",
  "edicoes": [
   {
    "id": "2026-12-12",
@@ -253,6 +253,45 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-15-menno",
+   "numero": null,
+   "data": "2026-12-15",
+   "titulo": "Indicados pelo Menno · 15 dez 2026",
+   "chamada": "Testosterona e músculo: o que a dose alta faz mesmo sem treino e por que o exame dentro da faixa normal não prevê os seus ganhos",
+   "dica": "",
+   "questoes": 7,
+   "artigos": [
+    {
+     "id": "2026-12-15-menno-testosterona-suprafisiologica",
+     "area": "fisiologia",
+     "titulo": "Efeitos de doses suprafisiológicas de testosterona no tamanho e na força muscular de homens normais",
+     "umaLinha": "43 homens saudáveis foram sorteados para testosterona ou placebo, com ou sem musculação, por 10 semanas. Mesmo sem treinar, quem recebeu a dose suprafisiológica ganhou músculo e força; quem somou hormônio e treino ganhou mais que os dois grupos sem treino. O estudo mostra o efeito do hormônio, não a segurança dele: foi curto e pequeno demais para isso.",
+     "nota": "Moderada",
+     "nivel": 2,
+     "minutos": 10,
+     "revista": "The New England Journal of Medicine",
+     "ano": 1996,
+     "doi": "10.1056/NEJM199607043350101",
+     "tipo": "Ensaio clínico randomizado, duplo-cego, controlado por placebo, fatorial 2 × 2",
+     "post": "https://www.instagram.com/p/Dg-vt3IFWyd/"
+    },
+    {
+     "id": "2026-12-15-menno-testosterona-hipertrofia",
+     "area": "fisiologia",
+     "titulo": "A testosterona no sangue potencializa ou prevê a hipertrofia muscular? Revisão narrativa estruturada",
+     "umaLinha": "Em homens jovens com testosterona normal, o valor do exame antes do treino não previu quem ganhou mais músculo em nenhuma das 5 coortes que testaram isso. Com testosterona quase zerada por remédio, o ganho com o treino caiu 43% e 73% em dois ensaios pequenos. Com hormônio de fora, a massa magra subiu conforme a dose. Os autores propõem três fases; o Menno discorda de que o efeito seja nulo na faixa normal.",
+     "nota": "Baixa a moderada",
+     "nivel": 1,
+     "minutos": 14,
+     "revista": "Sports (Basel)",
+     "ano": 2026,
+     "doi": "10.3390/sports14110484",
+     "tipo": "Revisão narrativa estruturada (sem meta-análise formal)",
+     "post": "https://www.instagram.com/p/Dg-T-c6F8mm/"
+    }
+   ]
+  },
   {
    "id": "2026-12-14-menno",
    "numero": null,

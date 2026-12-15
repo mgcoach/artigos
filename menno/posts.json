@@ -2,8 +2,26 @@
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
  "ultimoLoteAntigos": "2026-12-13",
- "ultimaVerificacao": "2026-12-14T19:26",
+ "ultimaVerificacao": "2026-12-15T19:36",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/Dg-vt3IFWyd/",
+   "data": "2026-12-15",
+   "tema": "Testosterona com e sem treino em homens normais (ensaio de 1996)",
+   "status": "publicado",
+   "doi": "10.1056/NEJM199607043350101",
+   "pmid": "8637535",
+   "lote": "2026-12-15-menno"
+  },
+  {
+   "post": "https://www.instagram.com/p/Dg-T-c6F8mm/",
+   "data": "2026-12-15",
+   "tema": "Testosterona na faixa normal prevê hipertrofia? (revisão de 2026)",
+   "status": "publicado",
+   "doi": "10.3390/sports14110484",
+   "pmid": "43083352",
+   "lote": "2026-12-15-menno"
+  },
   {
    "post": "https://www.instagram.com/p/Dg7utJgDt3L/",
    "data": "2026-12-14",

@@ -1,0 +1,532 @@
+{
+ "id": "2026-12-15-menno",
+ "tipo": "menno",
+ "data": "2026-12-15",
+ "titulo": "Indicados pelo Menno · 15 dez 2026",
+ "chamada": "Testosterona e músculo: o que a dose alta faz mesmo sem treino e por que o exame dentro da faixa normal não prevê os seus ganhos",
+ "artigos": [
+  {
+   "id": "2026-12-15-menno-testosterona-suprafisiologica",
+   "area": "fisiologia",
+   "titulo": "Efeitos de doses suprafisiológicas de testosterona no tamanho e na força muscular de homens normais",
+   "original": "The effects of supraphysiologic doses of testosterone on muscle size and strength in normal men",
+   "autores": "Bhasin S, Storer TW, Berman N, Callegari C, Clevenger B, Phillips J, Bunnell TJ, Tricker R, Shirazi A, Casaburi R",
+   "revista": "The New England Journal of Medicine",
+   "ano": 1996,
+   "ref": "335(1): 1–7",
+   "doi": "10.1056/NEJM199607043350101",
+   "pmid": "8637535",
+   "pmc": null,
+   "acesso": "Não consegui abrir o texto completo na página da revista, e ele não está no PubMed Central. Escrito a partir do resumo, com dados complementares de dois artigos que descrevem o mesmo experimento (o do comportamento, de 1996, só pelo resumo; e a revisão de House e colaboradores, de 2026).",
+   "tipo": "Ensaio clínico randomizado, duplo-cego, controlado por placebo, fatorial 2 × 2",
+   "minutos": 10,
+   "nota": "Moderada",
+   "nivel": 2,
+   "umaLinha": "43 homens saudáveis foram sorteados para testosterona ou placebo, com ou sem musculação, por 10 semanas. Mesmo sem treinar, quem recebeu a dose suprafisiológica ganhou músculo e força; quem somou hormônio e treino ganhou mais que os dois grupos sem treino. O estudo mostra o efeito do hormônio, não a segurança dele: foi curto e pequeno demais para isso.",
+   "porque": "O Menno destacou que o grupo que só recebeu testosterona ganhou um pouco mais de massa livre de gordura que o grupo que só treinou (sem diferença estatística), que hormônio e treino pareceram somar, sem um multiplicar o outro, e que boa parte dessa massa pode ser água e não dura. Vale ler porque é o experimento clássico sobre o tema, porque é um ótimo exemplo de desenho fatorial 2 × 2 e porque ajuda a entender por que não se comparam os ganhos de quem usa hormônio com os de quem não usa.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "✓ Ensaio randomizado, duplo-cego e controlado por placebo, com desenho fatorial 2 × 2: hormônio (sim ou não) × treino (sim ou não). É o desenho certo para separar o efeito de cada fator."
+    ],
+    [
+     "Participantes",
+     "43 homens saudáveis de 19 a 40 anos, com testosterona normal. O resumo sobre comportamento, do mesmo experimento, informa que atletas de competição e pessoas com transtorno psiquiátrico foram excluídos. O Menno descreve os homens como treinados; os resumos que pude ler não detalham a experiência."
+    ],
+    [
+     "Intervenção",
+     "Injeção semanal de 600 mg de enantato de testosterona ou de placebo por 10 semanas. Metade dos grupos fez musculação padronizada 3 vezes por semana. A dieta era padronizada, com 1,5 g/kg/dia de proteína, segundo o post do Menno; o resumo não traz essa informação."
+    ],
+    [
+     "Medidas",
+     "✓ Área do tríceps e do quadríceps por ressonância magnética, o método de referência. Massa livre de gordura por pesagem hidrostática, que não separa músculo de água. Força no supino e no agachamento."
+    ],
+    [
+     "Amostra",
+     "⚠ Pequena: cerca de 10 homens por grupo. A revisão de 2026 diz que 40 completaram o ensaio, enquanto o resumo fala em 43 sorteados. O resumo não informa cálculo amostral."
+    ],
+    [
+     "Estatística",
+     "O resumo mostra médias com erro-padrão (e não desvio-padrão) e comparações com p < 0,05. ⚠ Não informa o teste de interação entre hormônio e treino; o Menno diz que não houve interação."
+    ],
+    [
+     "Registro prévio",
+     "Não mencionado no resumo. O estudo é de 1996, antes de o registro de ensaios virar exigência."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ O PubMed indica apoio de verba pública dos Estados Unidos (serviço público de saúde). Não consegui ler as declarações completas."
+    ],
+    [
+     "Revista",
+     "The New England Journal of Medicine, uma das revistas médicas mais rigorosas."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+6,1 ± 0,6 kg",
+     "l": "massa livre de gordura com testosterona + treino (média ± erro-padrão)"
+    },
+    {
+     "v": "607 × −131 mm²",
+     "l": "mudança na área do quadríceps sem treinar: testosterona × placebo (p < 0,05)"
+    },
+    {
+     "v": "1.174 ± 91 mm²",
+     "l": "aumento da área do quadríceps com testosterona + treino"
+    },
+    {
+     "v": "+16 × +3 kg",
+     "l": "ganho no agachamento sem treinar: testosterona × placebo (p < 0,05)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Nos anos 1990, atletas já usavam esteroides anabolizantes para ganhar força, mas a ciência ainda não tinha uma prova convincente de que eles funcionavam. Segundo o resumo, a eficácia para esse fim não estava comprovada. O resumo sobre comportamento, do mesmo grupo, aponta defeitos dos estudos anteriores nessa área: doses baixas, falta de placebo ou de cegamento e participantes atletas de competição.",
+      "A <b>testosterona</b> é um hormônio esteroide produzido principalmente pelos testículos. Ela entra na fibra muscular, liga-se ao <b>receptor de androgênio</b> e muda a leitura de genes no núcleo, o que favorece a síntese de proteína. Dose <b>suprafisiológica</b> é a que leva o hormônio acima da faixa que o corpo produz sozinho.",
+      "Os autores perguntaram: em homens saudáveis, uma dose suprafisiológica aumenta o músculo e a força? E isso acontece mesmo sem treinar?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "<b>Atenção:</b> esta seção traz só o que está no resumo e nos dois artigos que descrevem o mesmo experimento.",
+      "Sortearam 43 homens para quatro grupos: <b>(1)</b> placebo sem exercício, <b>(2)</b> testosterona sem exercício, <b>(3)</b> placebo com exercício e <b>(4)</b> testosterona com exercício. As injeções foram semanais, por 10 semanas, e o ensaio foi duplo-cego, com placebo.",
+      "Os grupos com exercício fizeram musculação padronizada 3 vezes por semana. Antes e depois, mediram a massa livre de gordura por <b>pesagem hidrostática</b> (dentro da água), a área do tríceps e do quadríceps por <b>ressonância magnética</b>, e a força no supino e no agachamento.",
+      "O humor e o comportamento também foram acompanhados com questionários, respondidos pelo participante e por alguém próximo, como a parceira ou um dos pais."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Sem treinar, testosterona × placebo:</b> a área do tríceps mudou +424 ± 104 contra −81 ± 109 mm², e a do quadríceps, +607 ± 123 contra −131 ± 111 mm². O supino mudou +9 ± 4 contra −1 ± 1 kg, e o agachamento, +16 ± 4 contra +3 ± 1 kg. Todas essas diferenças foram significativas (p < 0,05).",
+      "<b>Testosterona com treino:</b> foi o maior ganho: +6,1 ± 0,6 kg de massa livre de gordura, +501 ± 104 mm² no tríceps, +1.174 ± 91 mm² no quadríceps, +22 ± 2 kg no supino e +38 ± 4 kg no agachamento. Esses valores superaram os dois grupos sem exercício.",
+      "<b>Os quatro grupos na massa livre de gordura</b> (valores aproximados, citados pela revisão de 2026): placebo sem treino +0,8 kg; placebo com treino +1,9 kg; testosterona sem treino +3,2 kg; testosterona com treino +6,1 kg. O resumo não traz os ganhos de área e de força do grupo placebo com treino.",
+      "<b>Humor e comportamento:</b> não mudaram em nenhum grupo. No artigo separado, os questionários de raiva também não mostraram diferença entre testosterona e placebo."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "A conclusão dos autores é direta: doses suprafisiológicas de testosterona, sobretudo com treino de força, aumentam a massa livre de gordura, o tamanho e a força muscular de homens normais. Sobre o comportamento, eles avisam que o resultado não exclui que doses ainda maiores, com vários esteroides, provoquem raiva em homens que já têm um transtorno.",
+      "<b>Leitura do fatorial (explicação minha, não está no resumo):</b> para saber se um fator <b>potencializa</b> o outro, é preciso descontar o grupo controle. O efeito do hormônio sozinho foi 3,2 − 0,8 = 2,4 kg; o do treino sozinho, 1,9 − 0,8 = 1,1 kg. Se os dois apenas somassem, o grupo combinado ganharia 0,8 + 2,4 + 1,1 = 4,3 kg. Ganhou 6,1. Sobra 1,8 kg, que pode ser sinergia ou acaso: com cerca de 10 homens por grupo, o estudo não tem precisão para decidir. “Interação não significativa” não é prova de que os efeitos só somam.",
+      "<b>Leitura da medida (explicação minha):</b> a massa livre de gordura inclui água, glicogênio, órgãos e osso. A testosterona pode aumentar a retenção de líquido, então parte dos quilos não é músculo. A ressonância e a força ajudam a mostrar que houve também aumento do músculo, mas a área medida na imagem também inclui a água que está dentro dele.",
+      "<b>O que o estudo não mostra:</b> segurança. Dez semanas com 43 homens selecionados não detectam efeitos raros ou tardios. O Manual MSD lista, entre os efeitos prováveis ou comprovados dos anabolizantes, queda do HDL e aumento do LDL, aumento de glóbulos vermelhos, hipertensão, hipertrofia e prejuízo da função do ventrículo esquerdo, atrofia testicular, queda dos espermatozoides, infertilidade e, em doses altas, agressividade."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em 10 semanas, uma dose suprafisiológica de testosterona aumentou o músculo e a força de homens saudáveis mesmo sem musculação, e o ganho foi maior com hormônio e treino juntos. É uma prova de que a testosterona em dose alta é anabólica por si só. Não é uma prova de segurança nem uma recomendação de uso."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só o resumo foi lido (com apoio de dois artigos sobre o mesmo experimento). Não pude conferir o programa de treino, a dieta, as perdas, os exames de sangue, a análise estatística completa nem as declarações de conflito.",
+    "Amostra pequena, com cerca de 10 homens por grupo: pouca precisão para comparar “só hormônio” com “só treino” e para testar a interação entre os dois.",
+    "Duração de 10 semanas: não mostra se os ganhos continuam, se estabilizam ou se desaparecem quando o hormônio é suspenso.",
+    "Massa livre de gordura não é músculo: inclui água e glicogênio.",
+    "O cegamento pode falhar na prática, porque o hormônio causa sinais que o participante percebe. O resumo não diz se isso foi avaliado.",
+    "Só homens jovens e saudáveis, com uma dose e um éster. Não vale para mulheres, adolescentes, idosos, nem para o uso real com doses maiores e vários produtos.",
+    "Há uma divergência entre fontes sobre quantos completaram o estudo (43 no resumo, 40 na revisão de 2026)."
+   ],
+   "aplicacao": [
+    "Não use como referência para um aluno natural os resultados de quem usa hormônio. Neste estudo, o hormônio sem treino já mudou o corpo em 10 semanas, então o físico de um atleta que usa não prova que o treino dele é melhor.",
+    "Ao ler um estudo ou depoimento sobre um método de treino, pergunte primeiro se os participantes usavam anabolizantes. Se usavam, o efeito do método se mistura com o do hormônio.",
+    "Prescrever, vender ou orientar hormônio não é papel do profissional de Educação Física. No Brasil, o Conselho Federal de Medicina também proíbe que médicos prescrevam esteroides anabolizantes para fins estéticos ou de desempenho (Resolução CFM nº 2.333/2023).",
+    "Se um aluno contar que usa, não julgue e não ajuste dose: oriente a procurar um médico e fazer acompanhamento, e fique atento a pressão alta, falta de ar, dor no peito e inchaço, que pedem avaliação médica.",
+    "Em homens naturais, concentre a energia no que você controla: volume e esforço do treino, proteína, sono e regularidade."
+   ],
+   "glossario": [
+    [
+     "Testosterona",
+     "Hormônio esteroide anabólico e androgênico, produzido sobretudo pelas células de Leydig, nos testículos, e em menor quantidade pelos ovários e pelas suprarrenais."
+    ],
+    [
+     "Dose suprafisiológica",
+     "Dose que leva o hormônio acima da concentração que o corpo produz naturalmente."
+    ],
+    [
+     "Enantato de testosterona",
+     "Testosterona ligada a um ácido graxo. Injetada no músculo, é liberada aos poucos no sangue."
+    ],
+    [
+     "Receptor de androgênio",
+     "Proteína dentro da célula que se liga à testosterona, vai ao núcleo e regula a transcrição de genes."
+    ],
+    [
+     "Desenho fatorial 2 × 2",
+     "Estudo que testa dois fatores ao mesmo tempo, com quatro grupos: nenhum, só A, só B e A + B. Permite medir cada efeito e a interação."
+    ],
+    [
+     "Interação",
+     "Quando o efeito de um fator muda conforme o outro está presente. Se A + B rende mais que a soma dos efeitos isolados, há sinergia."
+    ],
+    [
+     "Massa livre de gordura",
+     "Tudo que não é gordura: músculo, água, órgãos, osso e glicogênio."
+    ],
+    [
+     "Pesagem hidrostática",
+     "Estima a densidade do corpo pelo peso dentro da água e, com ela, a gordura e a massa livre de gordura."
+    ],
+    [
+     "Erro-padrão × desvio-padrão",
+     "O desvio-padrão mostra quanto as pessoas variam. O erro-padrão mostra a precisão da média e é sempre menor (desvio-padrão ÷ raiz de n)."
+    ],
+    [
+     "Duplo-cego",
+     "Nem o participante nem quem avalia sabe quem recebeu o tratamento ou o placebo."
+    ]
+   ],
+   "perguntas": [
+    "Por que o grupo placebo sem exercício é indispensável para interpretar os outros três?",
+    "Se a pesagem hidrostática fosse a única medida, o que você não poderia concluir sobre o ganho de 3,2 kg do grupo que não treinou?",
+    "O estudo não achou mudança de humor. Por que isso não permite dizer que anabolizantes não afetam o comportamento no uso real?"
+   ],
+   "post": "https://www.instagram.com/p/Dg-vt3IFWyd/"
+  },
+  {
+   "id": "2026-12-15-menno-testosterona-hipertrofia",
+   "area": "fisiologia",
+   "titulo": "A testosterona no sangue potencializa ou prevê a hipertrofia muscular? Revisão narrativa estruturada",
+   "original": "Do Serum Testosterone Values Potentiate or Predict Muscle Hypertrophy? A Structured Narrative Review",
+   "autores": "House BT, Wood TR, Conti F, Galpin AJ",
+   "revista": "Sports (Basel)",
+   "ano": 2026,
+   "ref": "14(11): 484",
+   "doi": "10.3390/sports14110484",
+   "pmid": "43083352",
+   "pmc": "PMC13808505",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Revisão narrativa estruturada (sem meta-análise formal)",
+   "minutos": 14,
+   "nota": "Baixa a moderada",
+   "nivel": 1,
+   "umaLinha": "Em homens jovens com testosterona normal, o valor do exame antes do treino não previu quem ganhou mais músculo em nenhuma das 5 coortes que testaram isso. Com testosterona quase zerada por remédio, o ganho com o treino caiu 43% e 73% em dois ensaios pequenos. Com hormônio de fora, a massa magra subiu conforme a dose. Os autores propõem três fases; o Menno discorda de que o efeito seja nulo na faixa normal.",
+   "porque": "O Menno concorda que o pico de testosterona depois do treino é irrelevante e que o exame dentro da faixa normal diz pouco sobre os seus ganhos, mas discorda dos autores num ponto: para ele, os estudos que mudam a testosterona com remédio na mesma pessoa apontam uma curva única e contínua, em que mais hormônio dá mais músculo, inclusive na faixa normal. Vale ler porque a discussão ensina a separar prever (comparar pessoas) de causar (mudar o hormônio), e porque muito aluno chega com um exame na mão achando que a testosterona explica o resultado dele.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "⚠ Revisão narrativa: organiza e interpreta estudos, mas não segue todas as etapas de uma revisão sistemática. Os estudos vieram do conhecimento prévio dos autores, completado por uma busca no PubMed."
+    ],
+    [
+     "O que reuniu",
+     "Três blocos: ensaios com testosterona de fora em doses crescentes (14 grupos de 3 ensaios); 6 coortes de treino de força em homens com testosterona normal (195 homens, 179 com exame inicial); e estudos com testosterona suprimida por remédio ou por tratamento de câncer de próstata."
+    ],
+    [
+     "Critérios",
+     "✓ Para as 6 coortes, os critérios de inclusão foram descritos: homens saudáveis, exame antes do treino, medida de hipertrofia e análise ligando os dois."
+    ],
+    [
+     "Seleção e risco de viés",
+     "✗ Não relata seleção em dupla nem avaliação formal do risco de viés com ferramenta padronizada. ✓ A tabela lista as principais limitações de cada coorte."
+    ],
+    [
+     "Estatística",
+     "⚠ Sem meta-análise das coortes, porque só 2 das 6 tinham dados individuais para calcular a correlação. A reta de dose–resposta junta 14 médias de grupo de 3 ensaios sem considerar que elas não são independentes; os próprios autores dizem que o R² de 0,98 é ilustrativo."
+    ],
+    [
+     "Transparência",
+     "✓ Informam que usaram inteligência artificial para programar gráficos, refazer correlações, ajudar a extrair dados e revisar o idioma, com conferência dos autores. Recalcularam correlações com dados abertos de 2 estudos."
+    ],
+    [
+     "Registro prévio",
+     "Nenhum protocolo registrado é mencionado no texto que pude ler."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ Não consegui ler as declarações. Os quatro autores informam vínculo com a BioMolecular Athlete (Austin, EUA), além de um deles com a Universidade de Washington. Não pude conferir se há interesse comercial."
+    ],
+    [
+     "Revista",
+     "Sports (Basel), da editora MDPI, de acesso aberto."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "0 de 5",
+     "l": "coortes em que a testosterona total inicial se associou a mais hipertrofia"
+    },
+    {
+     "v": "r = +0,055 (−0,21 a 0,32)",
+     "l": "correlação entre testosterona inicial e crescimento das fibras na maior coorte (55 homens)"
+    },
+    {
+     "v": "−43% e −73%",
+     "l": "queda do ganho de massa magra com o treino quando a testosterona foi suprimida por remédio"
+    },
+    {
+     "v": "+1,81 kg",
+     "l": "massa magra a mais a cada vez que a dose semanal de testosterona dobrou, sem treino"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "A testosterona atravessa a membrana da fibra, liga-se ao <b>receptor de androgênio</b> e, no núcleo, muda a transcrição de genes. Isso ativa <b>células satélites</b>, ajuda a acrescentar núcleos à fibra e aumenta a síntese de proteína. Com esse mecanismo, parece lógico que o homem com testosterona mais alta ganhe mais músculo.",
+      "Os autores separam duas ideias que costumam ser confundidas. Uma é: <b>dar</b> testosterona faz o músculo crescer? Outra é: entre homens saudáveis, o valor <b>natural</b> do exame prevê quem vai crescer mais com o treino? A faixa normal em homens não obesos de 19 a 39 anos é larga, de 264 a 916 ng/dL.",
+      "Eles percorrem todo o espectro: hormônio de fora em doses crescentes, homens com testosterona normal (<b>eugonádicos</b>), homens com testosterona quase zerada e, de forma breve, mulheres."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Partiram dos estudos que já conheciam e completaram com buscas no PubMed que combinavam termos de androgênio, treino de força e hipertrofia. Justificam isso porque, nesses estudos, a testosterona costuma ser uma variável secundária, que nem aparece no resumo.",
+      "Para as coortes de homens eugonádicos, exigiram treino de força ao longo do tempo, testosterona medida antes, uma medida de hipertrofia (fibra na biópsia, ressonância, ultrassom ou DXA) e uma análise ligando as duas. Entraram 6 coortes, com treinos de 6 a 20 semanas.",
+      "Deram prioridade à melhor informação disponível: primeiro, correlações calculadas por eles com os dados individuais abertos (2 coortes); depois, as correlações publicadas; por último, frases dos artigos originais como “não houve associação”, sem número.",
+      "Os ensaios de dose–resposta usaram um remédio que desliga a produção própria (<b>agonista de GnRH</b>) e repuseram testosterona em 5 doses. Assim, a dose injetada define quase todo o hormônio no sangue."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Hormônio de fora:</b> nos 14 grupos dos 3 ensaios, sem treino, cada vez que a dose dobrou, a massa magra subiu cerca de 1,81 kg (IC 95% 1,65 a 1,97) e a gordura caiu cerca de 1 kg. Não apareceu um teto dentro das doses testadas, de 25 a 600 mg por semana.",
+      "<b>O pico depois do treino:</b> a testosterona sobe de 10% a 30% e volta ao normal em 30 a 60 minutos. Nas contas dos autores, isso acrescenta só 0,1% a 0,3% à exposição de 24 horas. E parte da subida é <b>hemoconcentração</b>: o plasma perde água no exercício, e o hormônio fica mais concentrado sem que o corpo tenha produzido mais. No teste mais direto, um braço treinado com muito hormônio circulante cresceu igual ao outro, treinado com pouco.",
+      "<b>Faixa normal:</b> das 6 coortes, 5 testaram a testosterona total contra a hipertrofia, e nenhuma achou associação. Nas duas com dados individuais, as correlações com o crescimento das fibras foram +0,055 (55 homens, p = 0,69) e −0,049 (26 homens, p = 0,81). Com a massa magra por DXA, uma delas deu até o contrário: mais testosterona, menos ganho (r = −0,41; p = 0,038). Os dois únicos sinais positivos vieram de índices que relacionam a testosterona à <b>SHBG</b>, em amostras de 14 e 24 homens.",
+      "<b>Testosterona suprimida:</b> em 22 homens, cair de cerca de 652 para 32 ng/dL reduziu o ganho de massa magra com o treino de 2,3 para 1,3 kg (43% menos; p = 0,07 entre os grupos). Em outros 16, o ganho foi de 0,4 kg contra 1,5 kg (73% menos; p = 0,04 na interação). Em homens tratados para câncer de próstata com bloqueio hormonal, uma meta-análise de 12 ensaios achou 0,88 kg a mais de massa magra com exercício.",
+      "<b>Mulheres:</b> elas têm cerca de 5% a 10% da testosterona dos homens e ganham músculo de forma parecida em termos relativos. Num ensaio com 27 mulheres, a testosterona total não se associou ao ganho, mas a <b>biodisponível</b> sim."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Eles propõem um modelo de <b>três fases</b>: (1) com deficiência grave, o treino ainda funciona, mas rende menos; (2) na faixa normal, a testosterona é <b>permissiva</b>, ou seja, precisa estar lá, mas ter mais não prevê mais ganho; (3) com hormônio de fora, o ganho cresce com a dose. Na faixa normal, outros fatores pesariam mais, como a tensão mecânica, a capacidade de fabricar ribossomos e as células satélites.",
+      "Também lembram que a relação pode ser inversa: a composição corporal muda a testosterona mais do que a testosterona natural muda a composição corporal. E reconhecem o buraco nos dados: nenhum ensaio de treino em homens saudáveis manteve a testosterona entre a castração e o limite inferior da normalidade. Por isso, não dá para saber se a passagem é um degrau ou uma rampa.",
+      "<b>Leitura crítica (minha):</b> a objeção do Menno tem apoio nos números da própria revisão. Em homens mais velhos, sem treino, os que ficaram com cerca de 175 ng/dL perderam 0,3 kg de massa magra, e os que ficaram com cerca de 275 ng/dL ganharam 1,7 kg. São pontos da mesma curva, perto do limite inferior da faixa normal. Já as coortes comparam <b>pessoas diferentes</b>, com um ou poucos exames, métodos menos precisos e amostras pequenas. Com 55 homens, só uma correlação de cerca de 0,37 ou mais teria boa chance (80%) de ser detectada. Então “o exame não prevê o ganho” está bem apoiado; “dentro da faixa normal o efeito é zero” não está provado.",
+      "<b>Uma conta para conferir:</b> a revisão diz que o ganho de 6,1 kg do ensaio de 1996 (o outro artigo deste lote) é quase a soma de 3,2 + 1,9 = 5,1 kg. Só que essa soma conta duas vezes a mudança de 0,8 kg do grupo controle. Descontando, o esperado seria 4,3 kg."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em homens jovens e saudáveis, nem o pico de testosterona depois do treino nem o valor natural do exame mostraram prever quem ganha mais músculo. A deficiência grave reduz o resultado do treino, sem impedir a hipertrofia, e o hormônio de fora aumenta a massa magra conforme a dose. O modelo de três fases é uma hipótese plausível, apoiada em estudos pequenos e muito diferentes entre si."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Revisão narrativa, com estudos escolhidos em parte pelo conhecimento dos autores, sem avaliação formal do risco de viés: há espaço para seleção, mesmo sem intenção.",
+    "Quatro das seis coortes não publicaram o tamanho da associação, só frases como “não houve relação”. Ausência de significância em amostras de 11 a 55 homens não prova ausência de efeito.",
+    "As coortes mediram hipertrofia de formas diferentes (fibra, ressonância, ultrassom, DXA), que não são intercambiáveis. Numa delas, o crescimento do músculo inteiro nem se correlacionou com o das fibras nas mesmas pessoas.",
+    "A testosterona varia ao longo do dia e foi medida por imunoensaio, método menos preciso. Erro de medida enfraquece correlações.",
+    "Os dois ensaios com supressão são pequenos (22 e 16 homens) e curtos. No maior, a diferença entre os grupos não chegou a p < 0,05.",
+    "A reta de dose–resposta usa médias de grupos sem treino, e não pessoas; o R² de 0,98 não significa que a dose explica 98% da diferença entre indivíduos.",
+    "Na faixa normal, quase só homens de 18 a 34 anos: não vale para homens de meia-idade ou idosos."
+   ],
+   "aplicacao": [
+    "Um aluno jovem com testosterona de 400 ng/dL e outro com 800 podem ter ganhos parecidos. Não explique falta de resultado pelo exame dentro da faixa normal antes de revisar treino, proteína, sono e regularidade.",
+    "Não monte o treino para “aumentar a testosterona” (descanso curto, pernas antes de braços, muito volume por causa do hormônio). O pico é pequeno demais. Organize a ordem e o descanso pelo desempenho e pelo músculo que você quer treinar.",
+    "Desconfie de suplemento ou hábito que promete hipertrofia por subir a testosterona alguns por cento dentro da faixa normal.",
+    "Valor abaixo da referência, ainda mais com sintomas como queda de libido, cansaço e perda de força, é assunto de médico: oriente a procurar um, sem sugerir reposição.",
+    "Para homens em bloqueio hormonal por câncer de próstata, com liberação médica, o treino de força é uma ferramenta importante: ele preserva e aumenta a massa magra mesmo com testosterona muito baixa.",
+    "Dieta muito restrita derruba a testosterona, mas um dos estudos citados mostrou que homens com sobrepeso e destreinados ganharam 1,2 kg de massa magra em 4 semanas, com proteína alta e treino, enquanto ela caía de 507 para 126 ng/dL. A queda do exame, sozinha, não impediu o ganho."
+   ],
+   "glossario": [
+    [
+     "Eugonádico",
+     "Pessoa com produção normal de hormônios sexuais. Hipogonádico é quem produz menos que o normal."
+    ],
+    [
+     "ng/dL",
+     "Nanogramas por decilitro, unidade comum do exame de testosterona. Dividindo por cerca de 28,8, vira nmol/L."
+    ],
+    [
+     "Eixo hipotálamo–hipófise–testículo",
+     "O hipotálamo libera GnRH, a hipófise responde com LH e FSH, e o LH manda o testículo produzir testosterona. Ela, por sua vez, freia o hipotálamo e a hipófise (retroalimentação negativa)."
+    ],
+    [
+     "Agonista de GnRH (goserelina)",
+     "Remédio que, usado de forma contínua, desliga a hipófise e derruba a testosterona."
+    ],
+    [
+     "SHBG",
+     "Globulina que transporta hormônios sexuais no sangue. A parte da testosterona presa a ela não entra na célula."
+    ],
+    [
+     "Testosterona livre e biodisponível",
+     "Livre é a que não está presa a proteínas. Biodisponível é a livre mais a que está ligada de forma fraca à albumina."
+    ],
+    [
+     "Índice de androgênio livre",
+     "100 × testosterona total ÷ SHBG. Estimativa simples da parte disponível; sobe quando a SHBG cai."
+    ],
+    [
+     "Efeito permissivo",
+     "Quando o hormônio precisa estar presente para o processo funcionar bem, mas uma quantidade maior não acrescenta."
+    ],
+    [
+     "Relação log-linear",
+     "Cada vez que a dose dobra, o efeito sobe a mesma quantidade. Por isso, cada miligrama a mais rende cada vez menos."
+    ],
+    [
+     "Hemoconcentração",
+     "Queda do volume de plasma, por suor e passagem de água para os tecidos. Aumenta a concentração de tudo que fica no sangue."
+    ],
+    [
+     "Área sob a curva (AUC)",
+     "Concentração × tempo. Mede a exposição total ao hormônio, e não só o pico."
+    ],
+    [
+     "Células satélites",
+     "Células-tronco do músculo, entre a membrana da fibra e a lâmina basal. Podem doar núcleos à fibra que cresce."
+    ]
+   ],
+   "perguntas": [
+    "Qual a diferença entre dizer que a testosterona inicial não prevê a hipertrofia e dizer que a testosterona não influencia a hipertrofia?",
+    "Que experimento decidiria entre o modelo de três fases dos autores e a curva única defendida pelo Menno?",
+    "Por que o erro de medida da testosterona empurra a correlação para perto de zero, mesmo que exista uma relação verdadeira?"
+   ],
+   "post": "https://www.instagram.com/p/Dg-T-c6F8mm/"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Caso com exames · Retroalimentação hormonal",
+   "banca": "Medicina · Fisiologia endócrina",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-15-menno-testosterona-suprafisiologica",
+    "2026-12-15-menno-testosterona-hipertrofia"
+   ],
+   "enunciado": "Um homem de 26 anos, que treina há 5 anos, ganhou 7 kg em 3 meses. Os exames mostram (referência entre parênteses): testosterona total 1.850 ng/dL (264–916); LH < 0,1 UI/L (1,7–8,6); FSH 0,2 UI/L (1,5–12,4); hematócrito 54% (até 50%); HDL 28 mg/dL (acima de 40).\nPara responder, use esta base: o hipotálamo libera GnRH, que faz a hipófise liberar LH e FSH; o LH estimula o testículo a produzir testosterona, e o FSH, junto com a testosterona produzida ali, sustenta a formação de espermatozoides; a testosterona do sangue freia o hipotálamo e a hipófise.\nQual explicação liga melhor todos os achados?",
+   "alternativas": [
+    "O treino pesado estimulou o testículo a produzir testosterona sem depender do LH; o HDL e o hematócrito mudaram por adaptação normal ao exercício, sem relação com o hormônio.",
+    "O testículo perdeu a capacidade de responder ao LH; por falta de resposta, a hipófise reduziu o LH e o FSH, e a testosterona se acumulou no sangue por não ser usada pelo músculo.",
+    "A testosterona veio de fora e freou o hipotálamo e a hipófise; com LH e FSH baixos, o testículo produz menos hormônio e espermatozoides, enquanto o androgênio alto eleva a produção de hemácias.",
+    "A hipófise produziu LH em excesso no início, o que elevou a testosterona; o LH medido está baixo porque foi consumido no testículo, e a fertilidade tende a aumentar nessa fase.",
+    "A perda de plasma com o suor concentrou o sangue; isso explica a testosterona e o hematócrito altos, e também reduziu o LH, o FSH e o HDL por diluição dentro das células."
+   ],
+   "correta": 2,
+   "resposta": "Testosterona duas vezes acima do limite com LH e FSH quase zerados indica que o hormônio não foi produzido sob comando da hipófise: a hipótese mais provável é uso de testosterona (o diagnóstico é do médico). A cadeia é: hormônio de fora → retroalimentação negativa → menos GnRH → menos LH e FSH → testículo para de produzir testosterona e espermatozoides → atrofia testicular e queda da fertilidade. Os androgênios também estimulam a produção de hemácias (hematócrito alto, sangue mais viscoso) e reduzem o HDL. A revisão lembra que, em doses altas, essa retroalimentação derruba a produção própria a níveis próximos aos da castração em semanas.\nA: sem LH, o testículo não sustenta uma testosterona de 1.850, e o treino não a leva a esse valor. B: na falha do testículo, a testosterona cai e o LH <b>sobe</b>, porque falta o freio. D: LH alto apareceria alto no exame; o hormônio não some por ser “consumido”, e a fertilidade cai. E: a hemoconcentração aumentaria a concentração de tudo, inclusive de LH, FSH e HDL, e em porcentagens pequenas.\nPara o profissional de Educação Física: encaminhar ao médico, sem interpretar o caso como diagnóstico nem sugerir como parar ou ajustar.",
+   "releia": "Revisão: “O que encontraram” e o glossário (eixo hipotálamo–hipófise–testículo). Ensaio de 1996: “O que os autores discutem” (o que o estudo não mostra)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Desenho fatorial com cálculo · Soma ou sinergia",
+   "banca": "EF referência · Metodologia e estatística",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-15-menno-testosterona-suprafisiologica",
+    "2026-12-15-menno-testosterona-hipertrofia"
+   ],
+   "enunciado": "No ensaio de 1996, a massa livre de gordura mudou assim em 10 semanas: placebo sem treino +0,8 kg; placebo com treino +1,9 kg; testosterona sem treino +3,2 kg; testosterona com treino +6,1 kg. A revisão de 2026 compara os 6,1 kg com a soma 3,2 + 1,9 = 5,1 kg e conclui que hormônio e treino podem apenas somar seus efeitos.\nO resumo só informa o erro-padrão do grupo combinado (0,6 kg). <b>Suponha</b> que os quatro grupos tenham o mesmo erro-padrão. O contraste de interação é (T com treino − T sem treino) − (placebo com treino − placebo sem treino), e seu erro-padrão é a raiz da soma dos quatro erros-padrão ao quadrado. Intervalo de 95% ≈ contraste ± 2 erros-padrão.\nQual avaliação está correta?",
+   "alternativas": [
+    "O contraste é 1,0 kg (6,1 − 5,1), com erro-padrão de 0,6 kg; o intervalo inclui zero, e isso prova que hormônio e treino só somam, sem que um potencialize o outro.",
+    "O contraste é 1,8 kg, com erro-padrão de 1,2 kg; o intervalo (cerca de −0,6 a 4,2 kg) inclui zero e também uma sinergia grande, então o estudo não decide entre somar e potencializar.",
+    "O contraste é 1,8 kg, com erro-padrão de 0,6 kg; o intervalo (cerca de 0,6 a 3,0 kg) não inclui zero, o que demonstra que a testosterona potencializa o efeito do treino.",
+    "O contraste é 2,9 kg (6,1 − 3,2), que mede quanto o hormônio potencializa o treino; como é maior que 1,9 kg, fica demonstrada a sinergia entre os dois fatores.",
+    "O contraste é 1,8 kg, com erro-padrão de 2,4 kg; o intervalo inclui valores negativos, e isso prova que o treino atrapalha o efeito da testosterona na massa magra."
+   ],
+   "correta": 1,
+   "resposta": "Contraste: (6,1 − 3,2) − (1,9 − 0,8) = 2,9 − 1,1 = 1,8 kg. Erro-padrão: √(4 × 0,6²) = √1,44 = 1,2 kg. Intervalo: 1,8 ± 2,4 → −0,6 a 4,2 kg. Inclui zero (por isso não é significativo, como o Menno diz), mas também inclui 4 kg de sinergia. Conclusão honesta: com cerca de 10 homens por grupo, o estudo não tem precisão para responder.\nA soma da revisão (5,1 kg) conta o grupo controle duas vezes: os 0,8 kg estão dentro de 3,2 e dentro de 1,9. O esperado só com soma é 0,8 + 2,4 + 1,1 = 4,3 kg.\nA: usa a conta errada e trata “não significativo” como “provado que não existe”. C: acerta o contraste, mas usa o erro-padrão de um grupo só; o contraste junta a incerteza dos quatro. D: 2,9 kg é o efeito do treino em quem tomou hormônio; falta descontar o efeito do treino em quem não tomou (1,1 kg). E: soma os erros-padrão (4 × 0,6) em vez de somar os quadrados e interpreta o intervalo de forma errada.",
+   "releia": "Ensaio de 1996: “O que encontraram” (os quatro grupos) e “O que os autores discutem” (leitura do fatorial). Revisão: “O que os autores discutem” (uma conta para conferir)."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Dose–resposta com cálculo · Relação log-linear",
+   "banca": "Biomedicina · Dose–resposta hormonal",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-15-menno-testosterona-hipertrofia"
+   ],
+   "enunciado": "Na revisão, três ensaios desligaram a produção própria de testosterona com um remédio e repuseram o hormônio em doses semanais de 25 a 600 mg, sem treino. A reta ajustada a 14 <b>médias de grupo</b> mostrou +1,81 kg de massa magra a cada vez que a dose <b>dobrou</b> (R² = 0,98).\nUse log₂(24) ≈ 4,58.\nQual alternativa traz a diferença prevista entre a menor e a maior dose e a interpretação correta?",
+   "alternativas": [
+    "Cerca de 43,4 kg, porque a dose aumentou 24 vezes e cada aumento de 25 mg acrescenta 1,81 kg de massa magra, até o limite da faixa estudada.",
+    "Cerca de 8,3 kg; como a relação é log-linear, o passo de 300 para 600 mg rende 12 vezes mais massa magra que o passo de 25 para 50 mg.",
+    "Cerca de 5,8 kg, porque o logaritmo natural de 24 é 3,18; a partir de 300 mg, a curva mostra um teto por saturação do receptor de androgênio.",
+    "Cerca de 8,3 kg; o passo de 25 para 50 mg e o de 300 para 600 mg rendem o mesmo ganho previsto, embora o segundo acrescente 12 vezes mais hormônio.",
+    "Cerca de 8,3 kg; e o R² de 0,98 mostra que a dose explica 98% da diferença de ganho entre uma pessoa e outra que recebem o hormônio."
+   ],
+   "correta": 3,
+   "resposta": "De 25 a 600 mg, a dose aumenta 24 vezes, ou 4,58 duplicações: 4,58 × 1,81 ≈ 8,3 kg. Numa relação log-linear, o que importa é a razão entre as doses: 25 → 50 e 300 → 600 são uma duplicação cada (+1,81 kg cada), apesar de o segundo passo somar 300 mg e o primeiro, 25 mg. Cada miligrama a mais rende cada vez menos, e os riscos não seguem essa mesma curva: a revisão não mediu segurança.\nA: trata a relação como linear. B: acerta a conta e inverte o significado do logaritmo. C: troca a base do logaritmo (a inclinação é por duplicação, base 2) e inventa um teto; os autores não viram saturação nas doses testadas. E: o R² foi calculado com médias de grupos. Médias escondem a variação entre as pessoas, e os próprios autores chamam esse R² de ilustrativo.",
+   "releia": "Revisão: “O que encontraram” (hormônio de fora), a ficha (estatística) e o glossário (relação log-linear)."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Estilo ENADE · Afirmativas e integração",
+   "banca": "ENADE · Leitura crítica de estudos",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-15-menno-testosterona-hipertrofia",
+    "2026-11-28-ciclo-menstrual"
+   ],
+   "enunciado": "Considere a revisão sobre testosterona e hipertrofia e o ensaio sobre ciclo menstrual que já está no app.\nI. Na maior coorte de homens com testosterona normal, r = +0,055 (IC 95% −0,21 a 0,32): a testosterona inicial explicou cerca de 0,3% da variação no crescimento das fibras, mas o intervalo ainda é compatível com uma associação fraca a moderada.\nII. No ensaio em que a testosterona caiu para cerca de 32 ng/dL, o ganho de massa magra foi de 1,3 kg, contra 2,3 kg no placebo; isso mostra que, sem testosterona normal, o treino não produz hipertrofia.\nIII. No ensaio sobre ciclo menstrual, concentrar o volume na fase folicular ou na lútea não deu mais hipertrofia que distribuí-lo; isso combina com a ideia da revisão de que oscilações hormonais naturais de curto prazo não mudam a adaptação ao treino.\nIV. Como nenhuma coorte achou associação na faixa normal, a revisão demonstrou que existe um limiar em 264 ng/dL, acima do qual a testosterona deixa de influenciar o músculo.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e IV, apenas.",
+    "III e IV, apenas.",
+    "I, III e IV, apenas."
+   ],
+   "correta": 1,
+   "resposta": "I está correta: 0,055² ≈ 0,003, ou 0,3%. O limite superior de 0,32 (cerca de 10% da variação) não foi descartado. III está correta: as três formas de organizar o treino deram o mesmo ganho de massa magra da coxa (cerca de 0,07 kg acima do controle), e a revisão cita a mesma linha de evidência em mulheres.\nII está errada: 1,3 kg ainda é ganho; os autores descrevem que a massa magra subiu de forma significativa no grupo suprimido. A resposta ficou <b>menor</b> (43%), não foi abolida, e a diferença entre os grupos teve p = 0,07. IV está errada: não achar associação entre pessoas não demonstra um limiar. O valor de 264 é o limite inferior da referência do exame, e os autores dizem que nenhum ensaio de treino testou a faixa entre a castração e a normalidade, então não se sabe se a passagem é um degrau ou uma rampa.",
+   "releia": "Revisão: “O que encontraram” (faixa normal e testosterona suprimida) e “O que os autores discutem”. Ciclo menstrual: “O que encontraram”."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Caso tutorial com cálculo · O pico hormonal depois do treino",
+   "banca": "Bahiana · Biomorfofuncional II (endócrino e sangue)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-15-menno-testosterona-hipertrofia"
+   ],
+   "enunciado": "Um aluno faz agachamento antes da rosca “para banhar o bíceps em testosterona”. Nele, a testosterona estava em 500 ng/dL antes do treino e foi a 600 ng/dL (+20%) logo depois, caindo em linha reta até 500 em 30 minutos. A média do dia dele é 450 ng/dL.\nNo mesmo treino, o volume de plasma caiu 10%, sem perda de hormônio do sangue.\nConsidere: exposição = concentração × tempo (área sob a curva); área do triângulo = base × altura ÷ 2.\nQual alternativa traz as contas e a conclusão corretas?",
+   "alternativas": [
+    "O pico acrescenta cerca de 0,2% à exposição do dia; como o plasma diminuiu, a concentração medida ficou diluída, e a produção real de testosterona foi bem maior que 20%.",
+    "O pico acrescenta cerca de 20% à exposição do dia, porque a concentração subiu 20%; a perda de plasma explicaria só 1 ou 2 pontos desse aumento.",
+    "O pico acrescenta cerca de 5,6% à exposição do dia (600 ÷ 10.800); por isso, agachar antes da rosca aumentaria de forma modesta a hipertrofia do bíceps.",
+    "O pico acrescenta cerca de 0,2% à exposição do dia; como o efeito do hormônio depende do valor máximo, e não do tempo, a ordem dos exercícios continua importante.",
+    "O pico acrescenta cerca de 0,2% à exposição do dia, e a perda de plasma sozinha elevaria a concentração em cerca de 11%: mais da metade da subida pode não ser hormônio novo."
+   ],
+   "correta": 4,
+   "resposta": "Exposição extra: triângulo com altura de 100 ng/dL e base de 0,5 h = 25 ng·h/dL. Exposição do dia: 450 × 24 = 10.800 ng·h/dL. 25 ÷ 10.800 ≈ 0,23%, dentro da faixa de 0,1% a 0,3% calculada na revisão. Hemoconcentração: a mesma quantidade de hormônio em 90% do plasma dá 500 ÷ 0,9 ≈ 556 ng/dL, ou +11%, mais da metade dos +20%.\nA: inverte a lógica; menos plasma <b>concentra</b>, não dilui. B: confunde a altura do pico com a exposição do dia e subestima a perda de plasma. C: divide uma concentração (ng/dL) por uma exposição (ng·h/dL), unidades diferentes. D: a conta está certa, mas a conclusão contraria o experimento citado na revisão, em que o braço treinado com o pico hormonal das pernas cresceu igual ao outro.\nNa prática: treine primeiro o músculo que é prioridade, porque ele recebe mais repetições de qualidade, e não por causa do hormônio.",
+   "releia": "Revisão: “O que encontraram” (o pico depois do treino) e o glossário (hemoconcentração e área sob a curva)."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Composição corporal · O que é músculo no ganho medido",
+   "banca": "Nutrição · Avaliação da composição corporal",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-15-menno-testosterona-suprafisiologica",
+    "2026-11-28-creatina-treino-forca",
+    "2026-11-28-ultrassom-ressonancia"
+   ],
+   "enunciado": "No ensaio de 1996, homens que receberam testosterona <b>sem treinar</b> ganharam cerca de 3,2 kg de massa livre de gordura na pesagem hidrostática, a área do quadríceps na ressonância subiu 607 mm² (no placebo caiu 131 mm²) e o agachamento subiu 16 kg.\nNo artigo sobre creatina que está no app, parte do ganho inicial de massa magra era água dentro da célula. No artigo sobre ultrassom × ressonância, a espessura no ultrassom mostrou menos da metade do crescimento visto na ressonância.\nQual conclusão é a mais bem apoiada por esses dados?",
+   "alternativas": [
+    "Houve aumento real do músculo, apoiado pela área na ressonância e pela força, mas os 3,2 kg não são todos músculo, porque a massa livre de gordura inclui água.",
+    "Os 3,2 kg equivalem a tecido muscular novo, porque a pesagem hidrostática mede a densidade do corpo e, com isso, separa músculo, água e osso.",
+    "O ganho foi só de água, porque sem treino não há hipertrofia; a área na ressonância e a força subiram porque a fibra inchada gera mais tensão.",
+    "A ressonância superestima a hipertrofia em mais de duas vezes, como mostrou a comparação com o ultrassom, então o ganho real do quadríceps foi perto de 300 mm².",
+    "Como na creatina, o ganho foi de água dentro da célula; por isso o agachamento subiu pela maior oferta de fosfocreatina, e não pelo tamanho do músculo."
+   ],
+   "correta": 0,
+   "resposta": "A pesagem hidrostática divide o corpo em dois compartimentos, gordura e massa livre de gordura. Esta inclui músculo, água, glicogênio, osso e órgãos, então os quilos não se traduzem direto em músculo. A evidência de hipertrofia vem da combinação: área na ressonância (+607 × −131 mm², p < 0,05) e força (+16 × +3 kg no agachamento, p < 0,05), contra um placebo. Ainda assim, a área também inclui a água que está dentro do músculo, e por isso a conclusão fala em aumento apoiado por mais de uma medida, e não em quilos exatos.\nB: atribui ao método uma separação que ele não faz. C: contraria o resultado principal; a premissa “sem treino não há hipertrofia” é justamente o que o estudo testou, e inchaço não explica bem +16 kg de agachamento. D: inverte a referência; a ressonância é o método de referência, e o ultrassom (espessura) é que <b>subestimou</b>. E: transfere o mecanismo da creatina para a testosterona, que age por receptor de androgênio e síntese de proteína; o estudo não mediu fosfocreatina.",
+   "releia": "Ensaio de 1996: “O que encontraram” e “O que os autores discutem” (leitura da medida). Creatina: “O que os autores discutem”. Ultrassom × ressonância: “O que encontraram”."
+  },
+  {
+   "id": "q7",
+   "tipo": "discursiva",
+   "estilo": "Discursiva · Caso e crítica de evidência",
+   "banca": "ENADE · Bacharelado (caso e ética profissional)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-15-menno-testosterona-suprafisiologica",
+    "2026-12-15-menno-testosterona-hipertrofia"
+   ],
+   "enunciado": "Um aluno de 24 anos, saudável e sem sintomas, treina há 1 ano e está frustrado com o ganho de massa. Ele mostra um exame com testosterona total de 420 ng/dL (referência: 264–916) e diz: “Li que um estudo provou que testosterona dá mais músculo que musculação, mesmo sem treinar. Meu exame está baixo, então é por isso que eu não cresço. Vou começar a usar.”\nResponda:\na) Que erro há em explicar a falta de ganho pelo exame dele? Use pelo menos um dado da revisão de 2026.\nb) Que limites do ensaio de 1996 impedem usá-lo como argumento a favor do uso? Cite pelo menos três.\nc) A revisão conclui que, na faixa normal, a testosterona não prevê a hipertrofia. Por que isso não prova que o efeito dela seja zero nessa faixa?\nd) O que você faria e diria como profissional de Educação Física, dentro do seu papel?",
+   "resposta": "Uma resposta completa contém:\n<b>a)</b> 420 ng/dL está <b>dentro</b> da faixa de referência; não é deficiência. Nenhuma das 5 coortes que testaram a testosterona total achou associação com a hipertrofia (por exemplo, r = +0,055 em 55 homens; r = −0,049 em 26). Um exame isolado também varia com a hora do dia, o sono e a dieta. É mais provável que a explicação esteja no treino, na alimentação, no sono ou na regularidade.\n<b>b)</b> Pelo menos três: amostra pequena (cerca de 10 homens por grupo); só 10 semanas, sem saber o que acontece depois; não foi feito para avaliar segurança; a diferença entre “só hormônio” e “só treino” não foi estatisticamente significativa, segundo o próprio Menno, então “provou que dá mais músculo” é exagero; massa livre de gordura inclui água; participantes selecionados e acompanhados, com uma dose controlada, diferente do uso real. O maior ganho foi do grupo que <b>também treinou</b>.\n<b>c)</b> Não achar associação não é o mesmo que provar ausência de efeito. As coortes são pequenas (com 55 homens, só uma correlação de cerca de 0,37 ou mais teria 80% de chance de ser detectada), o exame tem erro de medida, que puxa a correlação para zero, e compara pessoas que diferem em muitas outras coisas (genética, receptores, treino). Estudos que mudam o hormônio com remédio mostram um efeito gradual, e em homens mais velhos, sem treino, houve diferença entre cerca de 175 e 275 ng/dL (−0,3 × +1,7 kg), perto do limite inferior. É o argumento do Menno para uma curva contínua. Conclusão equilibrada: o efeito na faixa normal, se existe, é pequeno demais para o exame servir de previsão.\n<b>d)</b> Ouvir sem julgar; explicar que o exame não indica deficiência; não indicar, não vender e não orientar dose. Informar os riscos de forma honesta: supressão da produção própria, queda dos espermatozoides e infertilidade, queda do HDL, aumento das hemácias, pressão alta e alterações do coração. Lembrar que o Conselho Federal de Medicina proíbe a prescrição para fins estéticos. Encaminhar ao médico se houver sintomas ou se ele decidir usar mesmo assim. E oferecer um plano: revisar volume semanal, proximidade da falha, progressão de carga, proteína (cerca de 1,6 g/kg/dia), energia total e sono, com reavaliação em 8 a 12 semanas e medidas padronizadas.\n<b>Como se corrigir:</b> a) citou a faixa e um dado das coortes; b) três limites corretos; c) separou “não prever” de “não causar” e falou em precisão; d) ficou no papel do profissional, com encaminhamento e plano.",
+   "releia": "Revisão: “O que encontraram” (faixa normal) e “O que os autores discutem” (leitura crítica). Ensaio de 1996: limitações e aplicação."
+  }
+ ]
+}
