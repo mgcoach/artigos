@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-18",
  "edicoes": [
   {
    "id": "2026-12-12",
@@ -253,6 +253,87 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-18-menno",
+   "numero": null,
+   "data": "2026-12-18",
+   "titulo": "Indicados pelo Menno · 18 dez 2026",
+   "chamada": "O que faz o músculo crescer com carga leve, se o tendão acompanha a força, a testosterona dos pais no cuidado com os filhos, o reganho depois das canetas para emagrecer e o que prevê a força no terra",
+   "dica": "",
+   "questoes": 13,
+   "artigos": [
+    {
+     "id": "2026-12-18-menno-mecanismos-carga-leve",
+     "area": "fisiologia",
+     "titulo": "Quais seriam os mecanismos da hipertrofia causada pela fadiga no treino de força com carga leve?",
+     "umaLinha": "Treinar com carga leve (até 60% de 1RM) perto da falha dá hipertrofia parecida com a da carga alta, e o que as duas têm em comum é a fadiga. Revisando cada mecanismo proposto, os autores concluem que o mais provável é a fadiga obrigar o sistema nervoso a recrutar fibras de limiar alto, que então recebem tensão mecânica. Dano muscular, hormônios e lactato parecem pouco importantes; cálcio, miostatina, inflamação e radicais livres continuam em aberto.",
+     "nota": "Baixa a moderada (revisão narrativa: boa para organizar hipóteses, não para medir efeitos)",
+     "nivel": 1,
+     "minutos": 12,
+     "revista": "American Journal of Physiology – Cell Physiology",
+     "ano": 2025,
+     "doi": "10.1152/ajpcell.00266.2024",
+     "tipo": "Revisão narrativa (sem busca sistemática nem avaliação formal da qualidade dos estudos)",
+     "post": "https://www.instagram.com/p/DhD5RPQnzkl/"
+    },
+    {
+     "id": "2026-12-18-menno-forca-rigidez-tendao",
+     "area": "biomecanica",
+     "titulo": "A força e a rigidez do tendão se adaptam em paralelo? Revisão sistemática e meta-análise multinível da carga mecânica crônica em pessoas saudáveis",
+     "umaLinha": "Juntando estudos em que as mesmas pessoas tiveram a força e a rigidez do tendão de Aquiles ou do tendão patelar medidas antes e depois de semanas de treino, a força subiu em média 16% e a rigidez do tendão 24%. A diferença entre as duas foi pequena, a favor do tendão, e perdeu a significância quando só entraram estudos com grupo controle. A deformação máxima do tendão não mudou de forma clara.",
+     "nota": "Moderada para “força e rigidez aumentam com o treino”; baixa para a diferença entre as duas",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "Journal of Functional Morphology and Kinesiology",
+     "ano": 2026,
+     "doi": "10.3390/jfmk11040393",
+     "tipo": "Revisão sistemática com meta-análise multinível (57 relatos de 50 coortes; 37 coortes e 70 pares de medidas na análise principal)",
+     "post": "https://www.instagram.com/p/DhDdcXPkVy-/"
+    },
+    {
+     "id": "2026-12-18-menno-testosterona-paternidade",
+     "area": "fisiologia",
+     "titulo": "A ideologia da masculinidade tradicional aumenta a reatividade da testosterona em pais de crianças pequenas",
+     "umaLinha": "Em 42 pais que passaram uma hora sozinhos com o filho de 3 a 5 anos no laboratório, a testosterona na saliva caiu mais naqueles que concordavam mais com crenças da masculinidade tradicional, o contrário do que os autores esperavam. No grupo todo, a média quase não mudou. Os autores sugerem que cuidar sozinho do filho era mais novo para esses pais, mas isso não foi medido.",
+     "nota": "Baixa (estudo preliminar, 42 pais, correlacional e com explicação construída depois dos dados)",
+     "nivel": 1,
+     "minutos": 9,
+     "revista": "Hormones and Behavior",
+     "ano": 2026,
+     "doi": "10.1016/j.yhbeh.2026.105979",
+     "tipo": "Estudo observacional (correlacional) de laboratório, com 3 medidas de testosterona na saliva",
+     "post": "https://www.instagram.com/p/DhA4P8pDZpa/"
+    },
+    {
+     "id": "2026-12-18-menno-reganho-remedios-obesidade",
+     "area": "bioquimica",
+     "titulo": "Reganho de peso depois de parar os remédios para controle do peso: revisão sistemática e meta-análise",
+     "umaLinha": "Depois de parar remédios para emagrecer, as pessoas recuperaram em média 0,4 kg por mês, com volta projetada ao peso inicial em 1,7 ano; com semaglutida e tirzepatida, que fazem perder mais, o reganho foi de 0,8 kg por mês e a volta em 1,5 ano. Glicemia, pressão e colesterol também voltaram ao valor de antes em até 1,4 ano, e o reganho foi mais rápido do que depois de programas de dieta e exercício, mesmo para a mesma perda inicial.",
+     "nota": "Moderada (certeza GRADE moderada para a velocidade do reganho; comparação com programas comportamentais é indireta)",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "BMJ",
+     "ano": 2026,
+     "doi": "10.1136/bmj-2025-085304",
+     "tipo": "Revisão sistemática com meta-análise (37 estudos, 63 braços de intervenção, 9.341 participantes; 35 ensaios randomizados)",
+     "post": "https://www.instagram.com/p/DgVKUHQDvUA/"
+    },
+    {
+     "id": "2026-12-18-menno-terra-preditores",
+     "area": "biomecanica",
+     "titulo": "Correlatos biomecânicos, antropométricos, de composição corporal, psicológicos e de treino da força máxima no levantamento terra",
+     "umaLinha": "Em 21 levantadores bem treinados, nenhuma alavanca do corpo, medida de força isométrica, hábito de treino ou característica psicológica se associou tanto ao 1RM no terra quanto a composição corporal: mais massa magra, mais força; mais massa gorda (para a mesma altura e peso), menos. Braços longos em relação à altura também ajudaram. Como são muitas variáveis para poucas pessoas, os próprios autores tratam o estudo como exploratório.",
+     "nota": "Baixa (exploratório, 21 pessoas e muitas variáveis candidatas)",
+     "nivel": 1,
+     "minutos": 8,
+     "revista": "Journal of Strength and Conditioning Research",
+     "ano": 2026,
+     "doi": "10.1519/JSC.0000000000005725",
+     "tipo": "Estudo transversal exploratório (correlacional), com análises bayesianas",
+     "post": "https://www.instagram.com/p/DgShzV1loux/"
+    }
+   ]
+  },
   {
    "id": "2026-12-15-menno",
    "numero": null,

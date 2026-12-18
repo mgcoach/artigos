@@ -1,9 +1,42 @@
 {
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
- "ultimoLoteAntigos": "2026-12-13",
- "ultimaVerificacao": "2026-12-15T19:36",
+ "ultimoLoteAntigos": "2026-12-18",
+ "ultimaVerificacao": "2026-12-18T16:17",
  "posts": [
+  {
+   "post": "https://www.instagram.com/reel/DhGB1RAxABl/",
+   "data": "2026-12-18",
+   "tema": "Percentual de gordura ideal para hipertrofia e saúde (divulgação de vídeo no YouTube)",
+   "status": "sem-artigo"
+  },
+  {
+   "post": "https://www.instagram.com/p/DhD5RPQnzkl/",
+   "data": "2026-12-17",
+   "tema": "Tensão mecânica como único mecanismo bem apoiado da hipertrofia (revisão sobre carga leve e fadiga)",
+   "status": "publicado",
+   "doi": "10.1152/ajpcell.00266.2024",
+   "pmid": "39726254",
+   "lote": "2026-12-18-menno"
+  },
+  {
+   "post": "https://www.instagram.com/p/DhDdcXPkVy-/",
+   "data": "2026-12-17",
+   "tema": "Tendões ficam mais rígidos com o treino, junto com a força (meta-análise)",
+   "status": "publicado",
+   "doi": "10.3390/jfmk11040393",
+   "pmid": "42924672",
+   "lote": "2026-12-18-menno"
+  },
+  {
+   "post": "https://www.instagram.com/p/DhA4P8pDZpa/",
+   "data": "2026-12-16",
+   "tema": "Paternidade, masculinidade tradicional e queda da testosterona durante o cuidado",
+   "status": "publicado",
+   "doi": "10.1016/j.yhbeh.2026.105979",
+   "pmid": "42456369",
+   "lote": "2026-12-18-menno"
+  },
   {
    "post": "https://www.instagram.com/p/Dg-vt3IFWyd/",
    "data": "2026-12-15",
@@ -189,18 +222,20 @@
   {
    "post": "https://www.instagram.com/p/DgVKUHQDvUA/",
    "data": "2026-11-29",
-   "tema": "Remédios GLP-1 (conferir qual estudo)",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Reganho de peso depois de parar remédios GLP-1 e outros (meta-análise de 37 estudos)",
+   "status": "publicado",
+   "doi": "10.1136/bmj-2025-085304",
+   "pmid": "41500720",
+   "lote": "2026-12-18-menno"
   },
   {
    "post": "https://www.instagram.com/p/DgShzV1loux/",
    "data": "2026-11-28",
-   "tema": "Força baixa e suas causas (conferir qual estudo)",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "O que prevê a força no levantamento terra: massa magra × alavancas (21 levantadores)",
+   "status": "publicado",
+   "doi": "10.1519/JSC.0000000000005725",
+   "pmid": "43050255",
+   "lote": "2026-12-18-menno"
   },
   {
    "post": "https://www.instagram.com/p/DgP9ME2FNVH/",

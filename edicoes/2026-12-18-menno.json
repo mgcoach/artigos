@@ -1,0 +1,1172 @@
+{
+ "id": "2026-12-18-menno",
+ "tipo": "menno",
+ "data": "2026-12-18",
+ "titulo": "Indicados pelo Menno · 18 dez 2026",
+ "chamada": "O que faz o músculo crescer com carga leve, se o tendão acompanha a força, a testosterona dos pais no cuidado com os filhos, o reganho depois das canetas para emagrecer e o que prevê a força no terra",
+ "artigos": [
+  {
+   "id": "2026-12-18-menno-mecanismos-carga-leve",
+   "area": "fisiologia",
+   "titulo": "Quais seriam os mecanismos da hipertrofia causada pela fadiga no treino de força com carga leve?",
+   "original": "What are the potential mechanisms of fatigue-induced skeletal muscle hypertrophy with low-load resistance exercise training?",
+   "autores": "Flewwelling LD, Hannaian SJ, Cao V, Chaillou T, Churchward-Venne TA, Cheng AJ",
+   "revista": "American Journal of Physiology – Cell Physiology",
+   "ano": 2025,
+   "ref": "328(3): C1001–C1014",
+   "doi": "10.1152/ajpcell.00266.2024",
+   "pmid": "39726254",
+   "pmc": null,
+   "acesso": "Não está no PubMed Central. Li o texto completo numa cópia do manuscrito aceito que circula on-line (sem a paginação final da revista); a versão publicada está no DOI.",
+   "tipo": "Revisão narrativa (sem busca sistemática nem avaliação formal da qualidade dos estudos)",
+   "minutos": 12,
+   "nota": "Baixa a moderada (revisão narrativa: boa para organizar hipóteses, não para medir efeitos)",
+   "nivel": 1,
+   "umaLinha": "Treinar com carga leve (até 60% de 1RM) perto da falha dá hipertrofia parecida com a da carga alta, e o que as duas têm em comum é a fadiga. Revisando cada mecanismo proposto, os autores concluem que o mais provável é a fadiga obrigar o sistema nervoso a recrutar fibras de limiar alto, que então recebem tensão mecânica. Dano muscular, hormônios e lactato parecem pouco importantes; cálcio, miostatina, inflamação e radicais livres continuam em aberto.",
+   "porque": "O Menno usou esta revisão para dizer que, de todos os mecanismos de hipertrofia já propostos, só a tensão mecânica tem apoio sólido: o dano muscular serviria para reparar, não para crescer, e o estresse metabólico (o “pump” e a queimação) só ajudaria de forma indireta, forçando o recrutamento de mais fibras nas séries longas. Vale ler porque a revisão é mais cautelosa que o post (vários caminhos estão como “possíveis” ou “a investigar”, não como descartados) e porque liga a fisiologia da contração que você estudou (unidade motora, princípio do tamanho, fadiga) com o artigo sobre fadiga com cargas leves dos indicados de 7 de dezembro.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão narrativa baseada em evidências. Os autores organizam a literatura em mecanismos indiretos (a fadiga leva a outra coisa que causa hipertrofia) e diretos (o próprio processo da fadiga sinaliza o crescimento)."
+    ],
+    [
+     "Busca de estudos",
+     "✗ Não há busca sistemática descrita, nem critérios de inclusão: os estudos citados foram escolhidos pelos autores. Por isso, a revisão pode deixar de fora estudos que contrariam alguma hipótese."
+    ],
+    [
+     "Qualidade dos estudos",
+     "✗ Não há avaliação formal do risco de viés dos estudos citados nem medida da certeza da evidência."
+    ],
+    [
+     "Base de evidência",
+     "Mistura ensaios em humanos (eletromiografia, síntese proteica, biópsias, hipertrofia em semanas) com experimentos em roedores e células. Muitos mecanismos moleculares só foram vistos em animais."
+    ],
+    [
+     "Classificação dos mecanismos",
+     "Uma figura resume cada caminho como provável, possível, ainda não entendido ou improvável para a hipertrofia com carga leve. O recrutamento de fibras com tensão nelas é o único tratado como o mais convincente."
+    ],
+    [
+     "Escopo",
+     "Ficaram de fora, por decisão dos autores, as células satélite (e a adição de núcleos à fibra) e a produção de ribossomos."
+    ],
+    [
+     "Coerência interna",
+     "⚠ Um mesmo estudo é citado em dois trechos com mensagens diferentes (num, parar a série pesada antes da falha deu ganhos parecidos; no outro, a carga alta superou a leve sem falha), sem que os autores expliquem a diferença."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Bolsas do conselho de pesquisa do Canadá (NSERC) para o último autor e bolsas de pós-graduação para o primeiro autor. Os autores declaram não ter conflitos de interesse (lido no manuscrito)."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "≤ 60% × > 60%",
+     "l": "de 1RM: definição de carga leve × carga alta usada na revisão"
+    },
+    {
+     "v": "5 + 3",
+     "l": "mecanismos analisados: 5 indiretos (recrutamento, tensão, dano, hormônios, miostatina) e 3 diretos (metabólitos, radicais livres, inflamação e inchaço celular)"
+    },
+    {
+     "v": "1",
+     "l": "mecanismo considerado o mais convincente: a fadiga força o recrutamento de fibras de limiar alto, que passam a sofrer tensão mecânica"
+    },
+    {
+     "v": "0",
+     "l": "estudos que compararam carga leve × alta medindo sensores de tensão (FAK, YAP) ou a sinalização da miostatina, segundo os autores"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Durante anos, a recomendação para hipertrofia foi treinar com pelo menos 70% de 1RM, em séries de 8 a 12 repetições (posicionamento do ACSM de 2009). A lógica vinha do <b>princípio do tamanho de Henneman</b>: as unidades motoras pequenas, de limiar baixo, são recrutadas primeiro, e as grandes, de limiar alto (com mais fibras do tipo II), só entram quando a força exigida é alta. Carga alta, então, seria o jeito de treinar as fibras que mais crescem.",
+      "Só que meta-análises e ensaios da última década mostraram outra coisa: com carga leve (até 60% de 1RM), a hipertrofia é parecida com a da carga alta, desde que as séries cheguem à falha ou perto dela. Num estudo citado, a síntese de proteína muscular nas horas seguintes foi até maior com carga leve e muito volume do que com carga alta e pouco volume.",
+      "Se a carga sozinha não explica o crescimento, o que explica? O ponto em comum é a <b>fadiga</b>: queda da capacidade de gerar força ao longo da série. A pergunta da revisão é se a fadiga age de forma indireta (levando a algo que causa hipertrofia) ou direta (sinalizando o crescimento por si mesma)."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "É uma revisão narrativa: os autores reuniram estudos em humanos e em animais e discutiram, mecanismo por mecanismo, o que apoia e o que contraria cada hipótese. Não há busca sistemática, contagem de estudos nem meta-análise.",
+      "Os <b>mecanismos indiretos</b> analisados foram: aumento do recrutamento de fibras, tensão mecânica, dano ultraestrutural do músculo, hormônios anabólicos e mudanças em proteínas que regulam a massa muscular, como a miostatina. Os <b>mecanismos diretos</b> foram: acúmulo de metabólitos (como o lactato), espécies reativas de oxigênio e nitrogênio (radicais livres) e inflamação com inchaço celular.",
+      "No fim, uma figura classifica cada caminho como provável, possível, ainda não entendido ou improvável, e os autores listam o que falta pesquisar."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Recrutamento de fibras — provável.</b> Quando a série vai até a falha, as fibras recrutadas no início cansam e passam a gerar menos força; para manter o movimento, o sistema nervoso baixa o limiar e recruta unidades motoras maiores. Estudos mostram que, levadas à falha, carga leve e alta chegam a uma ativação parecida, e que no tríceps braquial as regiões mais ativadas no treino são as que mais crescem. É a hipótese que os autores consideram a mais aceita.",
+      "<b>Tensão mecânica — provável, mas junto com o recrutamento.</b> A tensão é o regulador mais robusto da síntese de proteína muscular, e tirar a carga do músculo leva à atrofia. Como a força total do músculo é baixa com carga leve, os autores não acham que a tensão do músculo inteiro explique o efeito; a proposta é que as fibras recém-recrutadas no fim da série recebam tensão alta. Ainda não há estudo medindo os sensores de tensão da fibra (como FAK e YAP) depois de carga leve × alta.",
+      "<b>Dano muscular — improvável.</b> O dano aumenta a síntese proteica, mas, depois de um treino novo, esse aumento serve principalmente para reparar. Além disso, a carga alta costuma causar mais dano (creatina quinase, mioglobina, dor tardia, perda de força) e, mesmo assim, não dá mais hipertrofia que a carga leve até a falha.",
+      "<b>Hormônios anabólicos — improvável.</b> Testosterona, GH e IGF-1 sobem depois do treino, mais com falha e volume alto, mas esses picos não se associam de forma consistente à síntese proteica nem à hipertrofia, e num ensaio de 12 semanas não diferiram entre carga leve e alta.",
+      "<b>Miostatina — incerta.</b> A expressão do gene da miostatina (que freia o crescimento) cai depois do treino; um estudo não viu diferença entre cargas e outro viu queda maior com carga leve e restrição de fluxo sanguíneo. Ninguém comparou a sinalização da miostatina entre cargas.",
+      "<b>Metabólitos — improvável como causa direta em humanos.</b> A carga leve até a falha eleva mais o lactato. Em camundongos, lactato por via oral aumentou a massa muscular, mas, num ensaio randomizado recente em humanos, a infusão de lactato não mudou a sinalização de mTOR. Para os autores, o estresse metabólico parece agir aumentando o recrutamento, não como sinal próprio. A restrição de fluxo sem exercício, por exemplo, não aumenta a síntese proteica nem evita a atrofia no repouso na cama.",
+      "<b>Radicais livres, inflamação e inchaço celular — em aberto.</b> Os radicais livres participam da fadiga e também da sinalização; vitamina C e E em doses altas já foram associadas a ganhos menores, mas os efeitos parecem depender da idade e da dose. A inflamação provavelmente participa de algum modo (anti-inflamatórios em dose alta ajudaram idosos e podem atrapalhar jovens), e o inchaço da fibra poderia ativar sensores de volume, mas nada disso foi testado direito para a carga leve."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O modelo que eles propõem junta as peças: a fadiga, em parte causada pelo estresse metabólico, faz o sistema nervoso recrutar fibras de limiar alto, e essas fibras sofrem tensão mecânica. Os caminhos diretos e indiretos não se excluem e podem existir também com carga alta.",
+      "A proximidade da falha pesa mais com carga leve do que com carga alta. Com carga alta, as unidades de limiar alto já entram nas primeiras repetições, e parar a série com algumas repetições de reserva dá ganhos parecidos; com carga leve, as repetições do começo ativam pouco as fibras grandes, e o estímulo se concentra no fim da série.",
+      "Sobre tipos de fibra, a carga leve até a falha talvez favoreça um pouco mais as fibras do tipo I, mas os estudos discordam. Para pesquisas futuras, os autores sugerem medir hipertrofia por tipo de fibra, a hipertrofia sarcoplasmática, os transientes de cálcio dentro da fibra, a miostatina, a inflamação e os radicais livres, sempre comparando carga leve e alta."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "A fadiga é um estímulo para a hipertrofia no treino com carga leve, e a explicação mais forte é indireta: mais recrutamento de fibras de limiar alto, que passam a sofrer tensão mecânica. Dano muscular, hormônios e lactato não parecem ser causas importantes. Os demais mecanismos dependem, sobretudo, de estudos em animais e precisam ser testados em pessoas."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Revisão narrativa: sem busca sistemática, sem critérios de inclusão e sem avaliação da qualidade dos estudos, a escolha das referências pode favorecer as hipóteses preferidas dos autores.",
+    "Boa parte das evidências moleculares (lactato, miostatina, cálcio, radicais livres) vem de roedores e células; a transferência para o músculo humano treinado é incerta.",
+    "A eletromiografia de superfície, usada para inferir recrutamento, mede a atividade elétrica e sofre com cancelamento de sinal e fadiga; ela não mede diretamente quantas unidades motoras foram recrutadas nem a tensão em cada fibra.",
+    "Os autores não quantificam os efeitos; as classificações (provável, possível, improvável) são julgamentos qualitativos.",
+    "Li uma cópia do manuscrito aceito, não a versão final da revista; pequenas mudanças de redação podem existir.",
+    "O post do Menno é mais categórico que a revisão: ela não declara os outros mecanismos “derrubados”, e sim pouco prováveis ou ainda sem teste."
+   ],
+   "aplicacao": [
+    "Carga leve funciona para hipertrofia, mas só se a série chegar perto da falha: com 30% de 1RM, parar na metade das repetições possíveis desperdiça justamente as repetições que recrutam as fibras grandes.",
+    "Com carga alta, você pode deixar 1 a 3 repetições de reserva sem perder muito estímulo; com carga leve, a margem é menor.",
+    "Carga leve até a falha cansa mais e demora mais para recuperar (veja o artigo dos indicados de 7 de dezembro: a força ainda não tinha voltado em 48 h). Use-a quando a articulação pede menos carga, não como padrão para todo exercício.",
+    "Não use “pump”, queimação ou dor muscular tardia como termômetro de um bom treino: nenhum deles mostrou ser causa direta da hipertrofia.",
+    "Na prática, programe pensando em tensão nas fibras: carga suficiente, séries perto da falha e volume semanal adequado."
+   ],
+   "glossario": [
+    [
+     "Unidade motora",
+     "Um neurônio motor e todas as fibras musculares que ele inerva. Quando o neurônio dispara, todas essas fibras contraem."
+    ],
+    [
+     "Princípio do tamanho (Henneman)",
+     "As unidades motoras são recrutadas em ordem crescente de tamanho: primeiro as pequenas (fibras tipo I), depois as grandes (mais fibras tipo II), conforme a força exigida aumenta ou as primeiras cansam."
+    ],
+    [
+     "Limiar de recrutamento",
+     "Nível de força em que uma unidade motora começa a disparar. Com a fadiga, unidades de limiar alto passam a ser recrutadas com cargas menores."
+    ],
+    [
+     "Fadiga muscular",
+     "Queda da capacidade de gerar força ou potência durante o exercício, por fatores no músculo (periféricos) ou no sistema nervoso (centrais)."
+    ],
+    [
+     "Falha",
+     "Ponto em que não se consegue completar mais uma repetição com boa técnica."
+    ],
+    [
+     "Repetições de reserva (RIR)",
+     "Quantas repetições ainda daria para fazer quando a série é encerrada. RIR 0 é a falha."
+    ],
+    [
+     "Tensão mecânica",
+     "Força que estica e carrega as estruturas da fibra muscular durante a contração; é percebida por sensores da célula e convertida em sinais de crescimento."
+    ],
+    [
+     "Mecanotransdução",
+     "Processo pelo qual a célula transforma um estímulo mecânico em sinais químicos (por exemplo, ativação do mTORC1)."
+    ],
+    [
+     "Estresse metabólico",
+     "Acúmulo de metabólitos (lactato, íons H+, fosfato inorgânico) durante séries longas ou com pouco fluxo de sangue."
+    ],
+    [
+     "Restrição de fluxo sanguíneo (BFR)",
+     "Treino com um manguito que reduz o retorno venoso do membro, permitindo hipertrofia com cargas muito leves (20 a 40% de 1RM)."
+    ],
+    [
+     "Miostatina",
+     "Proteína que freia o crescimento muscular; sua redução favorece a síntese proteica."
+    ],
+    [
+     "Síntese de proteína muscular",
+     "Produção de novas proteínas no músculo. Quando supera a degradação por semanas, o músculo cresce."
+    ]
+   ],
+   "perguntas": [
+    "Por que a proximidade da falha importa mais com carga leve do que com carga alta? Explique usando o princípio do tamanho.",
+    "Se o dano muscular aumenta a síntese proteica, por que os autores acham que ele não explica a hipertrofia com carga leve?",
+    "Que experimento em humanos você faria para testar se o lactato é um sinal direto de crescimento?"
+   ],
+   "post": "https://www.instagram.com/p/DhD5RPQnzkl/"
+  },
+  {
+   "id": "2026-12-18-menno-forca-rigidez-tendao",
+   "area": "biomecanica",
+   "titulo": "A força e a rigidez do tendão se adaptam em paralelo? Revisão sistemática e meta-análise multinível da carga mecânica crônica em pessoas saudáveis",
+   "original": "Do Strength and Tendon Stiffness Adapt in Parallel? A Systematic Review and Multilevel Meta-Analysis of Chronic Mechanical Loading in Healthy Humans",
+   "autores": "Pang K, Li Z",
+   "revista": "Journal of Functional Morphology and Kinesiology",
+   "ano": 2026,
+   "ref": "11(4): 393",
+   "doi": "10.3390/jfmk11040393",
+   "pmid": "42924672",
+   "pmc": "PMC13692497",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Revisão sistemática com meta-análise multinível (57 relatos de 50 coortes; 37 coortes e 70 pares de medidas na análise principal)",
+   "minutos": 13,
+   "nota": "Moderada para “força e rigidez aumentam com o treino”; baixa para a diferença entre as duas",
+   "nivel": 2,
+   "umaLinha": "Juntando estudos em que as mesmas pessoas tiveram a força e a rigidez do tendão de Aquiles ou do tendão patelar medidas antes e depois de semanas de treino, a força subiu em média 16% e a rigidez do tendão 24%. A diferença entre as duas foi pequena, a favor do tendão, e perdeu a significância quando só entraram estudos com grupo controle. A deformação máxima do tendão não mudou de forma clara.",
+   "porque": "O Menno destacou que o tendão é um tecido vivo que se adapta ao treino como o músculo, que as adaptações dele acompanham mais ou menos o ganho de força (o que não apoia a ideia de ficar “forte demais para os tendões”) e que a principal adaptação é a rigidez, não o tamanho. Os números dele sobre carga (efeito no tamanho do tendão com 70% ou mais da força máxima e a comparação de 5% × 3% de deformação) vêm de outra meta-análise citada no mesmo post, não deste artigo. Vale ler porque o tendão é tecido conjuntivo denso modelado (histologia, o seu ponto mais fraco) e porque a rigidez é um conceito de biomecânica que aparece em toda conversa sobre lesão e desempenho.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise multinível, seguindo o PRISMA 2020. Seis bases de dados (PubMed, Web of Science, SPORTDiscus e outras três) até agosto de 2026, mais busca nas referências e nas citações. O Scopus não foi consultado por falta de acesso."
+    ],
+    [
+     "Participantes e estudos",
+     "Adolescentes e adultos saudáveis, treinados ou não, com pelo menos 4 semanas de treino (resistido, isométrico, excêntrico, pliométrico ou esportivo). Das 50 coortes: 20 ensaios randomizados paralelos, 5 randomizados dentro da mesma pessoa, 12 não randomizados paralelos, 5 não randomizados dentro da pessoa e 8 sem grupo controle."
+    ],
+    [
+     "Registro prévio",
+     "✗ Não registrado. Os autores dizem que tinham especificações internas, mas que isso não equivale a um protocolo público."
+    ],
+    [
+     "Seleção dos estudos",
+     "⚠ Cada etapa da triagem foi feita por um revisor (não em dupla), com ajuda de uma classificação preliminar por inteligência artificial; as exclusões por IA só foram revistas por humanos nos casos em disputa."
+    ],
+    [
+     "Risco de viés",
+     "Avaliado em dupla e com a ferramenta certa para cada desenho. Ensaios randomizados (RoB 2): 3 com risco baixo, 20 com algumas preocupações, 1 alto e 1 sem definição. Não randomizados (ROBINS-I): 5 moderado, 7 grave e 5 sem definição. Sem controle (NHLBI): 3 bons e 5 razoáveis."
+    ],
+    [
+     "O que foi medido",
+     "Razão de resposta logarítmica (lnRR = ln(depois ÷ antes)) da força e da rigidez, pareadas na mesma amostra, no mesmo tendão e no mesmo momento. A diferença (força − rigidez) é uma comparação de mudanças dentro dos grupos, não o efeito do treino contra um controle."
+    ],
+    [
+     "Estatística",
+     "✓ Modelo multinível com efeitos aleatórios por coorte e por amostra, erro-padrão robusto agrupado por coorte (CR2), análises de sensibilidade para as correlações assumidas, para o risco de viés, só com estudos controlados, retirando uma coorte por vez e uma análise ajustada pelo controle pedida por um revisor da revista. Teste de viés de estudos pequenos adaptado ao modelo."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflitos de interesse no texto disponível no PubMed Central; confira na página da revista."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+16% (+13 a +19%)",
+     "l": "aumento médio da força (torque ou força no tendão) depois do treino"
+    },
+    {
+     "v": "+24% (+18 a +31%)",
+     "l": "aumento médio da rigidez do tendão de Aquiles ou patelar"
+    },
+    {
+     "v": "δ = −0,066 (p = 0,016)",
+     "l": "diferença força − rigidez em lnRR: a resposta proporcional da força foi cerca de 6% menor que a da rigidez"
+    },
+    {
+     "v": "−4,8% (−11,5 a +2,4%)",
+     "l": "mudança na deformação máxima do tendão: sem mudança clara"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Músculo e tendão trabalham em série: o músculo gera a força e o tendão a transmite ao osso. A <b>rigidez</b> do tendão diz quanta força é preciso para alongá-lo um tanto (newtons por milímetro). Ela influencia a transmissão da força, o comprimento em que os fascículos trabalham, o armazenamento de energia elástica e a economia do movimento.",
+      "Já se sabe que o treino aumenta a força (por adaptações neurais, hipertrofia e arquitetura) e que a carga mecânica muda as propriedades do tendão. Mas as revisões anteriores juntaram estudos de força e de tendão separadamente, com pessoas e métodos diferentes.",
+      "Os autores quiseram comparar as duas adaptações nas <b>mesmas pessoas</b>, no mesmo período: a força e a rigidez do tendão aumentam na mesma proporção? Eles lembram que não existe um “equilíbrio ideal” comprovado entre as duas nem um limite que defina um desequilíbrio perigoso."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Entraram estudos com pelo menos 4 semanas de treino que medissem, antes e depois, a rigidez de um tendão e uma força do mesmo segmento: para o tendão de Aquiles, o torque de flexão plantar ou a força estimada no tendão; para o patelar, o torque de extensão do joelho ou a força no tendão. Salto, corrida e 1RM de outro exercício não valiam.",
+      "Cada mudança foi expressa como <b>lnRR</b>, o logaritmo de (valor depois ÷ valor antes). Um lnRR de 0,15 equivale a cerca de 16% de aumento; usar o logaritmo permite comparar proporções de grandezas diferentes, como newton-metro e newton por milímetro. Força e rigidez foram pareadas dentro de cada amostra, e a diferença entre elas (δ) foi o resultado principal: negativo quer dizer que a rigidez aumentou proporcionalmente mais.",
+      "O modelo levou em conta que vários pares vinham da mesma coorte ou das mesmas pessoas, e a inferência foi feita por coorte. A deformação máxima (alongamento do tendão ÷ comprimento de repouso, medida na contração máxima) foi um resultado secundário. Também testaram se o tendão, o tipo de treino ou o método de calcular a rigidez mudavam o resultado."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Estudos:</b> de 25.699 registros, chegaram a 57 relatos de 50 coortes; 37 coortes, com 62 amostras e 70 pares de medidas, tinham dados completos para a análise principal. A maioria era de tendão patelar; nenhum estudo de tendão do quadríceps entrou.",
+      "<b>Principal:</b> a força aumentou em média 16,1% (IC 95% 12,9 a 19,5%) e a rigidez, 24,1% (17,8 a 30,7%). A diferença δ foi −0,066 (−0,119 a −0,013; p = 0,016), o que quer dizer que o ganho proporcional de força foi cerca de 6,4% menor que o de rigidez.",
+      "<b>Variação entre estudos:</b> a rigidez variou muito mais entre estudos (desvio-padrão de 0,14 em lnRR) do que a força (0,045). O intervalo de predição para um estudo novo foi de −0,375 a 0,243: num contexto qualquer, a diferença pode ir para os dois lados.",
+      "<b>Sensibilidade:</b> o resultado ficou estável mudando as correlações assumidas, tirando os estudos com risco alto de viés (δ −0,071) e tirando uma coorte por vez. Mas, só com estudos que tinham grupo controle, δ caiu para −0,040 (−0,097 a 0,017; p = 0,157), sem significância. A análise ajustada pelo grupo controle, com só 11 coortes, deu δ −0,132 (−0,251 a −0,013), na mesma direção, mas frágil.",
+      "<b>Moderadores:</b> tendão (Aquiles × patelar), tipo de treino (resistido, excêntrico, isométrico, pliométrico) e método de calcular a rigidez não explicaram a diferença. <b>Deformação máxima:</b> −4,8% (−11,5 a +2,4%), sem mudança clara."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Força e rigidez aumentaram, e a rigidez um pouco mais, em média. Mas uma diferença estatística entre proporções não é prova de um desequilíbrio prejudicial entre músculo e tendão, nem de que um tecido se adapte mais rápido que o outro: a análise compara o fim do treino, não a velocidade da adaptação.",
+      "A força depende de fatores neurais, da hipertrofia e da arquitetura; a rigidez depende da geometria do tendão, das propriedades do material e da faixa de força usada no cálculo. Como força, rigidez e deformação muitas vezes saem da mesma contração e do mesmo sinal, a relação entre elas pode ser, em parte, um efeito da própria medida.",
+      "Para os autores, o resultado não justifica uma razão-alvo entre força e rigidez, um critério clínico nem um marcador de risco de lesão. Eles pedem ensaios controlados que meçam força, rigidez e deformação juntas, com a dose de carga bem descrita."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Com o treino, a força e a rigidez dos tendões de Aquiles e patelar aumentam, e a rigidez aumenta um pouco mais em média. Essa diferença some quando só entram estudos controlados, e o significado funcional dela é incerto. A deformação máxima do tendão não mudou de forma clara."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Revisão não registrada, com triagem em etapas feitas por uma pessoa e apoio de inteligência artificial: estudos elegíveis podem ter ficado de fora.",
+    "O resultado principal compara mudanças dentro dos grupos treinados; parte delas pode vir da familiarização com os testes e de outras atividades, e não do treino.",
+    "Só 3 ensaios randomizados tinham risco baixo de viés, e 7 estudos não randomizados tinham risco grave.",
+    "A rigidez é calculada de formas diferentes (faixa de força, correção do braço de momento, rastreamento no ultrassom), o que explica parte da grande variação entre estudos.",
+    "Só tendões de Aquiles e patelar, em pessoas saudáveis; não vale automaticamente para outros tendões, para tendinopatia nem para reabilitação.",
+    "Não consegui ler as declarações de financiamento e de conflitos."
+   ],
+   "aplicacao": [
+    "O tendão responde ao treino: semanas de treino resistido, isométrico ou pliométrico deixam o tendão mais rígido, ou seja, ele se alonga menos para a mesma força.",
+    "Na média destes estudos, o tendão não ficou para trás da força. A ideia de que um aluno que ganha força rápido fica automaticamente “forte demais para o tendão” não tem apoio aqui, mas o intervalo de predição mostra que pessoas e contextos variam.",
+    "Progrida a carga de forma gradual e observe sinais locais (dor no tendão que piora no dia seguinte), em vez de usar uma regra fixa de proporção entre força e tendão.",
+    "Vários estudos incluídos usaram isometria pesada (por exemplo, flexão plantar a 90% da contração máxima, em séries curtas de contrações de 3 s, 3 a 4 vezes por semana): é uma ferramenta prática para carregar o tendão sem muito movimento.",
+    "Rigidez maior não é “perder flexibilidade”: é uma propriedade mecânica do tendão, não a amplitude de movimento da articulação."
+   ],
+   "glossario": [
+    [
+     "Rigidez do tendão",
+     "Inclinação da curva força × alongamento: quantos newtons são precisos para alongar o tendão 1 mm (N/mm). Mais rigidez, menos alongamento para a mesma força."
+    ],
+    [
+     "Deformação (strain)",
+     "Alongamento do tendão dividido pelo comprimento de repouso, em %. Um tendão de 200 mm que se alonga 10 mm tem 5% de deformação."
+    ],
+    [
+     "Módulo de Young",
+     "Rigidez corrigida pela área e pelo comprimento do tendão: descreve o material, independentemente do tamanho. Não foi usado no lugar da rigidez nesta revisão."
+    ],
+    [
+     "Tecido conjuntivo denso modelado",
+     "Tecido do tendão: feixes paralelos de colágeno tipo I produzidos por fibroblastos (tenócitos), com pouca substância fundamental."
+    ],
+    [
+     "Razão de resposta logarítmica (lnRR)",
+     "ln(valor depois ÷ valor antes). Permite comparar mudanças proporcionais de grandezas diferentes; lnRR 0,22 ≈ +24%."
+    ],
+    [
+     "Meta-análise multinível",
+     "Meta-análise que leva em conta que vários resultados vêm do mesmo estudo ou das mesmas pessoas, evitando contá-los como independentes."
+    ],
+    [
+     "Intervalo de predição",
+     "Faixa em que deve cair o efeito verdadeiro num estudo novo; é mais larga que o intervalo de confiança da média porque inclui a variação entre estudos."
+    ],
+    [
+     "Ultrassom do tendão",
+     "Método usado para rastrear o deslocamento de um ponto do tendão durante a contração e, com a força estimada, calcular a rigidez."
+    ],
+    [
+     "Contração voluntária máxima (CVM)",
+     "Maior força que a pessoa consegue fazer de forma voluntária num teste isométrico."
+    ],
+    [
+     "Estudo controlado",
+     "Estudo com um grupo que não treina (ou treina de outro jeito) para comparar; separa o efeito do treino de outras mudanças com o tempo."
+    ]
+   ],
+   "perguntas": [
+    "Por que a diferença entre força e rigidez perdeu a significância quando só entraram estudos com grupo controle?",
+    "Um tendão pode ficar mais rígido sem aumentar de área? Que propriedade teria mudado?",
+    "Se a força e a rigidez são medidas na mesma contração, por que a relação entre elas pode ser, em parte, um efeito da medida?"
+   ],
+   "post": "https://www.instagram.com/p/DhDdcXPkVy-/"
+  },
+  {
+   "id": "2026-12-18-menno-testosterona-paternidade",
+   "area": "fisiologia",
+   "titulo": "A ideologia da masculinidade tradicional aumenta a reatividade da testosterona em pais de crianças pequenas",
+   "original": "Traditional masculinity ideology enhances testosterone reactivity in human fathers of preschoolers",
+   "autores": "Kuo PX, Lottes M, Lyu J, Shull AE",
+   "revista": "Hormones and Behavior",
+   "ano": 2026,
+   "ref": "184: 105979",
+   "doi": "10.1016/j.yhbeh.2026.105979",
+   "pmid": "42456369",
+   "pmc": null,
+   "acesso": "Só o resumo no PubMed; o texto completo é pago e não está no PubMed Central. Os detalhes do protocolo e os números abaixo vêm de uma reportagem do PsyPost (9/11/2026) sobre o artigo e não puderam ser conferidos no original.",
+   "tipo": "Estudo observacional (correlacional) de laboratório, com 3 medidas de testosterona na saliva",
+   "minutos": 9,
+   "nota": "Baixa (estudo preliminar, 42 pais, correlacional e com explicação construída depois dos dados)",
+   "nivel": 1,
+   "umaLinha": "Em 42 pais que passaram uma hora sozinhos com o filho de 3 a 5 anos no laboratório, a testosterona na saliva caiu mais naqueles que concordavam mais com crenças da masculinidade tradicional, o contrário do que os autores esperavam. No grupo todo, a média quase não mudou. Os autores sugerem que cuidar sozinho do filho era mais novo para esses pais, mas isso não foi medido.",
+   "porque": "O Menno usou o estudo para mostrar que a testosterona não é um número fixo: ela responde ao contexto social, cai com a paternidade e caiu mais, durante o cuidado, nos pais de ideologia mais tradicional. Para ele, essa queda é pequena demais para tornar o “corpo de pai” inevitável, e uma variação de 10% no exame, dentro da faixa normal e sem sintomas, não é motivo de alarme. Vale ler porque completa os dois artigos de testosterona dos indicados de 15 de dezembro e porque ensina a ler um exame hormonal com o contexto da coleta.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Observacional, de laboratório, com medidas repetidas no mesmo pai. Não há intervenção sorteada: o estudo mostra associação, não causa."
+    ],
+    [
+     "Participantes",
+     "42 pais de 24 a 52 anos (média perto de 37), com filhos de 3 a 5 anos (meninos e meninas em proporção parecida), recrutados no meio-oeste dos Estados Unidos entre 2020 e 2023; na maioria brancos, casados, com emprego em tempo integral e curso superior."
+    ],
+    [
+     "Protocolo",
+     "Visita de 1 hora, pai e filho sozinhos: saliva 15 minutos depois da chegada; tarefa de 25 minutos de brincadeira com duas separações de 5 minutos (o pai saía e observava por um espelho); segunda saliva; tarefa de 20 minutos (fazer a criança guardar os brinquedos sem ajudar e ensinar quebra-cabeças difíceis sem tocar nas peças); terceira saliva."
+    ],
+    [
+     "Medida da ideologia",
+     "Questionário on-line antes da visita, com 5 afirmações sobre masculinidade tradicional numa escala de 1 a 7 (média do grupo 2,98, abaixo do meio da escala). O nome da escala não aparece na reportagem."
+    ],
+    [
+     "Análise",
+     "Modelo estatístico ajustado para horário da coleta, lote de análise no laboratório e o pai ser ou não o cuidador principal. Não consegui ver o tipo exato de modelo nem os valores de p."
+    ],
+    [
+     "Tamanho da amostra",
+     "⚠ Com 42 pais, o estudo só tinha poder para detectar efeitos médios a grandes, segundo os próprios autores."
+    ],
+    [
+     "Explicação proposta",
+     "⚠ A explicação pela “novidade” da situação foi pensada depois de ver o resultado inesperado e não foi medida."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflitos de interesse (texto completo pago)."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "42",
+     "l": "pais com filhos de 3 a 5 anos, cada um com 3 amostras de saliva numa visita de 1 hora"
+    },
+    {
+     "v": "−2,46%",
+     "l": "queda média da testosterona no grupo todo depois da tarefa de separação: não significativa"
+    },
+    {
+     "v": "≈ 6% e 7%",
+     "l": "queda extra da testosterona para cada ponto a mais na escala de masculinidade tradicional (até o fim da separação e até o fim da visita)"
+    },
+    {
+     "v": "15 a 18%",
+     "l": "da variação na mudança da testosterona explicada pela ideologia de masculinidade"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "A <b>hipótese do desafio</b> (Challenge Hypothesis) propõe que a testosterona sobe em situações de competição e de busca de parceiros e cai quando o macho passa a cuidar da prole, deslocando energia da competição para o cuidado. Em humanos, pais costumam ter testosterona mais baixa que homens sem filhos, e ela cai em situações de cuidado, como confortar uma criança.",
+      "Ao mesmo tempo, existe a ideia popular de que testosterona alta combina com comportamentos “masculinos”. As normas de gênero mudam muito o jeito como pais cuidam dos filhos, mas pouca pesquisa juntou as duas coisas.",
+      "A hipótese dos autores era que pais com crenças mais tradicionais sobre masculinidade (que veem o cuidado como tarefa “feminina”) teriam uma queda <b>menor</b> de testosterona durante o cuidado, ou até um aumento."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Antes da visita, cada pai respondeu a um questionário sobre masculinidade tradicional (afirmações como a de que homens não deveriam demonstrar rápido que se importam com os outros, numa escala de 1 a 7) e disse quem era o cuidador principal da criança: 44% disseram a mãe, 33% os dois por igual e 22% eles mesmos.",
+      "No laboratório, o pai ficou sozinho com o filho por uma hora, em duas partes: brincadeira com duas separações curtas e, depois, tarefas de disciplina e de ensino. A testosterona foi medida na saliva no início, depois da primeira parte e no fim.",
+      "A análise relacionou a ideologia de cada pai com a mudança da testosterona dele, levando em conta o horário (a testosterona varia ao longo do dia), o lote de análise e o fato de ser o cuidador principal."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Grupo todo:</b> a testosterona média não mudou de forma significativa do início ao fim; depois da tarefa de separação, caiu em média 2,46%, também sem significância. Alguns pais subiram e outros caíram.",
+      "<b>Ideologia:</b> ao contrário da hipótese, quanto mais tradicional a ideologia, maior a queda. Cada ponto a mais na escala correspondeu a uma queda extra de cerca de 6% até o fim da separação e de 7% até o fim da visita. A ideologia explicou de 15% a 18% da variação na mudança do hormônio. A relação apareceu na primeira parte da visita, não entre a segunda e a terceira amostra.",
+      "<b>Testosterona de base:</b> a testosterona no início da visita não se relacionou com a ideologia; o que mudou foi a reação, não o nível.",
+      "<b>Cuidador principal:</b> sem ajustes, os pais que eram cuidadores principais tiveram, em média, aumento da testosterona depois da separação, enquanto os que dividiam o cuidado tiveram queda; mas a diferença na visita inteira não foi significativa e desapareceu no modelo com a ideologia, o que os autores atribuem à amostra pequena."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Os resultados contrariam a ideia de que masculinidade mais tradicional anda junto com testosterona mais alta. A explicação proposta é a <b>novidade</b>: para pais que normalmente têm um papel secundário, ficar sozinho com o filho numa sala estranha seria uma situação nova, que os tiraria do papel de “protetor” e os levaria a um papel de cuidado, com queda do hormônio. Já para quem cuida no dia a dia, a visita seria rotina, encarada com postura de supervisão e disciplina, que a teoria prevê manter ou subir a testosterona.",
+      "Num estudo anterior da mesma autora, com bebês, a testosterona dos pais caiu durante a separação; com crianças de 3 a 5 anos, que lidam melhor com separações curtas, a média do grupo não caiu.",
+      "Os autores lembram que essas mudanças de curto prazo podem ser maiores que a queda de cerca de 1,6% ao ano que vem com o envelhecimento, mas que não se sabe se têm efeito físico. Pedem estudos maiores e mais diversos, com o comportamento do pai filmado e codificado e com o cortisol medido junto."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em pais de crianças pequenas, crenças mais tradicionais sobre masculinidade se associaram a uma queda maior da testosterona durante o cuidado, não a uma testosterona mais alta. É um estudo preliminar e correlacional: ele mostra que a testosterona reage ao contexto social, mas não explica por quê nem diz se essas oscilações importam para o corpo."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Amostra pequena (42 pais) e pouco diversa (na maioria brancos, casados e com curso superior, de uma região dos Estados Unidos); só tinha poder para efeitos médios a grandes.",
+    "Correlacional: não dá para dizer que a ideologia causa a queda do hormônio; outras diferenças entre os pais podem explicar a associação.",
+    "A explicação pela novidade foi criada depois do resultado inesperado e não foi medida.",
+    "Uma única visita de laboratório não mostra o padrão diário do hormônio, e o comportamento dos pais durante as tarefas não foi codificado.",
+    "O cortisol não foi medido.",
+    "Os números deste resumo vêm de uma reportagem, não do texto completo, que é pago; não consegui conferir valores de p, intervalos nem o nome da escala.",
+    "O estudo não mediu nada sobre músculo ou composição corporal: a ideia de que a queda tem efeito pequeno no físico é do Menno, com base em outros estudos."
+   ],
+   "aplicacao": [
+    "A testosterona oscila com o horário, o sono, o estresse e até com o que a pessoa estava fazendo antes da coleta. Ao comparar dois exames de um aluno, confira se foram colhidos em condições parecidas (de manhã, em jejum, longe de treino forte).",
+    "Uma queda de 10% dentro da faixa de referência, sem sintomas e sem causa clínica, é variação esperada; o artigo de 15 de dezembro mostrou que, dentro da faixa normal, o valor do exame não prevê quem ganha mais músculo.",
+    "Para alunos que acabaram de ter filho, o que pesa no físico é o sono, o tempo para treinar e a alimentação, não a queda pequena do hormônio. Ajuste o plano à rotina nova em vez de culpar a testosterona.",
+    "Avaliar e tratar alterações hormonais é papel do médico; o seu papel é encaminhar quando houver sintomas e não alimentar o medo de oscilações normais."
+   ],
+   "glossario": [
+    [
+     "Testosterona",
+     "Hormônio esteroide produzido principalmente pelas células de Leydig do testículo, sob comando do LH da hipófise; tem efeito anabólico no músculo."
+    ],
+    [
+     "Eixo hipotálamo–hipófise–gônada",
+     "Cadeia de controle: o hipotálamo libera GnRH, a hipófise libera LH e FSH, e o testículo produz testosterona, que freia o próprio eixo (retroalimentação negativa)."
+    ],
+    [
+     "Testosterona salivar",
+     "Medida da testosterona livre na saliva; é usada em estudos de comportamento porque permite coletas repetidas e sem agulha."
+    ],
+    [
+     "Reatividade hormonal",
+     "Quanto o nível de um hormônio muda em resposta a uma situação, em relação ao valor de base."
+    ],
+    [
+     "Hipótese do desafio",
+     "Proposta de que a testosterona sobe em situações de competição e acasalamento e cai durante o cuidado com a prole."
+    ],
+    [
+     "Ideologia da masculinidade tradicional",
+     "Grau de concordância com normas como dureza, dominância, autossuficiência, controle das emoções e rejeição do cuidado."
+    ],
+    [
+     "Cuidador principal",
+     "Quem passa mais tempo cuidando da criança no dia a dia."
+    ],
+    [
+     "Estudo correlacional",
+     "Estudo que mede variáveis e relaciona umas com as outras, sem intervenção; não estabelece causa."
+    ],
+    [
+     "Explicação post hoc",
+     "Explicação criada depois de ver os dados; serve como hipótese para testar em outro estudo."
+    ],
+    [
+     "Variância explicada",
+     "Parte da variação de um resultado que se associa a uma variável. 15% quer dizer que 85% da variação ficou sem explicação por ela."
+    ]
+   ],
+   "perguntas": [
+    "Por que o resultado contraria a ideia popular de que masculinidade tradicional combina com testosterona alta?",
+    "Que medida a mais você incluiria num próximo estudo para testar a explicação da novidade?",
+    "Como você explicaria a um aluno que a testosterona dele caiu 10% entre dois exames?"
+   ],
+   "post": "https://www.instagram.com/p/DhA4P8pDZpa/"
+  },
+  {
+   "id": "2026-12-18-menno-reganho-remedios-obesidade",
+   "area": "bioquimica",
+   "titulo": "Reganho de peso depois de parar os remédios para controle do peso: revisão sistemática e meta-análise",
+   "original": "Weight regain after cessation of medication for weight management: systematic review and meta-analysis",
+   "autores": "West S, Scragg J, Aveyard P, Oke JL, Willis L, Haffner SJP, Knight H, Wang D, Morrow S, Heath L, Jebb SA, Koutoukidis DA",
+   "revista": "BMJ",
+   "ano": 2026,
+   "ref": "392: e085304",
+   "doi": "10.1136/bmj-2025-085304",
+   "pmid": "41500720",
+   "pmc": "PMC12776922",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Revisão sistemática com meta-análise (37 estudos, 63 braços de intervenção, 9.341 participantes; 35 ensaios randomizados)",
+   "minutos": 12,
+   "nota": "Moderada (certeza GRADE moderada para a velocidade do reganho; comparação com programas comportamentais é indireta)",
+   "nivel": 2,
+   "umaLinha": "Depois de parar remédios para emagrecer, as pessoas recuperaram em média 0,4 kg por mês, com volta projetada ao peso inicial em 1,7 ano; com semaglutida e tirzepatida, que fazem perder mais, o reganho foi de 0,8 kg por mês e a volta em 1,5 ano. Glicemia, pressão e colesterol também voltaram ao valor de antes em até 1,4 ano, e o reganho foi mais rápido do que depois de programas de dieta e exercício, mesmo para a mesma perda inicial.",
+   "porque": "O Menno chamou os remédios do tipo GLP-1 de revolução científica, eficazes e bastante seguros, mas usou esta meta-análise para mostrar que, ao parar, quase todo mundo volta ao ponto de partida, com os fatores de risco junto. Para ele, o problema não é o remédio, e sim a falta de mudança de hábitos: dieta pobre em proteína e nutrientes com perda de músculo; as opções reais seriam manter o remédio por tempo indeterminado ou mudar o estilo de vida de forma sustentável. Vale ler porque você vai atender alunos usando essas canetas, e porque o artigo não mediu músculo nem nutrientes: essa parte do post é opinião dele, não resultado deste estudo.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise, seguindo o PRISMA. Busca em Medline, Embase, PsycINFO, CINAHL, Cochrane, Web of Science e registros de ensaios até fevereiro de 2025, sem restrição de língua ou data."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no PROSPERO (CRD42024532069)."
+    ],
+    [
+     "Estudos incluídos",
+     "37 estudos com adultos com sobrepeso ou obesidade, uso do remédio por pelo menos 8 semanas e acompanhamento de pelo menos 4 semanas depois de parar. Remédios de várias épocas: semaglutida, tirzepatida, liraglutida, cagrilintida, orlistate, sibutramina, fenfluramina, rimonabanto e outros."
+    ],
+    [
+     "Seleção e extração",
+     "✓ Triagem, extração e risco de viés feitos em dupla, de forma independente, com um terceiro revisor para desempatar."
+    ],
+    [
+     "Risco de viés",
+     "12 ensaios com risco baixo em todos os domínios, 5 com algumas preocupações e 18 com risco alto; dos não randomizados, 1 grave e 1 crítico."
+    ],
+    [
+     "Certeza da evidência",
+     "✓ GRADE: certeza moderada para a velocidade do reganho."
+    ],
+    [
+     "Estatística",
+     "✓ Três modelos diferentes (modelo misto, metarregressão e modelo de tempo até o evento) deram resultados parecidos; análises de sensibilidade só com risco baixo de viés, por tipo de apoio depois do remédio e com curva não linear. ✗ Os dados de semaglutida e tirzepatida vão no máximo até 12 meses depois de parar: a volta ao peso inicial é uma projeção."
+    ],
+    [
+     "Comparação com dieta e exercício",
+     "⚠ Indireta: os dados dos programas comportamentais vêm de outra revisão do mesmo grupo (249 ensaios), com populações que podem ser um pouco diferentes."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflitos de interesse no texto disponível no PubMed Central; confira no site da revista."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "0,4 kg/mês (0,3–0,5)",
+     "l": "reganho médio depois de parar qualquer remédio para emagrecer, após perda média de 8,3 kg"
+    },
+    {
+     "v": "0,8 kg/mês (0,7–0,9)",
+     "l": "reganho depois de parar semaglutida ou tirzepatida, após perda média de 14,7 kg"
+    },
+    {
+     "v": "1,7 × 3,9 anos",
+     "l": "tempo projetado para voltar ao peso inicial: depois do remédio × depois de programas de dieta e exercício"
+    },
+    {
+     "v": "1,4 ano",
+     "l": "tempo projetado para glicemia, hemoglobina glicada, pressão e colesterol voltarem aos valores de antes do remédio"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "A obesidade é uma doença crônica e com recaídas. Os programas de dieta e atividade física são a base do tratamento, mas os remédios novos, como a <b>semaglutida</b> (que imita o hormônio intestinal GLP-1) e a <b>tirzepatida</b> (que imita o GLP-1 e o GIP), fazem perder 15% a 20% do peso nos ensaios clínicos.",
+      "Fora dos estudos, cerca de metade das pessoas para de usar esses remédios em até 12 meses, por custo, efeitos colaterais ou falta de acesso. Então é preciso saber o que acontece com o peso e com a saúde depois.",
+      "Os autores já tinham mostrado, numa revisão anterior, que depois de programas comportamentais o peso volta devagar (0,02 kg por mês a mais que o controle, em até 10 anos de acompanhamento) e os benefícios para a saúde duram pelo menos 5 anos. A pergunta agora foi: qual a velocidade do reganho depois de parar os remédios, o que acontece com os marcadores cardiometabólicos e como isso se compara aos programas comportamentais?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Entraram ensaios randomizados, ensaios não randomizados, estudos de um braço só e coortes. O resultado principal foi a velocidade de reganho a partir do fim do tratamento; os secundários foram hemoglobina glicada (HbA1c), glicose de jejum, pressão sistólica e diastólica, colesterol total e triglicerídeos.",
+      "Usaram três modelos: um <b>modelo misto</b> com todos os pontos de acompanhamento de cada estudo, uma <b>metarregressão</b> com o início e o fim e um <b>modelo de tempo até o evento</b>, que projeta quando o peso volta ao inicial (ou quando a diferença para o controle some). Os resultados foram analisados para todos os remédios, para os incretinomiméticos (que imitam hormônios intestinais) e para os mais potentes (semaglutida e tirzepatida).",
+      "Para comparar com dieta e exercício, refizeram a análise dos programas comportamentais limitando o acompanhamento a 2 anos e testaram se a diferença se mantinha para a mesma perda inicial (5, 10 e 15 kg)."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Estudos:</b> de 9.288 títulos, 37 estudos entraram (63 braços, 9.341 participantes). O tratamento durou em média 39 semanas (11 a 176) e o acompanhamento depois de parar, 32 semanas (4 a 104). Só um estudo acompanhou mais de 1 ano.",
+      "<b>Todos os remédios:</b> perda média de 8,3 kg no tratamento e reganho de 0,4 kg por mês depois (4,8 kg no primeiro ano), com volta projetada ao peso inicial em 1,7 ano (1,3 a 2,1). <b>Semaglutida e tirzepatida:</b> perda de 14,7 kg, reganho de 0,8 kg por mês (9,9 kg no primeiro ano) e volta em 1,5 ano (1,0 a 1,9).",
+      "<b>Só ensaios randomizados</b> (28 estudos), comparando com o grupo controle: o grupo do remédio recuperou 0,3 kg por mês a mais que o controle, e a diferença entre eles sumiria em 1,4 ano.",
+      "<b>Marcadores:</b> durante o tratamento, a pressão sistólica caiu 5,8 mmHg e depois subiu 0,5 mmHg por mês; a glicose de jejum caiu 0,5 mmol/L e subiu 0,06 mmol/L por mês; colesterol total e triglicerídeos caíram 0,2 mmol/L cada e subiram 0,05 e 0,03 mmol/L por mês. Glicose, pressão sistólica, colesterol e triglicerídeos voltariam ao valor inicial em menos de 1 ano; HbA1c e pressão diastólica, em 1,4 ano.",
+      "<b>Comparação com dieta e exercício:</b> os programas fizeram perder 5,1 kg, com reganho de 0,1 kg por mês e volta ao peso inicial em 3,9 anos. O reganho depois do remédio foi 0,3 kg por mês mais rápido, e a diferença continuou quando a perda inicial foi igualada.",
+      "<b>Apoio comportamental:</b> não houve evidência de que receber apoio de dieta e exercício depois de parar o remédio, ou ter mais apoio durante o tratamento, diminuísse a velocidade do reganho. Só com os estudos de risco baixo de viés, o reganho foi ainda mais rápido (0,65 kg por mês)."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Os remédios funcionam enquanto são usados: um ensaio com semaglutida contínua por 4 anos manteve a perda de peso e reduziu eventos cardiovasculares. O problema é parar. Como a obesidade é crônica, o tratamento pode precisar ser prolongado, ou intermitente, o que ainda precisa ser estudado.",
+      "Uma explicação possível para o reganho mais rápido do que depois dos programas comportamentais: quem faz um programa de dieta e exercício aprende estratégias que continua usando depois; o remédio, ao reduzir a fome e aumentar a saciedade, facilita a mudança sem exigir esse aprendizado, e quando ele sai sobra só o esforço consciente.",
+      "Os autores lembram que são médias: uma pequena parte das pessoas mantém a perda. E alertam que os modelos de custo-efetividade do Reino Unido supunham reganho mais lento que o encontrado."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "A perda de peso e a melhora dos marcadores cardiometabólicos com os remédios para obesidade se desfazem logo depois que o tratamento termina, sem benefício detectável 1,7 ano depois. Isso pede cautela com o uso por pouco tempo, sem um plano mais amplo de controle do peso, e reforça a importância da prevenção."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Para semaglutida e tirzepatida, os dados vão no máximo até 12 meses depois de parar; o tempo de volta ao peso inicial é uma extrapolação de uma reta.",
+    "A comparação com os programas de dieta e exercício é indireta, entre revisões diferentes, e as populações podem diferir.",
+    "Muitos estudos são de remédios antigos, alguns retirados do mercado (fenfluramina, sibutramina, rimonabanto), com mecanismos diferentes dos atuais.",
+    "18 estudos tinham risco alto de viés.",
+    "A revisão não mediu composição corporal, massa muscular nem estado nutricional: não diz se o peso recuperado é gordura ou músculo.",
+    "Não consegui ler as declarações de financiamento e de conflitos."
+   ],
+   "aplicacao": [
+    "Se um aluno usa semaglutida ou tirzepatida e pensa em parar, ele precisa saber o que esperar: na média, cerca de 0,8 kg por mês de volta e retorno ao peso inicial em cerca de 1,5 ano. Decidir parar ou continuar é com o médico.",
+    "Use o tempo do tratamento para construir hábitos que sobrevivam ao remédio: treino de força regular, rotina de refeições, sono e monitoramento do peso.",
+    "Durante a perda de peso rápida, priorize o treino de força e encaminhe para a nutricionista avaliar a proteína da dieta: proteger a massa livre de gordura é importante (veja o artigo de massa livre de gordura e mortalidade, indicados de 13 de dezembro), embora esta revisão não tenha medido músculo.",
+    "Acompanhe a média semanal do peso e a circunferência da cintura depois de parar, para agir cedo se o reganho começar.",
+    "Não prometa que exercício depois de parar o remédio impede o reganho: esta revisão não encontrou esse efeito no apoio comportamental oferecido nos estudos."
+   ],
+   "glossario": [
+    [
+     "GLP-1",
+     "Hormônio liberado pelas células L do intestino depois das refeições; aumenta a secreção de insulina dependente da glicose, retarda o esvaziamento do estômago e reduz o apetite pelo hipotálamo."
+    ],
+    [
+     "Agonista do receptor de GLP-1",
+     "Remédio que se liga ao receptor do GLP-1 e imita a ação dele por muito mais tempo (por exemplo, semaglutida e liraglutida)."
+    ],
+    [
+     "Tirzepatida",
+     "Remédio que age nos receptores do GLP-1 e do GIP, outro hormônio intestinal; costuma dar perdas de peso maiores."
+    ],
+    [
+     "Incretinomimético",
+     "Remédio que imita as incretinas, hormônios intestinais que aumentam a insulina depois da refeição."
+    ],
+    [
+     "Hemoglobina glicada (HbA1c)",
+     "Fração da hemoglobina ligada à glicose; reflete a média da glicemia dos últimos 2 a 3 meses."
+    ],
+    [
+     "Programa comportamental de controle do peso",
+     "Intervenção de dieta com menos energia e mais atividade física, com apoio de profissionais, sem remédio."
+    ],
+    [
+     "Modelo de tempo até o evento",
+     "Análise que estima quando um resultado acontece; aqui, quando o peso voltaria ao inicial."
+    ],
+    [
+     "Extrapolação",
+     "Projetar uma tendência além dos dados observados; quanto mais longe, maior a incerteza."
+    ],
+    [
+     "PROSPERO",
+     "Registro público de protocolos de revisões sistemáticas, feito antes de começar, para evitar mudanças de método depois de ver os dados."
+    ],
+    [
+     "GRADE",
+     "Sistema que classifica a certeza da evidência (alta, moderada, baixa ou muito baixa)."
+    ]
+   ],
+   "perguntas": [
+    "Por que a velocidade de reganho foi maior com semaglutida e tirzepatida do que com os remédios antigos? Isso quer dizer que eles são piores?",
+    "O que explicaria o reganho mais rápido depois do remédio do que depois de um programa de dieta e exercício, para a mesma perda inicial?",
+    "Que dado faltou nesta revisão para saber se o peso recuperado é gordura ou músculo?"
+   ],
+   "post": "https://www.instagram.com/p/DgVKUHQDvUA/"
+  },
+  {
+   "id": "2026-12-18-menno-terra-preditores",
+   "area": "biomecanica",
+   "titulo": "Correlatos biomecânicos, antropométricos, de composição corporal, psicológicos e de treino da força máxima no levantamento terra",
+   "original": "Biomechanical, Anthropometric, Body Composition, Psychological, and Training-Related Correlates of Barbell Deadlift Strength",
+   "autores": "Mohan AE, Piñero A, Montenegro D, Rivera O, Van Every DW, Larsen S, Androulakis Korakakis P, Swinton PA, Schoenfeld BJ",
+   "revista": "Journal of Strength and Conditioning Research",
+   "ano": 2026,
+   "ref": "Publicado on-line em 17/11/2026 (ainda sem volume e páginas)",
+   "doi": "10.1519/JSC.0000000000005725",
+   "pmid": "43050255",
+   "pmc": null,
+   "acesso": "Só o resumo no PubMed; o texto completo é pago e não está no PubMed Central. Este resumo foi escrito a partir do resumo do artigo.",
+   "tipo": "Estudo transversal exploratório (correlacional), com análises bayesianas",
+   "minutos": 8,
+   "nota": "Baixa (exploratório, 21 pessoas e muitas variáveis candidatas)",
+   "nivel": 1,
+   "umaLinha": "Em 21 levantadores bem treinados, nenhuma alavanca do corpo, medida de força isométrica, hábito de treino ou característica psicológica se associou tanto ao 1RM no terra quanto a composição corporal: mais massa magra, mais força; mais massa gorda (para a mesma altura e peso), menos. Braços longos em relação à altura também ajudaram. Como são muitas variáveis para poucas pessoas, os próprios autores tratam o estudo como exploratório.",
+   "porque": "O Menno usou o estudo para mostrar que culpar as alavancas (braço curto, fêmur longo) pela força baixa no terra quase não se sustenta: a massa magra foi de longe o melhor preditor, a massa gorda pesou contra, e a única medida do esqueleto que importou foi o comprimento do braço em relação à altura, porque encurta o percurso da barra. Ele também disse que o sumô não superou o convencional. Os valores de correlação que ele citou (cerca de 0,8, e 0,6 depois de ajustar por altura e peso) e o número de variáveis não aparecem no resumo; não consegui conferir. Vale ler junto com o artigo do terra sumô × convencional (indicados de 14 de dezembro).",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Transversal, correlacional, sem intervenção: cada pessoa foi avaliada uma vez."
+    ],
+    [
+     "Participantes",
+     "21 pessoas bem treinadas em força (17 homens e 4 mulheres)."
+    ],
+    [
+     "Medidas",
+     "Composição corporal, antropometria (comprimentos, larguras e perímetros), captura de movimento, dinamometria isométrica (momentos articulares do quadril e do joelho), características psicológicas (como autoeficácia), hábitos de treino e 1RM no terra. Segundo o post do Menno, cada um puxou no estilo preferido, sem cinto, faixas ou magnésio; não consegui conferir no artigo."
+    ],
+    [
+     "Estatística",
+     "Correlação e regressão bayesianas, regressão LASSO repetida em reamostragens (bootstrap) e um modelo bayesiano que agrupa as variáveis por domínio e “encolhe” os efeitos pequenos. Os autores declaram que, com tantas variáveis para 21 pessoas, as análises são exploratórias e não testam causas."
+    ],
+    [
+     "Cálculo amostral",
+     "Não consegui ver no resumo. Com 21 pessoas, correlações pequenas a moderadas ficam muito imprecisas."
+    ],
+    [
+     "Registro e financiamento",
+     "Não consegui ler (texto completo pago)."
+    ],
+    [
+     "Conflitos",
+     "Não consegui ler as declarações de conflitos de interesse (texto completo pago)."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "21",
+     "l": "levantadores bem treinados (17 homens, 4 mulheres)"
+    },
+    {
+     "v": "67%",
+     "l": "dos modelos LASSO em que a massa magra do braço foi mantida como preditor do 1RM (o mais frequente)"
+    },
+    {
+     "v": "54%",
+     "l": "dos modelos em que o momento articular isométrico do joelho foi mantido (o segundo mais frequente)"
+    },
+    {
+     "v": "0,53",
+     "l": "probabilidade de a composição corporal ser o domínio mais influente, acima de antropometria, biomecânica, treino, psicologia e dados demográficos"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Na academia é comum explicar a força pelo formato do corpo: braço curto atrapalharia o terra, fêmur longo atrapalharia o agachamento. Mas a força máxima também depende da quantidade de músculo, da capacidade de produzir força nas articulações, da técnica, do treino e até da confiança.",
+      "Os autores quiseram ver quanto cada um desses grupos de fatores (biomecânica, antropometria, composição corporal, psicologia, treino e dados demográficos) se associa ao 1RM no levantamento terra em pessoas bem treinadas."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Vinte e uma pessoas treinadas fizeram avaliação de composição corporal, medidas antropométricas, captura de movimento, testes de força isométrica no dinamômetro, questionários psicológicos e de treino e o teste de 1RM no terra.",
+      "Como havia muitas variáveis candidatas para poucas pessoas, os autores usaram métodos que evitam “achar” associações por acaso. A <b>LASSO com bootstrap</b> refaz a análise centenas de vezes em amostras sorteadas dos próprios dados e conta em quantas vezes cada variável continua no modelo. O <b>modelo bayesiano agrupado</b> estima quanto cada domínio contribui, puxando para zero os efeitos fracos.",
+      "As massas magra e gorda também foram analisadas depois de ajustar pela altura e pelo peso corporal, para separar a composição do simples tamanho do corpo."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Composição corporal:</b> as associações mais fortes com o 1RM foram a massa livre de gordura e a massa magra. Ajustando por altura e peso, a massa magra continuou associada a mais força, e a massa gorda se associou a menos força.",
+      "<b>Antropometria:</b> o comprimento relativo do braço se associou positivamente ao 1RM. Perímetro do pescoço, largura do tornozelo e força de preensão manual tiveram associações mais fracas e menos consistentes.",
+      "<b>Seleção de variáveis:</b> na LASSO com bootstrap, a massa magra do braço foi a variável mantida com mais frequência (67% dos modelos), seguida pelo momento articular isométrico do joelho (54%).",
+      "<b>Por domínio:</b> no modelo bayesiano agrupado, a composição corporal teve o sinal mais forte (τ = 0,31; intervalo de credibilidade de 95%: 0,08 a 0,92) e a maior probabilidade de ser o domínio mais influente (0,53). As características psicológicas contribuíram pouco."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Em pessoas treinadas, o tamanho do corpo e, sobretudo, a massa magra dão o sinal mais forte e consistente para o terra máximo. A psicologia, que costuma ser lembrada nos esportes de força, pesou pouco entre pessoas que já treinam bem.",
+      "Pelo resumo, os autores não interpretam os resultados como causas: com 21 pessoas, as estimativas são instáveis, e variáveis parecidas entre si (massa magra total, do braço, peso) disputam o mesmo espaço no modelo. Não consegui ler a discussão completa."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Entre os fatores avaliados, a composição corporal, especialmente a massa magra, foi o que mais se associou à força máxima no levantamento terra de pessoas treinadas; a estrutura do esqueleto teve papel menor, com destaque só para braços mais longos em relação à altura. É um estudo pequeno e exploratório, que aponta hipóteses, não causas."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só 21 pessoas, e só 4 mulheres: as correlações são imprecisas e os resultados podem não valer para mulheres, iniciantes ou atletas de elite.",
+    "Muitas variáveis para poucas pessoas: mesmo com LASSO e modelos bayesianos, o risco de associações ao acaso é alto. Os autores tratam o estudo como exploratório.",
+    "Transversal: não mostra que ganhar massa magra aumenta o terra na mesma proporção; pessoas mais fortes podem ter mais músculo por terem treinado mais, e outras diferenças podem explicar as duas coisas.",
+    "Massa magra medida por bioimpedância ou métodos parecidos inclui água, glicogênio e órgãos, não só músculo esquelético.",
+    "Escrito só a partir do resumo: não consegui ver como cada variável foi medida, os valores das correlações, o estilo de terra de cada um nem as declarações de financiamento e conflitos."
+   ],
+   "aplicacao": [
+    "Para um aluno que quer aumentar o terra, o caminho mais confiável é ganhar músculo (treino com volume adequado) e treinar o próprio levantamento, não procurar desculpa nas alavancas.",
+    "Braço longo é uma vantagem real no terra, porque encurta o percurso da barra; quem tem braço curto pode testar o sumô ou pegada que reduza a distância, mas o estudo dos Mundiais (14 de dezembro) não mostrou vantagem absoluta clara de um estilo.",
+    "Ao comparar alunos, compare força relativa à massa magra, não só ao peso corporal: a massa gorda soma peso sem somar força.",
+    "Força isométrica dos extensores do joelho apareceu como o segundo preditor: faz sentido incluir trabalho de quadríceps (agachamento, leg press) no plano de quem quer puxar mais, sobretudo para a saída do chão, embora o estudo não tenha testado isso."
+   ],
+   "glossario": [
+    [
+     "1RM",
+     "Maior carga que a pessoa consegue levantar uma vez, com técnica correta."
+    ],
+    [
+     "Massa livre de gordura",
+     "Tudo que não é gordura: músculo, ossos, órgãos, água e glicogênio."
+    ],
+    [
+     "Massa magra",
+     "Massa livre de gordura sem o conteúdo mineral dos ossos (no DXA); também inclui água, órgãos e glicogênio, não só músculo."
+    ],
+    [
+     "Antropometria",
+     "Medidas do corpo: estatura, comprimentos dos segmentos, larguras ósseas e perímetros."
+    ],
+    [
+     "Momento articular",
+     "Efeito de rotação que os músculos produzem numa articulação (força × braço de momento), em newton-metro."
+    ],
+    [
+     "Estudo transversal",
+     "Avalia as pessoas num único momento e relaciona as variáveis entre si; não acompanha mudanças."
+    ],
+    [
+     "LASSO",
+     "Método de regressão que zera os coeficientes das variáveis fracas e mantém as mais informativas; útil com muitas variáveis e poucas pessoas."
+    ],
+    [
+     "Bootstrap",
+     "Técnica que refaz a análise muitas vezes em amostras sorteadas, com reposição, dos próprios dados, para ver se um resultado é estável."
+    ],
+    [
+     "Modelo bayesiano com encolhimento",
+     "Modelo que puxa os efeitos pequenos para perto de zero, reduzindo o risco de superestimar associações ao acaso."
+    ],
+    [
+     "Autoeficácia",
+     "Confiança da pessoa na própria capacidade de realizar uma tarefa."
+    ]
+   ],
+   "perguntas": [
+    "Por que faz sentido ajustar as massas magra e gorda pela altura e pelo peso antes de relacioná-las com a força?",
+    "Explique, com o conceito de trabalho mecânico, por que braços longos ajudam no terra.",
+    "O que um estudo longitudinal precisaria mostrar para dizer que ganhar massa magra aumenta o terra?"
+   ],
+   "post": "https://www.instagram.com/p/DgShzV1loux/"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Cadeia de raciocínio · Fisiologia da contração e fadiga",
+   "banca": "Medicina · Fisiologia muscular",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-18-menno-mecanismos-carga-leve",
+    "2026-12-07-menno-fadiga-cargas-leves"
+   ],
+   "enunciado": "Um aluno faz cadeira extensora com 30% de 1RM até a falha. A carga é a mesma em todas as repetições, mas a eletromiografia de superfície do quadríceps mostra amplitude baixa nas primeiras repetições e crescente até o fim da série. Ensaios mostram que esse tipo de treino, mantido por semanas, dá hipertrofia parecida com a de séries até a falha com 80% de 1RM.\nQual cadeia de eventos explica melhor a hipertrofia com essa carga leve e o custo dela, segundo as duas fontes indicadas?",
+   "alternativas": [
+    "As fibras de limiar baixo cansam e geram menos força; para manter a mesma força, o sistema nervoso recruta unidades maiores, cujas fibras passam a sofrer tensão e a sinalizar crescimento; o custo é fadiga maior e recuperação mais lenta que com carga alta.",
+    "O lactato acumulado no fim da série ativa diretamente o mTORC1 nas fibras humanas, como mostrou a infusão de lactato em repouso; a eletromiografia crescente apenas acompanha o aumento do lactato, sem relação com o recrutamento.",
+    "A série longa provoca um pico de testosterona e de GH maior que a série pesada, e esse pico compensa a tensão menor; por isso a recuperação da força é mais rápida com a carga leve do que com a carga alta.",
+    "A amplitude crescente da eletromiografia reflete o dano crescente das fibras ao longo da série; como o dano é o principal estímulo de crescimento, a carga leve até a falha compensa a falta de tensão com mais dano.",
+    "A eletromiografia crescente mostra que, no fim da série, a tensão total do quadríceps supera a de uma série com 80% de 1RM; por isso a hipertrofia é igual, e a fadiga depois do treino é menor que com a carga alta."
+   ],
+   "correta": 0,
+   "resposta": "A cadeia aceita pela revisão de Flewwelling e colaboradores: (1) as unidades motoras pequenas, recrutadas primeiro, cansam e geram menos força; (2) como a carga exige a mesma força, o sistema nervoso recruta unidades de limiar cada vez mais alto (a eletromiografia sobe); (3) as fibras dessas unidades, muitas do tipo II, passam a sofrer tensão mecânica, que é convertida em sinal de síntese proteica (mecanotransdução). Os autores consideram essa a explicação mais convincente. O custo aparece no artigo dos indicados de 7/12: com volume-carga igualado e séries até a falha, a carga leve (40%) derrubou mais a força e ela ainda não tinha voltado em 48 h, contra 24 h com a carga pesada. B: o ensaio em humanos com infusão de lactato não mudou a sinalização de mTOR; o efeito anabólico do lactato só apareceu em camundongos. C: picos hormonais não se associam de forma consistente à hipertrofia e não diferiram entre cargas; e a recuperação com carga leve foi mais lenta, não mais rápida. D: eletromiografia mede atividade elétrica, não dano; e a carga alta costuma causar mais dano sem dar mais hipertrofia. E: a força total do músculo é menor com 30% de 1RM; a tensão é alta nas fibras recém-recrutadas, não no músculo inteiro, e a fadiga é maior, não menor.",
+   "releia": "Mecanismos com carga leve: “O que encontraram” (recrutamento, tensão, metabólitos, hormônios) e “O que os autores discutem”. Fadiga com cargas leves (7/12): “O que encontraram”."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Prescrição · Proximidade da falha e princípio do tamanho",
+   "banca": "EF referência · Prescrição e fisiologia do exercício",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-18-menno-mecanismos-carga-leve"
+   ],
+   "enunciado": "Quatro grupos de iniciantes vão treinar cadeira extensora por 8 semanas, 3 séries, 3 vezes por semana:\n• P1: 30% de 1RM até a falha (cerca de 35 repetições);\n• P2: 30% de 1RM, parando em 15 repetições (cerca de 20 repetições de reserva);\n• P3: 80% de 1RM até a falha (cerca de 9 repetições);\n• P4: 80% de 1RM, parando com 2 repetições de reserva.\nCom base na revisão sobre os mecanismos da hipertrofia com carga leve, qual protocolo deve dar MENOS hipertrofia, e por quê?",
+   "alternativas": [
+    "P2, porque com carga leve as unidades motoras de limiar alto só entram quando a fadiga aparece, no fim da série; parando longe da falha, as fibras grandes quase não recebem tensão.",
+    "P4, porque sem chegar à falha não há recrutamento das fibras do tipo II em nenhuma carga, e a hipertrofia depende de levar todas as séries à falha.",
+    "P1, porque o lactato muito alto da série longa inibe a síntese de proteína muscular nas horas seguintes e anula o efeito das repetições finais.",
+    "P3, porque com só 9 repetições por série o estresse metabólico é baixo, e o estresse metabólico é o principal sinal direto para o crescimento.",
+    "P2 e P4 empatam, porque os dois param antes da falha, e a distância da falha pesa da mesma forma com carga leve e com carga alta."
+   ],
+   "correta": 0,
+   "resposta": "A revisão explica que a proximidade da falha pesa mais com carga leve. Pelo princípio do tamanho, com 80% de 1RM as unidades de limiar alto já são recrutadas desde as primeiras repetições, e parar com 1 a 3 repetições de reserva (P4) dá ganhos parecidos com a falha. Com 30%, as primeiras repetições usam sobretudo unidades pequenas; as grandes entram à medida que as primeiras cansam, no fim da série. P2 para com cerca de 20 repetições de reserva e perde justamente essa parte. B erra: com carga alta, as fibras tipo II entram cedo, e falha não é obrigatória. C erra: o lactato não mostrou efeito direto (nem positivo nem inibitório) na sinalização humana; P1 é o caso clássico de hipertrofia com carga leve. D erra: o estresse metabólico não é considerado sinal direto, e P3 é o padrão de referência. E erra porque ignora que o efeito da reserva depende da carga.",
+   "releia": "Mecanismos com carga leve: “A pergunta” (princípio do tamanho) e “O que os autores discutem” (proximidade da falha)."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Asserção-razão · Dano muscular e hipertrofia",
+   "banca": "ENADE · Asserção-razão",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-18-menno-mecanismos-carga-leve"
+   ],
+   "enunciado": "Leia as asserções a seguir.\nI. Num aluno que sentia dor muscular tardia forte nas primeiras semanas de treino e hoje quase não sente, a ausência de dor indica que o estímulo para a hipertrofia acabou e que o programa precisa ser trocado.\nPORQUE\nII. O dano muscular aumenta a síntese de proteína muscular nos dias seguintes, mas, depois de um treino novo, esse aumento serve principalmente para reparar o tecido danificado.\nA respeito dessas asserções, assinale a opção correta.",
+   "alternativas": [
+    "As asserções I e II são verdadeiras, e a II é uma justificativa correta da I.",
+    "As asserções I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+    "A asserção I é verdadeira, e a II é falsa.",
+    "A asserção I é falsa, e a II é verdadeira.",
+    "As asserções I e II são falsas."
+   ],
+   "correta": 3,
+   "resposta": "II é verdadeira: a revisão reconhece que o dano eleva a síntese proteica, mas que, depois de um treino novo, esse aumento atende principalmente ao reparo, e por isso considera o dano pouco provável como causa importante da hipertrofia. I é falsa: a dor tardia diminui com a repetição do mesmo estímulo (o músculo se protege contra novo dano), mas o estímulo de crescimento depende da tensão nas fibras recrutadas, que continua presente se a carga e a proximidade da falha forem mantidas. Além disso, a carga alta costuma causar mais dano que a carga leve até a falha e, mesmo assim, não dá mais hipertrofia, o que reforça que dano e crescimento não andam juntos. Erro real que a questão cobra: usar dor tardia como termômetro do treino.",
+   "releia": "Mecanismos com carga leve: “O que encontraram” (dano muscular) e “Aplicação prática”."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Cálculo · Rigidez e razão de resposta logarítmica",
+   "banca": "EF referência · Biomecânica (cálculo)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-18-menno-forca-rigidez-tendao"
+   ],
+   "enunciado": "No ultrassom, a curva força × alongamento do tendão do calcâneo de um voluntário foi medida antes e depois de 12 semanas de treino de flexão plantar. Na faixa linear da curva, entre 1.000 N e 3.000 N de força no tendão, o alongamento aumentou 4,0 mm antes do treino e 3,2 mm depois.\nDados: rigidez = variação da força ÷ variação do alongamento; lnRR = ln(valor depois ÷ valor antes); ln(1,25) ≈ 0,22; ln(0,80) ≈ −0,22.\nQual alternativa traz o cálculo e a interpretação corretos?",
+   "alternativas": [
+    "A rigidez passou de 500 para 625 N/mm (+25%; lnRR ≈ 0,22), perto da média de +24% da meta-análise; o tendão passou a se alongar menos para a mesma força.",
+    "A rigidez caiu 20% (lnRR ≈ −0,22), porque o alongamento para a mesma faixa de força diminuiu de 4,0 para 3,2 mm; o tendão ficou mais complacente.",
+    "A rigidez passou de 500 para 625 N/mm (+25%); isso indica que o tendão ficou menos flexível e mais sujeito à ruptura, e a carga deve ser reduzida.",
+    "A rigidez passou de 500 para 625 N/mm, e o lnRR é 0,25, porque a razão de resposta logarítmica é igual à variação percentual dividida por 100.",
+    "Não é possível calcular a rigidez sem a área do tendão; o que mudou foi o módulo de Young, que é a mesma grandeza com outro nome."
+   ],
+   "correta": 0,
+   "resposta": "Antes: 2.000 N ÷ 4,0 mm = 500 N/mm. Depois: 2.000 N ÷ 3,2 mm = 625 N/mm. 625 ÷ 500 = 1,25, ou seja, +25%, e lnRR = ln(1,25) ≈ 0,22, muito perto da média da meta-análise (lnRR 0,2156, +24%). Mais rigidez significa menos alongamento para a mesma força. B usa a razão invertida (alongamento por força, que é a complacência) e conclui o contrário. C confunde rigidez do tendão com falta de flexibilidade articular e com risco de ruptura: um tendão mais rígido resiste a forças maiores, e a meta-análise não encontrou aumento da deformação máxima. D erra a definição: lnRR é o logaritmo da razão; só para mudanças pequenas ele se aproxima da variação proporcional. E confunde rigidez (propriedade da estrutura, em N/mm) com módulo de Young (propriedade do material, que exige área e comprimento); a revisão não usou o módulo no lugar da rigidez.",
+   "releia": "Força e rigidez do tendão: “Como fizeram” (lnRR) e “O que encontraram”; glossário (rigidez, módulo de Young)."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Caso tutorial · Histologia do tecido conjuntivo e mecânica do tendão",
+   "banca": "Bahiana · Biomorfofuncional (tecido conjuntivo e osteomioarticular)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-18-menno-forca-rigidez-tendao"
+   ],
+   "enunciado": "Caso da tutoria: uma corredora de 25 anos fez 14 semanas de flexão plantar isométrica pesada. No ultrassom, a rigidez do tendão do calcâneo aumentou 20%, enquanto a área de secção transversa e o comprimento do tendão praticamente não mudaram (+1% e 0%).\nDado: rigidez (k) = módulo de Young (E) × área (A) ÷ comprimento (L). O módulo de Young descreve o material, independentemente do tamanho da estrutura.\nQual explicação integra corretamente a histologia do tendão e o resultado?",
+   "alternativas": [
+    "O tendão é tecido conjuntivo denso modelado, com feixes paralelos de colágeno tipo I produzidos por fibroblastos; com A e L estáveis, k maior exige E maior, ou seja, a carga remodelou o material da matriz de colágeno.",
+    "O tendão é tecido conjuntivo frouxo, rico em fibras elásticas; o treino aumentou a quantidade de elastina, e é a elastina que dá ao tendão a resistência à tração medida no ultrassom.",
+    "O tendão é tecido conjuntivo denso não modelado, com feixes em várias direções, como a derme; a rigidez maior veio do aumento da área de secção transversa causado pelo treino.",
+    "O tendão contém fibras musculares estriadas esqueléticas na sua parte central; a hipertrofia dessas fibras com o treino isométrico aumentou a rigidez sem mudar a área total.",
+    "O tendão é tecido conjuntivo denso modelado, mas, pela fórmula, a rigidez só pode subir se o comprimento do tendão aumentar; o resultado indica erro de medida no ultrassom."
+   ],
+   "correta": 0,
+   "resposta": "O tendão é tecido conjuntivo denso modelado: fibras de colágeno tipo I em feixes paralelos, orientados na direção da tração, com fibroblastos (tenócitos) alinhados entre eles e pouca substância fundamental. Pela fórmula, se A e L não mudaram, um aumento de 20% em k só pode vir de um aumento de E, isto é, de mudança nas propriedades do material (organização e ligações do colágeno na matriz), que a meta-análise atribui à remodelação da matriz provocada pela carga mecânica. B troca o tecido: o tendão não é frouxo, e a elastina dá elasticidade, não resistência à tração. C troca o tipo de denso (o não modelado está na derme e nas cápsulas) e contradiz o dado de área estável. D inventa fibras musculares dentro do tendão. E inverte a fórmula: o comprimento está no denominador, e um tendão mais longo seria menos rígido.",
+   "releia": "Força e rigidez do tendão: “A pergunta”, “O que os autores discutem” e o glossário (rigidez, módulo de Young, tecido conjuntivo denso modelado)."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Avaliação crítica · Progressão de carga e saúde do tendão",
+   "banca": "Ortopedia · Biomecânica do tendão e progressão de carga",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-18-menno-forca-rigidez-tendao"
+   ],
+   "enunciado": "Um treinador diz que um aluno de 22 anos, sem dor, que aumentou 30% a força no leg press em 10 semanas, está com “o tendão patelar ficando para trás” e que a carga deve ser congelada por 2 meses. Ele cita a meta-análise de Pang e Li.\nResultados da meta-análise: força +16%, rigidez +24%, diferença δ = −0,066 (IC 95% −0,119 a −0,013); só com estudos controlados, δ = −0,040 (−0,097 a 0,017); intervalo de predição de −0,375 a 0,243; deformação máxima −4,8% (−11,5% a +2,4%); nenhum moderador significativo.\nQual avaliação é a mais bem fundamentada?",
+   "alternativas": [
+    "Na média, a rigidez aumentou até um pouco mais que a força, então a premissa não tem apoio; mas a diferença perde a significância com estudos controlados e pode ir para os dois lados num caso novo: a decisão deve seguir a resposta do aluno, não uma regra de proporção.",
+    "A meta-análise prova que o tendão sempre se adapta mais que a força em qualquer pessoa, então a carga do aluno pode ser aumentada sem limite enquanto ele não sentir dor.",
+    "A meta-análise confirma o treinador: δ negativo quer dizer que a força cresceu mais que a rigidez, e congelar a carga dá tempo para o tendão alcançar o músculo.",
+    "Como a deformação máxima do tendão caiu de forma significativa com o treino, o tendão do aluno está protegido, e o congelamento da carga é desnecessário.",
+    "O tipo de treino moderou a resposta: a isometria aumentou mais a rigidez que o treino dinâmico, então o aluno deve trocar o leg press por isometria até o tendão alcançar a força."
+   ],
+   "correta": 0,
+   "resposta": "Pela meta-análise, a força subiu 16% e a rigidez 24% em média: não há apoio para a ideia de que o tendão fique para trás. Mas a força da conclusão é limitada: δ compara mudanças dentro dos grupos; com só estudos controlados, a diferença encolhe e o intervalo inclui zero; o intervalo de predição (−0,375 a 0,243) mostra que, num contexto novo, a diferença pode ir para qualquer lado; e os autores dizem que não existe limiar funcional nem razão-alvo entre força e rigidez. Logo, a conduta deve se basear na resposta individual (dor no tendão durante e no dia seguinte, tolerância à carga), com progressão gradual, não num congelamento por regra. B generaliza a média para “sempre” e “sem limite”. C lê o sinal ao contrário: δ = força − rigidez negativo indica rigidez maior. D erra o dado: a deformação não mudou de forma clara (o intervalo inclui zero). E erra: nenhum moderador, inclusive o tipo de treino, explicou a diferença.",
+   "releia": "Força e rigidez do tendão: “O que encontraram” (sensibilidade, intervalo de predição, moderadores) e “O que os autores discutem”."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Caso com laudo · Eixo hipotálamo–hipófise–gônada e contexto da coleta",
+   "banca": "Medicina · Fisiologia endócrina",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-18-menno-testosterona-paternidade",
+    "2026-12-15-menno-testosterona-hipertrofia"
+   ],
+   "enunciado": "Rafael, 33 anos, treina força há 5 anos e é pai de uma menina de 4 anos. Sem sintomas, ele traz dois exames de testosterona total: o primeiro, colhido às 8h, deu 640 ng/dL; o segundo, seis meses depois, colhido às 11h, depois de uma manhã cuidando sozinho da filha, deu 575 ng/dL (cerca de 10% a menos). A faixa de referência do laboratório é 264 a 916 ng/dL. Ele está preocupado com os ganhos.\nLembre: o hipotálamo libera GnRH, a hipófise libera LH, e o LH estimula as células de Leydig a produzir testosterona, que freia o eixo (retroalimentação negativa). A testosterona é mais alta no início da manhã.\nQual interpretação é a mais coerente com os dois artigos?",
+   "alternativas": [
+    "A diferença é compatível com variação normal: horário mais tardio e contexto social da coleta podem baixar o valor, e, dentro da faixa de referência, o nível de testosterona não previu quem ganhou mais músculo.",
+    "A queda indica hipogonadismo primário: pela retroalimentação negativa, o LH deve ter caído junto, e o mais provável é uma falha das células de Leydig causada pelo treino.",
+    "A queda mostra que Rafael tem ideologia de masculinidade pouco tradicional, já que os pais tradicionais mantiveram ou elevaram a testosterona durante o cuidado no estudo.",
+    "A queda de 10% vai reduzir em cerca de 10% o ganho de músculo nos próximos meses, porque, dentro da faixa normal, a testosterona de base prevê a hipertrofia de forma proporcional.",
+    "O estudo dos pais mostrou que a testosterona de base é mais baixa em quem cuida dos filhos; por isso o primeiro exame, e não o segundo, deve ser considerado o valor real de Rafael."
+   ],
+   "correta": 0,
+   "resposta": "A testosterona oscila ao longo do dia (mais alta no início da manhã) e com o contexto. O estudo de Kuo e colaboradores mostra que ela reage em minutos a situações de cuidado, com quedas maiores em alguns pais; o artigo de 15/12 mostra que, em homens jovens com testosterona dentro da faixa normal, o valor de base não previu o ganho de músculo em nenhuma das 5 coortes (r ≈ 0,055 na maior). Um valor 10% menor, ainda no meio da faixa, sem sintomas e colhido em condições diferentes, é variação esperada; para comparar, os exames deveriam ser repetidos de manhã cedo e nas mesmas condições. B: hipogonadismo primário daria testosterona baixa com LH alto (o freio some), não LH baixo; e nada no caso sugere doença. C inverte o achado: a queda foi maior nos pais mais tradicionais. D contradiz o artigo de 15/12. E erra: no estudo dos pais, a testosterona de base não se relacionou com a ideologia, e um exame isolado de manhã não é “o valor real”, apenas o mais padronizado.",
+   "releia": "Testosterona e paternidade: “O que encontraram” e “Aplicação prática”. Testosterona e hipertrofia (15/12): “O que encontraram” (coortes com testosterona normal)."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Leitura crítica de estudo · Afirmativas",
+   "banca": "ENADE · Leitura crítica de estudos",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-18-menno-testosterona-paternidade"
+   ],
+   "enunciado": "Sobre o estudo dos 42 pais de crianças de 3 a 5 anos, avalie as afirmativas.\nI. Como a testosterona média do grupo não caiu de forma significativa, o estudo mostra que cuidar de filhos pequenos não muda a testosterona dos pais.\nII. A ideologia de masculinidade explicou de 15% a 18% da variação na mudança do hormônio, o que deixa a maior parte da variação sem explicação por ela.\nIII. A explicação pela novidade da situação foi proposta depois de ver os dados; para testá-la, um estudo novo precisaria medir a novidade, por exemplo, quanto tempo cada pai costuma passar sozinho com o filho.\nIV. Por medir o mesmo pai várias vezes no laboratório, o estudo prova que a ideologia tradicional causa a queda da testosterona.\nÉ correto o que se afirma em",
+   "alternativas": [
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "III e IV, apenas.",
+    "I, II e III, apenas.",
+    "II, III e IV, apenas."
+   ],
+   "correta": 1,
+   "resposta": "II está correta: 15% a 18% de variância explicada é um efeito moderado, mas 82% a 85% da variação dependem de outros fatores. III está correta: os autores construíram a explicação da novidade depois do resultado inesperado e não a mediram; o caminho é testá-la num estudo novo, com uma medida da familiaridade do pai com o cuidado solitário. I está errada: a média estável esconde respostas individuais em direções opostas (alguns subiram, outros caíram), e foi justamente essa variação que se associou à ideologia. IV está errada: medidas repetidas no mesmo pai mostram como o hormônio muda durante a visita, mas a ideologia não foi sorteada; o estudo é correlacional e não estabelece causa. Erro real cobrado: ler “sem diferença na média” como “sem efeito em ninguém”.",
+   "releia": "Testosterona e paternidade: ficha (tipo de estudo, explicação proposta), “O que encontraram” e “Limitações”."
+  },
+  {
+   "id": "q9",
+   "tipo": "multipla",
+   "estilo": "Caso clínico com cálculo · Obesidade e tratamento farmacológico",
+   "banca": "Medicina · Clínica médica (obesidade)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-18-menno-reganho-remedios-obesidade"
+   ],
+   "enunciado": "Uma mulher de 45 anos perdeu 14,7 kg com semaglutida (o mesmo valor médio do subgrupo semaglutida/tirzepatida da revisão) e vai interromper o remédio. Na revisão, esse subgrupo recuperou em média 0,8 kg por mês depois de parar; os programas de dieta e exercício fizeram perder 5,1 kg, com reganho de 0,1 kg por mês.\nSupondo que ela siga a média e uma reta, quanto deve recuperar em 12 meses e em quanto tempo voltaria ao peso inicial? Qual interpretação acompanha corretamente esses números?",
+   "alternativas": [
+    "Cerca de 9,6 kg em 12 meses e volta em cerca de 18 meses; o reganho depois do remédio foi mais rápido que depois dos programas de dieta e exercício mesmo quando a perda inicial foi igualada.",
+    "Cerca de 4,8 kg em 12 meses e volta em cerca de 1,7 ano; como ela usou semaglutida, o reganho tende a ser mais lento que a média de todos os remédios.",
+    "Cerca de 9,6 kg em 12 meses e volta em cerca de 18 meses; a diferença para os programas de dieta e exercício existe só porque o remédio faz perder mais peso.",
+    "Cerca de 9,6 kg em 12 meses e volta em cerca de 3,9 anos, o mesmo tempo projetado para quem termina um programa de dieta e exercício.",
+    "Cerca de 9,6 kg em 12 meses e volta em cerca de 18 meses; se ela receber apoio de dieta e exercício depois de parar, a revisão mostra que esse reganho cai pela metade."
+   ],
+   "correta": 0,
+   "resposta": "0,8 kg/mês × 12 = 9,6 kg (o modelo da revisão estimou 9,9 kg no primeiro ano); 14,7 ÷ 0,8 ≈ 18,4 meses ≈ 1,5 ano, igual à projeção da revisão para semaglutida e tirzepatida (1,0 a 1,9 ano). É uma extrapolação: os dados desses remédios vão no máximo até 12 meses depois de parar. A comparação com os programas comportamentais (volta em 3,9 anos) mostrou reganho 0,3 kg/mês mais rápido depois do remédio, e a diferença continuou quando a perda inicial foi fixada em 5, 10 ou 15 kg. B usa os números de todos os remédios (4,8 kg e 1,7 ano) e inverte: os incretinomiméticos potentes tiveram reganho mais rápido. C contradiz a análise com perda inicial igualada. D usa o tempo dos programas comportamentais. E inventa um efeito: a revisão não encontrou diferença no reganho com apoio comportamental depois de parar.",
+   "releia": "Reganho depois dos remédios: “O que encontraram” (todos os remédios, semaglutida e tirzepatida, comparação com dieta e exercício, apoio comportamental) e “Limitações”."
+  },
+  {
+   "id": "q10",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Caso, prescrição e limites profissionais",
+   "banca": "Nutrição · Caso de emagrecimento com medicamento (discursiva)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-18-menno-reganho-remedios-obesidade",
+    "2026-12-13-menno-massa-livre-gordura",
+    "2026-12-18-menno-mecanismos-carga-leve"
+   ],
+   "enunciado": "Caso: Cláudia, 42 anos, 1,62 m, começou com 92 kg e está há 10 meses usando semaglutida; hoje pesa 79 kg. Ela não faz treino de força, come pouco e conta que a proteína da dieta é baixa. Por causa do custo, pretende parar o remédio daqui a 2 meses e procura você, profissional de Educação Física, com medo de “engordar tudo de novo”. Ela tem dor no joelho com cargas altas.\nResponda:\na) O que a revisão do BMJ permite dizer a Cláudia sobre o que deve acontecer depois de parar, e o que ela NÃO permite dizer?\nb) Por que proteger a massa livre de gordura importa nesse caso? Use o artigo de massa livre de gordura e mortalidade, deixando claro o limite desse tipo de estudo.\nc) Proponha um plano para os próximos 6 meses (antes e depois de parar): treino de força com a dor no joelho em mente (use a revisão sobre carga leve), monitoramento e encaminhamentos.\nd) Diga duas coisas que você NÃO deve prometer ou fazer.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\na) Pode dizer: na média, quem para semaglutida ou tirzepatida recupera cerca de 0,8 kg por mês, com volta ao peso inicial projetada em cerca de 1,5 ano, e glicemia, pressão e colesterol voltam aos valores de antes em até 1,4 ano; o reganho é mais rápido que depois de programas de dieta e exercício, mesmo para a mesma perda. Não pode dizer: que isso vai acontecer com ela exatamente (são médias, e uma parte das pessoas mantém a perda), quanto do peso recuperado será gordura ou músculo (não foi medido), nem que o apoio de dieta e exercício depois de parar evita o reganho (a revisão não encontrou esse efeito). Também deve dizer que a decisão de parar, continuar ou reduzir o remédio é com o médico.\nb) Perda de peso rápida, com pouca proteína e sem treino de força, tende a levar também massa livre de gordura. Na meta-análise de 49 coortes, a menor categoria de massa livre de gordura teve risco de morte 42% maior que a maior (RR 1,42), mas é evidência observacional, de certeza baixa: mostra associação, não prova que ganhar massa livre de gordura reduz a mortalidade. Mesmo assim, massa muscular sustenta força, função e o gasto de energia, o que ajuda na fase de manutenção.\nc) Plano coerente, por exemplo: avaliação inicial (peso, cintura, força em testes simples, composição corporal se disponível, lembrando que bioimpedância e DXA medem massa magra, que inclui água e glicogênio); treino de força 2 a 3 vezes por semana para o corpo todo, progressivo; para o joelho, cargas leves a moderadas (30 a 60% de 1RM) levadas perto da falha, porque a revisão de carga leve mostra que, com séries próximas da falha, a hipertrofia é parecida com a de carga alta (o recrutamento das fibras de limiar alto acontece no fim da série), aceitando mais fadiga e recuperação mais lenta; atividade física diária; encaminhamento à nutricionista (proteína e qualidade da dieta) e manutenção do acompanhamento médico; depois de parar, média semanal do peso e cintura, com um plano combinado do que fazer se o reganho passar de um limite definido.\nd) Não prometer que o treino vai impedir o reganho; não orientar dose ou suspensão do remédio nem prescrever dieta específica (papel do médico e da nutricionista); não usar a dor muscular ou o “pump” como sinal de treino bom; não dizer que o peso recuperado será só gordura ou só músculo.",
+   "releia": "Reganho depois dos remédios: “O que encontraram” e “Limitações”. Massa livre de gordura e mortalidade (13/12): “Conclusão” e “Limitações”. Mecanismos com carga leve: “O que os autores discutem” e “Aplicação prática”."
+  },
+  {
+   "id": "q11",
+   "tipo": "multipla",
+   "estilo": "Interpretação de laudo · Marcadores cardiometabólicos ao longo do tempo",
+   "banca": "Biomedicina · Bioquímica clínica (marcadores cardiometabólicos)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-18-menno-reganho-remedios-obesidade"
+   ],
+   "enunciado": "Na revisão do BMJ, estes foram os efeitos médios dos remédios para obesidade durante o tratamento e a velocidade de volta depois de parar (HbA1c em mmol/mol, unidade do padrão IFCC):\n• colesterol total: −0,2 mmol/L; volta de 0,05 mmol/L por mês;\n• triglicerídeos: −0,2 mmol/L; volta de 0,03 mmol/L por mês;\n• glicose de jejum: −0,5 mmol/L; volta de 0,06 mmol/L por mês;\n• pressão sistólica: −5,8 mmHg; volta de 0,5 mmHg por mês;\n• HbA1c: −0,9 mmol/mol; volta de 0,05 mmol/mol por mês.\nSupondo volta em linha reta, em que ordem os marcadores voltariam ao valor de antes do tratamento, e qual explicação para a posição da HbA1c é coerente com a bioquímica?",
+   "alternativas": [
+    "Colesterol, triglicerídeos, glicose, pressão sistólica e HbA1c; a HbA1c reflete a glicemia média dos últimos 2 a 3 meses, pela vida das hemácias, e acompanha a glicose com atraso.",
+    "HbA1c, glicose, triglicerídeos, colesterol e pressão sistólica; a HbA1c volta primeiro porque mede a glicose do momento da coleta, como a glicemia capilar.",
+    "Glicose, colesterol, triglicerídeos, HbA1c e pressão sistólica; a HbA1c volta antes da pressão porque as hemácias são renovadas a cada 2 ou 3 dias.",
+    "Colesterol, triglicerídeos, glicose, pressão sistólica e HbA1c; a HbA1c volta por último porque o remédio continua ligado à hemoglobina por meses depois de parar.",
+    "Pressão sistólica, glicose, colesterol, triglicerídeos e HbA1c; a pressão volta primeiro porque tem a maior velocidade mensal de subida entre os marcadores."
+   ],
+   "correta": 0,
+   "resposta": "Tempo = efeito ÷ velocidade de volta: colesterol 0,2 ÷ 0,05 = 4 meses; triglicerídeos 0,2 ÷ 0,03 ≈ 6,7 meses; glicose 0,5 ÷ 0,06 ≈ 8,3 meses; pressão sistólica 5,8 ÷ 0,5 ≈ 11,6 meses; HbA1c 0,9 ÷ 0,05 = 18 meses (1,5 ano). Isso bate com a revisão: glicose, pressão sistólica, colesterol e triglicerídeos voltariam em menos de 1 ano, e a HbA1c em cerca de 1,4 ano. A HbA1c é a hemoglobina glicada de forma não enzimática ao longo da vida da hemácia (cerca de 120 dias); por isso integra a glicemia dos últimos 2 a 3 meses e muda depois da glicose. B inverte a ordem e confunde HbA1c com glicemia instantânea. C erra a ordem e a vida das hemácias. D tem a ordem certa, mas inventa um mecanismo: o remédio não se liga à hemoglobina. E escolhe pelo maior número absoluto (0,5 mmHg), sem dividir o efeito pela velocidade, e as unidades nem são comparáveis.",
+   "releia": "Reganho depois dos remédios: “O que encontraram” (marcadores) e o glossário (HbA1c)."
+  },
+  {
+   "id": "q12",
+   "tipo": "multipla",
+   "estilo": "Cálculo · Trabalho mecânico e alavancas no levantamento terra",
+   "banca": "EF referência · Biomecânica (cálculo)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-18-menno-terra-preditores",
+    "2026-12-14-menno-terra-sumo"
+   ],
+   "enunciado": "Dois levantadores com a mesma estatura puxam 220 kg no terra convencional. Pela captura de movimento, a barra sobe 0,62 m no atleta A (braços curtos para a altura) e 0,56 m no atleta B (braços longos para a altura). Use g = 9,81 m/s² e considere só o trabalho para elevar a barra (W = m × g × d).\nQual alternativa traz o cálculo e a interpretação corretos, considerando também o estudo do terra sumô × convencional nos Mundiais da IPF?",
+   "alternativas": [
+    "B faz cerca de 130 J (≈ 10%) menos trabalho por repetição, com a mesma força para sustentar a barra (≈ 2.158 N); isso combina com a associação do braço longo com o 1RM, mas o sumô, que também encurta o percurso, não deu vantagem absoluta clara.",
+    "B precisa de cerca de 10% menos força para sustentar a barra, porque o braço longo diminui o peso efetivo da carga; por isso ele faz o mesmo trabalho com menos esforço muscular.",
+    "A e B fazem o mesmo trabalho, cerca de 2.158 J, porque o trabalho depende só da massa levantada e da gravidade, e não da distância percorrida pela barra.",
+    "B faz cerca de 130 J (≈ 10%) mais trabalho, porque o braço longo aumenta a distância horizontal da barra até o quadril e, com isso, o trabalho realizado.",
+    "B faz cerca de 130 J (≈ 10%) menos trabalho; pelo mesmo motivo, o sumô, que também encurta o percurso, levantou significativamente mais quilos absolutos nos Mundiais da IPF."
+   ],
+   "correta": 0,
+   "resposta": "Peso da barra: 220 × 9,81 ≈ 2.158 N, igual para os dois (é o que precisa ser sustentado). Trabalho: A = 2.158 × 0,62 ≈ 1.338 J; B = 2.158 × 0,56 ≈ 1.209 J; diferença ≈ 130 J, cerca de 9,7% a menos para B. É a explicação mecânica dada pelo Menno para a associação positiva entre comprimento relativo do braço e 1RM no estudo de Mohan e colaboradores. O estilo sumô também encurta o percurso, mas nos Mundiais da IPF a diferença ajustada no terra absoluto foi de +1,75 kg (p = 0,34), sem significância; a vantagem apareceu na força relativa e na colocação, sobretudo em homens. B confunde força com trabalho: o peso da barra não muda com o braço. C ignora a distância na fórmula (e calcula errado). D inverte o efeito e confunde a distância vertical (a que entra no trabalho contra a gravidade) com a horizontal. E erra o resultado dos Mundiais.",
+   "releia": "Terra — preditores: “O que encontraram” (antropometria) e o porquê. Terra sumô × convencional (14/12): números principais e “O que encontraram”."
+  },
+  {
+   "id": "q13",
+   "tipo": "multipla",
+   "estilo": "Avaliação crítica · Correlação, previsão e composição corporal",
+   "banca": "EF referência · Metodologia e estatística",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-18-menno-terra-preditores",
+    "2026-12-13-menno-massa-livre-gordura"
+   ],
+   "enunciado": "Um colega lê o estudo dos 21 levantadores e conclui: “Está provado que a massa magra causa a força. Dava para trocar as competições por um exame de composição corporal: o ranking seria o mesmo.”\nDados do estudo: 21 pessoas bem treinadas (17 homens, 4 mulheres), muitas variáveis candidatas, análise declarada exploratória; massa magra do braço mantida em 67% dos modelos LASSO; probabilidade de a composição corporal ser o domínio mais influente de 0,53.\nQual crítica é a mais adequada?",
+   "alternativas": [
+    "O estudo é transversal e exploratório, com muitas variáveis para 21 pessoas: mostra associação, não causa nem ranking individual; a melhor variável não entrou em todos os modelos, e a massa magra inclui água, glicogênio e órgãos, não só músculo.",
+    "A crítica correta é que a massa gorda deveria ter se associado a mais força, porque aumenta o peso corporal e, com ele, a força máxima; o resultado negativo indica erro de medida.",
+    "O estudo é inválido porque usou modelos bayesianos, que não produzem valor de p; sem valor de p não é possível dizer nada sobre a relação entre massa magra e força.",
+    "A conclusão do colega está correta, porque a meta-análise de massa livre de gordura e mortalidade já tinha mostrado que a massa magra causa melhores desfechos em adultos.",
+    "A crítica correta é que as características psicológicas explicaram a maior parte da força, e a massa magra só apareceu associada ao 1RM por coincidência estatística."
+   ],
+   "correta": 0,
+   "resposta": "O estudo de Mohan e colaboradores é transversal, com 21 pessoas e muitas variáveis candidatas; os próprios autores o tratam como exploratório. Ele mostra que a composição corporal deu o sinal mais forte, mas: associação não é causa (pessoas mais fortes podem ter mais músculo por terem treinado mais, e outras diferenças podem explicar as duas coisas); um sinal forte na média não garante o ranking de cada pessoa; a massa magra do braço ficou em 67% dos modelos, não em 100%; e a probabilidade de 0,53 de a composição ser o domínio mais influente é a maior entre os domínios, mas longe de certeza. Além disso, massa magra não é sinônimo de músculo. B erra: ajustando por altura e peso, mais gordura significa menos massa magra para o mesmo peso, o que explica a associação negativa. C erra: a abordagem bayesiana tem intervalos de credibilidade e probabilidades; ausência de p não invalida o estudo. D erra: a meta-análise de 13/12 é de coortes observacionais, com certeza baixa; ela também não prova causa. E contradiz o resultado: a psicologia contribuiu pouco.",
+   "releia": "Terra — preditores: ficha (estatística), “O que encontraram” e “Limitações”. Massa livre de gordura e mortalidade (13/12): ficha e “Limitações”."
+  }
+ ]
+}
