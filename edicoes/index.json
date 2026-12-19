@@ -1,6 +1,56 @@
 {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-19",
  "edicoes": [
+  {
+   "id": "2026-12-19",
+   "numero": 6,
+   "data": "2026-12-19",
+   "titulo": "Edição nº 6",
+   "chamada": "Segurar até ceder × descer devagar na panturrilha, carga leve ou pesada para a potência dos idosos e se treinar sprints com menos oxigênio vale a pena",
+   "dica": "Interação grupo × tempo: compare as mudanças, não os valores de p de cada grupo",
+   "questoes": 12,
+   "artigos": [
+    {
+     "id": "2026-12-19-triceps-sural-quase-isometrico",
+     "area": "cinesiologia",
+     "titulo": "Adaptações morfológicas e funcionais do tríceps sural ao exercício excêntrico quase isométrico × excêntrico em adultos saudáveis que treinam regularmente: ensaio controlado randomizado",
+     "umaLinha": "Em 48 adultos que já treinavam, 6 semanas de elevação de calcanhar unilateral com carga de 1RM, feita como descida lenta (excêntrica) ou como sustentação no alto até a carga vencer o tornozelo (excêntrica quase isométrica, EQI), com a mesma carga e o mesmo tempo sob tensão, aumentaram igualmente a espessura do tendão do calcâneo, o comprimento dos fascículos e a espessura dos gastrocnêmios e a força. A EQI deu um pouco menos de dor muscular tardia (1,29 × 1,69 numa escala de 0 a 10).",
+     "nota": "Baixa a moderada (randomizado e registrado, mas sem cegamento descrito, análise só de quem terminou e sem intervalos de confiança)",
+     "nivel": 2,
+     "minutos": 11,
+     "revista": "Journal of Sports Science and Medicine",
+     "ano": 2026,
+     "doi": "10.52082/jssm.2026.960",
+     "tipo": "Ensaio controlado randomizado com 3 grupos paralelos (48 adultos, 6 semanas)"
+    },
+    {
+     "id": "2026-12-19-forca-velocidade-idosos",
+     "area": "biomecanica",
+     "titulo": "Efeitos da prescrição da carga pelo perfil força–velocidade na potência muscular e no desempenho funcional de idosos com déficit de velocidade",
+     "umaLinha": "Em 57 idosos classificados com déficit de velocidade, 12 semanas de leg press de potência com carga leve (40% do 1RM, a carga “certa” para o déficit) ou pesada (80% do 1RM, a carga “errada”) aumentaram a potência máxima na mesma medida (+32 × +36 W, cerca de 9%). A carga leve aumentou a velocidade máxima (V0), a pesada aumentou a força máxima (F0) e o 1RM, e os testes funcionais melhoraram igual nos dois grupos.",
+     "nota": "Moderada (randomizado, registrado, com intervalos de confiança e medidas confiáveis; sem grupo controle sem treino e sem cegamento descrito)",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "Scandinavian Journal of Medicine & Science in Sports",
+     "ano": 2026,
+     "doi": "10.1111/sms.70392",
+     "tipo": "Ensaio controlado randomizado com 2 grupos de treino (57 idosos, 12 semanas), sem grupo sem treino"
+    },
+    {
+     "id": "2026-12-19-sprints-hipoxia",
+     "area": "fisiologia",
+     "titulo": "Treino de sprints repetidos em hipóxia: revisão sistemática e meta-análise com modelagem exploratória de dose–resposta",
+     "umaLinha": "Em 21 ensaios randomizados, fazer o mesmo treino de sprints repetidos respirando ar com menos oxigênio (em geral simulando 3.000 a 3.500 m de altitude) melhorou um pouco mais o desempenho em sprints repetidos do que treinar em ar normal: efeito pequeno no melhor sprint (g = 0,24) e na média dos sprints (g = 0,31). Aumentar a “dose” de hipóxia não trouxe mais benefício.",
+     "nota": "Moderada (certeza GRADE moderada para o melhor sprint e baixa para a média dos sprints; estudos pequenos)",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "Sports Medicine – Open",
+     "ano": 2026,
+     "doi": "10.1186/s40798-026-01156-0",
+     "tipo": "Revisão sistemática com meta-análise frequentista e bayesiana de ensaios randomizados (21 estudos)"
+    }
+   ]
+  },
   {
    "id": "2026-12-12",
    "numero": 5,

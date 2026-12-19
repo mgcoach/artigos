@@ -1,0 +1,839 @@
+{
+ "id": "2026-12-19",
+ "numero": 6,
+ "data": "2026-12-19",
+ "titulo": "Edição nº 6",
+ "chamada": "Segurar até ceder × descer devagar na panturrilha, carga leve ou pesada para a potência dos idosos e se treinar sprints com menos oxigênio vale a pena",
+ "dica": {
+  "titulo": "Interação grupo × tempo: compare as mudanças, não os valores de p de cada grupo",
+  "texto": [
+   "Num ensaio com grupos, a pergunta é sempre: <b>a mudança</b> num grupo foi diferente da mudança no outro? Quem responde é o teste da <b>interação grupo × tempo</b> (ou a diferença entre as mudanças, com seu intervalo de confiança). Saber que um grupo melhorou “com p < 0,05” e o outro “não” não responde a essa pergunta.",
+   "O erro clássico: o grupo A melhora com p = 0,03 e o grupo B com p = 0,08, e alguém conclui que A foi melhor. Os dois podem ter mudado quase o mesmo; um só passou do corte. Como resumem dois estatísticos (Gelman e Stern), a diferença entre “significativo” e “não significativo” não é, ela mesma, estatisticamente significativa.",
+   "O contrário também engana: os dois grupos melhoram de forma significativa e parece que “deu igual”, mas a diferença entre as mudanças pode ser real. No ensaio de idosos desta edição, o 1RM subiu nos dois grupos (p = 0,001 e p < 0,001), e mesmo assim a carga pesada rendeu 3,7 kg a mais (IC 95% −6,8 a −0,7).",
+   "Exercício desta semana: no ensaio do tríceps sural, a dorsiflexão em cadeia aberta subiu dentro dos grupos treinados (p = 0,014 a 0,019), mas a interação teve p = 0,148, e o resumo diz que ela melhorou “em comparação com o controle”. Repare também que a meta-análise de hipóxia faz do jeito certo: cada g vem da diferença entre a mudança na hipóxia e a mudança em ar normal."
+  ]
+ },
+ "artigos": [
+  {
+   "id": "2026-12-19-triceps-sural-quase-isometrico",
+   "area": "cinesiologia",
+   "titulo": "Adaptações morfológicas e funcionais do tríceps sural ao exercício excêntrico quase isométrico × excêntrico em adultos saudáveis que treinam regularmente: ensaio controlado randomizado",
+   "original": "Morphological and Functional Adaptations of the Triceps Surae Complex to Eccentric Quasi-Isometric versus Eccentric Resistance Exercise in Healthy, Regularly Trained Adults: A Randomised Controlled Trial",
+   "autores": "Križaj L, Kozinc Ž, Šarabon N",
+   "revista": "Journal of Sports Science and Medicine",
+   "ano": 2026,
+   "ref": "25(4):960–971",
+   "doi": "10.52082/jssm.2026.960",
+   "pmid": "43129731",
+   "pmc": "PMC13826522",
+   "acesso": "Texto completo grátis no PubMed Central e no site da revista (os valores depois do treino aparecem só nos gráficos)",
+   "tipo": "Ensaio controlado randomizado com 3 grupos paralelos (48 adultos, 6 semanas)",
+   "minutos": 11,
+   "nota": "Baixa a moderada (randomizado e registrado, mas sem cegamento descrito, análise só de quem terminou e sem intervalos de confiança)",
+   "nivel": 2,
+   "umaLinha": "Em 48 adultos que já treinavam, 6 semanas de elevação de calcanhar unilateral com carga de 1RM, feita como descida lenta (excêntrica) ou como sustentação no alto até a carga vencer o tornozelo (excêntrica quase isométrica, EQI), com a mesma carga e o mesmo tempo sob tensão, aumentaram igualmente a espessura do tendão do calcâneo, o comprimento dos fascículos e a espessura dos gastrocnêmios e a força. A EQI deu um pouco menos de dor muscular tardia (1,29 × 1,69 numa escala de 0 a 10).",
+   "porque": "O gastrocnêmio é o exemplo clássico de músculo biarticular (cruza o joelho e o tornozelo) e o tendão do calcâneo é tecido conjuntivo denso modelado, a parte de histologia que você mais precisa treinar. O método EQI (segurar a posição até o músculo ceder devagar) está na moda nas redes e na reabilitação de tendão, e este é um dos primeiros ensaios que o compara com o excêntrico tradicional igualando carga e tempo sob tensão. O artigo também é um bom exercício de leitura crítica: o resumo diz um pouco mais do que os testes estatísticos permitem (veja a dica da semana). Conversa com a meta-análise de fascículos da Edição nº 5 e com a revisão sobre força e rigidez do tendão dos indicados pelo Menno.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio controlado randomizado com 3 grupos paralelos (EQI, excêntrico e controle sem treino da panturrilha), alocação 1:1:1, feito na Universidade de Primorska (Eslovênia) entre novembro de 2025 e janeiro de 2026."
+    ],
+    [
+     "Participantes",
+     "48 adultos (26 homens e 22 mulheres; 22,9 ± 4,7 anos) que treinavam os membros inferiores pelo menos 2 vezes por semana havia 6 meses ou mais, sem lesão de tornozelo no último ano. Só a perna direita foi treinada e avaliada."
+    ],
+    [
+     "Registro prévio",
+     "✓ Registrado antes do início no ISRCTN (ISRCTN35199955) e aprovado por dois comitês de ética (da universidade e nacional)."
+    ],
+    [
+     "Randomização",
+     "✓ Sequência gerada no Excel, estratificada por sexo. ⚠ O artigo não descreve como a alocação foi ocultada de quem recrutava."
+    ],
+    [
+     "Cegamento",
+     "✗ Participantes e treinadores não podiam ser cegados (os autores reconhecem). ⚠ O texto não diz se quem fez o ultrassom e os testes de força sabia o grupo de cada pessoa."
+    ],
+    [
+     "Cálculo amostral",
+     "✓ Feito no G*Power (efeito f = 0,25, α = 0,05, poder de 80%). ⚠ O artigo não informa o número que o cálculo deu nem qual era o desfecho principal."
+    ],
+    [
+     "Perdas e análise",
+     "46 de 48 analisados (15 EQI, 15 excêntrico, 16 controle); duas desistências sem relação com o treino. ⚠ A análise principal foi só de quem terminou (por protocolo); uma análise de sensibilidade com os 48 deu as mesmas conclusões, mas não é mostrada em detalhe."
+    ],
+    [
+     "Estatística",
+     "⚠ ANOVA mista 3 × 2 com correção de Bonferroni; tamanho de efeito em η² parcial. ✗ Não há intervalos de confiança nem diferenças médias entre grupos, e os valores depois do treino aparecem só em gráficos (não consegui ler os números exatos)."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ O resumo diz que a dorsiflexão em cadeia aberta melhorou nos grupos treinados “em comparação com o controle”, mas a interação grupo × tempo não foi significativa (p = 0,148). O resumo também diz que “só o excêntrico” aumentou o tempo sob tensão no teste de EQI, mas a diferença entre os grupos teve p ≈ 0,96."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Financiado pela Agência Eslovena de Pesquisa e Inovação (ARIS), pelos projetos EQI-TRAIN (Z5-50181) e KINSPO (P5-0443). Os autores declaram não ter conflitos de interesse. Observação: o projeto financiador é dedicado ao método EQI; não é conflito financeiro, mas é um interesse acadêmico no método."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "η² 0,53–0,79",
+     "l": "tamanho dos aumentos de tendão, fascículos e espessura muscular nos dois grupos treinados (p < 0,001), sem diferença entre EQI e excêntrico (p = 0,23 a 0,97)"
+    },
+    {
+     "v": "1,29 × 1,69",
+     "l": "dor muscular tardia média (escala de 0 a 10) depois das sessões de EQI × excêntrico (p = 0,004)"
+    },
+    {
+     "v": "90 → 180 s",
+     "l": "tempo sob tensão por sessão, igual nos dois grupos, com carga de 100% do 1RM reavaliado nas sessões 1, 5 e 9"
+    },
+    {
+     "v": "30–60 × 1–6",
+     "l": "vezes por sessão em que o tornozelo chegou ao fim da dorsiflexão no excêntrico × na EQI"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Na contração <b>excêntrica quase isométrica</b> (EQI, do inglês <i>eccentric quasi-isometric</i>), a pessoa tenta segurar uma posição parada com uma carga até a fadiga fazer o músculo ceder. A partir daí ele continua tentando segurar, mas vai sendo alongado devagar: a contração vira excêntrica, só que numa velocidade muito baixa e com o músculo cada vez mais longo.",
+      "O método ganhou espaço na reabilitação de tendões e nas redes, mas quase todos os estudos eram de efeito agudo. Os poucos ensaios de várias semanas compararam a EQI com outros métodos sem igualar a carga e o tempo sob tensão, o que mistura o efeito do tipo de contração com o efeito da dose.",
+      "Os autores compararam 6 semanas de EQI com 6 semanas de excêntrico tradicional no tríceps sural (gastrocnêmio medial e lateral e sóleo, que se unem no tendão do calcâneo), com a <b>mesma carga</b> e o <b>mesmo tempo sob tensão</b>. A hipótese era que a morfologia mudaria igual, que o excêntrico daria mais força concêntrica e excêntrica e que a EQI daria mais força isométrica."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "48 adultos foram sorteados (separando homens e mulheres) para EQI, excêntrico ou controle. Os dois grupos treinados fizeram 12 sessões supervisionadas, 2 por semana, com a perna direita: elevação de calcanhar no Smith, com a barra nos trapézios e o terço da frente do pé num degrau. As duas pernas subiam juntas, com os <b>joelhos estendidos</b>, até a ponta dos pés.",
+      "<b>EQI:</b> a pessoa passava a sustentar só com a perna direita no alto e resistia enquanto a carga empurrava o tornozelo para a dorsiflexão, até não conseguir mais segurar ou o calcanhar chegar ao fim da amplitude; repetia com 2 minutos de pausa até completar o tempo previsto. <b>Excêntrico:</b> descida unilateral em 3 segundos, em séries de 15 repetições (2 séries nas sessões 1 e 2, 3 nas sessões 3 a 6 e 4 nas sessões 7 a 12).",
+      "Assim, os dois grupos acumularam 90, 135 e 180 segundos de tempo sob tensão por sessão, sempre com 100% do 1RM, reavaliado antes das sessões 1, 5 e 9. As repetições foram filmadas para conferir o tempo e a velocidade. O controle manteve a rotina, sem treinar nem alongar os flexores plantares e sem pliometria.",
+      "Antes e 3 dias depois do treino mediram: no ultrassom, a espessura do tendão do calcâneo (5 cm acima da inserção), a rigidez do tendão por <b>elastografia de ondas de cisalhamento</b> (em kPa) e, em imagem panorâmica, o comprimento dos fascículos, o ângulo de penação e a espessura dos gastrocnêmios medial e lateral; a dorsiflexão em cadeia aberta e fechada; no dinamômetro isocinético, a força concêntrica e excêntrica a 60°/s e a isométrica com o tornozelo a 0°; e um teste de EQI a 75% da força isométrica. Dor muscular tardia e esforço foram anotados em escalas de 0 a 10 a cada sessão."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Início:</b> os grupos eram parecidos em tudo (todos os p ≥ 0,166). Por exemplo, o tendão media cerca de 4,8 mm de espessura e o fascículo do gastrocnêmio medial, cerca de 5 cm.",
+      "<b>Músculo e tendão:</b> a espessura do tendão, o comprimento dos fascículos e a espessura dos dois gastrocnêmios e o ângulo de penação do lateral aumentaram nos dois grupos treinados (p < 0,001; η² parcial de 0,53 a 0,79), sem diferença entre EQI e excêntrico (p = 0,227 a 0,965). O fascículo do gastrocnêmio lateral também aumentou um pouco no controle (p = 0,048). A rigidez do tendão e o ângulo do gastrocnêmio medial não mudaram (interação p = 0,157 a 0,767).",
+      "<b>Força:</b> as forças concêntrica, excêntrica e isométrica aumentaram nos dois grupos treinados (p ≤ 0,001; η² 0,58 a 0,77) e não mudaram no controle, sem diferença entre EQI e excêntrico (p = 0,561 a 0,976). A hipótese de especificidade (cada método melhorando mais “sua” força) não se confirmou.",
+      "<b>Amplitude:</b> a dorsiflexão em cadeia fechada teve interação significativa (p = 0,029), mas aumentou em todos os grupos, inclusive no controle. Em cadeia aberta, aumentou dentro dos grupos treinados (p = 0,014 a 0,019), mas a interação grupo × tempo não foi significativa (p = 0,148).",
+      "<b>Teste de EQI:</b> só o grupo excêntrico teve aumento significativo dentro do grupo no tempo sob tensão e no impulso (p = 0,012 a 0,020), mas a comparação entre os grupos não mostrou diferença (p ≈ 0,96). <b>Dor e esforço:</b> a dor tardia foi menor depois da EQI (1,29 × 1,69; p = 0,004), e o esforço percebido foi igual (6,1 a 6,7)."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O tendão engrossou igual nos dois métodos porque a carga (100% do 1RM) e o tempo sob tensão foram iguais e altos. Eles citam a ideia de que o tendão responde quando a deformação passa de um limiar (cerca de 4,0% a 4,5%, alcançado perto de 75% do 1RM), o que os dois protocolos atingiram.",
+      "A rigidez não mudou, o que pode ser questão de tempo: em outros estudos ela mudou só depois de 8 a 12 semanas, e o nível de treino prévio pesa. A diferença entre as cabeças (o ângulo de penação subiu no lateral e não no medial) talvez tenha a ver com o papel de cada uma na marcha, com o medial funcionando mais como mola, mas os autores chamam isso de especulação.",
+      "O ganho de amplitude seria explicado por chegar ao fim da dorsiflexão: o excêntrico fez isso 30 a 60 vezes por sessão, e a EQI de 1 a 6 vezes, mas ficando mais tempo perto do fim. Com carga e tempo sob tensão iguais, a velocidade da contração excêntrica não pareceu mudar o ganho de força.",
+      "A dor menor na EQI viria de menos repetições e de alongamento mais lento. Para os autores, a EQI é uma alternativa quando se quer tensão alta com menos dor tardia ou sem ações excêntricas rápidas; ela ainda precisa ser testada em atletas, idosos e pessoas com tendinopatia de Aquiles."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Com a mesma carga e o mesmo tempo sob tensão, 6 semanas de EQI ou de excêntrico tradicional na elevação de calcanhar produziram adaptações parecidas no tendão do calcâneo, na arquitetura dos gastrocnêmios e na força de adultos que já treinavam, com dor tardia um pouco menor na EQI. O estudo não mostra superioridade de nenhum dos dois, e a falta de intervalos de confiança e de cegamento descrito pede cautela."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Sem intervalos de confiança: dá para saber que houve efeito, mas não com que precisão. “Sem diferença entre EQI e excêntrico” não prova que sejam iguais, ainda mais com 15 pessoas por grupo.",
+    "Análise principal só com quem terminou o estudo e sem cegamento de participantes; o texto não diz se os avaliadores eram cegos, e medidas manuais de ultrassom podem ser influenciadas por quem mede.",
+    "O artigo não informa a confiabilidade das medidas de ultrassom; o aumento do fascículo do gastrocnêmio lateral no grupo controle (p = 0,048) lembra que essas medidas variam.",
+    "A elastografia mede uma propriedade do material numa pequena área do tendão, não a rigidez do tendão inteiro (força ÷ alongamento); por isso o resultado “rigidez não mudou” não é comparável direto com estudos que medem a rigidez mecânica.",
+    "Só 6 semanas, em adultos jovens, saudáveis e treinados: não vale para tendinopatia, idosos ou atletas de alto nível.",
+    "O resumo exagera dois resultados (dorsiflexão em cadeia aberta e teste de EQI) que não tiveram diferença significativa entre grupos."
+   ],
+   "aplicacao": [
+    "Para gastrocnêmio e tendão do calcâneo, a elevação de calcanhar unilateral com carga alta e joelho estendido funciona; descer devagar ou segurar até ceder rendeu o mesmo quando a carga e o tempo sob tensão foram iguais. Escolha o método que o aluno tolera e executa melhor.",
+    "Se a dor tardia atrapalha (atleta em temporada, aluno iniciante desconfiado), a EQI é uma opção, mas a diferença de dor foi pequena (cerca de 0,4 ponto em 10).",
+    "Use a amplitude toda, deixando o calcanhar descer abaixo do degrau: chegar ao fim da dorsiflexão parece ajudar o ganho de amplitude.",
+    "O estudo treinou com joelho estendido, o que favorece o gastrocnêmio. Com o joelho fletido o gastrocnêmio fica encurtado e o sóleo, monoarticular, assume mais o trabalho (isso é cinesiologia consolidada, não foi testado aqui).",
+    "Não prometa resultado em tendinopatia de Aquiles com base neste estudo: ele foi feito com pessoas saudáveis."
+   ],
+   "glossario": [
+    [
+     "Excêntrica quase isométrica (EQI)",
+     "Contração em que a pessoa tenta segurar uma posição parada até a fadiga fazer o músculo ceder; daí em diante ele se alonga muito devagar, ainda tentando segurar."
+    ],
+    [
+     "Contração excêntrica",
+     "O músculo gera força enquanto é alongado, como ao descer o calcanhar controlando a carga."
+    ],
+    [
+     "Tempo sob tensão",
+     "Tempo total em que o músculo fica gerando força na série ou na sessão."
+    ],
+    [
+     "Tríceps sural",
+     "Conjunto do gastrocnêmio (cabeças medial e lateral, que cruzam joelho e tornozelo) e do sóleo (só o tornozelo), que se unem no tendão do calcâneo."
+    ],
+    [
+     "Tendão do calcâneo (de Aquiles)",
+     "Tendão que liga o tríceps sural à tuberosidade do calcâneo. É tecido conjuntivo denso modelado: feixes paralelos de colágeno tipo I com fibroblastos (tenócitos) entre eles."
+    ],
+    [
+     "Elastografia de ondas de cisalhamento",
+     "Modo do ultrassom que estima a dureza de um tecido pela velocidade de ondas que atravessam uma pequena área. Mede o material naquele ponto, não o tendão inteiro."
+    ],
+    [
+     "Comprimento do fascículo",
+     "Comprimento de um feixe de fibras no ultrassom; reflete quantos sarcômeros há em série."
+    ],
+    [
+     "Ângulo de penação",
+     "Ângulo entre os fascículos e a aponeurose; tende a subir quando as fibras engrossam."
+    ],
+    [
+     "Cadeia cinética aberta × fechada",
+     "Aberta: o pé está livre (ex.: goniômetro com o pé solto). Fechada: o pé está apoiado e o corpo se move sobre ele (ex.: joelho avançando sobre o pé no chão)."
+    ],
+    [
+     "η² parcial",
+     "Parte da variação explicada por um efeito, de 0 a 1. Acima de 0,14 costuma ser lida como grande. Não vem com intervalo de confiança neste artigo."
+    ],
+    [
+     "Análise por protocolo",
+     "Análise só com quem completou o estudo como previsto. Pode favorecer o tratamento se quem desistiu era diferente de quem ficou."
+    ],
+    [
+     "Insuficiência ativa",
+     "Perda de força de um músculo biarticular quando fica encurtado nas duas articulações ao mesmo tempo, como o gastrocnêmio com o joelho fletido e o tornozelo em flexão plantar."
+    ]
+   ],
+   "perguntas": [
+    "Se a EQI e o excêntrico tiveram resultados parecidos com a mesma carga e o mesmo tempo sob tensão, o que isso sugere sobre o que de fato causa a adaptação: o tipo de contração ou a dose?",
+    "Por que o aumento do fascículo no grupo controle (p = 0,048) é um sinal de alerta sobre as medidas de ultrassom?",
+    "Que desenho de estudo você faria para testar a EQI na tendinopatia de Aquiles?"
+   ]
+  },
+  {
+   "id": "2026-12-19-forca-velocidade-idosos",
+   "area": "biomecanica",
+   "titulo": "Efeitos da prescrição da carga pelo perfil força–velocidade na potência muscular e no desempenho funcional de idosos com déficit de velocidade",
+   "original": "The Effects of Force-Velocity Profile-Based Load Prescription on Muscle Power and Functional Performance in Velocity-Deficient Older Adults",
+   "autores": "Deboutte J, Delecluse C, Thomis M, Van Roie E",
+   "revista": "Scandinavian Journal of Medicine & Science in Sports",
+   "ano": 2026,
+   "ref": "36(11)",
+   "doi": "10.1111/sms.70392",
+   "pmid": "42954324",
+   "pmc": "PMC13717707",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Ensaio controlado randomizado com 2 grupos de treino (57 idosos, 12 semanas), sem grupo sem treino",
+   "minutos": 13,
+   "nota": "Moderada (randomizado, registrado, com intervalos de confiança e medidas confiáveis; sem grupo controle sem treino e sem cegamento descrito)",
+   "nivel": 2,
+   "umaLinha": "Em 57 idosos classificados com déficit de velocidade, 12 semanas de leg press de potência com carga leve (40% do 1RM, a carga “certa” para o déficit) ou pesada (80% do 1RM, a carga “errada”) aumentaram a potência máxima na mesma medida (+32 × +36 W, cerca de 9%). A carga leve aumentou a velocidade máxima (V0), a pesada aumentou a força máxima (F0) e o 1RM, e os testes funcionais melhoraram igual nos dois grupos.",
+   "porque": "A relação força–velocidade é a base da biomecânica do músculo que você vai ver em Estudo do Movimento, e aqui ela aparece como ferramenta de prescrição, com contas simples (potência máxima = F0 × V0 ÷ 4). O estudo testa uma ideia muito vendida em cursos (“treine o seu déficit”) e mostra que a potência pode subir por caminhos diferentes. Também conversa com o artigo de treino até a falha em idosos frágeis (Edição nº 4) e com o seguimento de 4 anos do ensaio LISA dos indicados pelo Menno, e ensina a desconfiar de classificações que dependem do método.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio controlado randomizado com dois grupos de treino: carga de acordo com o déficit (individualizado, IND) e carga propositalmente contrária ao déficit (não individualizado, NON-IND). Feito na KU Leuven (Bélgica), com avaliações no início, na 6ª e na 12ª semana."
+    ],
+    [
+     "Participantes",
+     "60 jovens de 20 a 35 anos serviram de referência; 80 idosos (≥ 65 anos) foram avaliados: 59 com déficit de velocidade, 4 com déficit de força e 17 neutros. Entraram 57 com déficit de velocidade (36 homens e 21 mulheres, 71,8 ± 3,8 e 71,7 ± 4,1 anos nos dois grupos), sem treino de força no último ano e com alto nível funcional (SPPB mediano de 12, o máximo)."
+    ],
+    [
+     "Registro prévio",
+     "✓ ClinicalTrials.gov (NCT06449716); aprovado pelo comitê de ética UZ/KU Leuven."
+    ],
+    [
+     "Randomização",
+     "✓ Sequência gerada por computador (1:1), estratificada por idade e sexo. ⚠ O artigo não descreve a ocultação da alocação."
+    ],
+    [
+     "Cegamento",
+     "⚠ Não informado para os avaliadores; os participantes sabiam a carga com que treinavam."
+    ],
+    [
+     "Cálculo amostral",
+     "✓ Feito antes (η² 0,06, poder de 95%): 28 por grupo de déficit, 32 com as perdas. O braço de déficit de força foi abandonado (só 4 pessoas); o de velocidade ficou maior que o planejado (57)."
+    ],
+    [
+     "Perdas e análise",
+     "3 saíram antes da 6ª semana e 2 foram retirados da segunda metade (1 recebeu a carga errada por engano). Análise com 54 e depois 52 pessoas; ⚠ não é análise por intenção de tratar. Adesão acima de 90%."
+    ],
+    [
+     "Medidas",
+     "✓ Leg press pneumático: a pessoa empurra cargas crescentes o mais rápido possível, e a reta força × velocidade dá F0, V0, a inclinação e a potência máxima (R² > 0,94). Reprodutibilidade excelente (ICC 0,99 para a potência, 0,98 para F0 e 0,94 para V0). A classificação do déficit teve concordância substancial no reteste (kappa 0,65)."
+    ],
+    [
+     "Estatística",
+     "✓ Modelos lineares mistos, correção de Bonferroni, diferença entre os grupos na mudança com IC 95% e tamanho de efeito (g), checagem de valores extremos."
+    ],
+    [
+     "Grupo controle",
+     "✗ Não houve grupo sem treino. As melhoras dentro de cada grupo podem ter uma parte de aprendizado do teste; a comparação entre os dois grupos continua válida."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Fundo interno da KU Leuven (C2M23033) e bolsa de doutorado do FWO (1148025N). Os autores declaram não ter conflitos de interesse. Eles também declaram ter usado ferramentas de IA (Claude, ChatGPT e Copilot) para ajudar no código estatístico e na revisão do texto, com conferência própria."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+32,0 × +35,7 W",
+     "l": "potência máxima do início ao fim: carga leve × pesada (diferença −3,7 W; IC 95% −20,6 a 13,1)"
+    },
+    {
+     "v": "+0,08 m/s",
+     "l": "V0 a mais na carga leve que na pesada (IC 95% 0,02 a 0,14; p = 0,009)"
+    },
+    {
+     "v": "−48,6 N",
+     "l": "F0: ganho menor na carga leve que na pesada (IC 95% −95,1 a −2,2; p = 0,040); a pesada ganhou +82,5 N"
+    },
+    {
+     "v": "74% × 5%",
+     "l": "dos 80 idosos avaliados, classificados com déficit de velocidade × déficit de força pelo método do estudo"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "A potência muscular cai progressivamente com a idade, e potência baixa se associa a quedas, dependência e mortalidade. Treino de potência funciona em idosos com cargas leves, moderadas ou pesadas, mas não há uma carga ideal.",
+      "A potência é o produto da força pela velocidade, e as duas variam ao contrário: quanto mais carga, mais lento o movimento. A <b>relação força–velocidade</b> de um movimento como o leg press é quase uma reta que vai de F0 (força máxima teórica, com velocidade zero) a V0 (velocidade máxima teórica, com força zero). Carga leve tende a melhorar o lado da velocidade, e carga pesada, o da força.",
+      "Se cada idoso perde mais de um lado, treinar o lado mais fraco poderia render mais. Os autores testaram isso: idosos com déficit de velocidade ganham mais potência treinando com carga leve (a que combina com o déficit) do que com carga pesada (a que não combina)?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Cada idoso fez o perfil força–velocidade no leg press de um lado só e foi comparado com jovens do mesmo sexo pelo <b>escore z</b> (quantos desvios-padrão abaixo da média dos jovens). Quem tinha a velocidade pelo menos 1 escore z mais baixa que a força foi classificado com déficit de velocidade; o contrário, déficit de força; os demais, neutros. Como quase ninguém teve déficit de força, só os com déficit de velocidade foram treinados.",
+      "Os 57 foram sorteados para treinar a 40% do 1RM (IND) ou a 80% do 1RM (NON-IND), 2 vezes por semana por 12 semanas, num leg press pneumático, uma perna de cada vez. Nas 2 primeiras semanas, 3 séries de 12 (40%) ou de 6 repetições (80%) em ritmo controlado (1 s para empurrar, 3 s para voltar). Depois, uma série preparatória e 2 (semanas 3 a 6) ou 3 séries (semanas 7 a 12) de potência: empurrar o mais rápido possível e voltar em 3 s.",
+      "Cada série terminava quando a velocidade caía mais de 10% em duas repetições seguidas (na prática, a perda média foi de 14,6% na carga leve e de 17,4% na pesada). O índice de volume (repetições × % do 1RM) foi parecido nos dois grupos. Na 6ª semana o perfil foi refeito: 8 pessoas tinham mudado de categoria, e 6 delas tiveram a carga ajustada para continuar no grupo sorteado (combinando ou não com o novo perfil). Também faziam supino e remada sentados na máquina.",
+      "Desfechos: potência máxima, F0, V0, inclinação da reta e 1RM no leg press, e testes funcionais: preensão manual, caminhada de 10 m o mais rápido possível, levantar e sentar 5 vezes e em 30 s, <i>timed up and go</i>, salto vertical e subida de 6 degraus."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Quem tem qual déficit:</b> dos 80 idosos, 73,75% foram classificados com déficit de velocidade, 5% com déficit de força e 21,25% neutros, numa proporção parecida em homens e mulheres.",
+      "<b>Potência:</b> subiu igual nos dois grupos: +32,0 W (8,6%) na carga leve e +35,7 W (9,7%) na pesada (diferença −3,7 W; IC 95% −20,6 a 13,1; p = 0,660). Quase todo o ganho veio nas primeiras 6 semanas.",
+      "<b>Velocidade e força:</b> a carga leve aumentou V0 (+0,08 m/s; g = 0,52) e não mudou F0 de forma significativa (+33,9 N; p = 0,121). A carga pesada aumentou F0 (+82,5 N; g = 0,33) e não mudou V0 (0,00 m/s). As diferenças entre os grupos foram significativas: V0 +0,08 m/s a favor da leve (IC 0,02 a 0,14) e F0 −48,6 N a favor da pesada (IC −95,1 a −2,2). A inclinação ficou mais negativa só na pesada (o perfil “puxou” para o lado da força).",
+      "<b>1RM:</b> subiu nos dois grupos (+3,9 kg na leve e +7,6 kg na pesada), e a diferença de −3,7 kg (IC −6,8 a −0,7; p = 0,017) favoreceu a carga pesada.",
+      "<b>Funcional:</b> quase todos os testes melhoraram com o tempo (por exemplo, a caminhada de 10 m ficou cerca de 0,3 s mais rápida e o levantar e sentar 5 vezes, 0,9 a 1,3 s mais rápido), mas nenhum teste mostrou diferença entre os grupos (todos os p ≥ 0,065). A potência na subida de escada não mudou de forma significativa."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "A potência pode subir por caminhos diferentes: um grupo ganhou velocidade, o outro ganhou força, e o produto dos dois subiu igual. Como quase todos os idosos também tinham força abaixo da dos jovens, havia espaço para melhorar pelos dois lados.",
+      "A classificação depende do método. Entre os jovens, F0 relativo varia muito mais que V0 (desvio-padrão de cerca de 16% da média para a força contra 6% para a velocidade). Por isso, a mesma perda percentual dá um escore z bem mais negativo para a velocidade, o que “fabrica” déficits de velocidade. Outros estudos, com outros métodos, acharam a maioria com déficit de força. Os 74% não devem ser lidos como a frequência real do déficit de velocidade em idosos.",
+      "A carga pesada não aumentou V0, ao contrário de outro estudo; os autores lembram que a perda de velocidade nas séries pesadas foi maior (17,3% contra 5,6% naquele estudo), o que pode tirar o estímulo de velocidade. O 1RM e F0 são medidas parecidas, mas não iguais: F0 é extrapolado da reta.",
+      "Como os testes funcionais usam potência em pontos diferentes da curva, os dois treinos tinham a mesma ênfase em velocidade e os idosos já funcionavam bem, era difícil aparecer diferença. Na prática, os autores sugerem escolher a carga pela preferência, pela capacidade e pelas necessidades da pessoa: 45% dos participantes disseram preferir carga leve, 20% pesada e 35% não tinham preferência."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em idosos saudáveis e de bom nível funcional classificados com déficit de velocidade, treinar com a carga que combina com o déficit não aumentou mais a potência nem o desempenho funcional do que treinar com a carga contrária. As cargas mudaram o perfil de formas diferentes (leve → velocidade; pesada → força e 1RM), mas a potência e a função melhoraram igual. O conceito de “déficit” depende muito do método usado para defini-lo."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Sem grupo que não treinou: parte da melhora dentro dos grupos pode ser aprendizado dos testes.",
+    "Só idosos saudáveis, ativos e com ótimo desempenho funcional, e só com déficit de velocidade: nada se pode concluir para idosos frágeis ou com déficit de força.",
+    "A classificação do déficit é uma regra do próprio estudo (diferença de 1 escore z), não um diagnóstico fisiológico, e favorece matematicamente o déficit de velocidade.",
+    "Testes só na perna dominante, embora as duas tenham treinado; potenciais assimetrias não foram vistas.",
+    "Avaliadores sem cegamento descrito; o trabalho mecânico real de cada grupo não foi medido (o índice de volume é uma estimativa).",
+    "12 semanas: não diz se treinar o déficit faria diferença numa fase mais avançada, quando os ganhos iniciais rápidos acabam."
+   ],
+   "aplicacao": [
+    "Para idosos, carga leve com intenção máxima de velocidade e carga pesada aumentaram a potência igual. Escolha pela tolerância e pela preferência do aluno; a adesão vale mais que acertar o “lado do déficit”.",
+    "Se o objetivo inclui aumentar o 1RM e a força máxima, a carga pesada (perto de 80% do 1RM) rendeu mais. Combinar as duas ao longo do ano é razoável.",
+    "Na carga leve, a regra é empurrar o mais rápido possível e parar a série quando a velocidade cair: não precisa ir até a falha para ganhar potência.",
+    "Se tiver um sensor de velocidade, monte o perfil com 4 a 6 cargas e acompanhe F0, V0 e a potência; sem sensor, use testes simples (levantar e sentar 5 vezes e em 30 s, caminhada de 10 m) no início, na 6ª e na 12ª semana.",
+    "Desconfie de classificações rígidas de “déficit de força” ou “de velocidade”: o mesmo idoso pode mudar de categoria dependendo do grupo de referência e do corte."
+   ],
+   "glossario": [
+    [
+     "Relação força–velocidade",
+     "Quanto maior a carga, menor a velocidade possível do movimento. No leg press, os pontos de carga × velocidade formam quase uma reta."
+    ],
+    [
+     "F0",
+     "Força máxima teórica: o ponto em que a reta cruza o eixo da força (velocidade zero). É uma extrapolação, não um teste direto."
+    ],
+    [
+     "V0",
+     "Velocidade máxima teórica: o ponto em que a reta cruza o eixo da velocidade (carga zero)."
+    ],
+    [
+     "Potência máxima (Pmax)",
+     "Maior produto força × velocidade da reta. Numa reta, acontece na metade de F0 e na metade de V0: Pmax = F0 × V0 ÷ 4."
+    ],
+    [
+     "Inclinação da reta",
+     "−F0 ÷ V0. Mais negativa quando a força pesa mais no perfil; menos negativa quando a velocidade pesa mais."
+    ],
+    [
+     "Escore z",
+     "(valor da pessoa − média do grupo de referência) ÷ desvio-padrão desse grupo. Diz quantos desvios-padrão a pessoa está acima ou abaixo."
+    ],
+    [
+     "Perda de velocidade na série",
+     "Queda da velocidade em relação à repetição mais rápida da série. Usada para encerrar a série antes da falha."
+    ],
+    [
+     "Leg press pneumático",
+     "Máquina em que a resistência vem de ar comprimido, com pouca inércia: permite empurrar rápido mesmo no início do movimento."
+    ],
+    [
+     "1RM",
+     "Maior carga que a pessoa consegue mover uma vez com técnica correta."
+    ],
+    [
+     "SPPB",
+     "Bateria curta de equilíbrio, marcha e levantar da cadeira, de 0 a 12 pontos; usada para avaliar a função física de idosos."
+    ],
+    [
+     "Interação grupo × tempo",
+     "Teste de se a mudança ao longo do tempo foi diferente entre os grupos. É ela, e não a significância dentro de cada grupo, que diz se um treino foi melhor que o outro."
+    ]
+   ],
+   "perguntas": [
+    "Se a potência subiu igual por caminhos diferentes, em que situação faria sentido priorizar ganhar velocidade em vez de força num idoso?",
+    "Por que a variabilidade dos jovens no V0 (baixa) e no F0 (alta) muda a classificação dos idosos? Como você classificaria de outra forma?",
+    "O que um grupo controle sem treino acrescentaria a este estudo?"
+   ]
+  },
+  {
+   "id": "2026-12-19-sprints-hipoxia",
+   "area": "fisiologia",
+   "titulo": "Treino de sprints repetidos em hipóxia: revisão sistemática e meta-análise com modelagem exploratória de dose–resposta",
+   "original": "Repeated-Sprint Training in Hypoxia: A Systematic Review and Meta-Analysis with Exploratory Dose–Response Modeling",
+   "autores": "Gou P, Liu S, Xu K, Xing T, Liu R, Tang D, Faiss R, Brocherie F, Millet GP, Girard O",
+   "revista": "Sports Medicine – Open",
+   "ano": 2026,
+   "ref": "12(1)",
+   "doi": "10.1186/s40798-026-01156-0",
+   "pmid": "43097318",
+   "pmc": "PMC13812270",
+   "acesso": "Texto completo grátis no PubMed Central",
+   "tipo": "Revisão sistemática com meta-análise frequentista e bayesiana de ensaios randomizados (21 estudos)",
+   "minutos": 13,
+   "nota": "Moderada (certeza GRADE moderada para o melhor sprint e baixa para a média dos sprints; estudos pequenos)",
+   "nivel": 2,
+   "umaLinha": "Em 21 ensaios randomizados, fazer o mesmo treino de sprints repetidos respirando ar com menos oxigênio (em geral simulando 3.000 a 3.500 m de altitude) melhorou um pouco mais o desempenho em sprints repetidos do que treinar em ar normal: efeito pequeno no melhor sprint (g = 0,24) e na média dos sprints (g = 0,31). Aumentar a “dose” de hipóxia não trouxe mais benefício.",
+   "porque": "Este artigo usa quase tudo o que você estudou do sistema respiratório: fração de oxigênio do ar, pressões parciais, saturação da hemoglobina e controle da ventilação pelos quimiorreceptores. Ele também responde a uma pergunta que aparece em consultoria de performance (vale pagar por câmara ou gerador de hipóxia?) e traz duas ferramentas estatísticas novas para você: a meta-análise bayesiana, que dá a probabilidade de o efeito ser maior que zero, e a meta-regressão de dose–resposta.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise, seguindo o PRISMA 2020. Busca em 8 bases (PubMed, Web of Science, Cochrane, Embase, Scopus, SPORTDiscus, ProQuest e ScienceDirect) até 14 de agosto de 2026, mais referências de outras revisões. ⚠ Só artigos em inglês, sem literatura cinzenta nem registros de ensaios."
+    ],
+    [
+     "Estudos incluídos",
+     "21 ensaios randomizados (paralelos ou cruzados) com pessoas saudáveis treinadas ou ativas, sprints de até 10 s com pausas de até 60 s, por pelo menos 2 semanas. Todos usaram hipóxia normobárica (câmara ou gerador), simulando de 2.800 a 4.000 m (FiO₂ de 13,0% a 14,8%), por 2 a 7 semanas, 2 a 3 vezes por semana; 13 em cicloergômetro, 6 correndo e 2 com braços. Somando a tabela, cerca de 486 participantes (conta minha; o artigo não dá o total), a maioria homens jovens de esportes coletivos."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no PROSPERO (CRD420251151108)."
+    ],
+    [
+     "Seleção e extração",
+     "✓ Dois revisores independentes, com um terceiro para desempatar. Dados de gráficos extraídos com programa validado (WebPlotDigitizer) e contato com autores quando faltava informação."
+    ],
+    [
+     "Risco de viés",
+     "✓ RoB 2: a maioria com risco baixo; algumas preocupações na randomização (relato incompleto da geração da sequência ou da ocultação); o estudo cruzado teve risco alto. ⚠ Chama atenção todos terem risco baixo para desvios da intervenção e para a medida do desfecho, mas o texto não diz quantos estudos cegaram os participantes para a hipóxia."
+    ],
+    [
+     "Certeza da evidência",
+     "✓ GRADE: moderada para o melhor sprint (rebaixada por imprecisão) e baixa para a média dos sprints (rebaixada por risco de viés e evidência indireta)."
+    ],
+    [
+     "Estatística",
+     "✓ g de Hedges com IC 95%, calculado pela diferença entre as mudanças dos grupos hipóxia e normóxia; modelo de efeitos aleatórios (REML com ajuste de Knapp–Hartung); I²; meta-análise bayesiana com outras prioris como sensibilidade; meta-regressão de dose (só intercepto, linear e quadrática), comparada pelo AICc e retirando um estudo por vez; funil e teste de Egger."
+    ],
+    [
+     "Pontos de atenção",
+     "⚠ Estudos pequenos (de 5 a 20 pessoas por grupo). ⚠ A priori da análise bayesiana veio de uma meta-análise anterior com estudos em comum; os autores reduziram o peso dela pela metade e testaram outras prioris."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflitos de interesse no texto disponível no PubMed Central; confira no PDF da revista."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "g = 0,31 (0,09–0,53)",
+     "l": "média dos sprints (RSA média): hipóxia × ar normal, 20 estudos, I² = 13,6%"
+    },
+    {
+     "v": "g = 0,24 (0,00–0,48)",
+     "l": "melhor sprint (RSA melhor): 16 estudos, I² = 16,2%"
+    },
+    {
+     "v": "99,9% e 98,4%",
+     "l": "probabilidade bayesiana de o efeito ser maior que zero (média e melhor sprint), não de ser grande"
+    },
+    {
+     "v": "3.000–3.500 m",
+     "l": "altitude simulada da maioria dos estudos (FiO₂ ≈ 13,0–14,6%); mais dose de hipóxia não deu mais efeito"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Em esportes coletivos, o atleta precisa repetir sprints curtos com pouca recuperação. O <b>treino de sprints repetidos em hipóxia</b> (RSH, do inglês <i>repeated-sprint training in hypoxia</i>) faz esses sprints respirando ar com menos oxigênio, em câmara ou com gerador ao nível do mar (hipóxia <b>normobárica</b>: a pressão é normal, mas a fração de O₂ do ar, a FiO₂, é menor).",
+      "A ideia é que, com menos oxigênio chegando, o músculo se desoxigena e reoxigena mais entre os sprints, o que estimularia vias de glicólise, de transporte de lactato e de regulação do oxigênio, melhorando a capacidade de repetir esforços. Mas há um limite: acima de cerca de 4.000 m simulados, a saturação cai tanto que os sprints pioram, e o treino perde qualidade (“mais alto não é necessariamente melhor”).",
+      "Os autores quiseram saber quanto o RSH melhora o desempenho em sprints repetidos em comparação com o mesmo treino em ar normal (RSN) e se existe uma relação entre a “dose” de hipóxia e o tamanho do ganho."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Incluíram ensaios randomizados que comparassem RSH com o mesmo treino em normóxia e medissem o desempenho em sprints repetidos perto do nível do mar: o <b>melhor sprint</b> (maior potência, maior velocidade ou menor tempo) e a <b>média dos sprints</b> do teste.",
+      "Calcularam o g de Hedges a partir da diferença entre a mudança no grupo hipóxia e a mudança no grupo normóxia, e juntaram os estudos em dois tipos de meta-análise: a <b>frequentista</b> (efeito médio e intervalo de confiança) e a <b>bayesiana</b>, que combina os dados com uma expectativa prévia (a <i>priori</i>, aqui baseada numa meta-análise anterior, com peso reduzido) e dá a probabilidade de o efeito ser maior que zero.",
+      "Para a dose, multiplicaram o tempo total de sprint em hipóxia (em horas) pela altitude (em km): por exemplo, 3 séries de 5 sprints de 10 s, 2 vezes por semana por 4 semanas, a 3.000 m dão 1.200 s = 0,33 h × 3 km = 1,0 km·h. A saturação de oxigênio (SpO₂) seria a medida preferida, mas poucos estudos a relataram. Compararam três modelos (sem efeito da dose, linear e em curva) pelo AICc, que premia o modelo que explica bem os dados com menos parâmetros.",
+      "O risco de viés foi avaliado com o RoB 2 e a certeza com o GRADE."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Estudos:</b> de 2.657 registros, 21 estudos entraram, a maioria com jogadores de rúgbi, futebol e outros esportes coletivos, quase todos homens; só um analisou homens e mulheres separadamente. Onde foi medida, a SpO₂ durante o treino ficou entre 79,5% e 93,5% na hipóxia, contra 93,5% a 98,5% em ar normal.",
+      "<b>Efeito:</b> o RSH melhorou mais que o RSN a média dos sprints (g = 0,31; IC 95% 0,09 a 0,53; 20 estudos) e, no limite da significância, o melhor sprint (g = 0,24; IC 0,00 a 0,48; 16 estudos). A heterogeneidade foi baixa (I² de 13,6% e 16,2%). A análise bayesiana deu quase o mesmo: 0,32 e 0,25, com probabilidade de benefício de 99,9% e 98,4%.",
+      "<b>Dose:</b> o modelo sem efeito da dose foi o melhor nos dois desfechos (os modelos linear e em curva ficaram de 0,99 a 5,70 pontos de AICc piores; no melhor sprint, o linear ficou só 0,99 atrás, praticamente empatado), e o modelo sem efeito da dose continuou o preferido retirando cada estudo. A chance de existir um ponto ótimo (curva em U invertido) foi de só 10% e 35%. A dose clássica (horas totais em hipóxia × altitude) também não mostrou relação.",
+      "<b>Viés de publicação e certeza:</b> sem assimetria no funil (Egger p = 0,556 e 0,968). Certeza moderada para o melhor sprint e baixa para a média dos sprints."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O efeito apareceu mais na média dos sprints que no melhor sprint porque a média depende da recuperação entre os esforços: ressíntese de fosfocreatina, energia oxidativa, reoxigenação muscular e função neuromuscular, que são justamente o que o RSH estimularia. O melhor sprint depende mais da potência pura.",
+      "A falta de relação com a dose não prova que a fisiologia não tenha dose–resposta. A medida usada é externa (altitude × tempo) e não mostra o que o corpo de cada atleta sentiu: a SpO₂ e a ventilação variam muito entre pessoas. Além disso, hipóxia mais forte reduz a potência ao longo dos sprints, e quem perde qualidade faz menos trabalho mecânico. Num estudo com velocistas, quem manteve a SpO₂ mais alta fez mais trabalho e melhorou mais.",
+      "Os estudos se concentraram entre 3.000 e 3.500 m, então a análise testou mais o volume de sprints do que a altitude. Como ponto de partida prático, os autores sugerem altitude moderada (cerca de 2.000 a 3.000 m), desde que a qualidade dos sprints seja mantida, e pedem estudos que meçam ao mesmo tempo a hipóxia externa, a resposta do corpo (SpO₂) e o trabalho mecânico."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "O treino de sprints repetidos em hipóxia parece dar um ganho pequeno, a mais, na capacidade de repetir sprints, especialmente na média dos sprints. Mais hipóxia não significou mais ganho, e não há uma dose ótima definida. A certeza é moderada a baixa, os estudos são pequenos e quase todos foram feitos com homens jovens em testes de laboratório."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Estudos pequenos (de 5 a 20 pessoas por grupo), quase só homens jovens; só um estudo separou homens e mulheres.",
+    "Desempenho medido em testes de laboratório, a maioria em bicicleta, mesmo para atletas que correm: evidência indireta para o desempenho no jogo.",
+    "A dose foi calculada só pela hipóxia externa; a SpO₂ quase não foi relatada, e as altitudes ficaram concentradas entre 3.000 e 3.500 m, o que limita a análise de dose.",
+    "A meta-regressão compara estudos diferentes entre si (ninguém testou doses diferentes dentro do mesmo estudo), então é exploratória.",
+    "Só artigos em inglês e sem literatura cinzenta.",
+    "O texto não discute quantos estudos cegaram os participantes para a hipóxia, e não consegui ler as declarações de financiamento e conflitos."
+   ],
+   "aplicacao": [
+    "Para atletas de esportes intermitentes que já têm acesso a câmara ou gerador de hipóxia, fazer parte do treino de sprints repetidos em hipóxia pode dar um ganho extra pequeno. O que mais melhora o desempenho continua sendo o próprio treino de sprints: os dois grupos melhoraram.",
+    "Comece moderado (por volta de 2.000 a 3.000 m simulados), com sprints de 5 a 10 s, pausas curtas e 2 a 3 sessões por semana, como nos estudos. Não suba “o mais alto possível”: se a potência ou a velocidade dos sprints cair muito, reduza a hipóxia ou aumente a pausa.",
+    "Monitore a SpO₂ com oxímetro de dedo e a velocidade ou potência de cada sprint; é isso que mostra a dose que o atleta de fato recebeu.",
+    "Os estudos usaram ar com menos oxigênio. Uma máscara de “treino de altitude” que só dificulta a entrada do ar é outra coisa (carga nos músculos inspiratórios) e não foi testada aqui.",
+    "Para alunos cujo objetivo é hipertrofia ou força, este estudo não se aplica: ele mede só a capacidade de repetir sprints."
+   ],
+   "glossario": [
+    [
+     "Hipóxia normobárica",
+     "Ar com menos oxigênio na pressão normal do nível do mar, obtido em câmara ou gerador. Na altitude real (hipobárica), a fração de O₂ é a mesma e o que cai é a pressão do ar."
+    ],
+    [
+     "FiO₂",
+     "Fração de oxigênio no ar inspirado: 20,9% no ar normal; cerca de 14,5% simula uns 3.000 m."
+    ],
+    [
+     "SpO₂",
+     "Saturação de oxigênio da hemoglobina medida pelo oxímetro de dedo."
+    ],
+    [
+     "RSH × RSN",
+     "Treino de sprints repetidos em hipóxia × o mesmo treino em normóxia (ar normal)."
+    ],
+    [
+     "RSA melhor e RSA média",
+     "Desempenho no melhor sprint e média de todos os sprints de um teste de capacidade de sprints repetidos (RSA)."
+    ],
+    [
+     "Dose de hipóxia (km·h)",
+     "Altitude simulada em km × tempo em hipóxia em horas. É uma medida externa: não diz quanto o corpo de cada atleta foi afetado."
+    ],
+    [
+     "Meta-análise bayesiana",
+     "Combina os dados dos estudos com uma expectativa prévia (priori) e dá uma distribuição de valores prováveis do efeito."
+    ],
+    [
+     "Intervalo de credibilidade",
+     "Na análise bayesiana, a faixa em que o efeito está com 95% de probabilidade, dados o modelo e a priori."
+    ],
+    [
+     "Probabilidade de benefício",
+     "Probabilidade de o efeito ser maior que zero. 99,9% não quer dizer que o efeito seja grande."
+    ],
+    [
+     "Meta-regressão",
+     "Testa se uma característica dos estudos (aqui, a dose) explica a diferença entre os efeitos."
+    ],
+    [
+     "AICc",
+     "Critério para comparar modelos: o menor é o preferido; diferenças menores que 2 indicam modelos quase equivalentes."
+    ],
+    [
+     "Quimiorreceptores periféricos",
+     "Sensores nos corpos carotídeos e aórticos que detectam a queda da PO₂ arterial e aumentam a ventilação."
+    ]
+   ],
+   "perguntas": [
+    "Por que a probabilidade de benefício de 99,9% e o efeito pequeno (g = 0,31) não se contradizem?",
+    "Por que a média dos sprints respondeu mais que o melhor sprint? Ligue com a recuperação entre os esforços.",
+    "Se você pudesse medir uma coisa a mais em cada estudo para entender a dose, o que mediria e por quê?"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Caso tutorial · Osteomioarticular e histologia",
+   "banca": "Bahiana · Biomorfofuncional (osteomioarticular)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-19-triceps-sural-quase-isometrico"
+   ],
+   "enunciado": "Uma aluna de 23 anos faz elevação de calcanhar unilateral no Smith com o joelho estendido, como no ensaio desta edição, e pergunta por que o professor colocou, em outro dia, a elevação de calcanhar sentada, com o joelho fletido a 90°. Depois de 6 semanas do treino do estudo, o ultrassom mostrou o tendão do calcâneo mais espesso.\nQual alternativa liga corretamente anatomia, função e histologia?",
+   "alternativas": [
+    "O gastrocnêmio cruza joelho e tornozelo; com o joelho fletido fica encurtado (insuficiência ativa) e o sóleo, monoarticular, assume. O tendão é conjuntivo denso modelado, com colágeno tipo I em feixes paralelos.",
+    "O sóleo cruza joelho e tornozelo; com o joelho fletido ele fica alongado (insuficiência passiva) e passa a trabalhar mais. O tendão é conjuntivo denso não modelado, com fibras colágenas entrelaçadas em várias direções.",
+    "O gastrocnêmio cruza só o tornozelo; a posição do joelho não muda seu comprimento, e a versão sentada serve só para poupar a coluna. O tendão engrossa porque fibras musculares migram para ele e se transformam em colágeno.",
+    "Com o joelho fletido o gastrocnêmio fica alongado, em insuficiência passiva, o que aumenta a sua força. O tendão é conjuntivo frouxo, rico em fibras elásticas e adipócitos, o que explica o aumento rápido da espessura.",
+    "O gastrocnêmio cruza joelho e tornozelo e fica encurtado com o joelho fletido. O tendão engrossou porque é cartilagem hialina, que cresce pela divisão de condrócitos dentro de lacunas na matriz."
+   ],
+   "correta": 0,
+   "resposta": "As duas cabeças do gastrocnêmio nascem nos côndilos do fêmur e se inserem, pelo tendão do calcâneo, na tuberosidade do calcâneo: cruzam o joelho (ajudam a fletir) e o tornozelo (flexão plantar). Com o joelho fletido e o tornozelo em flexão plantar, o gastrocnêmio fica encurtado nas duas pontas e perde capacidade de gerar força (insuficiência ativa); o sóleo, que nasce na tíbia e na fíbula e só cruza o tornozelo, passa a fazer a maior parte do trabalho. Por isso o estudo, que subia com os joelhos estendidos, carregou bem o gastrocnêmio. O tendão é tecido conjuntivo denso modelado: feixes paralelos de colágeno tipo I, produzidos pelos fibroblastos (tenócitos) alinhados entre eles, o que resiste à tração numa direção. O estudo mostrou o tendão mais espesso, mas não mediu o que aumentou (colágeno, outros componentes da matriz ou água). B troca sóleo por gastrocnêmio, inverte a insuficiência e descreve o conjuntivo denso não modelado (como o da derme), feito para tração em várias direções. C erra a anatomia (o gastrocnêmio é biarticular) e inventa uma transformação de fibra muscular em tendão. D inverte o comprimento do músculo e descreve conjuntivo frouxo. E confunde tendão com cartilagem hialina.",
+   "releia": "Tríceps sural: “Como fizeram” (posição do joelho no exercício) e o glossário (tríceps sural, tendão do calcâneo, insuficiência ativa)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Estilo ENADE · Afirmativas e leitura de resultados",
+   "banca": "ENADE · Leitura crítica de estudos",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-19-triceps-sural-quase-isometrico",
+    "2026-12-19-forca-velocidade-idosos",
+    "2026-12-19-sprints-hipoxia"
+   ],
+   "enunciado": "Leia as afirmativas sobre os três artigos desta edição.\nI. No ensaio do tríceps sural, a dorsiflexão em cadeia aberta aumentou dentro dos grupos EQI e excêntrico (p = 0,014 a 0,019) e não no controle; a interação grupo × tempo teve p = 0,148. Logo, o resumo pode afirmar que os dois treinos melhoraram a dorsiflexão mais que o controle.\nII. No ensaio de idosos, o 1RM aumentou de forma significativa nos dois grupos (carga leve: +3,9 kg, p = 0,001; carga pesada: +7,6 kg, p < 0,001). Mesmo assim, a carga pesada aumentou mais o 1RM, porque a diferença entre as mudanças foi de −3,7 kg (IC 95% −6,8 a −0,7).\nIII. Na meta-análise de hipóxia, o efeito de cada estudo foi calculado pela diferença entre a mudança no grupo hipóxia e a mudança no grupo em ar normal, e não pela significância de cada grupo separadamente.\nIV. No ensaio do tríceps sural, como só o grupo excêntrico aumentou de forma significativa o tempo sob tensão no teste de EQI, o excêntrico foi superior à EQI nesse desfecho, embora a comparação entre os grupos tenha dado p ≈ 0,96.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "III e IV, apenas.",
+    "I, II e III, apenas.",
+    "II, III e IV, apenas."
+   ],
+   "correta": 1,
+   "resposta": "II está correta: os dois grupos melhoraram, mas o que compara os treinos é a diferença entre as mudanças, e o intervalo de −6,8 a −0,7 kg não inclui zero, então a carga pesada rendeu mais 1RM. III está correta: a meta-análise usou o g da diferença entre as mudanças dos dois grupos, que é o jeito certo de comparar intervenções. I está errada: sem interação significativa (p = 0,148), não dá para dizer que os grupos treinados melhoraram mais que o controle; dentro de cada grupo houve mudança, mas a comparação entre grupos não confirmou. IV está errada pelo mesmo motivo: a significância dentro do grupo excêntrico não mostra superioridade, e a comparação direta (p ≈ 0,96) não achou diferença. É o erro descrito na dica da semana: a diferença entre “significativo” e “não significativo” não é, ela mesma, significativa.",
+   "releia": "A dica da semana; tríceps sural: “O que encontraram” (amplitude e teste de EQI) e a ficha (“Conferência dos dados”); idosos: “O que encontraram” (1RM); hipóxia: “Como fizeram”."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Biomecânica do tendão · Integração",
+   "banca": "Ortopedia · Biomecânica do tendão",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-19-triceps-sural-quase-isometrico",
+    "2026-12-18-menno-forca-rigidez-tendao"
+   ],
+   "enunciado": "No ensaio do tríceps sural, a espessura do tendão do calcâneo aumentou nos dois grupos treinados, mas a rigidez medida por elastografia de ondas de cisalhamento (em kPa, numa janela de 3 × 3 mm dentro do tendão) não mudou. Na meta-análise dos indicados pelo Menno, a rigidez do tendão de Aquiles ou patelar, calculada como força ÷ alongamento do tendão inteiro (N/mm), aumentou em média 24% com semanas de treino.\nTrate o tendão como uma mola: rigidez (k) = módulo de elasticidade do material (E) × área de secção transversa (A) ÷ comprimento (L).\nSe E e L não mudarem e A aumentar 8%, qual leitura é a mais adequada?",
+   "alternativas": [
+    "k não muda, porque a rigidez depende só do material; como a elastografia não mudou, a meta-análise do Menno deve ter superestimado o efeito do treino no tendão.",
+    "k sobe cerca de 8% sem mudar o material; a elastografia reflete a dureza do material num ponto, não o tendão inteiro, então os dois achados não se contradizem.",
+    "k cai cerca de 8%, porque um tendão mais grosso se alonga mais com a mesma força; isso explica por que a rigidez medida na elastografia não aumentou depois do treino.",
+    "k aumenta 8% e E também aumenta 8%, porque espessura e material sempre mudam juntos; a elastografia não detectou a mudança apenas por falta de poder estatístico.",
+    "k aumenta cerca de 16%, porque a rigidez cresce com o quadrado da área; a elastografia deveria ter mostrado o mesmo aumento de 16% se a medida fosse confiável."
+   ],
+   "correta": 1,
+   "resposta": "Pela fórmula, k é proporcional a A: com E e L constantes, 8% mais área dão cerca de 8% mais rigidez do tendão inteiro (é como juntar mais elásticos iguais lado a lado). A elastografia de ondas de cisalhamento olha uma pequena janela dentro do tendão e reflete principalmente a “dureza” do material, não o tamanho do tendão; já a rigidez da meta-análise do Menno é mecânica (força ÷ alongamento) e inclui o efeito da área. Por isso, “espessura subiu e elastografia não mudou” é compatível com rigidez mecânica maior. Os autores do ensaio também lembram que mudanças do material podem precisar de 8 a 12 semanas. A erra a fórmula (a área conta) e tira uma conclusão sobre outro estudo que os dados não permitem. C inverte a física: mais área, com o mesmo material, alonga menos com a mesma força. D afirma algo que o estudo não mostrou (E não mudou) e explica o resultado por falta de poder sem base. E erra a fórmula: k cresce de forma proporcional a A, não ao quadrado.",
+   "releia": "Tríceps sural: “Como fizeram” (elastografia), “O que os autores discutem” e as limitações. Menno, tendão: “A pergunta” e “O que encontraram”."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Biomecânica com cálculo · Relação força–velocidade",
+   "banca": "EF referência · Biomecânica (cálculo)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-19-forca-velocidade-idosos"
+   ],
+   "enunciado": "No ensaio de idosos, a relação força–velocidade do leg press foi tratada como uma reta que vai de F0 (força máxima teórica, com velocidade zero) a V0 (velocidade máxima teórica, com força zero). Nessa reta, a potência máxima é Pmax = F0 × V0 ÷ 4 e a inclinação é −F0 ÷ V0.\nUma idosa começa com F0 = 800 N e V0 = 1,60 m/s. Compare dois cenários depois de 12 semanas:\n(A) só V0 sobe, para 1,70 m/s;\n(B) só F0 sobe, para 850 N.\nQual alternativa está correta?",
+   "alternativas": [
+    "Pmax vai de 320 para 340 W só em A; em B a potência não muda, porque ganhar força sem ganhar velocidade não altera a potência máxima.",
+    "Pmax vai de 1.280 para 1.360 W nos dois cenários, e a inclinação fica igual nos dois, porque a potência máxima aumentou na mesma medida.",
+    "Pmax vai de 320 para 360 W em A e para 340 W em B, porque na fórmula a velocidade pesa o dobro da força para a potência.",
+    "Pmax vai de 320 para 340 W nos dois; a inclinação fica menos negativa em A (≈ −471) e mais negativa em B (≈ −531 N·s/m), como nas cargas leve e pesada.",
+    "Pmax vai de 320 para 340 W nos dois cenários; a inclinação fica mais negativa em A e menos negativa em B, já que V0 está no denominador."
+   ],
+   "correta": 3,
+   "resposta": "Início: 800 × 1,60 ÷ 4 = 320 W (a potência máxima acontece na metade de F0 e de V0: 400 N × 0,80 m/s = 320 W). A: 800 × 1,70 ÷ 4 = 340 W. B: 850 × 1,60 ÷ 4 = 340 W. Os dois aumentam 20 W (6,25%), porque cada um aumentou 6,25% num dos fatores. Inclinação inicial: −800 ÷ 1,60 = −500 N·s/m; A: −800 ÷ 1,70 ≈ −471 (menos negativa, perfil mais “de velocidade”); B: −850 ÷ 1,60 ≈ −531 (mais negativa, perfil mais “de força”). É o que o estudo mostrou: carga leve aumentou V0, carga pesada aumentou F0 e deixou a inclinação mais negativa, e a potência subiu parecido. Confira com os números do artigo: na carga leve, V0 subiu 0,08 ÷ 1,70 ≈ 4,7% e F0 33,9 ÷ 863,8 ≈ 3,9%, somando ≈ 8,6% de potência (o artigo informa 8,6%); na pesada, F0 subiu 82,5 ÷ 845,4 ≈ 9,8% e V0 nada, ≈ 9,7% de potência. A ignora que força também entra no produto. B esquece de dividir por 4. C erra a conta de A (800 × 1,70 ÷ 4 = 340, não 360). E inverte o efeito na inclinação.",
+   "releia": "Idosos: “A pergunta”, “O que encontraram” (velocidade e força) e o glossário (F0, V0, potência máxima, inclinação)."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Avaliação e estatística · Escore z",
+   "banca": "EF referência · Medidas e avaliação",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-19-forca-velocidade-idosos"
+   ],
+   "enunciado": "No ensaio de idosos, cada idoso foi comparado com jovens do mesmo sexo pelo escore z: z = (valor do idoso − média dos jovens) ÷ desvio-padrão dos jovens. Foi classificado com “déficit de velocidade” quem tinha zF0 − zV0 ≥ 1, isto é, a velocidade bem mais abaixo da dos jovens que a força.\nNos homens jovens: F0 relativo = 16,8 ± 2,8 N/kg; V0 = 2,28 ± 0,13 m/s.\nUm idoso tem os dois valores exatamente 15% abaixo da média dos jovens. Qual alternativa está correta?",
+   "alternativas": [
+    "zF0 ≈ −0,9 e zV0 ≈ −2,6: ele seria classificado com déficit de força, porque o escore z da força está mais perto de zero e, portanto, é o lado a ser corrigido.",
+    "zF0 = zV0 = −0,15: como a perda percentual é a mesma, ele seria classificado como neutro e excluído do treino, que só incluiu pessoas com déficit.",
+    "zF0 ≈ −0,9 e zV0 ≈ −2,6: ele seria classificado com déficit de velocidade, embora tenha perdido a mesma proporção nas duas capacidades, porque V0 varia muito menos entre os jovens.",
+    "zF0 ≈ −2,6 e zV0 ≈ −0,9: ele seria classificado com déficit de força, porque a força varia mais entre os jovens e por isso perde mais desvios-padrão.",
+    "zF0 ≈ −0,9 e zV0 ≈ −2,6: ele seria classificado com déficit de velocidade, o que prova que a perda de fibras do tipo II é a causa da queda de potência nele."
+   ],
+   "correta": 2,
+   "resposta": "F0 do idoso = 16,8 × 0,85 = 14,28 N/kg; zF0 = (14,28 − 16,8) ÷ 2,8 = −2,52 ÷ 2,8 = −0,90. V0 = 2,28 × 0,85 = 1,938 m/s; zV0 = (1,938 − 2,28) ÷ 0,13 = −0,342 ÷ 0,13 ≈ −2,63. zF0 − zV0 = −0,90 − (−2,63) = 1,73 ≥ 1: déficit de velocidade. A mesma perda de 15% vira muitos desvios-padrão na velocidade porque o desvio-padrão do V0 nos jovens é pequeno (0,13 ÷ 2,28 ≈ 6% da média) e o do F0 é grande (2,8 ÷ 16,8 ≈ 17%). É exatamente a ressalva dos autores: parte dos 74% com “déficit de velocidade” é efeito do método. A inverte a regra do estudo. B confunde a perda percentual com o escore z. D troca os valores. E vai além dos dados: perda de fibras do tipo II é um mecanismo plausível citado pelos autores, mas a classificação por escore z não prova a causa, ainda mais quando ela própria pode ser um artefato.",
+   "releia": "Idosos: “Como fizeram” (classificação), “O que os autores discutem” (a classificação depende do método) e o glossário (escore z)."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Estilo ENADE · Afirmativas e integração",
+   "banca": "ENADE · Integração de estudos",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-19-forca-velocidade-idosos",
+    "2026-12-05-falha-intensidade-idosos",
+    "2026-12-10-menno-lisa-forca-idosos"
+   ],
+   "enunciado": "Considere o ensaio do perfil força–velocidade desta edição, o artigo de treino até a falha em idosos frágeis (Edição nº 4) e o seguimento de 4 anos do ensaio LISA (indicados pelo Menno).\nI. No ensaio desta edição, a carga leve (40% do 1RM) e a pesada (80%) aumentaram a potência de forma parecida (+32,0 × +35,7 W), o que combina com a Edição nº 4, em que nenhuma faixa de carga entre 25% e 80% do 1RM foi claramente a melhor para o 1RM de idosos frágeis treinando até a falha.\nII. No ensaio desta edição, a carga leve aumentou de forma significativa tanto a força máxima teórica (F0) quanto a velocidade máxima (V0), enquanto a pesada aumentou só F0.\nIII. As adaptações seguiram a especificidade: a carga leve aumentou V0 (+0,08 m/s) e a pesada aumentou F0 (+82,5 N) e deixou a inclinação força–velocidade mais negativa.\nIV. No seguimento do ensaio LISA, um ano de treino pesado manteve a força isométrica do quadríceps por 4 anos e também evitou a queda da potência dos extensores da perna.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e IV, apenas.",
+    "II e III, apenas.",
+    "II e IV, apenas.",
+    "I, II e III, apenas.",
+    "I e III, apenas."
+   ],
+   "correta": 4,
+   "resposta": "I está correta: no ensaio desta edição a diferença de potência entre os grupos foi de −3,7 W (IC −20,6 a 13,1), e na Edição nº 4 as faixas de 25% a 80% do 1RM deram ganhos parecidos (cuidado: lá eram idosos frágeis treinando até a falha; aqui, idosos de alto funcionamento parando a série pela perda de velocidade). III está correta: V0 +0,08 m/s a favor da carga leve (IC 0,02 a 0,14), F0 −48,6 N a favor da pesada e inclinação mais negativa só na pesada. II está errada: na carga leve, F0 subiu 33,9 N sem significância (p = 0,121). IV está errada: no LISA, a força isométrica do treino pesado se manteve (149,7 → 151,5 N·m), mas a potência dos extensores, o desfecho principal, caiu igual nos três grupos (interação p = 0,39).",
+   "releia": "Idosos: “O que encontraram”. Edição nº 4: “umaLinha” e números do artigo de falha em idosos frágeis. Menno: números do seguimento do LISA."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Raciocínio fisiológico em cadeia · Sistema respiratório",
+   "banca": "Medicina · Fisiologia respiratória",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-19-sprints-hipoxia"
+   ],
+   "enunciado": "Num dos ensaios da meta-análise, jogadores de rúgbi fizeram sprints numa câmara ao nível do mar respirando ar com FiO2 de 14,6% (hipóxia normobárica). A SpO2 média durante o treino foi de 79,5%, contra 93,5% no grupo que treinou em ar normal.\nUse a equação do gás alveolar: PAO2 = FiO2 × (Patm − 47) − PaCO2 ÷ 0,8, com Patm = 760 mmHg, 47 mmHg de vapor d’água e PaCO2 = 40 mmHg.\nQual alternativa traz o valor aproximado da PAO2 na câmara e a cadeia de respostas correta?",
+   "alternativas": [
+    "PAO2 ≈ 54 mmHg; como a pressão atmosférica é normal, a saturação da hemoglobina não muda, e a queda da SpO2 para 79,5% se explica só pela acidose lática dos sprints.",
+    "PAO2 ≈ 104 mmHg; a hipóxia normobárica não altera a PO2 alveolar, só a quantidade de nitrogênio no ar, e por isso o efeito do treino seria apenas psicológico.",
+    "PAO2 ≈ 54 mmHg; a PaO2 cai para a parte íngreme da curva da hemoglobina, a SpO2 despenca no esforço e os corpos carotídeos aumentam a ventilação, o que baixa a PaCO2.",
+    "PAO2 ≈ 54 mmHg; os quimiorreceptores centrais do bulbo detectam diretamente a queda do oxigênio e reduzem a ventilação para economizar a energia gasta pelos músculos respiratórios.",
+    "PAO2 ≈ 54 mmHg; a hiperventilação que se segue aumenta a PaCO2 e causa acidose respiratória, o que desloca a curva de dissociação da hemoglobina para a esquerda."
+   ],
+   "correta": 2,
+   "resposta": "Na câmara: 0,146 × (760 − 47) = 0,146 × 713 ≈ 104,1; 104,1 − 40 ÷ 0,8 = 104,1 − 50 ≈ 54 mmHg. Em ar normal: 0,209 × 713 ≈ 149 − 50 ≈ 99 mmHg. Com a PO2 arterial perto de 50 a 55 mmHg, a hemoglobina sai do platô e entra na parte íngreme da curva em S, onde pequenas quedas de PO2 baixam muito a saturação; no esforço, a acidose, o CO2 e o calor deslocam a curva para a direita (efeito Bohr) e a SpO2 cai ainda mais, como os 79,5% do estudo. A queda da PaO2 (abaixo de cerca de 60 mmHg) é detectada pelos quimiorreceptores periféricos (corpos carotídeos e aórticos), que aumentam a ventilação; a hiperventilação baixa a PaCO2, o que tende a causar alcalose respiratória e ajuda a subir um pouco a PAO2. A erra: a PO2 inspirada caiu porque a FiO2 caiu, mesmo com a pressão normal. B calcula sem descontar o CO2 (104 é a PO2 inspirada umidificada, não a alveolar) e erra a física. D: os quimiorreceptores centrais respondem ao CO2/H+ do líquor, não ao O2, e a resposta à hipoxemia é aumentar a ventilação. E inverte: hiperventilar baixa a PaCO2 (alcalose, desvio para a esquerda).",
+   "releia": "Hipóxia: “A pergunta” e o glossário (hipóxia normobárica, FiO₂, SpO₂, quimiorreceptores periféricos); “O que encontraram” (SpO₂ durante o treino)."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Cálculo de dose · Leitura de meta-regressão",
+   "banca": "EF referência · Fisiologia do exercício (cálculo)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-19-sprints-hipoxia"
+   ],
+   "enunciado": "A meta-análise calculou a dose de hipóxia “estruturada pelo treino” como (tempo total de sprint em horas) × (altitude simulada em km).\nUm preparador planeja 4 séries de 5 sprints de 8 s, 2 vezes por semana durante 6 semanas, a 3.200 m simulados. No próximo ciclo ele quer dobrar essa dose, esperando dobrar o ganho na média dos sprints.\nQual alternativa traz a dose e a interpretação corretas?",
+   "alternativas": [
+    "≈ 1,71 km·h; a meta-regressão mostrou relação linear positiva com a dose, então dobrar a dose deve levar o g de 0,31 para cerca de 0,62 na média dos sprints.",
+    "≈ 1,71 km·h; o modelo sem efeito da dose foi o preferido, sem ponto ótimo estável, então não há base para esperar ganho dobrado, e hipóxia mais forte pode piorar os sprints.",
+    "≈ 102 km·h; como o modelo em curva foi o preferido, existe uma dose ótima perto de 3 km·h, e ele deveria aumentar a dose até chegar a esse ponto.",
+    "≈ 0,53 km·h; doses abaixo de 1 km·h não tiveram efeito na meta-análise, e por isso o plano atual seria inútil para a média dos sprints.",
+    "≈ 1,71 km·h; como não houve relação com a dose, a meta-análise prova que a hipóxia não tem efeito fisiológico e que todo o ganho vem de placebo."
+   ],
+   "correta": 1,
+   "resposta": "Tempo de sprint: 4 × 5 × 8 s = 160 s por sessão; 2 × 6 = 12 sessões; 160 × 12 = 1.920 s = 0,533 h. Dose: 0,533 × 3,2 km ≈ 1,71 km·h (dentro da faixa dos estudos, de cerca de 0,4 a 2,7). Na meta-análise, o modelo só com intercepto (sem efeito da dose) teve o menor AICc nos dois desfechos e continuou o preferido retirando cada estudo; a chance de uma curva com ponto ótimo foi de 10% e 35%. Além disso, os autores lembram que hipóxia mais forte reduz o trabalho mecânico dos sprints. A inventa uma relação linear que não apareceu. C usa minutos em vez de horas (1.920 s = 32 min × 3,2 ≈ 102) e inventa um ponto ótimo. D esquece de multiplicar pela altitude e cria um limiar que o estudo não mostrou. E confunde “a dose externa não explicou as diferenças entre estudos” com “a hipóxia não tem efeito”: o efeito médio foi positivo (g = 0,31), e os autores dizem que a falta de relação não prova ausência de dose–resposta fisiológica.",
+   "releia": "Hipóxia: “Como fizeram” (cálculo da dose), “O que encontraram” (dose) e “O que os autores discutem”."
+  },
+  {
+   "id": "q9",
+   "tipo": "multipla",
+   "estilo": "Medicina baseada em evidências · Interpretação",
+   "banca": "Medicina · Medicina baseada em evidências",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-19-sprints-hipoxia"
+   ],
+   "enunciado": "A meta-análise informa, para a média dos sprints: g = 0,31 (IC 95% 0,09 a 0,53); I² = 13,6%; análise bayesiana com probabilidade de benefício de 99,9%; certeza GRADE baixa (rebaixada por risco de viés e evidência indireta). Os estudos tinham de 5 a 20 pessoas por grupo, a maioria homens jovens, e quase todos testaram os atletas em cicloergômetro.\nUm treinador conclui: “Está provado, com 99,9% de certeza, que a hipóxia melhora muito o desempenho dos meus jogadores no jogo.”\nQual crítica é a mais adequada?",
+   "alternativas": [
+    "Os 99,9% são a chance de o efeito médio ser maior que zero, não de ser grande; o efeito é pequeno, a certeza é baixa e teste em bicicleta não é desempenho no jogo.",
+    "A frase está correta, porque a heterogeneidade baixa (I² = 13,6%) mostra que todos os jogadores respondem da mesma forma e que o efeito é grande em cada um deles.",
+    "A frase está errada porque as análises frequentista e bayesiana discordam: o IC de 0,09 a 0,53 mostra que o efeito médio pode ser nulo para a média dos sprints.",
+    "A frase está errada porque g = 0,31 significa que só 31% dos atletas melhoraram com a hipóxia, enquanto os outros 69% pioraram em relação ao ar normal.",
+    "A frase está correta, porque certeza GRADE baixa indica pouco risco de viés, e 20 ensaios randomizados bastam para qualquer conclusão sobre o jogo."
+   ],
+   "correta": 0,
+   "resposta": "A probabilidade bayesiana de 99,9% responde “o efeito médio é maior que zero?”; ela não diz que o efeito é grande. O g de 0,31 é pequeno, e o intervalo vai de muito pequeno (0,09) a moderado (0,53). A certeza GRADE é baixa justamente por risco de viés e por evidência indireta: o desfecho é um teste de laboratório, quase sempre em bicicleta, em homens jovens, e não o desempenho no jogo. A confunde heterogeneidade baixa entre estudos (I² diz respeito aos efeitos médios dos estudos) com resposta igual em cada pessoa. C erra: as duas análises concordam (0,31 e 0,32) e o IC de 0,09 a 0,53 não inclui zero. D confunde o g (diferença em desvios-padrão) com a proporção de pessoas que melhoraram. E inverte o significado do GRADE: certeza baixa quer dizer que o efeito verdadeiro pode ser bem diferente do estimado.",
+   "releia": "Hipóxia: a ficha (“Certeza da evidência” e “Pontos de atenção”), “O que encontraram” e o glossário (probabilidade de benefício, intervalo de credibilidade)."
+  },
+  {
+   "id": "q10",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Caso de prescrição",
+   "banca": "ENADE · Discursiva (prescrição para atletas)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-19-sprints-hipoxia"
+   ],
+   "enunciado": "Você é consultor de performance de um time adulto de futsal (12 atletas). O clube ganhou um gerador que entrega, por uma máscara, ar com menos oxigênio (FiO2 ajustável). O técnico quer usar o equipamento “no máximo” nos sprints durante as 4 semanas antes de uma competição. Um atleta pergunta se a máscara de “treino de altitude” que ele comprou, que só dificulta a entrada do ar, daria o mesmo resultado.\nCom base na meta-análise desta edição, proponha como usar o equipamento (altitude, estrutura dos sprints, frequência, o que monitorar), responda ao atleta e diga o que você não pode prometer ao técnico.",
+   "resposta": "Padrão de resposta (a resposta completa contém):\n1. Base: o treino de sprints repetidos continua sendo o principal; a hipóxia acrescenta um ganho pequeno (g = 0,31 na média dos sprints e 0,24 no melhor sprint).\n2. Altitude: moderada, por volta de 2.000 a 3.000 m simulados (FiO2 perto de 14,5% a 16%); a maioria dos estudos usou 3.000 a 3.500 m. Não usar “o máximo”: acima de cerca de 4.000 m os sprints pioram, e a meta-análise não achou relação entre mais dose e mais ganho.\n3. Estrutura parecida com a dos estudos: sprints de 5 a 10 s, pausas curtas (cerca de 20 a 45 s, no máximo 60 s), 3 a 6 min entre séries, 2 a 4 séries de 5 a 10 sprints, 2 a 3 sessões por semana; 4 semanas cabem na faixa estudada (2 a 7 semanas). Preferir sprints correndo, mais próximos do futsal.\n4. Monitorar: SpO2 com oxímetro durante a sessão, tempo ou velocidade de cada sprint, percepção de esforço; reduzir a hipóxia ou aumentar a pausa se a qualidade dos sprints cair muito; testar a capacidade de sprints repetidos antes e depois.\n5. Ao atleta: os estudos usaram ar com menos oxigênio (FiO2 menor). Uma máscara que só restringe a entrada do ar é uma carga nos músculos inspiratórios, não reduz a FiO2 do mesmo modo e não foi testada nesses estudos.\n6. Não posso prometer: melhora no jogo (o desfecho foi teste de laboratório, quase sempre em bicicleta); ganho grande ou igual para todos (efeito pequeno, estudos de 5 a 20 por grupo, certeza moderada a baixa); efeito no melhor sprint (no limite da significância); um “ponto ótimo” de dose.",
+   "releia": "Hipóxia: “A pergunta”, “O que encontraram”, “O que os autores discutem” e a aplicação prática."
+  },
+  {
+   "id": "q11",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Prescrição para idosos",
+   "banca": "Fisioterapia · Discursiva (envelhecimento e potência)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-19-forca-velocidade-idosos",
+    "2026-12-05-falha-intensidade-idosos"
+   ],
+   "enunciado": "Uma senhora de 72 anos, ativa e sem doenças que limitem o exercício, nunca fez musculação e quer “ficar mais ágil para levantar da cadeira, subir escada e não cair”. Ela diz que não gosta de cargas pesadas. Você tem um leg press e um sensor que mede a velocidade de cada repetição.\nUsando o ensaio do perfil força–velocidade desta edição e o artigo de treino até a falha em idosos frágeis (Edição nº 4), monte um plano de 12 semanas para os membros inferiores, justifique a carga e a forma de execução, diga como vai acompanhar a evolução e o que esses estudos não permitem afirmar.",
+   "resposta": "Padrão de resposta (a resposta completa contém):\n1. Carga: começar leve a moderada (cerca de 40% do 1RM) é defensável: no ensaio, carga leve e pesada aumentaram a potência igual (+32 × +36 W), e os autores sugerem escolher pela preferência e pela capacidade da pessoa (45% dos participantes preferiam carga leve). Na Edição nº 4, cargas de 25% a 80% do 1RM deram ganhos parecidos de 1RM em idosos frágeis. Pode-se incluir, mais adiante, algumas séries mais pesadas, porque a carga pesada aumentou mais F0 e o 1RM (+7,6 × +3,9 kg).\n2. Execução: 2 primeiras semanas em ritmo controlado para aprender a técnica; depois, fase de empurrar o mais rápido possível e voltar em cerca de 3 s; 2 a 3 séries; encerrar a série quando a velocidade cair cerca de 10% em relação à repetição mais rápida (não precisa ir até a falha); 2 sessões por semana em dias não seguidos, com aquecimento.\n3. Progressão: refazer o 1RM ou o perfil força–velocidade na 6ª semana e ajustar a carga; esperar ganhos maiores no início.\n4. Acompanhamento: velocidade média das repetições e, se possível, F0, V0 e potência; testes simples no início, na 6ª e na 12ª semana: levantar e sentar 5 vezes e em 30 s, caminhada de 10 m o mais rápido possível, <i>timed up and go</i>, subida de escada; registrar dor e adesão.\n5. O que não posso afirmar: que carga leve é superior (foi igual); que a melhora nos testes reduz quedas (quedas não foram medidas); que vale para idosos frágeis ou com déficit de força (o ensaio só tinha idosos de alto funcionamento com déficit de velocidade; a Edição nº 4 usou treino até a falha em frágeis); que todo o ganho vem do treino (não houve grupo sem treino); que a escada vai melhorar (a potência na subida de escada não mudou de forma significativa); e que todos respondem igual (a variação entre pessoas foi maior que a média do ganho de potência).",
+   "releia": "Idosos: “Como fizeram”, “O que encontraram”, “O que os autores discutem” e as limitações. Edição nº 4: aplicação prática do artigo de falha em idosos frágeis."
+  },
+  {
+   "id": "q12",
+   "tipo": "multipla",
+   "estilo": "Cinesiologia clínica · Escolha de método",
+   "banca": "Fisioterapia · Cinesiologia e prescrição de exercício",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-19-triceps-sural-quase-isometrico",
+    "2026-12-12-geometria-fasciculos"
+   ],
+   "enunciado": "Uma fisioterapeuta lê o ensaio do tríceps sural desta edição e a meta-análise de geometria dos fascículos (Edição nº 5). Ela precisa escolher entre a descida lenta (excêntrico) e a sustentação até ceder (EQI) para um corredor saudável, sem lesão, que reclama de muita dor tardia na panturrilha depois do treino de força.\nQual conclusão está mais bem apoiada pelos dois estudos?",
+   "alternativas": [
+    "O excêntrico deve ser preferido, porque contrações excêntricas alongam mais o fascículo que as concêntricas e as isométricas, como a meta-análise de fascículos demonstrou.",
+    "A EQI deve ser preferida porque aumentou mais a força isométrica, como previa a hipótese dos autores, enquanto o excêntrico aumentou mais a força excêntrica.",
+    "Nenhum dos dois deve ser usado, porque o fascículo do gastrocnêmio lateral também aumentou no grupo controle, o que mostra que o treino não teve efeito real.",
+    "Com carga e tempo sob tensão iguais, as adaptações foram parecidas, e na meta-análise o tipo de contração não mudou o fascículo; a EQI pode ser escolhida pela dor um pouco menor.",
+    "A EQI deve ser preferida porque cortou a dor tardia pela metade, um efeito clinicamente grande, e já foi testada com sucesso em pessoas com tendinopatia de Aquiles."
+   ],
+   "correta": 3,
+   "resposta": "No ensaio, EQI e excêntrico aumentaram o comprimento dos fascículos, a espessura dos gastrocnêmios e do tendão e as três forças, sem diferença entre si (p = 0,227 a 0,976), e a dor tardia foi um pouco menor na EQI (1,29 × 1,69 em 10). Na meta-análise da Edição nº 5, o tipo de contração não mudou o comprimento do fascículo (concêntrico 0,47; excêntrico 0,33). As duas fontes apontam que a dose (carga e tempo sob tensão) pesa mais que o tipo de contração, e a dor pode desempatar. A inverte o achado da meta-análise. B repete a hipótese dos autores, que não se confirmou: as três forças subiram igual nos dois grupos. C exagera: o fascículo do lateral subiu pouco no controle (p = 0,048), mas os grupos treinados tiveram aumentos maiores (η² 0,71 a 0,76 contra 0,24) e a interação grupo × tempo foi significativa para a maior parte das medidas de arquitetura; isso pede cautela com as medidas, não anula o treino. E exagera a diferença (0,4 ponto, não metade) e afirma um teste em tendinopatia que não foi feito.",
+   "releia": "Tríceps sural: “O que encontraram” e “O que os autores discutem”. Fascículos (Edição nº 5): “O que encontraram” (tipo de contração)."
+  }
+ ]
+}
