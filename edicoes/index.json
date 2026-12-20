@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19",
+ "atualizado": "2026-12-20",
  "edicoes": [
   {
    "id": "2026-12-19",
@@ -303,6 +303,31 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-20-menno",
+   "numero": null,
+   "data": "2026-12-20",
+   "titulo": "Indicados pelo Menno · 20 dez 2026",
+   "chamada": "Obeso com exames normais é mesmo saudável? 20 anos de coorte grega sobre obesidade e risco cardiovascular",
+   "dica": "",
+   "questoes": 6,
+   "artigos": [
+    {
+     "id": "2026-12-20-menno-obesidade-metabolicamente-saudavel",
+     "area": "fisiologia",
+     "titulo": "Obesidade metabolicamente saudável está associada de forma independente à incidência de doença cardiovascular em 20 anos: resultados da coorte ATTICA (2002–2022)",
+     "umaLinha": "Em 20 anos de acompanhamento de 1.988 adultos gregos sem doença cardiovascular no início, quem tinha obesidade com exames normais (pressão, triglicerídeos, HDL e glicemia) teve 37,1% de eventos cardiovasculares, contra 21,3% de quem não tinha obesidade e tinha exames normais; com todos os ajustes, o risco ficou 39% maior (HR 1,39). O grupo com obesidade e exames alterados foi o pior (61,1%; HR 1,85).",
+     "nota": "Baixa a moderada (coorte longa e bem amostrada, mas observacional, com 29% de perda, só 124 pessoas no grupo de obesos saudáveis e números inconsistentes na tabela principal)",
+     "nivel": 1,
+     "minutos": 11,
+     "revista": "International Journal of Obesity",
+     "ano": 2026,
+     "doi": "10.1038/s41366-026-02056-9",
+     "tipo": "Coorte prospectiva de base populacional (1.988 adultos da Grécia acompanhados por 20 anos)",
+     "post": "https://www.instagram.com/p/DhInHg_jdKj/"
+    }
+   ]
+  },
   {
    "id": "2026-12-18-menno",
    "numero": null,

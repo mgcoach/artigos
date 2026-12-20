@@ -2,8 +2,24 @@
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
  "ultimoLoteAntigos": "2026-12-18",
- "ultimaVerificacao": "2026-12-18T19:25",
+ "ultimaVerificacao": "2026-12-20T09:55",
  "posts": [
+  {
+   "post": "https://www.instagram.com/reel/DhJCjTigIX7/",
+   "data": "2026-12-19",
+   "tema": "Vídeo: percentual de gordura masculino que as mulheres consideram ideal",
+   "status": "sem-artigo",
+   "motivo": "trecho de vídeo; a legenda não cita um estudo específico"
+  },
+  {
+   "post": "https://www.instagram.com/p/DhInHg_jdKj/",
+   "data": "2026-12-19",
+   "tema": "Obesidade metabolicamente saudável e risco cardiovascular em 20 anos (coorte ATTICA)",
+   "status": "publicado",
+   "doi": "10.1038/s41366-026-02056-9",
+   "pmid": "42000928",
+   "lote": "2026-12-20-menno"
+  },
   {
    "post": "https://www.instagram.com/reel/DhGB1RAxABl/",
    "data": "2026-12-18",

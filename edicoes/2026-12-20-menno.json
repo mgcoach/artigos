@@ -1,0 +1,323 @@
+{
+ "id": "2026-12-20-menno",
+ "tipo": "menno",
+ "data": "2026-12-20",
+ "titulo": "Indicados pelo Menno · 20 dez 2026",
+ "chamada": "Obeso com exames normais é mesmo saudável? 20 anos de coorte grega sobre obesidade e risco cardiovascular",
+ "artigos": [
+  {
+   "id": "2026-12-20-menno-obesidade-metabolicamente-saudavel",
+   "area": "fisiologia",
+   "titulo": "Obesidade metabolicamente saudável está associada de forma independente à incidência de doença cardiovascular em 20 anos: resultados da coorte ATTICA (2002–2022)",
+   "original": "Metabolically healthy obesity is independently associated with 20-year incidence of cardiovascular disease: findings from the ATTICA cohort study (2002–2022)",
+   "autores": "Filippatos TD, Katrapas P, Tsiampalis T, Chrysohoou C, Barkas F, Liberopoulos E, Sfikakis PP, Tsioufis C, Pitsavos C, Panagiotakos D; ATTICA study group",
+   "revista": "International Journal of Obesity",
+   "ano": 2026,
+   "ref": "50(6): 1251–1257",
+   "doi": "10.1038/s41366-026-02056-9",
+   "pmid": "42000928",
+   "pmc": "PMC13286986",
+   "acesso": "Texto completo grátis no PubMed Central (as tabelas suplementares não estavam no texto disponível)",
+   "tipo": "Coorte prospectiva de base populacional (1.988 adultos da Grécia acompanhados por 20 anos)",
+   "minutos": 11,
+   "nota": "Baixa a moderada (coorte longa e bem amostrada, mas observacional, com 29% de perda, só 124 pessoas no grupo de obesos saudáveis e números inconsistentes na tabela principal)",
+   "nivel": 1,
+   "umaLinha": "Em 20 anos de acompanhamento de 1.988 adultos gregos sem doença cardiovascular no início, quem tinha obesidade com exames normais (pressão, triglicerídeos, HDL e glicemia) teve 37,1% de eventos cardiovasculares, contra 21,3% de quem não tinha obesidade e tinha exames normais; com todos os ajustes, o risco ficou 39% maior (HR 1,39). O grupo com obesidade e exames alterados foi o pior (61,1%; HR 1,85).",
+   "porque": "No post, o Menno Henselmans usou este estudo (junto com uma revisão que propõe trocar “obesidade metabolicamente saudável” por obesidade pré-clínica e clínica) para dizer que exames normais não tornam o excesso de gordura inofensivo e que a ideia de saúde em qualquer tamanho não se sustenta na medicina, sem que isso seja motivo para humilhar ninguém. Vale ler porque é a pergunta que seus alunos com obesidade vão fazer (“meus exames estão bons, preciso mesmo emagrecer?”), porque usa quase tudo o que você estudou de hemodinâmica e lipídios e porque é um ótimo treino de leitura crítica: a conclusão é plausível, mas a tabela principal tem números que não fecham.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Coorte prospectiva de base populacional (estudo ATTICA), na região de Ática, na Grécia, de 2002 a 2022, com reavaliações em 5, 10 e 20 anos e contato anual para registrar eventos e mortes. É observacional: mostra associação, não causa."
+    ],
+    [
+     "Amostra",
+     "✓ 3.042 adultos sorteados de forma estratificada por idade, sexo e região, de acordo com o censo grego de 2001 (75% dos convidados aceitaram), todos sem doença cardiovascular, câncer ou doença inflamatória crônica no início. Entraram na análise 1.988, com dados completos."
+    ],
+    [
+     "Perdas",
+     "⚠ 873 pessoas (29%) não foram localizadas ou recusaram a reavaliação de 20 anos, e outras 181 saíram por falta de dados. ✓ Os autores compararam quem ficou e quem saiu: sem diferença de IMC, hipertensão, colesterol ou triglicerídeos no início. ⚠ Algumas das pessoas não localizadas podem ter morrido."
+    ],
+    [
+     "Exposição",
+     "Classificação feita só no início: obesidade por IMC ≥ 30 kg/m²; “metabolicamente saudável” = nenhuma destas alterações nem remédio para elas: pressão ≥ 140/90 mmHg, triglicerídeos > 150 mg/dL, HDL < 40 mg/dL (homens) ou < 50 mg/dL (mulheres) e glicemia de jejum > 100 mg/dL. A cintura ficou de fora de propósito. ⚠ Ninguém foi reclassificado ao longo dos 20 anos."
+    ],
+    [
+     "Desfecho",
+     "Primeiro evento cardiovascular fatal ou não fatal pelos códigos da CID (infarto, angina, outras isquemias, revascularização, insuficiência cardíaca, arritmias crônicas, AVC). ⚠ O texto lista também o surgimento de hipertensão, colesterol alto e diabetes entre as informações coletadas, e a contagem traz 214 “outros eventos”, então a definição exata do desfecho composto não fica totalmente clara."
+    ],
+    [
+     "Estatística",
+     "✓ Regressão de Cox com 4 modelos de ajuste progressivo (idade e sexo; + fumo e dieta mediterrânea; + LDL, proteína C-reativa e pressão sistólica; + HOMA-IR) e análise de sensibilidade com a idade como escala de tempo. ⚠ Não relatam teste da proporcionalidade dos riscos nem cálculo amostral. ⚠ Os modelos 3 e 4 ajustam para variáveis que fazem parte do caminho entre a exposição e o desfecho (pressão, resistência à insulina)."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ Num modelo de Cox, o HR fica no meio do intervalo em escala logarítmica (é a média geométrica dos limites). Isso confere no modelo 1, mas não em alguns do modelo 3 e 4: para os obesos saudáveis, HR 1,39 com IC 1,06–3,42, cujo meio seria 1,90 (conta minha). Também há erro de digitação na Tabela 1 (pressão diastólica “6” no grupo sem obesidade e saudável) e trocas de rótulo na nota da Tabela 2."
+    ],
+    [
+     "Registro prévio",
+     "Não se aplica da mesma forma que num ensaio; o artigo não cita protocolo de análise registrado antes."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflitos de interesse no texto disponível no PubMed Central; o PubMed classifica o estudo como apoiado por fonte não governamental dos EUA. Confira no site da revista."
+    ],
+    [
+     "Revista",
+     "International Journal of Obesity, revista do grupo Nature, tradicional na área de obesidade."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "21,3% · 37,1% · 41,6% · 61,1%",
+     "l": "eventos cardiovasculares em 20 anos: sem obesidade e saudável · obeso saudável · sem obesidade e não saudável · obeso não saudável"
+    },
+    {
+     "v": "HR 1,39 (1,06–3,42)",
+     "l": "obeso com exames normais × sem obesidade com exames normais, com todos os ajustes (modelo 4); o intervalo não confere com o HR"
+    },
+    {
+     "v": "HR 1,85 (1,02–3,58)",
+     "l": "obeso com exames alterados × sem obesidade com exames normais, modelo 4"
+    },
+    {
+     "v": "2,63 → 1,14",
+     "l": "HR de quem tinha exames alterados sem obesidade, do modelo só com idade e sexo ao modelo completo; deixou de ser significativo"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Nem toda pessoa com obesidade tem pressão alta, triglicerídeos altos, HDL baixo ou glicemia alterada. Para quem tem IMC alto e exames normais, criou-se o termo <b>obesidade metabolicamente saudável</b> (MHO, do inglês <i>metabolically healthy obesity</i>). A dúvida é se esse grupo tem de fato risco cardiovascular parecido com o de quem não tem obesidade, ou se o risco só ainda não apareceu nos exames.",
+      "Os autores quiseram saber, numa coorte acompanhada por 20 anos, como a combinação de obesidade e estado metabólico se relaciona com o surgimento de doença cardiovascular, e se a obesidade metabolicamente saudável tem associação própria com o risco, independente de outros fatores."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Em 2001–2002, sortearam adultos da região de Ática (78% na capital e em áreas urbanas), seguindo a distribuição de idade, sexo e região do censo. Um médico examinou cada participante; mediram peso, altura, cintura, pressão e colheram sangue em jejum de 12 h (colesterol total, HDL, triglicerídeos, LDL pela fórmula de Friedewald, glicemia, insulina para o HOMA-IR e proteína C-reativa). A dieta foi avaliada por um escore de dieta mediterrânea (0 a 55).",
+      "Dividiram as pessoas em 4 grupos pelo IMC (abaixo de 30 ou 30 ou mais) e pelo estado metabólico (nenhuma alteração de pressão, triglicerídeos, HDL e glicemia, e nenhum remédio para elas = saudável): <b>sem obesidade e saudável</b> (MHWO, o grupo de referência), <b>obeso saudável</b> (MHO), <b>sem obesidade e não saudável</b> (MUWO) e <b>obeso não saudável</b> (MUO). A cintura não entrou, porque os autores queriam separar o estado metabólico da distribuição da gordura.",
+      "Acompanharam todos por 20 anos, registrando o primeiro evento cardiovascular, fatal ou não. Usaram a <b>regressão de Cox</b>, que compara a velocidade com que os eventos aparecem em cada grupo (a razão de riscos, HR), com ajustes cada vez maiores: idade e sexo; depois fumo e dieta; depois LDL, proteína C-reativa e pressão sistólica; por fim o HOMA-IR, um índice de resistência à insulina calculado a partir da glicemia e da insulina de jejum."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Os grupos no início:</b> 744 pessoas sem obesidade e saudáveis (38%), 873 sem obesidade e não saudáveis (44%), 124 obesas saudáveis (6%) e 247 obesas não saudáveis (12%). Os obesos saudáveis tinham IMC médio de 33,6, cintura de 108 cm, pressão sistólica média de 129 mmHg e proteína C-reativa mais que o dobro da do grupo de referência (3,6 × 1,6), além de menor adesão à dieta mediterrânea; eram também mais velhos que o grupo de referência (46 × 40 anos).",
+      "<b>Eventos:</b> em 20 anos, 718 pessoas (36,1%) tiveram um evento cardiovascular: 478 coronarianos, 26 AVC e 214 outros. A proporção foi de 21,3% no grupo de referência, 37,1% nos obesos saudáveis, 41,6% nos não obesos não saudáveis e 61,1% nos obesos não saudáveis. Das 206 mortes registradas, 96 foram cardiovasculares.",
+      "<b>Modelos de Cox:</b> com ajuste só para idade e sexo, o HR foi de 2,18 nos obesos saudáveis, 2,63 nos não obesos não saudáveis e 5,81 nos obesos não saudáveis. Com todos os ajustes, ficou em 1,39 (IC 95% 1,06–3,42) nos obesos saudáveis e 1,85 (1,02–3,58) nos obesos não saudáveis. Já o grupo sem obesidade e não saudável perdeu a significância a partir do segundo modelo (1,35; 0,96–1,88) e terminou em 1,14. A análise com a idade como escala de tempo deu resultados parecidos."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para os autores, o resultado mostra que a obesidade carrega risco próprio mesmo quando os exames clássicos estão normais. Eles sugerem que a <b>qualidade</b> do tecido adiposo pesa mais que a quantidade: quando ele cresce de forma desorganizada, fica com pouco oxigênio, inflamado, com mitocôndrias funcionando mal e liberando adipocinas alteradas; no corpo todo, isso favorece inflamação, trombose, disfunção do endotélio e resistência à insulina. Gordura fora do lugar (no fígado, em volta do coração) também contribuiria.",
+      "A proteína C-reativa mais alta nos dois grupos com obesidade é coerente com essa explicação. Já a perda de significância do grupo sem obesidade e não saudável foi interpretada como sinal de que o risco aparente se devia a outros fatores (confundimento), e não a um efeito próprio das alterações metabólicas.",
+      "Os próprios autores reconhecem limites: classificação só no início, perdas de quase 30% e a possibilidade de que os obesos saudáveis, mais jovens, simplesmente ainda não tivessem desenvolvido as alterações. Muitos deles passam para o grupo não saudável com o tempo, e isso não foi analisado."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Na coorte ATTICA, ter obesidade com exames normais se associou a mais eventos cardiovasculares em 20 anos do que não ter obesidade e ter exames normais, mesmo com vários ajustes; obesidade com exames alterados foi a pior combinação. O estudo reforça a ideia de que exames normais hoje não garantem risco baixo amanhã, mas é observacional, tem poucos obesos saudáveis e números da tabela principal que precisariam ser conferidos pelos autores."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Estudo observacional: mostra associação, não prova que a obesidade cause os eventos; sobra confundimento possível (atividade física e aptidão cardiorrespiratória não entraram nos ajustes).",
+    "Só 124 pessoas no grupo de obesos saudáveis (cerca de 46 eventos), o que deixa o intervalo de confiança largo.",
+    "Classificação feita apenas no início: quem era obeso saudável e passou a ter exames alterados continuou contando como saudável.",
+    "Perda de 29% dos participantes na reavaliação de 20 anos, e alguns dos não localizados podem ter morrido.",
+    "Obesidade definida pelo IMC, que não separa gordura de massa magra; a cintura foi deixada de fora de propósito.",
+    "Números que não fecham: o HR de 1,39 não fica no meio do seu intervalo (1,06–3,42), há erro de digitação na Tabela 1 e a definição do desfecho composto é pouco clara.",
+    "Os modelos 3 e 4 ajustam para pressão e resistência à insulina, que estão no caminho entre o estado metabólico e o desfecho; isso pode apagar parte do efeito que se quer medir.",
+    "Não consegui ler as declarações de financiamento e de conflitos de interesse."
+   ],
+   "aplicacao": [
+    "Quando um aluno com obesidade disser que os exames estão ótimos, a resposta honesta é: ótimo, isso é bom, mas não zera o risco; neste estudo, o grupo com obesidade e exames normais teve quase o dobro de eventos (37,1% × 21,3%) em 20 anos.",
+    "Não use só o IMC: meça a cintura, acompanhe a composição corporal e a pressão. Em alunos musculosos, IMC acima de 30 pode não significar excesso de gordura, e o estudo não serve para eles.",
+    "Os exames são uma foto do momento: repita-os ao longo do tempo, porque muita gente passa de “saudável” para “não saudável” com os anos.",
+    "Para o planejamento, o recado é perder gordura de forma sustentável e preservar a massa livre de gordura com treino de força, além de melhorar a aptidão cardiorrespiratória. Decisões sobre remédio ficam com o médico.",
+    "Comunicação importa: o próprio Menno ressalta que informar sobre o risco não é envergonhar o aluno. Fale de saúde e de hábitos, não de aparência."
+   ],
+   "glossario": [
+    [
+     "Obesidade metabolicamente saudável (MHO)",
+     "IMC ≥ 30 kg/m² sem alteração de pressão, triglicerídeos, HDL e glicemia, e sem remédio para elas (pelos critérios deste estudo)."
+    ],
+    [
+     "MHWO, MUWO, MUO",
+     "Sem obesidade e saudável (referência), sem obesidade e não saudável, obesidade não saudável."
+    ],
+    [
+     "Coorte prospectiva",
+     "Estudo que mede as pessoas no início e as acompanha no tempo para ver quem desenvolve o desfecho."
+    ],
+    [
+     "Regressão de Cox",
+     "Modelo que compara a velocidade de surgimento de eventos entre grupos ao longo do tempo, levando em conta quanto tempo cada pessoa foi acompanhada."
+    ],
+    [
+     "Hazard ratio (HR)",
+     "Razão de riscos instantâneos: HR 1,39 = eventos surgindo, em média, 39% mais rápido do que no grupo de referência, nas condições do modelo."
+    ],
+    [
+     "Média geométrica",
+     "Raiz quadrada do produto de dois números. Num modelo de Cox, o HR deve ficar perto da média geométrica dos limites do IC 95%."
+    ],
+    [
+     "Confundimento",
+     "Quando um terceiro fator (idade, fumo) se liga à exposição e ao desfecho e cria ou esconde uma associação."
+    ],
+    [
+     "Sobreajuste (ajuste por mediador)",
+     "Ajustar para uma variável que está no caminho entre a exposição e o desfecho, o que tira do resultado parte do efeito real."
+    ],
+    [
+     "HOMA-IR",
+     "Índice de resistência à insulina calculado com a glicemia e a insulina de jejum; quanto maior, mais resistência."
+    ],
+    [
+     "Proteína C-reativa (PCR)",
+     "Proteína produzida pelo fígado que sobe na inflamação; usada como marcador de inflamação de baixo grau."
+    ],
+    [
+     "Fórmula de Friedewald",
+     "Estima o LDL: colesterol total − HDL − triglicerídeos/5 (em mg/dL)."
+    ],
+    [
+     "Endotélio",
+     "Camada única de células achatadas (epitélio simples pavimentoso) que reveste por dentro os vasos, na túnica íntima."
+    ]
+   ],
+   "perguntas": [
+    "Por que o grupo de obesos saudáveis ser mais jovem pode ter diminuído, e não aumentado, a diferença de risco observada?",
+    "Se você pudesse acrescentar uma medida ao início do estudo para explicar o risco dos obesos saudáveis, qual seria e por quê?",
+    "O que muda na sua conversa com um aluno com obesidade e exames normais depois de ler este artigo?"
+   ],
+   "post": "https://www.instagram.com/p/DhInHg_jdKj/"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Caso clínico · Risco cardiovascular",
+   "banca": "Medicina · Clínica médica (risco cardiovascular)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-20-menno-obesidade-metabolicamente-saudavel"
+   ],
+   "enunciado": "Um homem de 41 anos, sedentário, 1,78 m e 100 kg (IMC ≈ 31,6 kg/m²), cintura de 106 cm, chega à consultoria com exames recentes: pressão de 132/84 mmHg, triglicerídeos de 140 mg/dL, HDL de 43 mg/dL e glicemia de jejum de 94 mg/dL, sem nenhum remédio. Ele diz: “O médico falou que sou um obeso saudável.”\nUsando os critérios e os resultados da coorte ATTICA, qual alternativa está correta?",
+   "alternativas": [
+    "Pelos critérios do estudo, ele é obeso saudável; nesse grupo, o risco ajustado de evento cardiovascular em 20 anos foi 39% maior que o de quem não tinha obesidade e tinha exames normais, então “saudável” descreve os exames de hoje, não o risco.",
+    "Pelos critérios do estudo, ele é obeso não saudável, porque a cintura de 106 cm conta como alteração metabólica; o risco dele corresponde ao do grupo com HR de 1,85 e 61,1% de eventos.",
+    "Pelos critérios do estudo, ele é obeso saudável; com todos os ajustes, o risco desse grupo ficou igual ao de quem não tinha obesidade, já que a diferença bruta desapareceu quando se ajustou para pressão e HOMA-IR.",
+    "Pelos critérios do estudo, ele é obeso não saudável, porque a pressão de 132/84 mmHg passa do ponto de corte de 130/85 mmHg usado pelos autores para definir pressão alterada.",
+    "Pelos critérios do estudo, ele é obeso saudável; como esse grupo teve menos eventos (37,1%) que o de não obesos com exames alterados (41,6%), o estudo concluiu que a obesidade sem alteração metabólica não aumenta o risco."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Os critérios do estudo para estar metabolicamente saudável eram: pressão abaixo de 140/90 mmHg, triglicerídeos até 150 mg/dL, HDL de pelo menos 40 mg/dL em homens (50 em mulheres), glicemia de jejum até 100 mg/dL e nenhum remédio para essas condições. Ele cumpre todos e tem IMC ≥ 30, então é obeso saudável (MHO). Nesse grupo, os eventos foram 37,1% contra 21,3% no grupo de referência, e o HR com todos os ajustes foi 1,39 (com a ressalva de que o intervalo publicado não confere com o HR). B erra porque os autores tiraram a cintura da definição de propósito. C erra o resultado: o excesso de risco dos obesos saudáveis permaneceu significativo nos quatro modelos; quem perdeu a significância foi o grupo sem obesidade e com exames alterados. D usa o ponto de corte da síndrome metabólica de outras definições; o estudo usou 140/90 mmHg. E compara com o grupo errado: a pergunta do estudo é obeso saudável × não obeso saudável, e a conclusão dos autores foi o contrário (risco aumentado).",
+   "releia": "Obesidade metabolicamente saudável: a ficha (“Exposição”), “Como fizeram” (os 4 grupos) e “O que encontraram” (modelos de Cox)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Interpretação de laudo · Conversão de unidades",
+   "banca": "Biomedicina · Bioquímica clínica (perfil lipídico e glicemia)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-20-menno-obesidade-metabolicamente-saudavel"
+   ],
+   "enunciado": "Use os critérios de estado metabólico da coorte ATTICA. Para converter: HDL em mmol/L × 38,67 = mg/dL; triglicerídeos em mmol/L × 88,57 = mg/dL.\n<b>Pessoa 1</b>: mulher, IMC 27; pressão 118/76 mmHg; triglicerídeos 105 mg/dL; HDL 1,19 mmol/L; glicemia 88 mg/dL; sem remédios.\n<b>Pessoa 2</b>: homem, IMC 31; pressão 124/80 mmHg em uso de losartana (anti-hipertensivo); triglicerídeos 120 mg/dL; HDL 48 mg/dL; glicemia 90 mg/dL.\n<b>Pessoa 3</b>: homem, IMC 29,5; pressão 128/82 mmHg; triglicerídeos 1,64 mmol/L; HDL 41 mg/dL; glicemia 97 mg/dL; sem remédios.\n<b>Pessoa 4</b>: mulher, IMC 34, cintura 104 cm; pressão 126/80 mmHg; triglicerídeos 130 mg/dL; HDL 55 mg/dL; glicemia 92 mg/dL; sem remédios.\nQual é a classificação correta (MHWO = sem obesidade e saudável; MUWO = sem obesidade e não saudável; MHO = obesidade saudável; MUO = obesidade não saudável)?",
+   "alternativas": [
+    "1 MHWO; 2 MHO; 3 MHWO; 4 MUO.",
+    "1 MUWO; 2 MUO; 3 MHWO; 4 MHO.",
+    "1 MUWO; 2 MHO; 3 MUWO; 4 MHO.",
+    "1 MHWO; 2 MUO; 3 MHWO; 4 MUO.",
+    "1 MUWO; 2 MUO; 3 MHO; 4 MUO."
+   ],
+   "correta": 1,
+   "resposta": "B está correta. Pessoa 1: HDL de 1,19 × 38,67 ≈ 46 mg/dL, abaixo de 50 mg/dL, o corte para mulheres; IMC 27 → MUWO. Pessoa 2: tudo dentro da faixa, mas usa anti-hipertensivo, e o estudo conta o tratamento como alteração; IMC 31 → MUO. Pessoa 3: triglicerídeos de 1,64 × 88,57 ≈ 145 mg/dL (abaixo de 150), HDL 41 (acima de 40, corte dos homens), glicemia 97 (abaixo de 100), pressão abaixo de 140/90; IMC 29,5 é menor que 30 → MHWO. Pessoa 4: HDL 55 (acima de 50), demais valores normais e IMC 34 → MHO; a cintura de 104 cm não entra na definição do estudo. A ignora o corte de HDL das mulheres e o remédio, e usa a cintura. C ignora o remédio e trata a glicemia de 97 ou os triglicerídeos de 145 como alterados. D aplica o corte masculino de HDL à mulher e usa a cintura. E arredonda o IMC 29,5 para obesidade e usa a cintura.",
+   "releia": "Obesidade metabolicamente saudável: a ficha (“Exposição”) e o glossário (MHO, MHWO, MUWO, MUO)."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Metodologia · Conferência de intervalo de confiança",
+   "banca": "EF referência · Metodologia e estatística",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-20-menno-obesidade-metabolicamente-saudavel"
+   ],
+   "enunciado": "Num modelo de Cox, o intervalo de confiança de 95% é calculado como exp(β ± 1,96·EP). Por isso o HR fica no meio do intervalo em escala logarítmica, ou seja, perto da média geométrica dos limites: HR ≈ √(inferior × superior).\nA Tabela 2 do estudo ATTICA traz:\n• Obesos saudáveis, modelo 1: HR 2,18 (1,46–3,27)\n• Obesos não saudáveis, modelo 4: HR 1,85 (1,02–3,58)\n• Obesos saudáveis, modelo 4: HR 1,39 (1,06–3,42)\nQual é a avaliação mais adequada?",
+   "alternativas": [
+    "As duas primeiras linhas conferem (√(1,46 × 3,27) ≈ 2,18 e √(1,02 × 3,58) ≈ 1,91), mas a terceira não (√(1,06 × 3,42) ≈ 1,90, longe de 1,39); há erro no HR ou nos limites, e a conclusão de risco independente dos obesos saudáveis pede confirmação dos autores.",
+    "Nenhuma linha tem problema: intervalos de HR são sempre assimétricos em torno do HR na escala comum, então a distância de 0,33 abaixo e de 2,03 acima de 1,39 é exatamente o esperado para esse modelo.",
+    "As três linhas conferem, porque o HR deve ficar perto da média aritmética dos limites: (1,06 + 3,42)/2 = 2,24 está próximo o bastante de 1,39 para um grupo pequeno como o dos obesos saudáveis.",
+    "Só a primeira linha confere; nas outras duas, o limite inferior perto de 1 indica que o HR verdadeiro também é perto de 1, e por isso os autores deveriam ter relatado esses grupos como sem diferença de risco.",
+    "A terceira linha não confere, e isso prova que o efeito dos obesos saudáveis não é significativo; como o meio do intervalo seria 1,90, o valor de p real ficaria acima de 0,05 e o grupo teria o mesmo risco do grupo de referência."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. √(1,46 × 3,27) = √4,77 ≈ 2,18 e √(1,02 × 3,58) = √3,65 ≈ 1,91, perto de 1,85; essas linhas são coerentes. √(1,06 × 3,42) = √3,63 ≈ 1,90, bem longe do 1,39 publicado. Ou o HR, ou um dos limites está errado (o mesmo acontece em outras células, como 1,14 com IC 0,95–3,27, cujo meio seria 1,76). Isso não derruba o estudo: as proporções brutas (37,1% × 21,3%) e o modelo 1 apontam na mesma direção. Mas, como o achado “independente” do modelo 4 depende justamente desse número, ele precisa ser conferido. B erra porque a assimetria na escala comum é esperada, mas o centro geométrico tem que bater, e aqui não bate. C usa a média aritmética, que não é a referência para razões. D confunde limite inferior com estimativa pontual. E vai além dos dados: um intervalo inconsistente não diz qual valor está certo, então não dá para concluir que o efeito não existe.",
+   "releia": "Obesidade metabolicamente saudável: a ficha (“Conferência dos dados”) e o glossário (média geométrica, hazard ratio)."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Estilo ENADE · Asserção-razão",
+   "banca": "ENADE · Asserção-razão (leitura crítica de estudos)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-20-menno-obesidade-metabolicamente-saudavel"
+   ],
+   "enunciado": "Na coorte ATTICA, o grupo sem obesidade e com exames alterados (MUWO) teve HR de 2,63 (2,11–3,28) ajustado só para idade e sexo, 1,35 (0,96–1,88) depois de acrescentar fumo e dieta, e 1,14 no modelo completo, que inclui pressão sistólica e HOMA-IR. Os autores interpretaram a perda de significância como sinal de que o risco aparente vinha de outros fatores.\nI. Esses resultados não permitem concluir que ter exames alterados sem obesidade seja inofensivo para o coração.\nPORQUE\nII. Já no modelo 2 o intervalo (0,96 a 1,88) é compatível tanto com nenhum efeito quanto com até 88% mais risco, e os modelos 3 e 4 ainda ajustam para pressão e resistência à insulina, que fazem parte ou estão muito perto da própria definição de estar metabolicamente alterado.\nA respeito dessas asserções, assinale a opção correta.",
+   "alternativas": [
+    "As asserções I e II são verdadeiras, e a II é uma justificativa correta da I.",
+    "As asserções I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+    "A asserção I é verdadeira, e a II é falsa.",
+    "A asserção I é falsa, e a II é verdadeira.",
+    "As asserções I e II são falsas."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. I é verdadeira: “sem diferença significativa” não é o mesmo que “provado que não há efeito”, e o próprio grupo teve 41,6% de eventos contra 21,3% no grupo de referência. II é verdadeira e explica I por dois motivos: (1) o intervalo do modelo 2 vai de 0,96 a 1,88, ou seja, os dados são compatíveis com nenhum efeito, mas também com um aumento grande de risco; (2) a pressão sistólica e o HOMA-IR (que vem da glicemia e da insulina de jejum) estão no caminho pelo qual as alterações metabólicas levariam à doença cardiovascular; ajustar para eles é um sobreajuste que tende a apagar o efeito que se quer medir. Por isso, a leitura dos autores (tudo era confundimento) é uma possibilidade, não uma conclusão segura. B erraria ao dizer que II não sustenta I. C e E erram porque II descreve corretamente os números e o conteúdo dos modelos. D erra porque I é a interpretação correta de um resultado não significativo com intervalo largo.",
+   "releia": "Obesidade metabolicamente saudável: “O que encontraram” (modelos de Cox), “O que os autores discutem” e o glossário (confundimento, sobreajuste)."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Caso tutorial · Cardiovascular, tecido adiposo e endotélio",
+   "banca": "Bahiana · Biomorfofuncional (cardiovascular e tecidos)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-20-menno-obesidade-metabolicamente-saudavel"
+   ],
+   "enunciado": "Na tutoria, o grupo discute um caso: uma mulher de 45 anos, IMC 33, com glicemia, triglicerídeos, HDL e pressão normais, teve um infarto 15 anos depois. Um colega diz que “com exames normais, o infarto não pode ter relação com a gordura”.\nCom base na discussão do estudo ATTICA e no que você estudou de tecidos e de sistema cardiovascular, qual cadeia explica melhor a relação possível?",
+   "alternativas": [
+    "O tecido adiposo, um conjuntivo especializado, cresce demais, fica com pouco oxigênio e inflamado e libera adipocinas e citocinas; a inflamação sistêmica (PCR mais alta) lesa o endotélio, epitélio simples pavimentoso da túnica íntima, favorecendo placa nas coronárias e menos fluxo ao miocárdio.",
+    "O tecido adiposo, um conjuntivo especializado, cresce demais e libera citocinas; a inflamação lesa o endotélio, epitélio estratificado pavimentoso queratinizado da túnica íntima, que perde camadas e deixa o sangue entrar na parede até formar placa nas coronárias.",
+    "O tecido adiposo, um conjuntivo especializado, cresce demais e libera citocinas; a inflamação atinge principalmente a túnica adventícia das coronárias, onde se forma a placa, que comprime a artéria por fora e reduz o fluxo ao miocárdio.",
+    "O tecido adiposo, um epitélio glandular, cresce demais e reduz a liberação de citocinas; a menor inflamação baixa a PCR, mas o peso extra aumenta a pré-carga, e a dilatação do ventrículo, e não a placa, explica o infarto nesse caso.",
+    "O tecido adiposo, um conjuntivo especializado, cresce demais e eleva o HDL; o excesso de HDL se deposita na túnica íntima das coronárias e forma placa, o que explica o infarto mesmo com o perfil lipídico dentro dos valores de referência."
+   ],
+   "correta": 0,
+   "resposta": "A está correta e segue a explicação dos autores: a expansão desorganizada do tecido adiposo (tecido conjuntivo especializado) leva a hipóxia local, inflamação, disfunção mitocondrial e liberação alterada de adipocinas; no corpo todo, isso gera inflamação de baixo grau (no estudo, PCR média de 3,6 nos obesos saudáveis contra 1,6 no grupo de referência), estado pró-trombótico e disfunção endotelial. O endotélio é um epitélio simples pavimentoso que reveste a túnica íntima; lesado, facilita a entrada de lipoproteínas e células inflamatórias e a formação da placa de ateroma, que reduz o fluxo coronariano e pode causar isquemia e infarto, mesmo com os exames clássicos de jejum normais. B erra a histologia: epitélio estratificado pavimentoso queratinizado é o da epiderme. C erra a camada: a placa de ateroma se forma na íntima, não na adventícia. D erra o tecido (não é epitélio) e inverte a inflamação. E inverte o papel do HDL, que retira colesterol dos tecidos; HDL baixo, e não alto, se associa a mais risco.",
+   "releia": "Obesidade metabolicamente saudável: “O que encontraram” (características dos grupos) e “O que os autores discutem” (qualidade do tecido adiposo); glossário (endotélio, PCR)."
+  },
+  {
+   "id": "q6",
+   "tipo": "discursiva",
+   "estilo": "Estudo de caso · Prescrição e comunicação de risco",
+   "banca": "Nutrição · Caso de composição corporal e emagrecimento (discursiva)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-20-menno-obesidade-metabolicamente-saudavel",
+    "2026-12-13-menno-massa-livre-gordura",
+    "2026-12-18-menno-reganho-remedios-obesidade"
+   ],
+   "enunciado": "Um cliente de 36 anos, 1,75 m, 98 kg, cintura de 104 cm, sedentário, mostra exames normais (pressão 126/80 mmHg, triglicerídeos 120 mg/dL, HDL 45 mg/dL, glicemia 91 mg/dL, sem remédios). Ele diz: “Li que existe obeso saudável. Meu médico ofereceu semaglutida, mas não quero perder músculo nem ficar dependente de remédio.”\nResponda:\na) Calcule o IMC dele e diga em que grupo do estudo ATTICA ele estaria. O que esse estudo permite e o que não permite afirmar sobre o risco dele? Cite pelo menos duas limitações.\nb) Por que o IMC sozinho é insuficiente para acompanhar esse cliente, e o que você mediria?\nc) Proponha as linhas gerais de um plano de 6 meses e justifique com os três artigos ligados a esta questão (ATTICA, massa livre de gordura e reganho depois dos remédios).",
+   "resposta": "Uma resposta completa deve conter:\n<b>a)</b> IMC = 98 / 1,75² = 98 / 3,0625 ≈ 32,0 kg/m². Com todos os exames normais e sem remédios, ele seria obeso metabolicamente saudável (MHO). O estudo permite dizer que, nessa coorte, esse grupo teve mais eventos cardiovasculares em 20 anos (37,1% × 21,3%) e risco ajustado maior (HR 1,39) do que quem não tinha obesidade e tinha exames normais. Não permite dizer que a gordura causou os eventos (é observacional) nem estimar o risco individual dele. Limitações possíveis: classificação só no início (muitos obesos saudáveis passam a ter exames alterados); só 124 pessoas no grupo; 29% de perdas; IMC não separa gordura de músculo; números da Tabela 2 que não conferem (HR 1,39 com IC 1,06–3,42); sobreajuste nos modelos finais.\n<b>b)</b> O IMC não distingue massa gorda de massa livre de gordura; se ele ganhar músculo e perder gordura, o IMC pode mudar pouco. A cintura de 104 cm sugere gordura abdominal, que o estudo deixou fora da definição. Medir: cintura (e, se possível, relação cintura-estatura), composição corporal pelo mesmo método ao longo do tempo (DXA, ou bioimpedância com padronização), pressão, exames repetidos periodicamente e aptidão (força e capacidade aeróbia).\n<b>c)</b> Linhas gerais: treino de força 2 a 4 vezes por semana com progressão de carga, mais atividade aeróbia; déficit calórico moderado e proteína adequada (com nutricionista), meta de perda gradual. Justificativas: ATTICA, porque exames normais hoje não garantem risco baixo e a perda de gordura é desejável; massa livre de gordura, porque estar na menor categoria se associou a 42% mais risco de morte (RR 1,42), então preservar ou ganhar massa magra durante o emagrecimento importa; reganho, porque depois de parar semaglutida ou tirzepatida o peso volta em média 0,8 kg por mês e os marcadores voltam em até cerca de 1,4 ano, mais rápido que depois de programas de dieta e exercício; se ele usar o remédio, o plano de hábitos e de treino de força precisa existir antes, durante e depois. A decisão sobre o remédio é do médico; o papel do profissional de Educação Física é o treino, o acompanhamento e a comunicação sem culpa nem vergonha.",
+   "releia": "Obesidade metabolicamente saudável: “O que encontraram” e “Limitações”; massa livre de gordura (13/12): “O que encontraram”; reganho depois dos remédios (18/12): “O que encontraram” e “Aplicação”."
+  }
+ ]
+}
