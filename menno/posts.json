@@ -2,8 +2,17 @@
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
  "ultimoLoteAntigos": "2026-12-18",
- "ultimaVerificacao": "2026-12-20T09:55",
+ "ultimaVerificacao": "2026-12-20T19:27",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/DhLMNZoCLAS/",
+   "data": "2026-12-20",
+   "tema": "Lesões no levantamento olímpico e no powerlifting (revisão sistemática de 17 relatos)",
+   "status": "publicado",
+   "doi": "10.1136/bmjsem-2023-001884",
+   "pmid": "39650568",
+   "lote": "2026-12-20-menno"
+  },
   {
    "post": "https://www.instagram.com/reel/DhJCjTigIX7/",
    "data": "2026-12-19",

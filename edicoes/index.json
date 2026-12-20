@@ -308,9 +308,9 @@
    "numero": null,
    "data": "2026-12-20",
    "titulo": "Indicados pelo Menno · 20 dez 2026",
-   "chamada": "Obeso com exames normais é mesmo saudável? 20 anos de coorte grega sobre obesidade e risco cardiovascular",
+   "chamada": "Obeso com exames normais é mesmo saudável? · Musculação machuca? Lesões no levantamento olímpico e no powerlifting",
    "dica": "",
-   "questoes": 6,
+   "questoes": 11,
    "artigos": [
     {
      "id": "2026-12-20-menno-obesidade-metabolicamente-saudavel",
@@ -325,6 +325,20 @@
      "doi": "10.1038/s41366-026-02056-9",
      "tipo": "Coorte prospectiva de base populacional (1.988 adultos da Grécia acompanhados por 20 anos)",
      "post": "https://www.instagram.com/p/DhInHg_jdKj/"
+    },
+    {
+     "id": "2026-12-20-menno-lesoes-levantamento",
+     "area": "cinesiologia",
+     "titulo": "Lesões no levantamento olímpico e no powerlifting: revisão sistemática atualizada",
+     "umaLinha": "Juntando 17 relatos com 3.062 levantadores competitivos, a revisão encontrou de 2,4 a 3,3 lesões por 1.000 horas de treino no levantamento olímpico e de 1,0 a 4,4 no powerlifting, taxas parecidas com as de outros esportes sem contato e menores que as de esportes de contato. O joelho e a lombar foram os locais mais atingidos no olímpico; a lombar, o ombro e o cotovelo, no powerlifting. A novidade foi a perda urinária, relatada por 50% das mulheres e 9,3% dos homens num dos relatos.",
+     "nota": "Baixa a moderada (a revisão foi registrada e feita em dupla, mas os estudos que ela reúne são na maioria retrospectivos ou transversais, 6 de 17 de qualidade ruim, com definições de lesão diferentes, e os dados não foram combinados)",
+     "nivel": 1,
+     "minutos": 10,
+     "revista": "BMJ Open Sport & Exercise Medicine",
+     "ano": 2024,
+     "doi": "10.1136/bmjsem-2023-001884",
+     "tipo": "Revisão sistemática atualizada, registrada no PROSPERO, sem meta-análise: 17 relatos observacionais com 3.062 levantadores competitivos",
+     "post": "https://www.instagram.com/p/DhLMNZoCLAS/"
     }
    ]
   },

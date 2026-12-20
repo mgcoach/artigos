@@ -3,7 +3,7 @@
  "tipo": "menno",
  "data": "2026-12-20",
  "titulo": "Indicados pelo Menno · 20 dez 2026",
- "chamada": "Obeso com exames normais é mesmo saudável? 20 anos de coorte grega sobre obesidade e risco cardiovascular",
+ "chamada": "Obeso com exames normais é mesmo saudável? · Musculação machuca? Lesões no levantamento olímpico e no powerlifting",
  "artigos": [
   {
    "id": "2026-12-20-menno-obesidade-metabolicamente-saudavel",
@@ -196,6 +196,199 @@
     "O que muda na sua conversa com um aluno com obesidade e exames normais depois de ler este artigo?"
    ],
    "post": "https://www.instagram.com/p/DhInHg_jdKj/"
+  },
+  {
+   "id": "2026-12-20-menno-lesoes-levantamento",
+   "area": "cinesiologia",
+   "titulo": "Lesões no levantamento olímpico e no powerlifting: revisão sistemática atualizada",
+   "original": "Injuries in weightlifting and powerlifting: an updated systematic review",
+   "autores": "Tung MJ, Lantz GA, Lopes AD, Berglund L",
+   "revista": "BMJ Open Sport & Exercise Medicine",
+   "ano": 2024,
+   "ref": "10(4): e001884",
+   "doi": "10.1136/bmjsem-2023-001884",
+   "pmid": "39650568",
+   "pmc": "PMC11624822",
+   "acesso": "Texto completo grátis no PubMed Central (os materiais suplementares, com a avaliação de qualidade estudo a estudo e as tabelas de incidência de cada relato, não estavam no texto disponível)",
+   "tipo": "Revisão sistemática atualizada, registrada no PROSPERO, sem meta-análise: 17 relatos observacionais com 3.062 levantadores competitivos",
+   "minutos": 10,
+   "nota": "Baixa a moderada (a revisão foi registrada e feita em dupla, mas os estudos que ela reúne são na maioria retrospectivos ou transversais, 6 de 17 de qualidade ruim, com definições de lesão diferentes, e os dados não foram combinados)",
+   "nivel": 1,
+   "umaLinha": "Juntando 17 relatos com 3.062 levantadores competitivos, a revisão encontrou de 2,4 a 3,3 lesões por 1.000 horas de treino no levantamento olímpico e de 1,0 a 4,4 no powerlifting, taxas parecidas com as de outros esportes sem contato e menores que as de esportes de contato. O joelho e a lombar foram os locais mais atingidos no olímpico; a lombar, o ombro e o cotovelo, no powerlifting. A novidade foi a perda urinária, relatada por 50% das mulheres e 9,3% dos homens num dos relatos.",
+   "porque": "No post, o Menno Henselmans usou esta revisão para defender que levantar peso é mais seguro que a maioria dos esportes coletivos populares (pelas contas dele, cerca de uma lesão a cada 1,6 ano para quem treina 4 horas por semana) e chamou a atenção para o risco menos falado: a perda de urina nas mulheres. Vale ler porque é a pergunta que todo pai ou aluno iniciante faz (“musculação machuca?”), porque ensina a ler incidência por hora de exposição e prevalência sem confundir as duas, e porque liga anatomia de joelho, lombar, ombro e assoalho pélvico ao tipo de carga de cada esporte.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática que atualiza uma revisão anterior (Aasa e colaboradores, com busca até 2015), seguindo o PRISMA. Reúne estudos observacionais (coortes, transversais, registros em competições); não combina os números numa meta-análise."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no PROSPERO (CRD42022382364) antes da busca; os autores dizem que a única mudança foi incluir os relatos da revisão anterior."
+    ],
+    [
+     "Busca",
+     "✓ PubMed, Embase, SPORTDiscus e Web of Science, de 2015 até 19 de fevereiro de 2024, sem restrição de idioma, mais os 9 relatos da revisão anterior e as listas de referências. ⚠ Literatura cinzenta (teses, resumos de congresso) não foi procurada, e quem depende da busca da revisão anterior herda as falhas dela."
+    ],
+    [
+     "Seleção e extração",
+     "✓ Dois revisores independentes na triagem e na extração, com um terceiro e um quarto autor para desempatar. ⚠ Os autores dos estudos originais não foram contatados."
+    ],
+    [
+     "Amostra",
+     "17 relatos (16 amostras) com 3.062 levantadores: 2.161 do levantamento olímpico e 901 do powerlifting, do nível nacional ao internacional; 2 relatos incluíam adolescentes. Ficaram de fora praticantes recreativos, CrossFit, fisiculturismo, strongman, atletas com deficiência e federações sem antidoping aleatório."
+    ],
+    [
+     "Qualidade dos estudos",
+     "Ferramenta do NIH para estudos observacionais: 5 relatos de qualidade boa, 6 regular e 6 ruim. ⚠ Quase nenhum tinha cálculo amostral, avaliador cego ou acompanhamento prospectivo. ⚠ A regra de classificação tem uma lacuna: “boa” = critério 9 mais outros 4; “regular” = 4 a 5 critérios; “ruim” = menos de 3. Um relato com exatamente 3 não tem categoria."
+    ],
+    [
+     "Definição de lesão",
+     "⚠ Mudava de estudo para estudo: qualquer problema que impediu o treino; qualquer dor; dor lombar nos últimos 7 dias; qualquer atendimento pela equipe médica; qualquer condição nova durante uma competição. Dois relatos nem definiram lesão. Isso explica parte da enorme variação dos números."
+    ],
+    [
+     "Síntese",
+     "Resultados descritos relato a relato e transformados em porcentagens; para os locais de lesão, os autores somaram as lesões dos relatos que davam os números. ⚠ Por causa da heterogeneidade, não houve meta-análise nem teste estatístico entre os dois esportes ou entre treino e competição."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ O resumo fala em 1.765 registros triados; o texto fala em 2.786 registros encontrados. ⚠ Na Tabela 1, as lesões de mão do relato de Ashikaga aparecem como “46 (,1%)”; 46 de 112 dá 41,1% (conta minha). ⚠ As taxas por 1.000 h do olímpico vêm de só 2 relatos (de 1999 e 2002). ⚠ As comparações com futebol, handebol e árbitros citadas no post não estão nesta revisão; ela compara com ginástica, atletismo, taekwondo, futebol americano e strongman, usando outros estudos."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ Dois autores da revisão (Lopes e Berglund) são coautores de 3 dos relatos incluídos, o que os próprios autores apontam como possível viés na avaliação de qualidade (feita por consenso dos 4). Não consegui ler as declarações formais de financiamento e de conflitos de interesse no texto disponível; confira no site da revista."
+    ],
+    [
+     "Revista",
+     "BMJ Open Sport & Exercise Medicine, revista de acesso aberto do grupo BMJ, ligada ao British Journal of Sports Medicine."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "2,4–3,3 · 1,0–4,4",
+     "l": "lesões por 1.000 horas de treino: levantamento olímpico (2 relatos) · powerlifting (5 relatos)"
+    },
+    {
+     "v": "10,7%–68%",
+     "l": "prevalência de lesão durante competições de levantamento olímpico (6 relatos; Tóquio 2020: 10,7%)"
+    },
+    {
+     "v": "21% · 30,8%",
+     "l": "joelho, o local mais lesionado no levantamento olímpico · lombar, o mais lesionado no powerlifting"
+    },
+    {
+     "v": "50% × 9,3%",
+     "l": "perda urinária relatada por mulheres × homens levantadores (um único relato, Skaug 2020)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "O levantamento olímpico (arranco e arremesso) e o powerlifting (agachamento, supino e levantamento terra) têm o mesmo objetivo, levantar o máximo numa repetição, mas são diferentes: no powerlifting as cargas em relação ao peso do corpo são maiores e o foco é a força máxima; no olímpico os movimentos são mais rápidos, com maior amplitude, e o foco é a potência.",
+      "As últimas revisões sobre lesões nesses esportes tinham buscado estudos só até 2015. Os autores quiseram atualizar o quadro: quantas lesões acontecem (incidência e prevalência), onde elas acontecem no corpo e quais são os fatores de risco, em atletas competitivos dos dois esportes."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Registraram o protocolo antes de começar e buscaram, em quatro bases de dados, estudos observacionais publicados de 2015 a fevereiro de 2024 com levantadores competitivos que relatassem <b>incidência</b> (lesões novas por 1.000 horas de exposição) ou <b>prevalência</b> (proporção de atletas lesionados num momento ou num período). Somaram a isso os 9 relatos da revisão anterior.",
+      "Dois revisores escolheram os estudos e extraíram os dados de forma independente. A qualidade de cada relato foi avaliada com uma ferramenta do NIH americano para coortes e estudos transversais, com 14 critérios (objetivo claro, população definida, cálculo amostral, exposição bem medida, avaliador cego, ajuste para confundidores etc.).",
+      "Como os estudos eram muito diferentes entre si (desenho, definição de lesão, período de registro, treino ou competição), os autores <b>não fizeram meta-análise</b>: descreveram cada relato e, para os locais de lesão, calcularam a porcentagem do total de lesões em cada região do corpo."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Quem entrou:</b> 17 relatos (16 amostras), com 3.062 levantadores: 2.161 do olímpico e 901 do powerlifting. Cinco relatos foram de qualidade boa, seis regular e seis ruim; ainda assim, melhor que na revisão anterior, que tinha só 1 de 9 com qualidade boa.",
+      "<b>Levantamento olímpico:</b> seis relatos registraram lesões durante competições (Jogos Olímpicos, Jogos Asiáticos), com prevalência no período de 10,7% a 68%; nos Jogos de Tóquio 2020 foi de 10,7%, abaixo de Rio 2016 (13,3%), Londres 2012 (17,5%) e Pequim 2008 (16,9%). Dois relatos deram a incidência no treino: 2,4 a 3,3 lesões por 1.000 h. Os locais mais atingidos foram joelho (21%), lombar (19%), mãos e dedos (15,3%) e ombro (15,3%). Estiramentos musculares foram o tipo mais comum, e as lesões de início agudo predominaram nas competições.",
+      "<b>Powerlifting:</b> todos os relatos usaram questionários sobre lesões atuais ou passadas. Cinco deram incidência de 1,0 a 4,4 lesões por 1.000 h de treino; um, que perguntou por qualquer dor que atrapalhasse o treino naquele momento, encontrou prevalência pontual de 70%, com 70% das lesões de início gradual. Os locais mais atingidos foram lombar (30,8%), ombro (19,6%) e cotovelo e braço (8,0%). Como possíveis fatores de risco, um relato apontou treinar com pouca frequência e outro encontrou associação entre ter dor lombar que começou no terra e ter lesão de ombro que começou no supino.",
+      "<b>Assoalho pélvico:</b> um único relato (Skaug, 2020) estudou a disfunção do assoalho pélvico nos dois esportes juntos. Entre as mulheres, 50,0% relataram perda urinária, 80,0% perda anal (sobretudo de gases, 76,7%) e 23,3% prolapso de órgão pélvico; entre os homens, 9,3% perda urinária e 61,8% perda anal. Nas mulheres, IMC maior, nível internacional e treinar levantamento olímpico mais de 4 dias por semana se associaram à perda urinária de esforço e à perda anal."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "As taxas por hora de treino são baixas e parecidas com as de outros esportes sem contato (ginástica, cerca de 1,4 a 1,5 por 1.000 h; atletismo, 3,57) e menores que as de esportes de contato (taekwondo, 7,0; futebol americano, 8,1) e de outros esportes de força como strongman (5,5 a 7,5). Nas Olimpíadas, a prevalência no levantamento olímpico ficou perto da de esportes parecidos e abaixo de polo aquático, taekwondo e boxe.",
+      "Para o joelho, mais lesionado no olímpico, sugerem que o agachamento mais profundo, com mais flexão de joelho e tornozelo e o joelho indo mais à frente, aumenta as forças nessas articulações; no agachamento do powerlifting, com a canela mais vertical, as forças musculares se concentram mais no quadril e na coluna lombar. Para o ombro, notam que os dois esportes têm proporções parecidas de lesão, embora o uso seja diferente (no arranco o ombro estabiliza a barra acima da cabeça; no supino ele produz força o tempo todo, em abdução e rotação lateral com pegada aberta). Por isso propõem que a carga acumulada sobre a região pese mais que o movimento específico.",
+      "Sobre o assoalho pélvico, destacam que a perda urinária das levantadoras (50%) foi maior que a média de atletas de vários esportes numa meta-análise (36,1%), que ela atrapalha o desempenho e chega a fazer algumas abandonarem o esporte, e que os homens tendem a não ver o problema. Recomendam atenção, educação e treino específico, com encaminhamento quando preciso.",
+      "Como limitações, citam depender da busca da revisão anterior, a participação de dois deles em relatos incluídos, o desenho quase sempre retrospectivo ou transversal e a dificuldade de comparar esportes e estudos. Pedem estudos prospectivos que sigam o consenso do Comitê Olímpico Internacional para registrar lesões."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Levantamento olímpico e powerlifting têm incidência de lesão no treino parecida com a de outros esportes sem contato e menor que a de esportes de contato, mas a prevalência pode parecer alta quando qualquer dor que atrapalhe o treino conta como lesão. Lombar, ombro e joelho são os locais mais atingidos, e a disfunção do assoalho pélvico, sobretudo nas mulheres, merece atenção. A base de evidência ainda é fraca: faltam estudos prospectivos e fatores de risco bem estabelecidos."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Os estudos reunidos são na maioria retrospectivos ou transversais, com lesões lembradas pelo próprio atleta (viés de memória); 6 de 17 foram de qualidade ruim.",
+    "As taxas por 1.000 h vêm de poucos relatos (2 no olímpico, 5 no powerlifting), alguns antigos, e a definição de lesão muda de um para outro.",
+    "Sem meta-análise e sem teste estatístico: as comparações entre os esportes e entre treino e competição são descritivas.",
+    "Os dados de assoalho pélvico (50% × 9,3%) vêm de um único relato, que não separa os dois esportes.",
+    "Ficaram de fora praticantes recreativos, fisiculturistas e CrossFit; os números não valem automaticamente para o aluno comum de academia.",
+    "Dois autores da revisão são coautores de 3 relatos incluídos, e não consegui ler as declarações de financiamento e de conflitos.",
+    "Pequenas inconsistências de relato (número de registros triados no resumo × no texto; porcentagem de lesões de mão na Tabela 1)."
+   ],
+   "aplicacao": [
+    "Quando um aluno ou um pai perguntar se musculação “machuca”, use taxa por hora: com cerca de 3 lesões por 1.000 h, quem treina 4 h por semana o ano inteiro espera em média pouco mais de 0,6 lesão por ano. É risco real, mas baixo, e menor que o de muitos esportes com contato e corrida.",
+    "Lombar e ombro são os pontos de atenção nos dois esportes; no olímpico, também joelho, mãos e dedos. Monitore dor nessas regiões, a progressão de carga e o volume acumulado, mais do que “proibir” um exercício.",
+    "Com alunas, pergunte de forma natural se há perda de urina ao levantar, saltar ou tossir. É comum, não é “normal ter que aguentar” e tem tratamento: encaminhe para fisioterapia pélvica e ajuste o treino enquanto isso, sem tirá-la da musculação.",
+    "Competição concentra tentativas máximas num dia só; planeje o período competitivo (aquecimento, escolha das tentativas, descanso) com mais cuidado que o treino comum.",
+    "Leia “prevalência de 70%” com cuidado: ela pode significar que 70% têm alguma dor que atrapalha o treino naquele momento, não que 70% se machucam gravemente."
+   ],
+   "glossario": [
+    [
+     "Incidência por 1.000 h",
+     "Número de lesões novas dividido pelas horas de exposição (treino ou jogo), multiplicado por 1.000. Permite comparar esportes e pessoas que treinam quantidades diferentes."
+    ],
+    [
+     "Prevalência pontual",
+     "Proporção de atletas com lesão num momento (por exemplo, no dia da entrevista)."
+    ],
+    [
+     "Prevalência no período",
+     "Proporção de atletas que tiveram lesão durante um período definido (por exemplo, os dias de uma Olimpíada)."
+    ],
+    [
+     "Revisão sistemática",
+     "Revisão que busca, seleciona e avalia os estudos com método definido e registrado antes, para reduzir a escolha seletiva."
+    ],
+    [
+     "Meta-análise",
+     "Combinação estatística dos resultados de vários estudos num único número; não foi feita aqui."
+    ],
+    [
+     "PROSPERO",
+     "Base internacional onde revisões sistemáticas registram o protocolo antes de começar."
+    ],
+    [
+     "Viés de memória",
+     "Erro que surge quando o participante precisa lembrar fatos passados (lesões de anos atrás), lembrando mais ou menos do que aconteceu."
+    ],
+    [
+     "Assoalho pélvico",
+     "Conjunto de músculos esqueléticos (sobretudo o levantador do ânus) e fáscias que fecha a parte de baixo da cavidade pélvica e sustenta bexiga, útero e reto."
+    ],
+    [
+     "Incontinência urinária de esforço",
+     "Perda involuntária de urina ao fazer força, tossir, espirrar ou saltar, quando a pressão dentro do abdome vence o fechamento da uretra."
+    ],
+    [
+     "Prolapso de órgão pélvico",
+     "Descida de bexiga, útero ou reto para dentro ou para fora do canal vaginal por falta de sustentação."
+    ],
+    [
+     "Manobra de Valsalva",
+     "Expiração forçada com a glote fechada; aumenta a pressão dentro do tórax e do abdome e ajuda a estabilizar o tronco com cargas altas."
+    ]
+   ],
+   "perguntas": [
+    "Se um estudo define lesão como “qualquer dor que atrapalhe o treino” e outro como “qualquer atendimento médico”, qual dos dois tende a dar números maiores, e por quê?",
+    "Por que a prevalência de lesão numa Olimpíada não pode ser comparada diretamente com a incidência por 1.000 h de treino?",
+    "Como você perguntaria a uma aluna sobre perda de urina no treino sem constrangê-la, e o que faria com a resposta?"
+   ],
+   "post": "https://www.instagram.com/p/DhLMNZoCLAS/"
   }
  ],
  "questoes": [
@@ -308,7 +501,7 @@
    "id": "q6",
    "tipo": "discursiva",
    "estilo": "Estudo de caso · Prescrição e comunicação de risco",
-   "banca": "Nutrição · Caso de composição corporal e emagrecimento (discursiva)",
+   "banca": "Nutrição · Composição corporal (discursiva)",
    "nivel": "criar",
    "artigos": [
     "2026-12-20-menno-obesidade-metabolicamente-saudavel",
@@ -318,6 +511,107 @@
    "enunciado": "Um cliente de 36 anos, 1,75 m, 98 kg, cintura de 104 cm, sedentário, mostra exames normais (pressão 126/80 mmHg, triglicerídeos 120 mg/dL, HDL 45 mg/dL, glicemia 91 mg/dL, sem remédios). Ele diz: “Li que existe obeso saudável. Meu médico ofereceu semaglutida, mas não quero perder músculo nem ficar dependente de remédio.”\nResponda:\na) Calcule o IMC dele e diga em que grupo do estudo ATTICA ele estaria. O que esse estudo permite e o que não permite afirmar sobre o risco dele? Cite pelo menos duas limitações.\nb) Por que o IMC sozinho é insuficiente para acompanhar esse cliente, e o que você mediria?\nc) Proponha as linhas gerais de um plano de 6 meses e justifique com os três artigos ligados a esta questão (ATTICA, massa livre de gordura e reganho depois dos remédios).",
    "resposta": "Uma resposta completa deve conter:\n<b>a)</b> IMC = 98 / 1,75² = 98 / 3,0625 ≈ 32,0 kg/m². Com todos os exames normais e sem remédios, ele seria obeso metabolicamente saudável (MHO). O estudo permite dizer que, nessa coorte, esse grupo teve mais eventos cardiovasculares em 20 anos (37,1% × 21,3%) e risco ajustado maior (HR 1,39) do que quem não tinha obesidade e tinha exames normais. Não permite dizer que a gordura causou os eventos (é observacional) nem estimar o risco individual dele. Limitações possíveis: classificação só no início (muitos obesos saudáveis passam a ter exames alterados); só 124 pessoas no grupo; 29% de perdas; IMC não separa gordura de músculo; números da Tabela 2 que não conferem (HR 1,39 com IC 1,06–3,42); sobreajuste nos modelos finais.\n<b>b)</b> O IMC não distingue massa gorda de massa livre de gordura; se ele ganhar músculo e perder gordura, o IMC pode mudar pouco. A cintura de 104 cm sugere gordura abdominal, que o estudo deixou fora da definição. Medir: cintura (e, se possível, relação cintura-estatura), composição corporal pelo mesmo método ao longo do tempo (DXA, ou bioimpedância com padronização), pressão, exames repetidos periodicamente e aptidão (força e capacidade aeróbia).\n<b>c)</b> Linhas gerais: treino de força 2 a 4 vezes por semana com progressão de carga, mais atividade aeróbia; déficit calórico moderado e proteína adequada (com nutricionista), meta de perda gradual. Justificativas: ATTICA, porque exames normais hoje não garantem risco baixo e a perda de gordura é desejável; massa livre de gordura, porque estar na menor categoria se associou a 42% mais risco de morte (RR 1,42), então preservar ou ganhar massa magra durante o emagrecimento importa; reganho, porque depois de parar semaglutida ou tirzepatida o peso volta em média 0,8 kg por mês e os marcadores voltam em até cerca de 1,4 ano, mais rápido que depois de programas de dieta e exercício; se ele usar o remédio, o plano de hábitos e de treino de força precisa existir antes, durante e depois. A decisão sobre o remédio é do médico; o papel do profissional de Educação Física é o treino, o acompanhamento e a comunicação sem culpa nem vergonha.",
    "releia": "Obesidade metabolicamente saudável: “O que encontraram” e “Limitações”; massa livre de gordura (13/12): “O que encontraram”; reganho depois dos remédios (18/12): “O que encontraram” e “Aplicação”."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Cálculo · Incidência por hora de exposição",
+   "banca": "EF referência · Epidemiologia do esporte e estatística",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-20-menno-lesoes-levantamento"
+   ],
+   "enunciado": "Um powerlifter treina 4 sessões de 1,5 h por semana, durante 48 semanas por ano. Use a incidência de <b>3 lesões por 1.000 h de treino</b>, valor no meio da faixa encontrada na revisão.\nNa mesma revisão, um relato de powerlifting que perguntou se o atleta tinha, naquele momento, alguma dor que atrapalhasse o treino encontrou <b>prevalência pontual de 70%</b>, com 70% das lesões de início gradual.\nQual alternativa calcula corretamente o número esperado de lesões por ano e interpreta corretamente os dois números?",
+   "alternativas": [
+    "Cerca de 0,86 lesão por ano (uma a cada 14 meses, em média); os 70% não contradizem a incidência baixa, porque medem quem está com uma condição dolorosa naquele momento, com outra definição de lesão, e quadros graduais duram e se acumulam.",
+    "Cerca de 0,86 lesão por ano (uma a cada 14 meses, em média); mas os 70% mostram que a incidência real é muito maior, já que prevalência e incidência medem a mesma coisa e deveriam dar valores parecidos.",
+    "Cerca de 0,58 lesão por ano (uma a cada 1,7 ano, em média); os 70% não contradizem a incidência baixa, porque medem quem está com uma condição dolorosa naquele momento, com outra definição de lesão.",
+    "Cerca de 0,086 lesão por ano (uma a cada 11,6 anos, em média); os 70% não contradizem a incidência baixa, porque medem quem está com uma condição dolorosa naquele momento, com outra definição de lesão.",
+    "Cerca de 0,86 lesão por ano (uma a cada 14 meses, em média); assim, todo atleta que completar 1.000 h de treino terá exatamente 3 lesões, o que torna a lesão de cada pessoa inevitável e previsível."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Horas por ano: 4 × 1,5 h × 48 semanas = 288 h. Lesões esperadas: 288 × 3/1.000 = 0,864 por ano; o intervalo médio é 1/0,864 ≈ 1,16 ano ≈ 14 meses. Incidência conta casos <b>novos</b> por tempo de exposição; prevalência pontual conta quem <b>está</b> com o problema num momento. Um quadro de dor de início gradual, que dura meses, entra na prevalência de todo mundo que o tem naquele dia, mesmo que tenha começado há muito tempo, e esse relato ainda definiu lesão de forma ampla (qualquer dor que atrapalhe). B erra o conceito: incidência e prevalência medem coisas diferentes e só coincidem em situações muito particulares. C conta sessões como se fossem horas (4 × 48 = 192 “h” → 0,58/ano). D erra a casa decimal (288 × 3/10.000). E confunde uma taxa média de um grupo com uma certeza individual: a taxa diz quantas lesões aparecem, em média, a cada 1.000 h somadas de muitos atletas, e muitos não terão nenhuma.",
+   "releia": "Lesões no levantamento: “O que encontraram” (powerlifting) e o glossário (incidência por 1.000 h, prevalência pontual)."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Cálculo de torque · Mecanismo de lesão",
+   "banca": "Ortopedia · Biomecânica da lesão",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-20-menno-lesoes-levantamento",
+    "2026-12-10-menno-agachamento-elite"
+   ],
+   "enunciado": "Modelo simplificado, no plano sagital e em posição parada no fundo do agachamento: torque = força × braço de momento. Considere, para os dois atletas, a mesma força de 2.000 N (barra mais corpo acima da articulação) e estes braços de momento (distância horizontal entre a linha da força e o centro da articulação):\n• Atleta A, agachamento de levantamento olímpico (tronco mais ereto, joelhos bem à frente): joelho 0,12 m; quadril 0,10 m.\n• Atleta B, agachamento de powerlifting com barra baixa (tronco mais inclinado, canela mais vertical): joelho 0,06 m; quadril 0,20 m.\nNa revisão de lesões, o joelho foi o local mais lesionado no levantamento olímpico (21% das lesões) e a lombar no powerlifting (30,8%). No estudo dos agachamentos de elite, o torque no quadril passou de 3 vezes o do joelho na região de travamento.\nQual análise está correta?",
+   "alternativas": [
+    "A: 240 N·m no joelho e 200 N·m no quadril; B: 120 N·m no joelho e 400 N·m no quadril (razão ≈ 3,3:1, como nos atletas de elite). O torque extensor do joelho maior em A e a exigência maior de quadril e tronco em B são coerentes com os locais de lesão de cada esporte, sem provar causa.",
+    "A: 240 N·m no joelho e 200 N·m no quadril; B: 120 N·m no joelho e 400 N·m no quadril (razão ≈ 3,3:1, como nos atletas de elite). Esses torques provam que o agachamento profundo causa as lesões de joelho do olímpico e que o tronco inclinado causa as lesões lombares do powerlifting.",
+    "A: 240 N·m no joelho e 200 N·m no quadril; B: 120 N·m no joelho e 400 N·m no quadril. Como glúteo máximo e isquiotibiais são os principais extensores do joelho no agachamento, B sobrecarrega mais o joelho, o que contradiz os dados de lesão da revisão.",
+    "Os torques são iguais nos dois atletas, pois a força de 2.000 N é a mesma; a diferença entre os locais de lesão dos dois esportes vem só da carga absoluta, que é maior no powerlifting, e não da posição do tronco e da canela.",
+    "A: 120 N·m no joelho e 400 N·m no quadril; B: 240 N·m no joelho e 200 N·m no quadril. Por isso o powerlifting deveria ter mais lesões de joelho que o olímpico, e a proporção maior no olímpico indica erro de registro nos relatos."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Atleta A: joelho 2.000 × 0,12 = 240 N·m; quadril 2.000 × 0,10 = 200 N·m. Atleta B: joelho 2.000 × 0,06 = 120 N·m; quadril 2.000 × 0,20 = 400 N·m; razão quadril:joelho = 400/120 ≈ 3,3, parecida com a razão maior que 3:1 medida no travamento dos noruegueses. Isso combina com a explicação dos autores da revisão: no agachamento do olímpico, mais profundo e com o joelho mais à frente, sobe a exigência do joelho; no do powerlifting, com canela vertical e tronco inclinado, sobem as exigências de quadril e da coluna lombar (o tronco inclinado também afasta a carga da coluna). Mas a revisão mostra proporções de lesões em estudos observacionais, sem medir torque nos lesionados; então há coerência, não prova. B erra por afirmar causalidade. C inverte a ação muscular: glúteo máximo e isquiotibiais estendem o quadril; quem estende o joelho é o quadríceps (os isquiotibiais, biarticulares, até flexionam o joelho). D ignora o braço de momento: com a mesma força, a distância muda o torque. E troca os resultados dos atletas e, a partir do erro, culpa os dados.",
+   "releia": "Lesões no levantamento: “O que encontraram” (locais de lesão) e “O que os autores discutem” (joelho); agachamento de elite (10/12): “O que encontraram”."
+  },
+  {
+   "id": "q9",
+   "tipo": "multipla",
+   "estilo": "Caso clínico · Assoalho pélvico e pressão intra-abdominal",
+   "banca": "Fisioterapia · Saúde pélvica e treino de força",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-20-menno-lesoes-levantamento",
+    "2026-12-10-menno-musculacao-gestacao"
+   ],
+   "enunciado": "Uma mulher de 31 anos, 10 meses depois do segundo parto normal, quer voltar a competir no powerlifting. Na gestação, fez um programa supervisionado como os da revisão sobre gestantes (força em circuito, intensidade moderada, exercícios de assoalho pélvico). Agora treina 5 vezes por semana e conta que perde urina nas séries pesadas de terra, quando prende a respiração para travar o tronco.\nDados para a questão: o assoalho pélvico é formado sobretudo pelo músculo levantador do ânus, que fecha a parte de baixo da pelve, sustenta bexiga, útero e reto e ajuda a manter a uretra fechada. Na incontinência urinária de esforço, a perda acontece quando a pressão na bexiga, empurrada pela pressão dentro do abdome, supera a pressão de fechamento da uretra.\nQual análise está correta?",
+   "alternativas": [
+    "Na manobra de Valsalva, diafragma e abdominais contraem com a glote fechada e elevam a pressão abdominal, que chega à bexiga; se o assoalho pélvico não acompanha, há perda. Na revisão, 50% das levantadoras relataram perda urinária, num único estudo transversal; cabe encaminhar à fisioterapia pélvica e seguir treinando com ajustes.",
+    "Na manobra de Valsalva, o diafragma relaxa e sobe com a glote fechada, o que diminui a pressão abdominal e puxa a bexiga para cima; a perda vem da fraqueza dos abdominais, e o caso se resolve só com exercícios abdominais extras, sem encaminhamento.",
+    "Na manobra de Valsalva, diafragma e abdominais contraem e elevam a pressão abdominal; mas o levantador do ânus é músculo liso, de controle involuntário, e não responde a treino, então só resta parar de competir e evitar cargas altas.",
+    "Na manobra de Valsalva, diafragma e abdominais contraem e elevam a pressão abdominal; os números da revisão (50% nas mulheres × 9,3% nos homens) provam que o powerlifting causa a incontinência, e ela deve abandonar o terra de forma definitiva.",
+    "Na manobra de Valsalva, diafragma e abdominais contraem e elevam a pressão abdominal; mas a perda descrita é de urgência, uma vontade súbita sem relação com esforço, e basta ela beber menos água antes do treino para resolver o problema."
+   ],
+   "correta": 0,
+   "resposta": "A está correta e segue a cadeia: Valsalva com carga alta → contração do diafragma (que desce) e dos abdominais com a glote fechada → aumento da pressão intra-abdominal → pressão transmitida à bexiga → se o assoalho pélvico (levantador do ânus) e o fechamento da uretra não acompanham, ocorre a perda de esforço. Partos vaginais e cargas altas são fatores conhecidos; na revisão, 50% das mulheres e 9,3% dos homens relataram perda urinária, e nas mulheres o IMC, o nível internacional e treinar mais de 4 dias por semana se associaram a ela. Como o dado vem de um único estudo transversal, ele mostra que o problema é comum, não que o esporte o cause. O caminho é encaminhar à fisioterapia pélvica (avaliação e treino específico) e ajustar o treino enquanto isso, em vez de proibir; isso combina com os programas para gestantes, que já incluíam assoalho pélvico. B inverte a mecânica: na Valsalva o diafragma contrai e a pressão sobe. C erra a histologia: o levantador do ânus é músculo estriado esquelético, treinável. D tira causa de um estudo observacional e propõe uma conduta extrema. E confunde perda de esforço (ligada à força, à tosse, ao salto) com perda de urgência.",
+   "releia": "Lesões no levantamento: “O que encontraram” (assoalho pélvico), “O que os autores discutem” e o glossário; treino de força na gestação (10/12): “O que os autores discutem”."
+  },
+  {
+   "id": "q10",
+   "tipo": "multipla",
+   "estilo": "Estilo ENADE · Afirmativas sobre leitura crítica",
+   "banca": "ENADE · Leitura crítica de revisão sistemática",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-20-menno-lesoes-levantamento"
+   ],
+   "enunciado": "Sobre a revisão de lesões no levantamento olímpico e no powerlifting, avalie as afirmativas.\nI. Como a maioria dos relatos era retrospectiva ou transversal e 6 dos 17 tiveram qualidade ruim, a faixa de 1,0 a 4,4 lesões por 1.000 h deve ser lida como estimativa imprecisa, sujeita a viés de memória.\nII. Os autores não fizeram meta-análise porque desenhos, definições de lesão e cenários eram muito diferentes; por isso, comparações diretas entre os dois esportes, ou entre treino e competição, ficam frágeis.\nIII. A regra usada para classificar a qualidade dos relatos cobre todos os casos possíveis: um relato que atendesse exatamente 3 dos critérios seria classificado como de qualidade regular.\nIV. Como dois autores da revisão são coautores de três relatos incluídos, os resultados da revisão são inválidos e devem ser descartados.\nÉ correto o que se afirma em",
+   "alternativas": [
+    "I e II, apenas.",
+    "I, II e III, apenas.",
+    "II e IV, apenas.",
+    "I, III e IV, apenas.",
+    "III e IV, apenas."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. I é verdadeira: os autores relatam 5 relatos bons, 6 regulares e 6 ruins, quase nenhum prospectivo, e muitas lesões foram lembradas pelos atletas em questionários (viés de memória); além disso, a faixa do powerlifting vem de 5 relatos e a do olímpico de só 2. II é verdadeira: os autores dizem que não combinaram os dados por causa da heterogeneidade e que comparações diretas entre os esportes foram difíceis; a revisão também não testa treino × competição. III é falsa: a regra diz “boa” = critério 9 mais outros 4; “regular” = 4 a 5 critérios; “ruim” = menos de 3. Exatamente 3 critérios não cabe em nenhuma categoria (e 5 critérios pode ser “boa” ou “regular”, dependendo do critério 9). IV é falsa: a participação dos autores em relatos incluídos é um possível viés, que eles mesmos declaram e tentaram reduzir com avaliação por consenso dos 4; um viés possível pede cautela na leitura, não descarte automático da revisão.",
+   "releia": "Lesões no levantamento: a ficha (“Qualidade dos estudos”, “Síntese”, “Financiamento e conflitos”) e “O que os autores discutem” (limitações)."
+  },
+  {
+   "id": "q11",
+   "tipo": "discursiva",
+   "estilo": "Caso tutorial · Risco de lesão, prevenção e comunicação",
+   "banca": "Bahiana · Caso tutorial (discursiva)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-20-menno-lesoes-levantamento",
+    "2026-12-08-menno-alongamento-lesoes",
+    "2026-12-12-isquiotibiais-prevencao-futebol"
+   ],
+   "enunciado": "Uma mãe de 38 anos, powerlifter recreativa que vai disputar a primeira competição, procura a sua consultoria. Ela quer ajuda para o próprio treino e pergunta sobre o filho de 14 anos, que joga futebol e quer começar levantamento olímpico: “Musculação pesada não machuca criança? E alongar bastante antes não protege?”\nResponda:\na) Usando a revisão de lesões, estime quantas lesões por ano seriam esperadas para o filho se ele treinasse levantamento olímpico 3 h por semana, 52 semanas por ano, com 3 lesões por 1.000 h. Compare com os números que a revisão cita para esportes de contato e diga por que esse cálculo precisa de cautela no caso dele.\nb) Para a mãe: quais regiões do corpo você monitoraria no powerlifting, o que perguntaria sobre o assoalho pélvico e o que muda no período de competição?\nc) Responda à pergunta sobre alongamento e proponha uma estratégia de prevenção de lesões com evidência para o filho no futebol, usando os três artigos ligados a esta questão.",
+   "resposta": "Uma resposta completa deve conter:\n<b>a)</b> 3 h × 52 semanas = 156 h por ano; 156 × 3/1.000 ≈ 0,47 lesão por ano, ou seja, em média uma a cada 2,1 anos de treino. A revisão cita, por 1.000 h de treino, 7,0 no taekwondo e 8,1 no futebol americano (e 5,5 a 7,5 no strongman), mais que o dobro. Cautela: a revisão estudou atletas competitivos (os recreativos foram excluídos), só 2 relatos incluíam adolescentes, a taxa do olímpico vem de só 2 relatos antigos e retrospectivos, e a definição de lesão variou. O risco é baixo com supervisão e progressão, mas o número não é uma previsão individual.\n<b>b)</b> No powerlifting, os locais mais frequentes foram lombar (30,8%), ombro (19,6%) e cotovelo e braço (8,0%): monitorar dor nessas regiões, volume e progressão de carga no terra, no agachamento e no supino (um relato associou dor lombar iniciada no terra e lesão de ombro iniciada no supino; outro apontou treino pouco frequente como possível fator de risco). Assoalho pélvico: perguntar de forma natural e sem constrangimento se há perda de urina ou de gases ao levantar, tossir ou saltar, e se ela teve partos; 50% das levantadoras relataram perda urinária num dos relatos. Se sim, encaminhar à fisioterapia pélvica e ajustar o treino, sem tirá-la da musculação. Competição: várias tentativas máximas num só dia, então planejar aquecimento, escolha das tentativas e recuperação.\n<b>c)</b> Alongamento: na meta-análise de 15 estudos e 9.002 pessoas, programas de alongamento não reduziram lesões (OR 0,945; IC 0,828 a 1,078), com certeza muito baixa; não é a estratégia principal de prevenção, embora possa ser usado por outros motivos (mobilidade, preferência). Para o futebol, a melhor evidência entre os programas comparados é o aquecimento FIFA 11+, com cerca de 45% menos lesões de isquiotibiais por hora de exposição (IRR 0,55; IC 0,31 a 0,98), com certeza baixa; o nórdico teve estimativa favorável, mas imprecisa. Estratégia: FIFA 11+ regularmente nos treinos do futebol, treino de força supervisionado com técnica, progressão gradual e controle da carga total da semana (futebol mais levantamento). Bônus: explicar que a pergunta “machuca criança?” se responde com taxa por hora e com supervisão, não com proibição.",
+   "releia": "Lesões no levantamento: “O que encontraram” e “O que os autores discutem”; alongamento e lesões (08/12): “O que encontraram”; prevenção de isquiotibiais no futebol (12/12): “O que encontraram”."
   }
  ]
 }
