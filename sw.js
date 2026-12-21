@@ -1,8 +1,8 @@
 // Leitura Científica — service worker
 // Páginas e edições: busca a versão nova na rede e usa a cópia guardada sem internet.
-// Ícones e fontes: usa a cópia guardada.
-const CACHE = 'leitura-cientifica-v1';
-const BASE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png', './edicoes/index.json'];
+// Ícones e fontes (guardadas no próprio app): usa a cópia guardada.
+const CACHE = 'leitura-cientifica-v2';
+const BASE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png', './edicoes/index.json', './fontes/newsreader.woff2', './fontes/newsreader-italico.woff2', './fontes/geist.woff2'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(BASE.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {})))));
