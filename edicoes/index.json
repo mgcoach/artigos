@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-21",
  "edicoes": [
   {
    "id": "2026-12-19",
@@ -303,6 +303,45 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-21-menno",
+   "numero": null,
+   "data": "2026-12-21",
+   "titulo": "Indicados pelo Menno · 21 dez 2026",
+   "chamada": "Dá para perder gordura e ganhar músculo ao mesmo tempo? · Pré-exaustão do tríceps antes do supino: o que muda na ativação",
+   "dica": "",
+   "questoes": 8,
+   "artigos": [
+    {
+     "id": "2026-12-21-menno-recomposicao-corporal",
+     "area": "bioquimica",
+     "titulo": "Recomposição corporal em adultos: mecanismos, moduladores e algoritmos práticos para ganhar massa muscular e perder gordura ao mesmo tempo",
+     "umaLinha": "Ganhar massa livre de gordura e perder gordura no mesmo período é possível, mesmo com déficit calórico, quando se juntam treino de força progressivo, proteína alta (em geral 1,6 a 2,4 g/kg/dia, mais no déficit e em quem é magro) e um déficit moderado. O efeito é grande em iniciantes e em quem tem mais gordura, e pequeno em treinados, magros e idosos; numa meta-regressão citada, um déficit de cerca de 500 kcal/dia já bastou para anular o ganho de massa magra em treinados.",
+     "nota": "Baixa (é uma revisão narrativa: os autores dizem ter avaliado o risco de viés, mas o resultado estudo a estudo não aparece; as faixas de proteína e de déficit das tabelas são recomendações deles; as figuras 2 a 4 são simulações, não dados reais; e há contas que não fecham no fluxograma e erros de digitação nas tabelas)",
+     "nivel": 1,
+     "minutos": 14,
+     "revista": "Journal of the International Society of Sports Nutrition",
+     "ano": 2026,
+     "doi": "10.1080/15502783.2026.2743880",
+     "tipo": "Revisão narrativa com elementos sistemáticos: busca em bases de dados até setembro de 2025, 48 estudos incluídos, sem meta-análise, com tabelas de recomendação e figuras feitas por simulação",
+     "post": "https://www.instagram.com/p/DgP9ME2FNVH/"
+    },
+    {
+     "id": "2026-12-21-menno-pre-exaustao-supino",
+     "area": "cinesiologia",
+     "titulo": "Diferenças entre os sexos na ativação muscular do supino com e sem pré-exaustão do tríceps braquial",
+     "umaLinha": "Fazer extensão de tríceps acima da cabeça até a falha logo antes do supino derrubou as repetições com a carga de 10RM de 10 para cerca de 4, nas mulheres e nos homens. A ativação do peitoral maior subiu nos dois sexos, a do tríceps subiu só nas mulheres e a do deltoide anterior não mudou. Sem pré-exaustão, homens e mulheres ativaram os três músculos de forma parecida, e a força relativa à massa livre de gordura foi igual.",
+     "nota": "Baixa (estudo agudo de eletromiografia, que mede atividade elétrica e não hipertrofia; amostra menor que a calculada; sem registro; a análise não considerou a ordem dos protocolos, e a janela de medida da série com pré-exaustão cobre quase toda a série, enquanto a da série sem pré-exaustão cobre só o começo)",
+     "nivel": 1,
+     "minutos": 9,
+     "revista": "European Journal of Sport Science",
+     "ano": 2026,
+     "doi": "10.1002/ejsc.70290",
+     "tipo": "Ensaio cruzado agudo, no mesmo dia, com ordem dos protocolos randomizada em blocos dentro de cada sexo e eletromiografia de superfície: 15 mulheres e 15 homens treinados",
+     "post": "https://www.instagram.com/p/DgKzcsAl7vi/"
+    }
+   ]
+  },
   {
    "id": "2026-12-20-menno",
    "numero": null,

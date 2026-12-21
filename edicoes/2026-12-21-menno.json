@@ -1,0 +1,567 @@
+{
+ "id": "2026-12-21-menno",
+ "tipo": "menno",
+ "data": "2026-12-21",
+ "titulo": "Indicados pelo Menno · 21 dez 2026",
+ "chamada": "Dá para perder gordura e ganhar músculo ao mesmo tempo? · Pré-exaustão do tríceps antes do supino: o que muda na ativação",
+ "artigos": [
+  {
+   "id": "2026-12-21-menno-recomposicao-corporal",
+   "area": "bioquimica",
+   "titulo": "Recomposição corporal em adultos: mecanismos, moduladores e algoritmos práticos para ganhar massa muscular e perder gordura ao mesmo tempo",
+   "original": "Body recomposition in adults: mechanisms, modulators, and practical algorithms for simultaneous skeletal muscle mass gain and fat mass loss",
+   "autores": "Naddafha S, Schoenfeld BJ, Antonio J, Stout JR",
+   "revista": "Journal of the International Society of Sports Nutrition",
+   "ano": 2026,
+   "ref": "23(1): 2743880",
+   "doi": "10.1080/15502783.2026.2743880",
+   "pmid": "43007655",
+   "pmc": "PMC13757920",
+   "acesso": "Texto completo grátis no PubMed Central (as declarações de financiamento e de conflitos de interesse não estavam no texto disponível)",
+   "tipo": "Revisão narrativa com elementos sistemáticos: busca em bases de dados até setembro de 2025, 48 estudos incluídos, sem meta-análise, com tabelas de recomendação e figuras feitas por simulação",
+   "minutos": 14,
+   "nota": "Baixa (é uma revisão narrativa: os autores dizem ter avaliado o risco de viés, mas o resultado estudo a estudo não aparece; as faixas de proteína e de déficit das tabelas são recomendações deles; as figuras 2 a 4 são simulações, não dados reais; e há contas que não fecham no fluxograma e erros de digitação nas tabelas)",
+   "nivel": 1,
+   "umaLinha": "Ganhar massa livre de gordura e perder gordura no mesmo período é possível, mesmo com déficit calórico, quando se juntam treino de força progressivo, proteína alta (em geral 1,6 a 2,4 g/kg/dia, mais no déficit e em quem é magro) e um déficit moderado. O efeito é grande em iniciantes e em quem tem mais gordura, e pequeno em treinados, magros e idosos; numa meta-regressão citada, um déficit de cerca de 500 kcal/dia já bastou para anular o ganho de massa magra em treinados.",
+   "porque": "No post, o Menno Henselmans usou esta revisão para dizer que a recomposição não é mito: é comum em iniciantes e em quem tem mais gordura, ainda possível em treinados, e acontece quase sempre com déficit calórico, de modo que um “programa de recomposição” é, na prática, um cutting lento e bem feito, com treino de força e mais de 1,6 g/kg de proteína. Vale ler porque junta balanço energético, síntese e degradação de proteína e composição corporal, que é o dia a dia da consultoria, e porque é um bom exercício de separar o que é evidência do que é recomendação de especialista.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão narrativa “com elementos sistemáticos”: os autores buscaram estudos com método definido, mas não combinaram os números numa meta-análise. Priorizaram ensaios randomizados e meta-análises, com alguns estudos de mecanismo (marcadores isotópicos)."
+    ],
+    [
+     "Registro prévio",
+     "⚠ O texto disponível não menciona protocolo registrado (por exemplo, no PROSPERO) antes da busca."
+    ],
+    [
+     "Busca",
+     "✓ PubMed/MEDLINE, Embase, SPORTDiscus, Web of Science e Cochrane CENTRAL, do início até setembro de 2025, em adultos, com intervenções de pelo menos 2 semanas e composição corporal medida por DXA, pletismografia, ressonância, tomografia, bioimpedância, dobras cutâneas ou ultrassom. ⚠ O fluxograma lista outras bases (Scopus e CINAHL) que não aparecem nos métodos."
+    ],
+    [
+     "Seleção e qualidade",
+     "⚠ Os autores dizem ter classificado cada ensaio como risco baixo, algumas preocupações ou alto (randomização, ocultação da alocação, cegamento de quem mediu a composição corporal, perdas, análise por intenção de tratar), mas o resultado dessa avaliação, estudo a estudo, não aparece no texto disponível. Também não dizem quantos revisores fizeram a triagem."
+    ],
+    [
+     "Medida da composição corporal",
+     "✓ Ponto forte: deram mais peso ao modelo de 4 compartimentos e ao DXA, trataram bioimpedância, dobras e ultrassom com mais cautela e não misturaram resultados de aparelhos diferentes."
+    ],
+    [
+     "Síntese",
+     "Narrativa: os estudos são descritos um a um e viram tabelas práticas por população (iniciante, treinado, com mais gordura, magro, idoso, mulheres, homens). ⚠ As faixas dessas tabelas são a opinião dos autores a partir da literatura, não um resultado calculado."
+    ],
+    [
+     "Figuras",
+     "⚠ As figuras 2, 3 e 4 (fronteira de Pareto, mapas de resposta e nuvem de 1.500 atletas) são <b>simulações de modelo</b>, como as próprias legendas dizem. Ilustram o raciocínio, mas não são dados medidos em pessoas."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ No fluxograma, as bases somam 7.585 registros, mas o total escrito é 8.140; e 8.140 + 180 − 3.260 − 45 dá 5.015, não os 4.835 triados (contas minhas). ⚠ Na Tabela 1, a meta semanal dos iniciantes aparece como “−0,5–7,0%” do peso por semana e as refeições como “6–5”, erros de digitação evidentes. ⚠ A meta-análise de toda a vida adulta aparece como 116 estudos numa coluna e 114 em outra."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflitos de interesse no texto disponível; confira no site da revista. Antonio, Schoenfeld e Stout também assinam o posicionamento oficial da ISSN sobre dietas para perda de peso, publicado no mesmo volume da revista."
+    ],
+    [
+     "Revista",
+     "Journal of the International Society of Sports Nutrition, revista de acesso aberto da própria ISSN (Sociedade Internacional de Nutrição Esportiva)."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "~1,6–2,4 g/kg/dia",
+     "l": "faixa de proteína que os autores recomendam para a recomposição, com valores maiores no déficit e em quem é magro"
+    },
+    {
+     "v": "≈ 500 kcal/dia",
+     "l": "déficit que, numa meta-regressão em treinados citada pela revisão, já anula o ganho de massa magra do treino (a força é preservada)"
+    },
+    {
+     "v": "+1,2 × +0,1 kg",
+     "l": "massa livre de gordura em 4 semanas com 2,4 × 1,2 g/kg de proteína, num déficit de 40% com treino intenso (Longland, modelo de 4 compartimentos)"
+    },
+    {
+     "v": "1.800–2.500 × ~7.700 kcal",
+     "l": "custo estimado para construir 1 kg de músculo × déficit necessário para perder 1 kg de gordura"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Os autores definem <b>recomposição corporal</b> de forma operacional: aumento da massa livre de gordura (MLG) e redução da massa gorda (MG) no mesmo período. A visão clássica diz que isso é difícil, porque a hipertrofia estaria ligada ao superávit de energia e a perda de gordura ao déficit.",
+      "Como vários ensaios mostram que as duas coisas podem acontecer juntas, a revisão quis reunir as evidências sobre <b>quando</b> a recomposição acontece, <b>o que a modula</b> (nível de treino, quantidade inicial de gordura, idade, sexo, sono, hormônios) e transformar isso em regras práticas de dieta e treino."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Buscaram em cinco bases de dados, até setembro de 2025, estudos com adultos que medissem a mudança de MLG e de MG depois de intervenções de dieta e/ou exercício de pelo menos 2 semanas. Excluíram crianças, gestantes, uso de anabolizantes, cirurgia bariátrica e doenças graves que consomem a massa muscular. O fluxograma termina com 48 estudos incluídos.",
+      "Deram mais peso a ensaios randomizados e meta-análises. Para a medida, trataram o modelo de 4 compartimentos como referência para o corpo inteiro, deram peso alto ao DXA e leram bioimpedância, dobras cutâneas e ultrassom com cautela, porque dependem de hidratação, jejum e exercício recente. Ressonância e tomografia foram a referência para medir o músculo de uma região.",
+      "Como os estudos eram muito diferentes, não fizeram meta-análise: descreveram os achados, montaram tabelas de recomendação por tipo de pessoa e desenharam figuras com <b>modelos simulados</b> para ilustrar as combinações de proteína, déficit e volume de treino."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Mecanismo do músculo:</b> a hipertrofia depende de a síntese de proteína muscular superar a degradação ao longo do tempo. O treino de força é o principal estímulo, a proteína (cerca de 20 a 40 g por refeição em jovens, ou 0,24 a 0,40 g/kg) potencializa a resposta, e o custo de energia para construir 1 kg de músculo é estimado em 1.800 a 2.500 kcal, pouco perto do que se imaginava. Por isso o treino continua estimulando a síntese mesmo no déficit, embora menos quando falta proteína. Num ensaio marcante (Longland), jovens com déficit de 40% e treino intenso ganharam 1,2 kg de MLG em 4 semanas com 2,4 g/kg de proteína, contra cerca de 0,1 kg com 1,2 g/kg.",
+      "<b>Mecanismo da gordura:</b> perder gordura exige déficit; a lipólise é estimulada pelas catecolaminas e pela insulina baixa, e cada quilo de gordura corresponde a cerca de 7.700 kcal. Mais proteína ajuda porque sacia, tem efeito térmico maior (20% a 30% das calorias dela são gastas na digestão, contra 5% a 15% de carboidrato e gordura) e protege a MLG: em atletas, 2,3 g/kg em vez de 1,0 g/kg reduziram a perda de massa magra de 1,6 kg para 0,3 kg em 2 semanas de déficit, com a mesma perda de gordura.",
+      "<b>Quem recompõe:</b> iniciantes e pessoas com mais gordura são os que mais recompõem; em treinados o efeito é menor, mas existe (mulheres treinadas com cerca de 2,5 g/kg ganharam cerca de 2,1 kg de MLG em 8 semanas, contra 0,6 kg com cerca de 0,9 g/kg). Pela <b>teoria de Forbes</b>, quanto mais gordura a pessoa tem, maior a fração do peso perdido que sai da gordura; quem é muito magro perde mais MLG no déficit. Idosos têm resistência anabólica, mas podem recompor: num ensaio de 10 semanas, só o grupo com 1,3 g/kg de proteína mais treino de força ganhou MLG (+0,6 kg) enquanto perdia 3 a 4 kg de gordura. Dormir cerca de 5,5 h em vez de 8,5 h numa dieta fez perder 60% mais MLG e 55% menos gordura (estudo sem treino de força).",
+      "<b>Déficit e ritmo:</b> uma meta-regressão em treinados indica que um déficit de cerca de 500 kcal/dia já anula o ganho de massa magra do treino, embora a força máxima seja preservada. Em atletas de elite, perder cerca de 0,7% do peso por semana preservou melhor a MLG (+1,0 kg) do que perder cerca de 1,4% por semana (−0,3 kg).",
+      "<b>O resto da dieta e do treino:</b> com proteína e calorias iguais, a proporção entre carboidrato e gordura pesa pouco na perda de gordura; os autores sugerem pelo menos cerca de 20% das calorias vindo de gordura e carboidrato concentrado nos treinos mais pesados. No treino, sugerem 10 a 20 séries por músculo por semana; mais volume no déficit não trouxe vantagem extra num ensaio recente. No treino concorrente, corrida e HIIT parecem atrapalhar mais o crescimento das fibras do que bicicleta e exercício contínuo, e separar aeróbio e força por pelo menos 3 h protege a força explosiva."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para um praticante intermediário com cerca de 15% de gordura, propõem um plano de 12 semanas: fase de hipertrofia com déficit de cerca de 10%, 2,2 g/kg de proteína e 12 a 15 séries por músculo por semana; uma semana de pausa na dieta (calorias de manutenção) com metade do volume de treino; fase de força com déficit de cerca de 15% e séries de 4 a 6 repetições; e ajustes guiados pelos dados (se a gordura parar de cair por 2 semanas, aumentar um pouco o déficit; se a força cair, ajustar carboidrato, HIIT ou calorias).",
+      "Lembram que pausas na dieta e refeeds ajudam a adesão e a qualidade do treino, mas não mostraram de forma consistente mais perda de gordura ou mais MLG do que um déficit contínuo equivalente. E insistem que a balança sozinha não basta: como o peso pode ficar parado enquanto a MLG sobe e a MG cai, é preciso medir composição corporal, cintura e força, sabendo que até o DXA tem erro e uma menor mudança detectável.",
+      "Entre as perguntas em aberto, citam justamente se vale a pena subir a proteína de 2,0 para 3,0 g/kg em atletas experientes no déficit, pedindo ensaios de dose-resposta, além de estudos de longo prazo, de diferenças entre quem responde e quem não responde, e de populações específicas."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "A recomposição corporal é difícil, mas possível quando treino de força progressivo, proteína suficiente, energia adequada e recuperação andam juntos. A resposta é maior em iniciantes e em quem tem mais gordura, e menor em treinados, magros e idosos, que precisam de déficit menor, proteína mais alta e controle fino do treino e da fadiga. Os autores recomendam começar com déficit moderado ou perto da manutenção, proteína em torno de 1,6 a 2,4 g/kg/dia (mais em magros ou no déficit) e acompanhar a composição corporal junto com força, cintura, sono e apetite, tratando a recomposição como um processo individual e monitorado."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "É uma revisão narrativa: os estudos não foram combinados estatisticamente e a escolha do que citar depende dos autores, mesmo com busca sistemática.",
+    "O texto disponível não mostra a avaliação de risco de viés de cada estudo nem um protocolo registrado.",
+    "As faixas das tabelas (proteína, déficit, ritmo de perda, resultados esperados) são recomendações, não resultados medidos.",
+    "As figuras 2 a 4 são simulações; não servem como prova de qual combinação é a melhor.",
+    "Boa parte das evidências citadas vem de estudos curtos (2 a 16 semanas), com MLG estimada por métodos que contam água e glicogênio, não só músculo.",
+    "Contas que não fecham no fluxograma e erros de digitação nas tabelas pedem cuidado ao copiar números.",
+    "Não consegui ler as declarações de financiamento e de conflitos; os autores escrevem na revista da sociedade de que participam."
+   ],
+   "aplicacao": [
+    "Para recomposição, pense em “cutting lento e bem treinado”: déficit pequeno, treino de força progressivo e proteína alta, em vez de um “programa especial”.",
+    "Ajuste pelo perfil do aluno: iniciante com mais gordura tolera déficit maior e ganha mais MLG; treinado e magro precisa de déficit pequeno (ou manutenção), proteína mais alta e expectativa modesta de ganho.",
+    "Proteína: comece em cerca de 1,6 a 2,2 g/kg/dia e suba para a parte de cima da faixa quando o déficit for maior ou o aluno for magro; distribua em 3 a 5 refeições com cerca de 0,3 a 0,4 g/kg cada.",
+    "Não avalie pela balança: acompanhe cintura, fotos, força nos exercícios principais e, se possível, o mesmo método de composição corporal nas mesmas condições (jejum, hidratação, sem treino antes).",
+    "Força mantida não prova que houve ganho de massa: no déficit, a força pode se manter mesmo sem hipertrofia.",
+    "Sono é parte do plano: dormir pouco no déficit desloca a perda para a massa magra."
+   ],
+   "glossario": [
+    [
+     "Recomposição corporal",
+     "Ganho de massa livre de gordura com perda de massa gorda no mesmo período."
+    ],
+    [
+     "Massa livre de gordura (MLG)",
+     "Tudo o que não é gordura: músculo, osso, órgãos, água e glicogênio. Não é sinônimo de músculo."
+    ],
+    [
+     "Síntese e degradação de proteína muscular",
+     "Os dois lados da renovação do músculo; a hipertrofia acontece quando a síntese supera a degradação ao longo do tempo."
+    ],
+    [
+     "Resistência anabólica",
+     "Resposta menor da síntese de proteína muscular à proteína e ao treino, comum em idosos e no déficit calórico."
+    ],
+    [
+     "Teoria de Forbes",
+     "Ideia de que a proporção entre gordura e massa magra no peso perdido (ou ganho) depende da gordura inicial: quem tem mais gordura perde proporcionalmente mais gordura."
+    ],
+    [
+     "Lipólise",
+     "Quebra dos triglicerídeos guardados no tecido adiposo em ácidos graxos e glicerol, estimulada pelas catecolaminas e freada pela insulina."
+    ],
+    [
+     "Efeito térmico dos alimentos",
+     "Energia gasta para digerir, absorver e processar a comida; é maior para proteína."
+    ],
+    [
+     "Modelo de 4 compartimentos",
+     "Método de referência que estima gordura combinando massa, volume corporal, água total e mineral ósseo."
+    ],
+    [
+     "DXA",
+     "Absorciometria por dupla energia de raios X; separa gordura, massa magra e osso, mas sofre com hidratação e conteúdo do intestino."
+    ],
+    [
+     "Pausa na dieta e refeed",
+     "Pausa: uma semana ou mais comendo na manutenção. Refeed: 1 a 3 dias com mais energia, sobretudo carboidrato, dentro do déficit."
+    ],
+    [
+     "NEAT",
+     "Gasto de energia das atividades do dia que não são exercício (andar, ficar em pé, tarefas)."
+    ],
+    [
+     "Fronteira de Pareto",
+     "Conjunto de soluções em que não dá para melhorar um objetivo (ganhar MLG) sem piorar o outro (perder gordura)."
+    ]
+   ],
+   "perguntas": [
+    "Se a recomposição acontece quase sempre com déficit, por que a balança parada pode enganar tanto o aluno quanto o treinador?",
+    "Por que um aluno magro e treinado precisa de proteína mais alta no déficit do que um iniciante com mais gordura?",
+    "Que dados você exigiria antes de aceitar a figura de simulação como regra para prescrever 2,2 a 2,8 g/kg de proteína?"
+   ],
+   "post": "https://www.instagram.com/p/DgP9ME2FNVH/"
+  },
+  {
+   "id": "2026-12-21-menno-pre-exaustao-supino",
+   "area": "cinesiologia",
+   "titulo": "Diferenças entre os sexos na ativação muscular do supino com e sem pré-exaustão do tríceps braquial",
+   "original": "Sex Differences in Bench Press Muscle Activation With and Without Pre-Exhaustion of Triceps Brachii",
+   "autores": "Olsson MC, Fälth J, Ahlebrand A, Augustsson SR",
+   "revista": "European Journal of Sport Science",
+   "ano": 2026,
+   "ref": "26(12): e70290",
+   "doi": "10.1002/ejsc.70290",
+   "pmid": "42998306",
+   "pmc": "PMC13744418",
+   "acesso": "Texto completo grátis no PubMed Central (as médias de ativação de cada músculo só aparecem na figura, não em números)",
+   "tipo": "Ensaio cruzado agudo, no mesmo dia, com ordem dos protocolos randomizada em blocos dentro de cada sexo e eletromiografia de superfície: 15 mulheres e 15 homens treinados",
+   "minutos": 9,
+   "nota": "Baixa (estudo agudo de eletromiografia, que mede atividade elétrica e não hipertrofia; amostra menor que a calculada; sem registro; a análise não considerou a ordem dos protocolos, e a janela de medida da série com pré-exaustão cobre quase toda a série, enquanto a da série sem pré-exaustão cobre só o começo)",
+   "nivel": 1,
+   "umaLinha": "Fazer extensão de tríceps acima da cabeça até a falha logo antes do supino derrubou as repetições com a carga de 10RM de 10 para cerca de 4, nas mulheres e nos homens. A ativação do peitoral maior subiu nos dois sexos, a do tríceps subiu só nas mulheres e a do deltoide anterior não mudou. Sem pré-exaustão, homens e mulheres ativaram os três músculos de forma parecida, e a força relativa à massa livre de gordura foi igual.",
+   "porque": "No post, o Menno Henselmans usou este estudo para dizer que a pré-exaustão não funciona como prometido: fadiga diminui a tensão que o músculo consegue produzir, a ativação do tríceps subiu só nas mulheres e a do peitoral provavelmente subiu porque a série caiu de 10 para 4 repetições, e ele ainda apontou que a análise ignorou os efeitos de ordem do desenho cruzado. Vale ler porque treina a leitura de eletromiografia (ativação não é hipertrofia), revisa os músculos do supino e mostra como um desenho cruzado pode enganar.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio cruzado agudo: cada pessoa fez o supino com e sem pré-exaustão no mesmo dia, em ordem sorteada (protocolo A ou B), com randomização em blocos dentro de cada sexo."
+    ],
+    [
+     "Participantes",
+     "15 mulheres e 15 homens de 20 a 40 anos, com pelo menos 1 ano de treino de força, 3 ou mais sessões por semana e supino pelo menos 1 vez por mês, recrutados por panfletos numa academia e por indicação."
+    ],
+    [
+     "Cálculo amostral",
+     "✓ Feito antes (34 pessoas para um efeito médio, f = 0,25, α = 0,05, poder de 80%). ⚠ Só 30 foram recrutadas, pela dificuldade de achar mulheres treinadas; o poder ficou menor que o planejado."
+    ],
+    [
+     "Randomização e cegamento",
+     "⚠ O texto não diz como a sequência foi gerada nem se a alocação foi oculta. ⚠ Sem cegamento (impossível para o participante; o avaliador não é mencionado)."
+    ],
+    [
+     "Registro e ética",
+     "⚠ Não há menção a registro do ensaio. A aprovação ética citada é de 2013 (Dnr 2013/707) para um artigo de 2026; o texto não diz quando os dados foram coletados."
+    ],
+    [
+     "Medidas",
+     "Eletromiografia de superfície no lado direito: peitoral maior, cabeça longa do tríceps e deltoide anterior (posição SENIAM), sinal em RMS com janela de 100 ms, média das repetições 2 a 4 e normalização pela contração voluntária isométrica máxima (CVIM) feita no próprio supino, com cotovelo a 90° e ombro em 90° de abdução. Composição corporal por bioimpedância (InBody 770)."
+    ],
+    [
+     "Estatística",
+     "ANOVA mista 2 (com × sem pré-exaustão) × 2 (sexo), com post hoc de Bonferroni e tamanhos de efeito (η²p e g de Hedges). ⚠ A ordem dos protocolos e o período não entraram no modelo, apesar de o desenho ser cruzado no mesmo dia."
+    ],
+    [
+     "Janela de medida",
+     "⚠ Sem pré-exaustão, as repetições 2 a 4 são o começo de uma série de 10. Com pré-exaustão, quem fez só 2 a 4 repetições teve medida a série quase inteira, já perto da falha. Os autores reconhecem a variabilidade, mas não o viés de comparar momentos diferentes da série."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ A carga de 10RM em relação à MLG dos homens é 88,6% na Tabela 1 e 88,9% no texto. ⚠ As médias de %CVIM de cada músculo aparecem só na figura, sem números no texto. ⚠ A conclusão fala em ajudar a hipertrofia, que não foi medida."
+    ],
+    [
+     "Financiamento e conflitos",
+     "✓ Financiado pela Universidade de Halmstad (Suécia); os autores declaram não ter conflitos de interesse."
+    ],
+    [
+     "Revista",
+     "European Journal of Sport Science, revista do European College of Sport Science."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "10 → 4,3 · 3,8",
+     "l": "repetições no supino com a carga de 10RM, sem → com pré-exaustão: mulheres · homens (p = 0,55 entre os sexos)"
+    },
+    {
+     "v": "g ≈ −1,1",
+     "l": "aumento grande da ativação do peitoral maior com pré-exaustão, nas mulheres (p < 0,001) e nos homens (p = 0,002)"
+    },
+    {
+     "v": "p = 0,02 × 0,36",
+     "l": "ativação do tríceps com pré-exaustão: subiu nas mulheres (g = −0,50) × não mudou nos homens (interação p = 0,023)"
+    },
+    {
+     "v": "87,5% × 88,6%",
+     "l": "carga de 10RM em relação à massa livre de gordura, mulheres × homens (p = 0,82); em relação ao peso corporal, 57,3% × 74,7% (p < 0,001)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "A <b>pré-exaustão</b> é fazer um exercício monoarticular até a falha e, quase sem descanso, um multiarticular. A ideia original (Jones, 1970) é aumentar a participação dos músculos que não foram cansados no exercício seguinte, ou forçar mais o músculo-alvo. As revisões mais recentes mostram, no máximo, um efeito pequeno e dependente do contexto, sem vantagem prática clara em força ou hipertrofia.",
+      "No supino, os principais músculos são o peitoral maior, o deltoide anterior e o tríceps braquial. Os estudos de pré-exaustão no supino com eletromiografia tinham sido feitos só com homens. Os autores quiseram ver se mulheres e homens diferem na força relativa e na ativação dos três músculos no supino feito com e sem pré-exaustão do tríceps."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Na 1ª visita, mediram a composição corporal por bioimpedância (3 h de jejum) e determinaram a carga de 10 repetições máximas (10RM) no supino, com ritmo de 2 s na descida e 2 s na subida marcado por metrônomo, pegada de 165% da largura entre os acrômios e 5 min entre as tentativas.",
+      "Na 2ª visita, 1 a 2 semanas depois, colocaram os eletrodos, fizeram as contrações isométricas máximas de referência e aplicaram um de dois protocolos, sorteados em blocos dentro de cada sexo. <b>Protocolo A</b>: supino com a carga de 10RM até a falha, 5 min de descanso, extensão de tríceps em pé acima da cabeça com anilha até a falha (carga para 15 a 20 repetições) e, imediatamente, supino de novo até a falha. <b>Protocolo B</b>: a mesma coisa na ordem inversa, começando pela pré-exaustão seguida do supino e, 5 min depois, o supino sem pré-exaustão.",
+      "A atividade elétrica foi medida no lado direito do corpo, na média das repetições 2 a 4 (ou da 2ª até a última, quando a pessoa não chegava a 4), e expressa em porcentagem da contração isométrica máxima (%CVIM). Na estatística, usaram uma ANOVA mista com condição (com × sem pré-exaustão) e sexo como fatores."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Participantes:</b> idade parecida (26,5 × 24,3 anos). As mulheres eram mais leves (66,4 × 86,1 kg), tinham mais gordura (23,5% × 13,3%) e menos MLG (42,9 × 72,8 kg).",
+      "<b>Força:</b> a carga de 10RM foi de 37,1 kg nas mulheres e 64,0 kg nos homens. Em relação ao peso corporal, os homens foram mais fortes (57,3% × 74,7%), mas em relação à MLG a diferença sumiu (87,5% × 88,6%, p = 0,82). Depois da pré-exaustão, as repetições com a mesma carga caíram de 10 para 4,3 ± 2,6 nas mulheres e 3,8 ± 2,2 nos homens, sem diferença entre os sexos.",
+      "<b>Peitoral maior:</b> a ativação subiu com a pré-exaustão nos dois sexos (efeito principal p < 0,001, η²p = 0,558; mulheres g = −1,08 e homens g = −1,05), sem diferença entre eles.",
+      "<b>Tríceps (cabeça longa):</b> houve interação entre condição e sexo (p = 0,023, η²p = 0,170): a ativação subiu nas mulheres (p = 0,020, g = −0,50), mas não nos homens (p = 0,358, g = 0,34).",
+      "<b>Deltoide anterior:</b> não mudou com a pré-exaustão (p = 0,074) nem diferiu entre os sexos. Sem pré-exaustão, a ativação dos três músculos foi igual entre mulheres e homens."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O aumento do peitoral confirma estudos anteriores com homens e faz sentido como compensação: com o tríceps cansado, o peitoral assume mais trabalho para a série continuar. Já o aumento do tríceps nas mulheres foi inesperado; os autores levantam a hipótese de uma estratégia neuromuscular diferente entre os sexos sob fadiga, mas notam que a queda de repetições igual nos dois sexos não sugere fadiga diferente do tríceps.",
+      "Sobre os estudos sem pré-exaustão que compararam os sexos, os resultados da literatura são contraditórios, em parte porque uns usam pico e outros média do sinal, uns separam fases e outros não, e nem todos normalizam pela CVIM.",
+      "Como ponto forte, destacam ter feito as duas condições no mesmo dia, sem tirar e recolocar os eletrodos. Como limitações, citam a amostra menor que a calculada, a média feita com só 1 ou 2 repetições em quem cansou muito e o fato de os grupos não terem sido pareados pela força relativa."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Nas mulheres, a pré-exaustão do tríceps aumentou a ativação do tríceps e do peitoral no supino; nos homens, só a do peitoral. A pré-exaustão reduziu as repetições de forma parecida nos dois sexos. Os autores concluem que ela pode aumentar a ativação dos músculos principais e “ajudar objetivos de hipertrofia”, mas essa última parte vai além do que o estudo mediu: não houve medida de hipertrofia, e o volume da série caiu de 10 para cerca de 4 repetições."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Estudo agudo de eletromiografia: mede atividade elétrica, não tensão de cada fibra nem hipertrofia.",
+    "30 participantes em vez dos 34 calculados; o achado da interação no tríceps pode ser instável.",
+    "A ordem dos protocolos e o período não entraram na análise, num desenho cruzado no mesmo dia com fadiga acumulada entre as séries.",
+    "A janela de medida (repetições 2 a 4) pega momentos diferentes da série com e sem pré-exaustão.",
+    "Sem registro do ensaio e sem descrição de como a sequência foi sorteada; aprovação ética de 2013 para um artigo de 2026.",
+    "Um só exercício de pré-exaustão (extensão acima da cabeça) e um só músculo medido do tríceps (cabeça longa), no lado direito.",
+    "A conclusão sobre hipertrofia não se apoia nos dados do próprio estudo."
+   ],
+   "aplicacao": [
+    "Ordem padrão: multiarticular antes do monoarticular, porque a pré-exaustão custa repetições no exercício principal (aqui, 10 viraram cerca de 4) sem vantagem comprovada de hipertrofia.",
+    "Mais ativação na eletromiografia sob fadiga não quer dizer mais estímulo: pode ser só o sistema nervoso recrutando mais para compensar músculos cansados.",
+    "Se quiser ênfase na cabeça longa do tríceps, que é biarticular, acrescente uma extensão de cotovelo com o ombro flexionado depois do supino, em vez de antes.",
+    "A pré-exaustão pode ter uso específico: deixar a carga do multiarticular mais leve para quem tem dor articular, ou economizar tempo. Use por motivo, não por padrão.",
+    "Para comparar força entre alunos, use a carga em relação à massa livre de gordura; em relação ao peso corporal, quem tem mais gordura parece mais fraco."
+   ],
+   "glossario": [
+    [
+     "Pré-exaustão",
+     "Fazer um exercício monoarticular até a falha logo antes de um multiarticular que usa o mesmo músculo (ou um sinergista)."
+    ],
+    [
+     "Eletromiografia de superfície",
+     "Registro, por eletrodos na pele, da atividade elétrica das unidades motoras ativas sob o eletrodo; depende de recrutamento e frequência de disparo."
+    ],
+    [
+     "RMS",
+     "Raiz quadrada da média dos quadrados; forma de resumir a amplitude do sinal elétrico numa janela de tempo."
+    ],
+    [
+     "CVIM (%CVIM)",
+     "Contração voluntária isométrica máxima; o sinal no exercício é dividido pelo sinal dessa contração para permitir comparar pessoas."
+    ],
+    [
+     "10RM",
+     "Maior carga que a pessoa consegue levantar 10 vezes, sem conseguir a 11ª."
+    ],
+    [
+     "Desenho cruzado",
+     "Cada participante passa por todas as condições, em ordem sorteada, e serve de controle para si mesmo."
+    ],
+    [
+     "Efeito de ordem (carryover)",
+     "Quando o que foi feito antes contamina a condição seguinte, por exemplo pela fadiga residual."
+    ],
+    [
+     "Interação",
+     "Quando o efeito de um fator (pré-exaustão) depende do outro (sexo)."
+    ],
+    [
+     "η²p",
+     "Eta ao quadrado parcial: proporção da variação explicada por um fator na ANOVA; 0,14 ou mais é considerado grande."
+    ],
+    [
+     "g de Hedges",
+     "Tamanho de efeito para a diferença entre duas médias; cerca de 0,8 ou mais é grande."
+    ],
+    [
+     "Cabeça longa do tríceps",
+     "Origina no tubérculo infraglenoidal da escápula, cruza o ombro e o cotovelo (biarticular): estende o cotovelo e ajuda a estender o ombro."
+    ],
+    [
+     "Princípio do tamanho (Henneman)",
+     "As unidades motoras são recrutadas das menores para as maiores conforme a força exigida ou a fadiga aumenta."
+    ]
+   ],
+   "perguntas": [
+    "Se o tríceps está cansado e o peitoral ativa mais, isso quer dizer que o peitoral treinou mais? O que faltaria medir para saber?",
+    "Como você redesenharia o estudo para que a ordem dos protocolos não contaminasse o resultado?",
+    "Por que a força relativa à massa livre de gordura igualou homens e mulheres, e a relativa ao peso corporal não?"
+   ],
+   "post": "https://www.instagram.com/p/DgKzcsAl7vi/"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Cálculo · Balanço energético na recomposição",
+   "banca": "Nutrição · Balanço energético e composição corporal",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-21-menno-recomposicao-corporal"
+   ],
+   "enunciado": "Um aluno treinado manteve o mesmo peso corporal durante 12 semanas (84 dias). No DXA, perdeu 1,0 kg de massa gorda e ganhou 1,0 kg de massa livre de gordura, que vamos tratar aqui como músculo. Ele diz: “Então recompus comendo exatamente a minha manutenção.”\nUse os números da revisão sobre recomposição: cerca de 7.700 kcal de déficit para perder 1 kg de gordura e 1.800 a 2.500 kcal de custo de energia para construir 1 kg de músculo. Qual foi, aproximadamente, o balanço energético médio da dieta dele no período?",
+   "alternativas": [
+    "Déficit médio de cerca de 62 a 70 kcal/dia, porque a gordura perdida liberou cerca de 7.700 kcal e a construção do músculo consumiu 1.800 a 2.500 kcal, sobrando 5.200 a 5.900 kcal de déficit em 84 dias.",
+    "Balanço zero, porque o peso não mudou; se a massa que entrou é igual à que saiu, a energia que entrou na dieta também foi igual à energia gasta.",
+    "Déficit médio de cerca de 92 kcal/dia, porque basta dividir as 7.700 kcal do quilo de gordura pelos 84 dias; o músculo não entra na conta por não ser reserva de energia.",
+    "Déficit médio de cerca de 113 a 121 kcal/dia, porque o custo do músculo (1.800 a 2.500 kcal) se soma às 7.700 kcal da gordura, já que as duas mudanças exigem energia.",
+    "Superávit médio de cerca de 21 a 30 kcal/dia, porque construir músculo exige superávit e a gordura perdida não conta, já que o peso total ficou igual."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. A gordura perdida forneceu cerca de 7.700 kcal ao corpo; construir 1 kg de músculo custou 1.800 a 2.500 kcal. O saldo que a dieta deixou de fornecer foi 7.700 − 2.500 = 5.200 kcal a 7.700 − 1.800 = 5.900 kcal. Dividindo por 84 dias: 5.200/84 ≈ 62 e 5.900/84 ≈ 70 kcal/dia de déficit. É por isso que a revisão (e o Menno no post) dizem que a recomposição quase sempre acontece com déficit, e um déficit tão pequeno é impossível de ver na balança dia a dia. B confunde massa com energia: 1 kg de gordura guarda muito mais energia que 1 kg de músculo. C ignora o custo de construir o músculo (7.700/84 ≈ 92). D soma o custo do músculo ao déficit, quando ele é energia gasta que sai do saldo liberado pela gordura. E inverte a lógica: o próprio exemplo da revisão (Longland) mostra ganho de MLG num déficit de 40%. Ressalva: 1 kg de MLG no DXA não é 1 kg de músculo puro (tem água e glicogênio), e a mudança pode estar perto do erro do aparelho.",
+   "releia": "Recomposição corporal: “O que encontraram” (mecanismo do músculo e da gordura) e os números principais."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Caso tutorial · Tecido adiposo, músculo e prescrição",
+   "banca": "Bahiana · Biomorfofuncional (tecido adiposo e músculo esquelético)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-21-menno-recomposicao-corporal"
+   ],
+   "enunciado": "Na tutoria, o grupo recebe dois casos de recomposição.\n<b>Pedro</b>, 24 anos, nunca treinou, 95 kg, 30% de gordura.\n<b>Lucas</b>, 27 anos, treina força há 6 anos, 78 kg, 10% de gordura.\nO tecido adiposo branco (unilocular) guarda triglicerídeos numa gota única; no déficit, a lipólise libera ácidos graxos para os músculos e o fígado. Com base na teoria de Forbes e nas faixas que a revisão propõe para homens com mais gordura (20% ou mais) e para homens magros (12% ou menos), qual plano é o mais coerente?",
+   "alternativas": [
+    "Pedro: déficit de 15% a 25%, perda de até cerca de 0,7% a 1,0% do peso por semana (até ~0,95 kg) e 1,8 a 2,4 g/kg de proteína. Lucas: déficit de 5% a 10% ou perto da manutenção, 0,25% a 0,5% por semana (até ~0,4 kg) e 2,2 a 2,7 g/kg, esperando MLG entre −0,5 e +0,5 kg.",
+    "Pedro: déficit de 5% a 10%, porque iniciantes perdem massa magra com facilidade. Lucas: déficit de 15% a 25%, porque o músculo que ele já tem protege a massa magra, com 1,8 a 2,4 g/kg de proteína para os dois.",
+    "Os dois com o mesmo déficit de 15% a 25% e 1,6 g/kg de proteína, porque, pela teoria de Forbes, a fração do peso perdido que sai da gordura é a mesma em qualquer pessoa que treine força.",
+    "Pedro: superávit de 10% nas primeiras semanas para construir músculo antes de cortar, já que ganhar MLG exige sobra de energia. Lucas: déficit de 5% a 10% e 2,2 a 2,7 g/kg de proteína.",
+    "Pedro: déficit de 15% a 25% e 2,2 a 2,7 g/kg de proteína. Lucas: déficit de 15% a 25% e 1,8 a 2,4 g/kg, esperando o mesmo ganho de MLG de Pedro, porque o tempo de treino não modula a recomposição."
+   ],
+   "correta": 0,
+   "resposta": "A está correta e segue a Tabela 1 da revisão. Pela teoria de Forbes, quem tem mais gordura tira uma fração maior do peso perdido do tecido adiposo, que funciona como uma reserva interna de energia; quem é magro perde proporcionalmente mais massa magra no déficit. Além disso, o iniciante tem uma grande “reserva anabólica” (o treino é um estímulo novo), enquanto o treinado tem pouca margem. Por isso Pedro tolera déficit maior e ritmo de até ~1% do peso por semana (0,7% a 1,0% de 95 kg = 0,67 a 0,95 kg), e Lucas precisa de déficit pequeno, ritmo lento (0,25% a 0,5% de 78 kg = 0,2 a 0,39 kg) e proteína mais alta, com expectativa modesta. B inverte os perfis. C nega a teoria de Forbes, que diz justamente que a partição depende da gordura inicial. D ignora que iniciantes com mais gordura recompõem no déficit (é o caso mais comum). E dá a Lucas um déficit grande e a mesma expectativa de Pedro, contra o que a revisão mostra para treinados e magros.",
+   "releia": "Recomposição corporal: “O que encontraram” (quem recompõe) e a ficha (“Síntese”), lembrando que as faixas são recomendações dos autores."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Afirmativas · Leitura crítica de revisão",
+   "banca": "ENADE · Leitura crítica de estudo (afirmativas I–III)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-21-menno-recomposicao-corporal"
+   ],
+   "enunciado": "Sobre a revisão de recomposição corporal publicada no Journal of the International Society of Sports Nutrition, avalie as afirmativas.\nI. A figura que mostra a “fronteira de Pareto” com melhor resultado entre 2,2 e 2,8 g/kg de proteína e 10% a 20% de déficit foi gerada por simulação; ela ilustra o raciocínio dos autores, mas não é uma prova empírica de qual combinação é a melhor.\nII. Como a revisão buscou estudos em várias bases e apresentou um fluxograma no estilo PRISMA, suas faixas de proteína e de déficit têm o mesmo peso de evidência de uma meta-análise de ensaios randomizados.\nIII. Segundo a meta-regressão citada, um déficit de cerca de 500 kcal/dia anula o ganho de massa magra em treinados enquanto a força máxima tende a se manter; por isso, manter o 1RM durante o déficit não garante que houve hipertrofia.\nÉ correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 2,
+   "resposta": "C está correta. I é verdadeira: as legendas das figuras 2, 3 e 4 dizem que são simulações de modelo (combinações geradas de proteína, déficit e adesão; 1.500 atletas simulados). Servem como ilustração, não como dado medido. II é falsa: a revisão é narrativa, não combinou os resultados, não mostra a avaliação de risco de viés estudo a estudo e as faixas das tabelas são recomendações dos autores; seguir um fluxograma de busca não transforma opinião em estimativa combinada (e o fluxograma ainda tem somas que não fecham). III é verdadeira: a revisão cita que o déficit de ~500 kcal/dia anula o ganho de massa magra em treinados, mas que os ganhos de força são preservados, porque a força depende também de adaptações neurais. Logo, força estável não prova ganho de músculo.",
+   "releia": "Recomposição corporal: a ficha (“Figuras”, “Síntese” e “Conferência dos dados”) e “O que encontraram” (déficit e ritmo)."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Cadeia de raciocínio · Fadiga e recrutamento de unidades motoras",
+   "banca": "Medicina · Fisiologia neuromuscular",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-21-menno-pre-exaustao-supino"
+   ],
+   "enunciado": "Num estudo, 30 pessoas treinadas fizeram extensão de tríceps acima da cabeça até a falha e, logo em seguida, supino com a carga de 10RM até a falha. As repetições caíram de 10 para cerca de 4. A atividade elétrica (eletromiografia de superfície, em %CVIM, nas repetições 2 a 4) do peitoral maior subiu muito nos dois sexos; a da cabeça longa do tríceps subiu só nas mulheres; a do deltoide anterior não mudou.\nLembre: a eletromiografia de superfície reflete quantas unidades motoras estão ativas e com que frequência disparam, não a força que cada fibra produz. Qual interpretação é a mais coerente com a fisiologia?",
+   "alternativas": [
+    "Com o tríceps fatigado, cada unidade motora dele gera menos força; para mover a mesma carga, o sistema nervoso aumenta o comando e recruta mais unidades do peitoral (e, nas mulheres, do próprio tríceps). A eletromiografia maior indica mais comando, não necessariamente mais tensão nem mais estímulo de hipertrofia.",
+    "A eletromiografia maior do peitoral indica mais tensão mecânica em cada fibra; como a tensão é o principal estímulo de hipertrofia, a pré-exaustão do tríceps é a melhor forma de fazer o peitoral crescer no supino.",
+    "O peitoral ativou mais porque é antagonista do tríceps no supino; com o tríceps inibido pela fadiga, o reflexo de inibição recíproca deixou de frear o peitoral, que passou a se contrair com mais força.",
+    "Como a ativação do deltoide anterior não mudou, ele não é um músculo motor do supino; o movimento depende só do peitoral e do tríceps, e o deltoide apenas estabiliza o ombro.",
+    "O aumento da ativação do tríceps nas mulheres mostra que o tríceps delas não fatigou com a pré-exaustão, ao contrário do dos homens, o que explica por que só elas ativaram mais esse músculo."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Na fadiga, as fibras produzem menos força para o mesmo comando; para manter a tarefa, o sistema nervoso aumenta o comando e recruta unidades motoras maiores (princípio do tamanho), no músculo cansado e nos sinergistas. Isso aparece como mais sinal elétrico. Mas mais sinal não é igual a mais tensão por fibra nem a mais estímulo: a série caiu de 10 para cerca de 4 repetições, e o estudo não mediu hipertrofia. B é o erro clássico “ativação = hipertrofia”. C erra a anatomia: no supino, peitoral maior e tríceps são agonistas/sinergistas (um faz adução horizontal e flexão do ombro, o outro estende o cotovelo), não antagonistas. D confunde “não mudou” com “não participa”: o deltoide anterior é um dos três músculos principais do supino. E é desmentida pelos dados: as repetições caíram de forma igual nos dois sexos (4,3 × 3,8, p = 0,55), o que não sugere fadiga diferente do tríceps.",
+   "releia": "Pré-exaustão no supino: “O que encontraram”, “O que os autores discutem” e o glossário (eletromiografia, princípio do tamanho)."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Crítica de desenho experimental · Ensaio cruzado",
+   "banca": "ENADE · Leitura crítica de estudo",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-21-menno-pre-exaustao-supino"
+   ],
+   "enunciado": "No estudo de pré-exaustão, todos fizeram as duas condições no mesmo dia. <b>Protocolo A</b>: supino 10RM até a falha → 5 min → extensão de tríceps até a falha → supino até a falha. <b>Protocolo B</b>: extensão de tríceps até a falha → supino até a falha → 5 min → supino até a falha. A ordem foi sorteada em blocos dentro de cada sexo. A eletromiografia foi a média das repetições 2 a 4 (ou da 2ª até a última). A análise foi uma ANOVA 2 (com × sem pré-exaustão) × 2 (sexo).\nQual crítica é, ao mesmo tempo, correta e mais relevante para a conclusão de que a pré-exaustão aumenta a ativação do peitoral?",
+   "alternativas": [
+    "A ordem e o período não entraram na análise, embora cada condição venha 5 min depois de séries até a falha em um dos protocolos; além disso, as repetições 2 a 4 são o começo da série sem pré-exaustão, mas quase a série inteira com pré-exaustão, quando o recrutamento já é máximo.",
+    "O desenho cruzado é inadequado para esta pergunta, porque mulheres e homens deveriam ter sido sorteados para protocolos diferentes, um sexo em cada ordem, para que a comparação entre os sexos fosse justa.",
+    "A normalização pela CVIM impede comparar mulheres e homens, já que cada pessoa tem um valor máximo diferente; por isso a diferença no tríceps entre os sexos deve ser descartada.",
+    "Os homens deveriam ter usado a mesma carga absoluta das mulheres (37,1 kg), pois só assim a ativação dos dois grupos seria medida sob o mesmo estímulo mecânico.",
+    "Com 30 participantes e uma interação com p = 0,023, a amostra foi maior que o necessário, o que aumenta o risco de achar diferenças pequenas demais para ter importância prática."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. No protocolo A, o supino com pré-exaustão vem depois de um supino até a falha; no B, o supino sem pré-exaustão vem depois de pré-exaustão + supino. A fadiga residual muda conforme a ordem, e a ANOVA não incluiu ordem nem período (o ponto levantado pelo Menno). Além disso, a janela das repetições 2 a 4 compara momentos diferentes da série: na série sem pré-exaustão, o começo; na série com pré-exaustão, que durou ~4 repetições, praticamente o fim, perto da falha, quando a ativação naturalmente sobe. Os dois problemas favorecem o resultado encontrado. B destruiria o controle de ordem dentro de cada sexo. C inverte a função da normalização, que existe justamente para permitir comparar pessoas. D trocaria uma carga relativa adequada (10RM de cada um) por uma carga leve para os homens. E erra o cálculo amostral: os autores precisavam de 34 e conseguiram 30, ou seja, a amostra foi menor que a necessária.",
+   "releia": "Pré-exaustão no supino: “Como fizeram” e a ficha (“Estatística”, “Janela de medida”, “Cálculo amostral”)."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Cálculo · Força relativa e composição corporal",
+   "banca": "EF referência · Avaliação física e estatística",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-21-menno-pre-exaustao-supino"
+   ],
+   "enunciado": "Duas pessoas fazem o mesmo teste de 10RM no supino do estudo de pré-exaustão.\n<b>Ana</b>: 60 kg, 25% de gordura, 10RM de 40 kg.\n<b>Bruno</b>: 90 kg, 15% de gordura, 10RM de 66 kg.\nNo estudo, a carga de 10RM em relação ao peso corporal foi 57,3% nas mulheres e 74,7% nos homens; em relação à massa livre de gordura (MLG), 87,5% e 88,6%. Qual alternativa está correta?",
+   "alternativas": [
+    "Em relação ao peso, Ana levanta ~67% e Bruno ~73%; em relação à MLG (45 kg e 76,5 kg), Ana levanta ~89% e Bruno ~86%. Como no estudo, a vantagem dele no peso corporal some quando se usa a MLG, que remove a gordura, tecido que não produz força.",
+    "Em relação ao peso, Ana levanta ~67% e Bruno ~73%; em relação à MLG, ~53% e ~59%. A vantagem de Bruno aumenta quando se usa a MLG, porque os homens têm mais massa muscular por quilo de MLG.",
+    "Em relação ao peso, Ana levanta ~89% e Bruno ~86%; em relação à MLG, ~67% e ~73%. A MLG favorece quem tem menos gordura, e por isso Bruno passa à frente.",
+    "Em relação ao peso, Ana levanta ~67% e Bruno ~73%; em relação à MLG, ~89% e ~86%. Isso prova que, por quilo de músculo, as mulheres são mais fortes que os homens, já que a MLG é igual à massa muscular.",
+    "Em relação ao peso, Ana levanta ~60% e Bruno ~85%; em relação à MLG, os dois ficam iguais em 100%, já que a carga de 10RM é sempre proporcional à MLG."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Ana: 40/60 = 66,7% do peso; MLG = 60 × 0,75 = 45 kg; 40/45 = 88,9%. Bruno: 66/90 = 73,3% do peso; MLG = 90 × 0,85 = 76,5 kg; 66/76,5 = 86,3%. Como no estudo (57,3% × 74,7% pelo peso; 87,5% × 88,6% pela MLG), a diferença pelo peso corporal se deve muito à gordura, que entra no denominador sem produzir força. B calcula errado a MLG (usa a massa gorda). C troca os denominadores. D erra o conceito: MLG não é músculo (inclui osso, órgãos, água e glicogênio), e uma diferença de 2 a 3 pontos em duas pessoas, ou de 1 ponto sem significância no estudo, não prova superioridade. E inventa números. Detalhe para pensar: na tabela, 37,1/66,4 dá 55,9%, e não 57,3%, porque o artigo tirou a média das razões de cada pessoa, que não é igual à razão entre as médias.",
+   "releia": "Pré-exaustão no supino: “O que encontraram” (força) e os números principais."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Caso de prescrição · Ordem dos exercícios e músculo biarticular",
+   "banca": "Fisioterapia · Cinesiologia clínica (músculos biarticulares)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-21-menno-pre-exaustao-supino",
+    "2026-11-28-extensora-legpress",
+    "2026-11-27-metodos-avancados"
+   ],
+   "enunciado": "Um aluno quer mais volume no braço, principalmente na parte posterior. O treinador propõe: tríceps francês em pé (extensão de cotovelo acima da cabeça) até a falha e, sem descanso, supino com a carga de 10RM.\nDados disponíveis no app:\n• Pré-exaustão no supino: as repetições caíram de 10 para cerca de 4; a ativação do peitoral subiu nos dois sexos, a do tríceps só nas mulheres; os autores citam que as revisões encontram, no máximo, efeito pequeno da pré-exaustão.\n• Extensora × leg press: o quadríceps inteiro cresceu de forma parecida, mas o reto femoral (biarticular) cresceu +13,2% com a extensora e só +1,1% com o leg press.\n• Métodos avançados: em 13 de 17 estudos, métodos como bi-set e drop-set não deram mais hipertrofia que o treino tradicional.\nQual conduta é a mais bem apoiada?",
+   "alternativas": [
+    "Fazer o supino primeiro, preservando as repetições do exercício principal, e depois uma extensão de cotovelo com o ombro flexionado para a cabeça longa, que é biarticular; por analogia com o reto femoral, o multiarticular pode não bastar para ela, hipótese que os dados apoiam, mas não provam.",
+    "Manter a pré-exaustão, porque o aumento da ativação do peitoral e do tríceps no supino mostra que ela dá mais estímulo de hipertrofia para todos os músculos do exercício, nas mulheres e nos homens.",
+    "Fazer só o supino, porque o leg press fez o quadríceps inteiro crescer tanto quanto a extensora; da mesma forma, o supino basta para todas as cabeças do tríceps, inclusive a longa.",
+    "Manter a pré-exaustão, porque a ativação do tríceps subiu em todos os participantes, o que dobra o estímulo do tríceps no supino em relação a fazer os exercícios separados.",
+    "Tirar os exercícios monoarticulares do treino, porque a revisão de métodos avançados mostrou que eles dão menos hipertrofia que o treino tradicional com multiarticulares."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. A pré-exaustão cortou o supino de 10 para cerca de 4 repetições e não tem vantagem comprovada de hipertrofia; ativação maior não é estímulo maior. A cabeça longa do tríceps nasce no tubérculo infraglenoidal da escápula e cruza ombro e cotovelo; como o reto femoral, que é biarticular e quase não cresceu com o leg press, ela pode ficar pouco estimulada num multiarticular, então faz sentido um exercício de cotovelo depois do supino. A analogia é hipótese, não prova, e a alternativa diz isso. B confunde ativação com hipertrofia e erra o dado (o tríceps só subiu nas mulheres). C ignora justamente o resultado do reto femoral, o músculo biarticular do exemplo. D erra o dado (só nas mulheres) e “dobrar o estímulo” não tem apoio. E distorce a revisão: os métodos avançados foram parecidos com o tradicional, não piores, e exercício monoarticular não é método avançado.",
+   "releia": "Pré-exaustão no supino: “A pergunta” e “O que encontraram”; Extensora × leg press: resultados do reto femoral; Métodos avançados: a conclusão."
+  },
+  {
+   "id": "q8",
+   "tipo": "discursiva",
+   "estilo": "Discursiva · Prescrição integrada de recomposição",
+   "banca": "Nutrição · Prescrição integrada (discursiva)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-21-menno-recomposicao-corporal",
+    "2026-12-21-menno-pre-exaustao-supino",
+    "2026-12-07-menno-proteina-rins",
+    "2026-11-28-ultrassom-ressonancia"
+   ],
+   "enunciado": "Rafael, 28 anos, 82 kg, 14% de gordura no DXA, treina força há 4 anos (4 vezes por semana), dorme cerca de 6 h por noite. Quer “perder a barriga sem perder músculo” e aumentar peitoral e tríceps em 12 semanas. Ele já faz pré-exaustão de tríceps antes do supino porque “sente mais o músculo”, e pergunta se pode comer 3,5 g/kg de proteína “para garantir” e se faz mal aos rins.\nMonte a orientação de MG COACH para as 12 semanas. Sua resposta deve conter: (a) a meta de déficit e de ritmo de perda, com o cálculo para o peso dele; (b) a faixa de proteína em g/kg e em gramas por dia, e como distribuir; (c) a resposta sobre 3,5 g/kg e os rins, com o que os estudos do app permitem e não permitem dizer; (d) a ordem dos exercícios de peito e tríceps e o que fazer com a pré-exaustão; (e) como monitorar o resultado e o que esperar de ganho de MLG; (f) um ponto do estilo de vida que a revisão destaca.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\n<b>(a) Déficit e ritmo:</b> Rafael é treinado e relativamente magro (14%), então o déficit deve ser pequeno, cerca de 5% a 15% abaixo da manutenção (a revisão sugere 5–15% para treinados e 5–10% ou perto da manutenção para magros), evitando chegar a ~500 kcal/dia, que numa meta-regressão anulou o ganho de massa magra em treinados. Ritmo de 0,25% a 0,5% do peso por semana: 0,2 a 0,4 kg/semana para 82 kg (≈2,5 a 4,9 kg em 12 semanas, na faixa de cima só se a força se mantiver).\n<b>(b) Proteína:</b> cerca de 2,0 a 2,7 g/kg (faixa da revisão para treinados no déficit): ≈164 a 221 g/dia, em 4 a 5 refeições de ~0,3 a 0,5 g/kg (≈25 a 40 g cada).\n<b>(c) 3,5 g/kg e rins:</b> não há indicação de ir além da faixa; a revisão mesmo lista como pergunta aberta se 3,0 g/kg acrescenta algo a 2,0 g/kg no déficit. No estudo do app com 3,2 g/kg por 16 semanas em homens treinados, ureia e cistatina C subiram um pouco e a eGFR caiu um pouco, mas sem diferença significativa em relação a 1,6 g/kg; com 11 pessoas por grupo e sem exame de urina, isso não confirma nem descarta um efeito pequeno. Conclusão honesta: em pessoa saudável, parece seguro no curto prazo, mas não há benefício demonstrado acima da faixa, custa adesão e dinheiro, e quem tem doença renal precisa de avaliação médica. Não é papel do profissional de Educação Física fazer diagnóstico renal.\n<b>(d) Ordem:</b> supino e outros multiarticulares primeiro; extensão de cotovelo com o ombro flexionado (cabeça longa) depois. A pré-exaustão derrubou o supino de 10 para ~4 repetições, e o aumento da ativação não mostra mais hipertrofia; além disso, o estudo tem problemas de ordem e de janela de medida. “Sentir mais o músculo” não é critério de estímulo. Pode manter a pré-exaustão só com um motivo específico (por exemplo, dor no ombro com carga alta).\n<b>(e) Monitorar e esperar:</b> mesmo método de composição corporal nas mesmas condições (DXA em jejum, sem treino antes), cintura, fotos e cargas dos exercícios principais; não julgar pela balança. Esperar pouco: em treinados, a revisão projeta 0 a 1,5 kg de MLG e 1 a 3 kg de gordura a menos em 12–16 semanas, e a MLG inclui água e glicogênio. Se usar ultrassom para medir espessura muscular, lembrar que no estudo do app ele subestimou o crescimento visto na ressonância (+4,3% × +12,4%) e não acompanhou o ganho de cada pessoa. Força mantida não prova hipertrofia.\n<b>(f) Estilo de vida:</b> sono. Dormir ~5,5 h em vez de 8,5 h numa dieta fez perder 60% mais massa magra e 55% menos gordura; meta de 7 a 9 h. Também vale manter os passos do dia (NEAT) e usar carboidrato perto dos treinos mais pesados.",
+   "releia": "Recomposição corporal: tabelas citadas em “O que encontraram” e “O que os autores discutem”; Pré-exaustão: “O que encontraram”; Proteína e rins: números principais; Ultrassom × ressonância: números principais."
+  }
+ ]
+}

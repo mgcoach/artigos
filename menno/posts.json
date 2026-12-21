@@ -1,9 +1,18 @@
 {
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
- "ultimoLoteAntigos": "2026-12-18",
- "ultimaVerificacao": "2026-12-20T19:27",
+ "ultimoLoteAntigos": "2026-12-21",
+ "ultimaVerificacao": "2026-12-21T19:30",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/DhNwTlfG7qS/",
+   "data": "2026-12-21",
+   "tema": "Proteína de 1,6, 2,4 ou 3,2 g/kg numa dieta com déficit em treinados (4 semanas)",
+   "status": "fila",
+   "doi": "10.1016/j.jsams.2026.12.011",
+   "conferido": true,
+   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
+  },
   {
    "post": "https://www.instagram.com/p/DhLMNZoCLAS/",
    "data": "2026-12-20",
@@ -265,10 +274,11 @@
   {
    "post": "https://www.instagram.com/p/DgP9ME2FNVH/",
    "data": "2026-11-27",
-   "tema": "Recomposição corporal positiva",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Recomposição corporal: ganhar massa magra e perder gordura ao mesmo tempo (revisão na JISSN)",
+   "status": "publicado",
+   "doi": "10.1080/15502783.2026.2743880",
+   "pmid": "43007655",
+   "lote": "2026-12-21-menno"
   },
   {
    "post": "https://www.instagram.com/p/DgNYxgjDFmO/",
@@ -279,10 +289,11 @@
   {
    "post": "https://www.instagram.com/p/DgKzcsAl7vi/",
    "data": "2026-11-25",
-   "tema": "Supino com 10RM em 30 levantadores",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Pré-exaustão do tríceps antes do supino 10RM em 15 mulheres e 15 homens (eletromiografia)",
+   "status": "publicado",
+   "doi": "10.1002/ejsc.70290",
+   "pmid": "42998306",
+   "lote": "2026-12-21-menno"
   },
   {
    "post": "https://www.instagram.com/p/DgIOlHFl9SJ/",
