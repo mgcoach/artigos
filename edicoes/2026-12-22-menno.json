@@ -1,0 +1,306 @@
+{
+ "id": "2026-12-22-menno",
+ "tipo": "menno",
+ "data": "2026-12-22",
+ "titulo": "Indicados pelo Menno · 22 dez 2026",
+ "chamada": "Treinar um braço protege o outro do dano muscular? O efeito da carga repetida do lado oposto",
+ "artigos": [
+  {
+   "id": "2026-12-22-menno-efeito-protetor-contralateral",
+   "area": "fisiologia",
+   "titulo": "Efeito protetor contralateral × ipsilateral contra o dano muscular dos flexores do cotovelo e dos músculos do joelho causado por exercício excêntrico máximo",
+   "original": "Contralateral versus ipsilateral protective effect against muscle damage of the elbow flexors and knee extensors induced by maximal eccentric exercise",
+   "autores": "Chen TC, Chen HL, Tseng WC, Chou TY, Tu JH, Parcell AC, Nosaka K",
+   "revista": "Scandinavian Journal of Medicine & Science in Sports",
+   "ano": 2023,
+   "ref": "33(12):2548–2560",
+   "doi": "10.1111/sms.14482",
+   "pmid": "37642310",
+   "pmc": "",
+   "acesso": "Só o resumo (PubMed). O texto completo é pago no site da Wiley e não abriu; não há cópia no PubMed Central. Tudo abaixo foi escrito a partir do resumo.",
+   "tipo": "Ensaio randomizado com 4 grupos paralelos (52 homens jovens sedentários, 2 sessões com 2 semanas de intervalo)",
+   "minutos": 8,
+   "nota": "Baixa a moderada (randomizado e com 4 grupos bem pensados, mas só li o resumo: não deu para conferir cegamento, cálculo amostral, registro, estatística nem financiamento; só homens jovens sedentários; e o resumo troca o músculo da coxa, chamando de flexores do joelho o que o título chama de extensores)",
+   "nivel": 2,
+   "umaLinha": "Em 52 homens jovens sedentários, uma sessão de contrações excêntricas máximas protegeu contra o dano muscular de uma segunda sessão feita 2 semanas depois, tanto no mesmo membro quanto no membro do outro lado. A proteção do outro lado foi cerca de metade da do mesmo lado (33% × 67% nos flexores do cotovelo; 32% × 61% no membro inferior), e essa proporção foi igual no braço e na perna.",
+   "porque": "No post, o Menno destacou que a proteção contra o dano muscular passa para o membro que não treinou, mas só pela metade, porque seria a parte neural da adaptação; ele também criticou um estudo de 2026 em mulheres (Elko e Xin) que disse não haver esse efeito testando só a interação, quando o efeito principal de sessão já mostrava menos perda de força. Para você, o estudo junta o músculo esquelético do 1º semestre (o que é o dano na fibra e por que a CK aparece no sangue) com controle motor, e ensina a ler a diferença entre efeito principal e interação, que já apareceu no ensaio da vitamina K2. Conversa ainda com o estudo do Menno em que a carga leve cansou também a perna que não treinou e com a rosca só excêntrica.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio randomizado com 4 grupos paralelos (PubMed o classifica como ensaio controlado randomizado). Cada pessoa fez duas sessões de exercício excêntrico máximo com 2 semanas de intervalo: no mesmo membro (grupos ipsilaterais) ou no membro do outro lado (grupos contralaterais)."
+    ],
+    [
+     "Participantes",
+     "52 homens saudáveis e sedentários de 20 a 28 anos, 13 por grupo. ⚠ Não há mulheres, pessoas treinadas nem idosos. O resumo não diz como “sedentário” foi definido nem qual membro (dominante ou não) foi usado primeiro."
+    ],
+    [
+     "Registro prévio",
+     "⚠ O resumo não cita registro do ensaio; sem o texto completo, não deu para conferir."
+    ],
+    [
+     "Randomização",
+     "✓ Distribuição aleatória nos 4 grupos. ⚠ O resumo não diz como a sequência foi gerada nem se a alocação foi ocultada."
+    ],
+    [
+     "Cegamento",
+     "⚠ Não informado no resumo. Os participantes sabem o que fazem; o ponto é se quem media a força, a dor e a CK sabia o grupo (não deu para conferir)."
+    ],
+    [
+     "Cálculo amostral",
+     "⚠ Não informado no resumo. Com 13 pessoas por grupo, diferenças pequenas entre os grupos podem passar sem significância."
+    ],
+    [
+     "Perdas e análise",
+     "⚠ O resumo não informa perdas nem se todos os 52 foram analisados."
+    ],
+    [
+     "Estatística",
+     "⚠ O resumo dá só valores de p (p < 0,05) e as médias do efeito protetor; não há intervalos de confiança nem a forma de calcular o efeito protetor."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ O título fala em extensores do joelho, mas o resumo usa a sigla KF (flexores do joelho, do inglês <i>knee flexors</i>) em todo o texto; sem o texto completo, não deu para saber qual músculo da coxa foi treinado. Por isso, aqui ele aparece como “membro inferior” ou “músculos do joelho”. A conta da razão confere: 33 ÷ 67 ≈ 0,49 e 32 ÷ 61 ≈ 0,52, ou seja, cerca de metade."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Não consegui ler as declarações de financiamento e de conflitos de interesse (texto completo fechado). O grupo de Chen e Nosaka publica há anos sobre dano muscular e efeito da carga repetida."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "33% × 67%",
+     "l": "efeito protetor médio nos flexores do cotovelo: segunda sessão no braço do outro lado × no mesmo braço"
+    },
+    {
+     "v": "32% × 61%",
+     "l": "efeito protetor médio no membro inferior: segunda sessão na perna do outro lado × na mesma perna"
+    },
+    {
+     "v": "≈ 50%",
+     "l": "tamanho da proteção contralateral em relação à ipsilateral, igual no braço e na perna"
+    },
+    {
+     "v": "30 × 60",
+     "l": "contrações excêntricas máximas por sessão nos flexores do cotovelo × no membro inferior, com 2 semanas entre as sessões"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Quem faz um exercício excêntrico intenso pela primeira vez perde força e fica dolorido por dias. Se repetir o mesmo exercício semanas depois, o dano é bem menor: é o <b>efeito da carga repetida</b> (em inglês, <i>repeated bout effect</i>). Estudos anteriores já tinham mostrado que parte dessa proteção aparece também no membro do outro lado, que não fez a primeira sessão: o <b>efeito da carga repetida contralateral</b>.",
+      "A dúvida era o tamanho e a origem dessa proteção. Se a proteção do outro lado for bem menor que a do mesmo lado, isso sugere que uma parte vem do sistema nervoso (que serve aos dois lados) e outra parte vem do próprio músculo treinado (que só existe no lado que fez a primeira sessão).",
+      "Os autores compararam, com o mesmo intervalo de 2 semanas entre as sessões, a proteção no mesmo membro (ipsilateral) e no membro oposto (contralateral) em dois grupos musculares diferentes: os flexores do cotovelo e um grupo muscular do joelho."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "52 homens sedentários de 20 a 28 anos foram sorteados em 4 grupos de 13: ipsilateral cotovelo, ipsilateral joelho, contralateral cotovelo e contralateral joelho. Nos grupos ipsilaterais, as duas sessões foram feitas no mesmo membro; nos contralaterais, a segunda sessão foi feita no membro do outro lado.",
+      "Cada sessão de cotovelo teve 30 <b>contrações excêntricas máximas</b> dos flexores do cotovelo (a pessoa resiste com toda a força enquanto o aparelho estende a articulação). Cada sessão de membro inferior teve 60 contrações excêntricas máximas. O intervalo entre a primeira e a segunda sessão foi de 2 semanas.",
+      "Antes e até 5 dias depois de cada sessão, mediram marcadores de dano muscular: o torque da <b>contração voluntária máxima</b> (CVM, a maior força que a pessoa consegue fazer), a dor muscular, a atividade da <b>creatina quinase</b> (CK) no plasma e medidas de <b>propriocepção</b> (o senso de posição e de força da articulação). Os detalhes do aparelho, dos ângulos, da velocidade e da escala de dor não estão no resumo."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Houve proteção em todos os grupos:</b> todas as medidas pioraram mais depois da primeira sessão do que depois da segunda (p < 0,05), inclusive nos grupos em que a segunda sessão foi feita no membro que nunca tinha treinado.",
+      "<b>Braço sofreu mais que perna:</b> as mudanças nos marcadores foram maiores nos flexores do cotovelo do que no membro inferior (p < 0,05), mesmo com metade das contrações.",
+      "<b>Do outro lado, a proteção foi menor:</b> depois da segunda sessão, as mudanças foram maiores nos grupos contralaterais do que nos ipsilaterais (p < 0,05), tanto no braço quanto na perna. Na média dos marcadores, o efeito protetor foi de 33% no cotovelo e 32% no membro inferior do lado oposto, contra 67% e 61% no mesmo lado. A proteção ipsilateral foi um pouco maior no cotovelo do que no membro inferior (p < 0,05).",
+      "<b>A proporção foi a mesma:</b> nos dois grupos musculares, a proteção contralateral correspondeu a cerca de 50% da ipsilateral, embora o dano tenha sido maior no braço."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Só pelo resumo: como a proteção do outro lado foi metade da do mesmo lado, e essa metade se repetiu em músculos com dano de tamanho diferente, os autores entendem que os dois efeitos têm origens em parte diferentes.",
+      "A proteção contralateral estaria ligada a adaptações do sistema nervoso: no cérebro (córtex motor), no cerebelo, na <b>inibição inter-hemisférica</b> (um hemisfério cerebral freando o outro) e no <b>trato corticoespinal</b> (a via que leva o comando do córtex até os neurônios motores da medula). Essas adaptações serviriam para os dois lados, por exemplo distribuindo melhor a carga entre as fibras durante a contração excêntrica.",
+      "A proteção ipsilateral teria essas mesmas adaptações neurais mais as adaptações do próprio músculo que sofreu o primeiro dano (por exemplo, no tecido conjuntivo e no comprimento das fibras, que o resumo não detalha). Isso explicaria por que ela é o dobro. Os autores não mediram diretamente nenhum desses mecanismos: é a interpretação deles."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em homens jovens sedentários, uma sessão de exercício excêntrico máximo protegeu o mesmo membro e também o membro oposto contra o dano de uma sessão igual 2 semanas depois. A proteção do outro lado foi cerca de metade da do mesmo lado, no braço e na perna, o que é compatível com uma parte neural (que serve aos dois lados) e uma parte muscular (só do lado treinado). Como só li o resumo, não dá para avaliar a qualidade dos métodos, e os resultados não podem ser estendidos direto a mulheres, pessoas treinadas ou idosos."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só o resumo estava disponível: cegamento, cálculo amostral, registro, perdas, estatística, financiamento e conflitos não puderam ser conferidos.",
+    "O “efeito protetor médio” junta marcadores muito diferentes (força, dor, CK e propriocepção) num número só; o resumo não diz como foi calculado nem o efeito em cada marcador.",
+    "Só homens jovens sedentários e exercício excêntrico máximo em dinamômetro: não vale direto para mulheres (há um estudo de 2026 em mulheres que não achou interação significativa), para quem já treina ou para treinos comuns de academia.",
+    "Inconsistência no resumo: o título fala em extensores do joelho e o texto, em flexores do joelho.",
+    "O mecanismo neural é uma interpretação: o estudo não mediu atividade do cérebro, do cerebelo ou da via corticoespinal.",
+    "13 pessoas por grupo e um único intervalo entre sessões (2 semanas): não se sabe quanto a proteção contralateral dura nem se muda com outro intervalo."
+   ],
+   "aplicacao": [
+    "Na primeira semana de um aluno sedentário, comece com pouco volume excêntrico: a primeira sessão é a que mais machuca, e já basta para proteger as próximas.",
+    "Num aluno com um membro imobilizado ou lesionado, treinar o outro lado com exercício excêntrico pode reduzir o dano quando o membro afetado voltar a treinar, mas espere só parte da proteção (cerca de metade neste estudo) e não espere ganho de massa muscular no lado parado. Esse uso não foi testado em pessoas lesionadas.",
+    "Não use a proteção do outro lado como motivo para pular a progressão do membro que volta a treinar: ele ainda vai ter dano, só que menor.",
+    "Para acompanhar o dano, a força máxima é o marcador mais útil; dor e CK variam muito de pessoa para pessoa (conhecimento consolidado da área).",
+    "Não prometa o mesmo efeito para mulheres ou alunos treinados com base neste estudo."
+   ],
+   "glossario": [
+    [
+     "Efeito da carga repetida",
+     "Proteção que surge depois de uma sessão de exercício que causou dano: uma sessão igual feita depois causa menos perda de força, menos dor e menos CK."
+    ],
+    [
+     "Ipsilateral × contralateral",
+     "Ipsilateral: do mesmo lado do corpo (o mesmo membro). Contralateral: do lado oposto."
+    ],
+    [
+     "Dano muscular induzido pelo exercício",
+     "Lesão pequena e reversível das fibras depois de exercício intenso ou novo, sobretudo excêntrico: sarcômeros desorganizados, membrana da fibra mais permeável, inflamação, perda de força e dor por dias."
+    ],
+    [
+     "Contração excêntrica máxima",
+     "A pessoa faz a maior força possível enquanto o músculo é alongado pela carga ou pelo aparelho."
+    ],
+    [
+     "Contração voluntária máxima (CVM)",
+     "A maior força que a pessoa consegue produzir de propósito numa contração; a queda da CVM é o marcador mais direto do dano."
+    ],
+    [
+     "Creatina quinase (CK)",
+     "Enzima do citoplasma da fibra muscular que transfere fosfato da fosfocreatina para o ADP, formando ATP. Quando a membrana da fibra é lesada, ela vaza para o sangue; por isso é usada como marcador de dano."
+    ],
+    [
+     "Dor muscular tardia",
+     "Dor que aparece horas depois do exercício e costuma ter o pico entre 24 e 72 horas."
+    ],
+    [
+     "Propriocepção",
+     "Percepção da posição, do movimento e da força das articulações, que depende de receptores como os fusos musculares e os órgãos tendinosos de Golgi."
+    ],
+    [
+     "Educação cruzada",
+     "Ganho de força no membro não treinado depois de treinar só o outro lado; explicado por adaptações do sistema nervoso, sem hipertrofia no lado não treinado."
+    ],
+    [
+     "Inibição inter-hemisférica",
+     "Freio que um hemisfério cerebral exerce sobre o outro pelas fibras do corpo caloso; ajuda a evitar movimentos espelhados."
+    ],
+    [
+     "Trato corticoespinal",
+     "Via nervosa que desce do córtex motor até a medula espinal e comanda os neurônios motores dos músculos."
+    ],
+    [
+     "Efeito principal × interação",
+     "Efeito principal: diferença média entre condições (por exemplo, sessão 1 × sessão 2) somando todos os momentos. Interação: se essa diferença muda ao longo do tempo. Uma interação não significativa não prova que não houve efeito."
+    ]
+   ],
+   "perguntas": [
+    "Se a proteção contralateral fosse só neural e a ipsilateral fosse neural mais muscular, que resultado você esperaria num estudo que medisse o comprimento dos fascículos antes da segunda sessão?",
+    "Por que o fato de a proporção (cerca de 50%) ser igual no braço e na perna, com dano de tamanho diferente, reforça a interpretação dos autores?",
+    "Como você testaria se o efeito contralateral existe em mulheres sem cair no problema que o Menno apontou (testar só a interação)?"
+   ],
+   "post": "https://www.instagram.com/p/DhQVK2jDY7S/"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Cadeia de raciocínio · Proteção do outro lado e sistema nervoso",
+   "banca": "Medicina · Fisiologia neuromuscular",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-22-menno-efeito-protetor-contralateral",
+    "2026-12-07-menno-fadiga-cargas-leves"
+   ],
+   "enunciado": "Dois estudos do app mostram efeitos de um exercício unilateral no membro que <b>não</b> treinou:\n• No estudo de Chen e colaboradores, uma sessão excêntrica máxima protegeu o membro oposto contra o dano de uma sessão igual feita 2 semanas depois. A proteção foi de 33% no cotovelo e 32% no membro inferior, contra 67% e 61% quando a segunda sessão era no mesmo membro. O dano foi maior no braço que na perna, mas a razão contralateral/ipsilateral ficou perto de 50% nos dois.\n• No estudo da fadiga com cargas leves, extensão de joelho com uma perna até a falha a 40% da CVM derrubou a força também da perna que não treinou, e essa queda tinha passado em 48 h.\nQual interpretação liga melhor os dois achados?",
+   "alternativas": [
+    "O membro que não treinou não sofreu carga mecânica, então a mudança na resposta dele (fadiga ou proteção) passa pelo sistema nervoso central, que serve aos dois lados; a proteção ipsilateral soma a isso adaptações do próprio músculo lesado, por isso é cerca do dobro.",
+    "A CK que vazou das fibras na primeira sessão circula no sangue e chega ao músculo do outro lado, onde estabiliza a membrana das fibras; por isso a proteção contralateral existe, mas é menor que a do músculo onde a CK foi produzida.",
+    "A primeira sessão causa hipertrofia nos dois lados por causa do aumento de hormônios anabólicos no sangue; como a hipertrofia contralateral é menor, a proteção contralateral também é menor.",
+    "A proteção contralateral é metade da ipsilateral porque o braço teve mais dano que a perna; se o dano tivesse o mesmo tamanho nos dois, a proteção do outro lado seria igual à do mesmo lado.",
+    "A fadiga da perna não treinada mostra que ela também foi lesada ao estabilizar o corpo; logo, a proteção contralateral vem do mesmo dano muscular local da primeira sessão, só que menor."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Nos dois estudos, o membro que não treinou mudou sem ter sofrido a carga mecânica do exercício. O caminho comum é o sistema nervoso central (córtex motor, cerebelo, inibição inter-hemisférica e trato corticoespinal, segundo Chen e colaboradores), que comanda os dois lados. Na proteção ipsilateral entram também as adaptações do próprio músculo que foi lesado, o que explica 61–67% contra 32–33%. B confunde marcador com causa: a CK é uma enzima que vazou da fibra lesada e mostra o dano; ela não protege outra fibra. C erra duas vezes: uma sessão não causa hipertrofia em 2 semanas, e a educação cruzada não leva a hipertrofia no lado que não treinou. D contradiz o próprio dado: o dano foi maior no braço, mas a razão ficou perto de 50% nos dois grupos musculares, ou seja, ela não dependeu do tamanho do dano. E não tem apoio nos dados: no estudo da fadiga, a perna não treinada só cansou com carga leve e se recuperou em até 48 h, o que combina mais com fadiga central do que com lesão; Chen e colaboradores também interpretam a proteção contralateral como neural. Ressalva: a explicação neural é interpretação dos autores, pois nenhum dos dois estudos mediu diretamente o cérebro ou a medula.",
+   "releia": "Efeito protetor contralateral: “O que encontraram” e “O que os autores discutem”. Fadiga com cargas leves: “O que encontraram” (perna não treinada)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Cálculo · Efeito protetor ipsilateral e contralateral",
+   "banca": "EF referência · Fisiologia do exercício quantitativa",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-22-menno-efeito-protetor-contralateral"
+   ],
+   "enunciado": "Um laboratório repete a lógica do estudo de Chen e colaboradores com dois voluntários sedentários e exercício excêntrico máximo dos músculos da coxa. Ele define:\n<b>efeito protetor (%) = (queda da CVM na 1ª sessão − queda da CVM na 2ª sessão) ÷ queda da CVM na 1ª sessão × 100</b>,\nusando a maior queda de força depois de cada sessão (em % do valor de antes da sessão).\n• Voluntário A (2ª sessão na <b>mesma</b> perna): queda de 40% na 1ª sessão e de 14% na 2ª.\n• Voluntário B (2ª sessão na perna <b>oposta</b>): queda de 40% na 1ª sessão e de 27% na 2ª.\nQual alternativa traz os cálculos corretos e a interpretação compatível com o estudo?",
+   "alternativas": [
+    "A: 65%; B: 32,5%. A proteção do outro lado foi metade da do mesmo lado, como no estudo (32% × 61% no membro inferior).",
+    "A: 26%; B: 13%. A proteção do outro lado foi metade da do mesmo lado, mas as duas foram menores que as do estudo.",
+    "A: 186%; B: 48%. A proteção do outro lado foi cerca de um quarto da do mesmo lado, bem menor que a do estudo.",
+    "A: 43%; B: 22%. A proteção do outro lado foi metade da do mesmo lado, e as duas foram menores que as do estudo.",
+    "A: 65%; B: 32,5%. A proteção do outro lado foi o dobro da do mesmo lado, o contrário do que o estudo mostrou."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Voluntário A: (40 − 14) ÷ 40 × 100 = 26 ÷ 40 × 100 = 65%. Voluntário B: (40 − 27) ÷ 40 × 100 = 13 ÷ 40 × 100 = 32,5%. Razão B ÷ A = 32,5 ÷ 65 = 0,5: o lado oposto teve metade da proteção, o mesmo padrão do estudo (32% × 61% no membro inferior e 33% × 67% no cotovelo). B dá a diferença em pontos percentuais (26 e 13) sem dividir pela queda da 1ª sessão. C divide pela queda da 2ª sessão (26 ÷ 14 ≈ 186% e 13 ÷ 27 ≈ 48%), o que não faz sentido para um efeito protetor. D usa a força que sobrou em vez da queda: (86 − 60) ÷ 60 ≈ 43% e (73 − 60) ÷ 60 ≈ 22%. E faz a conta certa e inverte a leitura. Lembre que um efeito protetor de 65% não quer dizer “não houve dano”: houve uma queda de 14% na 2ª sessão.",
+   "releia": "Efeito protetor contralateral: “O que encontraram” e os números principais."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Afirmativas · Efeito principal × interação",
+   "banca": "ENADE · Leitura crítica de estudo (afirmativas I–III)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-22-menno-efeito-protetor-contralateral",
+    "2026-11-28-vitamina-k2"
+   ],
+   "enunciado": "Um estudo <b>hipotético</b> com 14 mulheres sedentárias testou o efeito da carga repetida contralateral: cada uma fez exercício excêntrico de flexores do cotovelo num braço e, 2 semanas depois, no outro braço. Em cada sessão, a força foi expressa em % do valor de antes da sessão (antes = 100% nas duas sessões). Queda média da força:\n• 1ª sessão: −30% logo após, −25% em 24 h, −20% em 48 h.\n• 2ª sessão: −18% logo após, −15% em 24 h, −10% em 48 h.\nA ANOVA (sessão × tempo) deu: efeito principal de tempo p < 0,01; efeito principal de sessão p = 0,03; interação sessão × tempo p = 0,20. As autoras concluíram que “não houve efeito da carga repetida contralateral em mulheres”.\nAnalise as afirmativas.\nI. Como as duas sessões partem de 100% no momento antes, o efeito principal de sessão só pode vir dos momentos depois do exercício; ele mostra menor queda de força na 2ª sessão, o que é compatível com proteção.\nII. A interação não significativa prova que o braço oposto não ficou protegido, porque a proteção só existe se a diferença entre as sessões mudar ao longo do tempo.\nIII. No ensaio da vitamina K2 do app, o grupo suplementado teve menos dor só como efeito principal de grupo, e isso não foi lido como efeito do suplemento; lá a comparação era entre grupos de pessoas diferentes, e o efeito principal podia vir de diferenças que já existiam, o que não acontece aqui, onde as mesmas pessoas fazem as duas sessões partindo de 100%.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e III, apenas.",
+    "I, apenas.",
+    "II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. I é verdadeira: no momento antes, as duas sessões valem 100%, então a diferença média entre sessões vem toda dos momentos depois. Nos dados, a queda foi menor na 2ª sessão em todos eles (12, 10 e 10 pontos a menos), o que é exatamente o que a proteção prevê. É o ponto do Menno no post: a proteção aparece como um deslocamento da curva inteira, e o efeito principal basta para mostrá-la. II é falsa por dois motivos: “sem diferença significativa” não prova ausência de efeito (com 14 pessoas, o teste de interação tem pouco poder), e a proteção não precisa mudar de tamanho ao longo do tempo para existir. III é verdadeira: no ensaio da vitamina K2, o efeito principal de grupo apareceu sem interação com o tempo e refletia diferenças entre pessoas que já existiam, por isso não mostrava efeito do suplemento. O erro clássico é o contrário: ler um efeito principal de grupo como efeito do tratamento. Aqui é diferente porque são as mesmas pessoas nas duas sessões e a medida foi normalizada. Ressalva: a 2ª sessão sempre vem depois da 1ª, então parte da diferença pode ser aprendizado do teste; por isso estudos como o de Chen e colaboradores usam grupos de comparação.",
+   "releia": "Efeito protetor contralateral: glossário (efeito principal × interação) e “Limitações”. Vitamina K2: “O que encontraram” (diferenças que já existiam)."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Caso de prescrição · Membro imobilizado e excêntrico",
+   "banca": "Fisioterapia · Reabilitação e progressão de carga",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-22-menno-efeito-protetor-contralateral",
+    "2026-12-13-menno-rosca-excentrica",
+    "2026-12-07-menno-fadiga-cargas-leves"
+   ],
+   "enunciado": "Pedro, 21 anos, sedentário e destro, está com o punho direito imobilizado por uma fratura e foi liberado pelo médico para começar a treinar o braço direito daqui a 3 semanas. O plano é usar a rosca só na descida com carga alta (ajustada ao 1RM excêntrico), que no estudo do app aumentou a espessura dos flexores do cotovelo tanto quanto a rosca completa. O treinador quer reduzir a perda de força e a dor das primeiras sessões do braço direito.\nCom base nos estudos do app, qual é a melhor conduta?",
+   "alternativas": [
+    "Fazer agora uma sessão de rosca excêntrica intensa com o braço esquerdo, cerca de 2 semanas antes da primeira sessão do direito, e ainda assim começar o braço direito com pouco volume, porque a proteção que passa para o outro lado é parcial.",
+    "Fazer a sessão excêntrica intensa com o braço esquerdo na véspera da primeira sessão do direito, para que a proteção contralateral esteja no auge quando o braço direito começar.",
+    "Treinar o braço esquerdo com rosca excêntrica durante as 3 semanas e começar o direito já com a carga cheia, porque a educação cruzada deixa o braço parado tão forte e tão protegido quanto o treinado.",
+    "Usar no braço esquerdo a rosca só na descida com carga leve durante as 3 semanas, porque ela aumenta a espessura dos flexores do cotovelo do braço direito sem causar dano.",
+    "Evitar qualquer exercício excêntrico no braço esquerdo, porque a fadiga que passa para o outro lado deixaria o braço direito mais frágil quando ele voltar a treinar daqui a 3 semanas."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. No estudo de Chen e colaboradores, uma sessão excêntrica máxima protegeu o braço oposto contra o dano de uma sessão feita 2 semanas depois, mas a proteção foi de 33%, contra 67% no mesmo braço; por isso o braço direito ainda precisa de progressão cuidadosa. Ressalva: o estudo usou pessoas saudáveis, não alguém saindo de uma imobilização. B erra o intervalo: o estudo usou 2 semanas, e no estudo da fadiga com cargas leves o membro que não treinou ficou mais fraco logo depois do exercício (a queda passou em 48 h); fazer na véspera arrisca começar com o braço direito cansado. C exagera: a proteção contralateral foi metade da ipsilateral, e o braço parado não vai estar tão forte quanto o treinado. D erra duas vezes: o ganho de massa não passa para o outro lado e, no estudo da rosca excêntrica, a versão leve não aumentou a espessura nem no braço que treinou. E inverte a lógica: a fadiga contralateral é passageira (menos de 48 h) e não impede a proteção que aparece semanas depois.",
+   "releia": "Efeito protetor contralateral: “Aplicação prática”. Rosca excêntrica: “O que encontraram”. Fadiga com cargas leves: “O que encontraram” (perna não treinada)."
+  },
+  {
+   "id": "q5",
+   "tipo": "discursiva",
+   "estilo": "Discursiva · Caso tutorial de dano muscular",
+   "banca": "Bahiana · Caso tutorial morfofuncional (músculo esquelético)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-22-menno-efeito-protetor-contralateral",
+    "2026-12-19-triceps-sural-quase-isometrico",
+    "2026-11-28-vitamina-k2"
+   ],
+   "enunciado": "Lucas, 20 anos, sedentário, fez o primeiro treino de pernas da vida: 5 séries de afundo e 5 de levantamento terra romeno, com descidas lentas. Dois dias depois, mal desce escadas, sente a coxa dolorida e endurecida e a força de extensão do joelho caiu 30%. Um exame pedido por outro motivo mostrou CK de 2.800 U/L (referência do laboratório: até 190 U/L). A urina está com cor normal e não há inchaço importante.\nDados para a resposta: a CK fica no citoplasma da fibra muscular, onde ajuda a refazer ATP a partir da fosfocreatina. No exercício excêntrico, alguns sarcômeros são esticados além do ponto em que os filamentos de actina e miosina se sobrepõem (“sarcômeros estourados”), o que desorganiza os discos Z e lesa a membrana da fibra (sarcolema).\nResponda como MG COACH: (a) explique, ligando a histologia do músculo esquelético à fisiologia, por que a força caiu e por que a CK apareceu no sangue; (b) qual dos três marcadores (força, dor ou CK) é mais confiável para acompanhar o dano e por quê; (c) monte a progressão das próximas 2 semanas usando o efeito da carga repetida; (d) diga o que o estudo de Chen e colaboradores permite e não permite afirmar sobre usar isso para proteger outros músculos ou outras pessoas; (e) diga se trocar a descida lenta por uma sustentação até ceder (EQI) reduziria a dor, com o número do estudo do app.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\n<b>(a) Mecanismo:</b> na contração excêntrica, a força é produzida com o músculo alongando; os sarcômeros mais fracos de cada miofibrila se alongam além da sobreposição de actina e miosina e “estouram”. Isso desorganiza os discos Z e as miofibrilas, e menos pontes cruzadas conseguem gerar força (queda de 30% da força, que dura dias porque a estrutura precisa ser reparada, não é só fadiga). A lesão do sarcolema deixa vazar para o interstício e para o sangue proteínas do citoplasma, como a CK; daí a CK alta. Vem depois uma inflamação local (edema, infiltração de células), ligada ao endurecimento e à dor tardia, com pico entre 24 e 72 h.\n<b>(b) Marcador:</b> a força máxima (CVM) é o mais confiável, porque mede diretamente a função perdida e foi o desfecho principal em estudos do app (o torque isométrico no ensaio da vitamina K2; a CVM em Chen e colaboradores). A CK varia muito de pessoa para pessoa, sobe com atraso e depende da depuração; a dor é subjetiva e não acompanha bem o tamanho do dano.\n<b>(c) Progressão:</b> não repetir o mesmo treino com o músculo ainda fraco. Treinos leves e com pouco volume excêntrico até a força voltar (em geral alguns dias); depois, retomar os mesmos exercícios com volume menor e subir aos poucos. A primeira sessão já protege as próximas: no estudo, a repetição do mesmo exercício 2 semanas depois no mesmo membro teve cerca de 61–67% menos dano. Em geral, a proteção já aparece com sessões bem mais leves que a primeira (conhecimento consolidado da área), então não é preciso repetir o treino que machucou.\n<b>(d) O que o estudo permite e não permite:</b> permite dizer que, em homens jovens sedentários, uma sessão excêntrica máxima protege o mesmo membro e, pela metade (≈32–33% × 61–67%), o membro do outro lado, num intervalo de 2 semanas. Não permite afirmar o mesmo para mulheres (um estudo de 2026 em mulheres teve resultado discutível), para pessoas treinadas, para outros intervalos, para treinos comuns de academia ou para proteger um músculo diferente do treinado. Também não dá para avaliar a qualidade dos métodos (só o resumo foi lido) e o mecanismo neural é interpretação dos autores.\n<b>(e) EQI:</b> no estudo do tríceps sural, a EQI deu dor tardia média de 1,29 contra 1,69 no excêntrico (escala de 0 a 10; p = 0,004): ajuda pouco (cerca de 0,4 ponto), foi testada em pessoas que já treinavam e com carga e tempo sob tensão iguais. O que mais pesa para Lucas é o volume da primeira sessão.\n<b>Segurança:</b> CK alta depois de exercício excêntrico novo é comum em pessoas saudáveis, mas urina escura, inchaço importante, dor muito desproporcional ou fraqueza que piora exigem avaliação médica imediata (suspeita de rabdomiólise). Diagnóstico não é papel do profissional de Educação Física.",
+   "releia": "Efeito protetor contralateral: “Como fizeram” e “Limitações”. Tríceps sural: “O que encontraram” (dor e esforço). Vitamina K2: “Como fizeram” (marcadores)."
+  }
+ ]
+}

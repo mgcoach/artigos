@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "edicoes": [
   {
    "id": "2026-12-19",
@@ -303,6 +303,31 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-22-menno",
+   "numero": null,
+   "data": "2026-12-22",
+   "titulo": "Indicados pelo Menno · 22 dez 2026",
+   "chamada": "Treinar um braço protege o outro do dano muscular? O efeito da carga repetida do lado oposto",
+   "dica": "",
+   "questoes": 5,
+   "artigos": [
+    {
+     "id": "2026-12-22-menno-efeito-protetor-contralateral",
+     "area": "fisiologia",
+     "titulo": "Efeito protetor contralateral × ipsilateral contra o dano muscular dos flexores do cotovelo e dos músculos do joelho causado por exercício excêntrico máximo",
+     "umaLinha": "Em 52 homens jovens sedentários, uma sessão de contrações excêntricas máximas protegeu contra o dano muscular de uma segunda sessão feita 2 semanas depois, tanto no mesmo membro quanto no membro do outro lado. A proteção do outro lado foi cerca de metade da do mesmo lado (33% × 67% nos flexores do cotovelo; 32% × 61% no membro inferior), e essa proporção foi igual no braço e na perna.",
+     "nota": "Baixa a moderada (randomizado e com 4 grupos bem pensados, mas só li o resumo: não deu para conferir cegamento, cálculo amostral, registro, estatística nem financiamento; só homens jovens sedentários; e o resumo troca o músculo da coxa, chamando de flexores do joelho o que o título chama de extensores)",
+     "nivel": 2,
+     "minutos": 8,
+     "revista": "Scandinavian Journal of Medicine & Science in Sports",
+     "ano": 2023,
+     "doi": "10.1111/sms.14482",
+     "tipo": "Ensaio randomizado com 4 grupos paralelos (52 homens jovens sedentários, 2 sessões com 2 semanas de intervalo)",
+     "post": "https://www.instagram.com/p/DhQVK2jDY7S/"
+    }
+   ]
+  },
   {
    "id": "2026-12-21-menno",
    "numero": null,
