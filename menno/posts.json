@@ -2,8 +2,17 @@
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
  "ultimoLoteAntigos": "2026-12-21",
- "ultimaVerificacao": "2026-12-22T19:33",
+ "ultimaVerificacao": "2026-12-23T19:31",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/DhS5_3TDbfh/",
+   "data": "2026-12-23",
+   "tema": "Descanso longo × curto entre as séries e o ganho de 1RM (meta-análise de 21 ensaios); o Menno refez a conta só com treinados",
+   "status": "publicado",
+   "doi": "10.3389/fphys.2026.2032957",
+   "pmid": "43194899",
+   "lote": "2026-12-23-menno"
+  },
   {
    "post": "https://www.instagram.com/p/DhQxN1FEfm1/",
    "data": "2026-12-22",
@@ -29,7 +38,7 @@
    "status": "fila",
    "doi": "10.1016/j.jsams.2026.12.011",
    "conferido": true,
-   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026 e em 22/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
+   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026, 22/12/2026 e 23/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
   },
   {
    "post": "https://www.instagram.com/p/DhLMNZoCLAS/",

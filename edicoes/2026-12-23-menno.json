@@ -1,0 +1,308 @@
+{
+ "id": "2026-12-23-menno",
+ "tipo": "menno",
+ "data": "2026-12-23",
+ "titulo": "Indicados pelo Menno · 23 dez 2026",
+ "chamada": "Descansar mais entre as séries deixa mais forte? A meta-análise que disse “não está claro” e a crítica do Menno",
+ "artigos": [
+  {
+   "id": "2026-12-23-menno-descanso-entre-series",
+   "area": "fisiologia",
+   "titulo": "Descanso mais longo × mais curto entre as séries para o ganho de força no treino de força: revisão sistemática e meta-análise de ensaios randomizados",
+   "original": "Longer versus shorter interset rest for strength adaptation during resistance training: a systematic review and meta-analysis of randomized trials",
+   "autores": "Men M, Wang D, Tian S, Xiong Z",
+   "revista": "Frontiers in Physiology",
+   "ano": 2026,
+   "ref": "17:2032957",
+   "doi": "10.3389/fphys.2026.2032957",
+   "pmid": "43194899",
+   "pmc": "PMC13869586",
+   "acesso": "Texto completo grátis no PubMed Central e no site da revista (acesso aberto). Li o texto completo; os gráficos de floresta e os apêndices suplementares (com a avaliação GRADE detalhada) não foram lidos.",
+   "tipo": "Revisão sistemática com meta-análise de ensaios randomizados (21 ensaios incluídos, 10 nas meta-análises)",
+   "post": "https://www.instagram.com/p/DhS5_3TDbfh/",
+   "minutos": 12,
+   "nota": "Moderada no método, baixa na certeza (revisão registrada e bem feita, mas com poucos estudos pequenos por desfecho, certeza GRADE baixa para o 1RM, resultado sensível à retirada de um único estudo e treinados e não treinados misturados sem análise separada)",
+   "nivel": 2,
+   "umaLinha": "Juntando 21 ensaios randomizados (1995 a 2026), descansar mais entre as séries não deu vantagem clara no 1RM: o efeito médio favoreceu o descanso longo nos membros superiores (g 0,12) e inferiores (g 0,23), mas os intervalos de confiança cruzaram o zero e a certeza é baixa. Os autores frisam que isso não prova que os dois descansos sejam equivalentes.",
+   "porque": "No post, o Menno disse que o resultado nulo não bateu com a fisiologia: descansar mais permite gerar mais força em cada série; refazendo a conta só com os estudos de pessoas treinadas que usaram a mesma carga e o mesmo número de séries, todos favoreceram o descanso longo (p = 0,07, que só passa de 0,05 num teste unilateral), com cerca de 7 kg a mais no 1RM de agachamento ou supino em umas 8 semanas, e ele manteve a recomendação de 3 minutos ou mais para força. Para você, o artigo liga o sistema ATP–fosfocreatina do 1º semestre à prescrição e é um ótimo treino de leitura de meta-análise (intervalo de confiança, análise de sensibilidade, subgrupo feito depois). Conversa com a meta-análise da creatina, com a revisão dos mecanismos da carga leve, com a dos métodos avançados (cluster sets) e com o estudo dos idosos frágeis que treinaram com 1 minuto de intervalo.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise de efeitos aleatórios. Só entraram ensaios randomizados com adultos saudáveis que compararam pelo menos dois intervalos fixos entre séries durante 4 semanas ou mais."
+    ],
+    [
+     "Estudos e participantes",
+     "21 ensaios publicados de 1995 a 2026 (19 com grupos paralelos e 2 comparando as pernas da mesma pessoa), com 10 a 36 pessoas por estudo: treinados e não treinados, atletas, idosos e mulheres na pós-menopausa. Intervalos de 20 a 300 s, 2 a 5 treinos por semana, 4 a 16 semanas. Só 10 ensaios entraram em alguma meta-análise."
+    ],
+    [
+     "Registro prévio",
+     "✓ Registrada no PROSPERO (CRD420261503333) e relatada segundo o PRISMA 2020."
+    ],
+    [
+     "Busca e seleção",
+     "✓ Cinco bases (PubMed, Web of Science, Scopus, MEDLINE e SPORTDiscus) em 8/9/2026, mais busca nas citações; triagem e extração feitas por duas pessoas de forma independente, com uma terceira para desempate. ⚠ A busca no MEDLINE se limitou a artigos em inglês."
+    ],
+    [
+     "Risco de viés dos estudos",
+     "RoB 2: 9 estudos com risco baixo, 9 com algumas preocupações e 3 com risco alto (Simão 2008, Schoenfeld 2016 e Woo 2025), sobretudo por falta de detalhe na randomização e no sigilo da alocação, dados perdidos e escolha do resultado relatado."
+    ],
+    [
+     "Certeza da evidência (GRADE)",
+     "⚠ Baixa para o 1RM de membros superiores e inferiores, supino, agachamento e potência no ciclismo; moderada para o torque do joelho; muito baixa para o leg press."
+    ],
+    [
+     "Estatística",
+     "✓ Diferença entre grupos na mudança (longo menos curto), em g de Hedges ou em kg; modelos de efeitos aleatórios com correção de Hartung–Knapp e modelos multinível quando um estudo dava mais de um resultado. ⚠ Quando faltava o desvio-padrão da mudança, ele foi reconstruído supondo correlação de 0,5 entre antes e depois (testaram 0,3 e 0,7). ✗ Não testaram o viés de publicação (poucos estudos)."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ A estimativa dos membros inferiores depende muito de um estudo (de Salles 2010): sem ele, o g cai de 0,23 para −0,03; só com estudos de risco baixo, os dois efeitos ficam negativos (−0,24 e −0,17). ⚠ Treinados e não treinados foram somados sem análise separada pelo nível de treino, que é justamente o que a revisão anterior (Grgic 2018) apontava como importante; os próprios autores pedem isso em estudos futuros."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ O texto completo do PubMed Central que li não traz as declarações. Na página da revista, que só consegui ler de forma parcial, constaria que não houve financiamento nem conflitos de interesse e que um programa de IA foi usado só para revisar a gramática; não consegui conferir o texto exato."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "g 0,12 [−0,60 a 0,85]",
+     "l": "diferença no ganho de 1RM de membros superiores (4 ensaios, 88 pessoas); positivo favorece o descanso longo"
+    },
+    {
+     "v": "g 0,23 [−0,36 a 0,81]",
+     "l": "diferença no ganho de 1RM de membros inferiores (8 ensaios, 165 pessoas, 11 estimativas)"
+    },
+    {
+     "v": "0,23 → −0,03",
+     "l": "g dos membros inferiores ao retirar um único estudo (de Salles 2010): o resultado depende de poucos dados"
+    },
+    {
+     "v": "+35,5 N·m [5,2 a 65,8]",
+     "l": "torque de extensão do joelho a 60°/s a favor do descanso longo num estudo com volume igualado (26 homens treinados; estudo único)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "O intervalo entre as séries é uma variável que o treinador escolhe: ele define quanto tempo o músculo tem para se recuperar e quanto tempo dura a sessão. Sabe-se que descansar mais ajuda a manter a carga e as repetições nas séries seguintes, em parte porque dá tempo de refazer a <b>fosfocreatina</b> (PCr) e de recuperar a capacidade de gerar força. A dúvida é se essa vantagem de curto prazo vira mais ganho de força depois de semanas de treino.",
+      "Os autores chamam atenção para como o volume é tratado. Na <b>prescrição comum</b>, os dois grupos recebem as mesmas séries, repetições e cargas, e o cansaço do grupo de descanso curto pode fazer ele completar menos trabalho. Na <b>igualação ativa do volume</b>, o programa compensa essa diferença, por exemplo dando séries extras a quem descansa menos. As duas situações respondem perguntas diferentes e foram analisadas separadamente.",
+      "Uma revisão de 2018 (Grgic e colaboradores, 23 estudos) tinha concluído que mais de 2 minutos parecem necessários para maximizar a força em pessoas treinadas, enquanto intervalos curtos poderiam bastar para iniciantes. Esta revisão quis atualizar a pergunta usando só ensaios randomizados e separando o 1RM medido diretamente (o desfecho principal, de membros superiores e inferiores) dos outros testes de força e desempenho."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "O protocolo foi registrado antes (PROSPERO) e o relato segue o PRISMA 2020. A busca foi feita em cinco bases em 8 de setembro de 2026, completada por uma busca nas referências. Entraram ensaios randomizados com adultos saudáveis (18 anos ou mais, de qualquer nível de treino) que compararam pelo menos dois intervalos fixos durante 4 semanas ou mais e mediram força ou desempenho de forma objetiva.",
+      "“Longo” e “curto” foram definidos dentro de cada ensaio, sem um limite fixo em segundos. Ficaram de fora estudos com restrição de fluxo sanguíneo, alongamento entre as séries, descanso escolhido pela própria pessoa, redistribuição do descanso dentro da série (<i>cluster sets</i>), cargas ou repetições diferentes entre os grupos e estudos que só mediram hipertrofia ou composição corporal.",
+      "Duas pessoas selecionaram os estudos e extraíram os dados de forma independente. O risco de viés de cada ensaio foi julgado pelo RoB 2 e a certeza de cada desfecho pelo GRADE. O efeito foi a diferença entre os grupos na mudança do início ao fim (descanso longo menos descanso curto): em quilos para um mesmo exercício e em <b>g de Hedges</b> quando juntaram exercícios diferentes de uma região do corpo.",
+      "Usaram modelos de efeitos aleatórios; quando um estudo dava mais de um resultado, um modelo multinível evitou contar as mesmas pessoas duas vezes. Junções de só 2 estudos foram tratadas como exploratórias. Fizeram ainda uma meta-regressão (o efeito muda a cada 60 s a mais de diferença entre os intervalos?) e várias análises de sensibilidade: tirar estudos de risco alto, ficar só com os de risco baixo, tirar um estudo de cada vez e mudar as correlações supostas."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Estudos:</b> de 8.854 registros chegaram a 21 ensaios, publicados de 1995 a 2026, com intervalos de 20 a 300 s. Nove tiveram risco de viés baixo, nove algumas preocupações e três risco alto. Só 10 tinham dados que entraram em alguma meta-análise.",
+      "<b>1RM:</b> nos membros superiores (4 ensaios, 88 pessoas), g = 0,12 (intervalo de confiança de 95% de −0,60 a 0,85). Nos inferiores (8 ensaios, 165 pessoas), g = 0,23 (−0,36 a 0,81). As duas estimativas apontam para o descanso longo, mas os intervalos incluem efeitos nas duas direções. Por exercício: supino +3,56 kg (−8,77 a 15,89; 3 ensaios), agachamento +0,46 kg (−3,15 a 4,06; 5 ensaios) e leg press +9,97 kg com intervalo enorme (só 2 estudos com resultados opostos).",
+      "<b>Outros testes (estudos únicos):</b> com o volume igualado (séries extras para o grupo de 60 s), 26 homens treinados que descansaram 180 s ganharam mais torque de extensão do joelho a 60°/s (+35,49 N·m; 5,21 a 65,77). Com prescrição comum, em 16 mulheres na pós-menopausa, 180 s × 60 s não fez diferença no mesmo teste (−2,26 N·m; −10,01 a 5,49). Alguns testes funcionais favoreceram o descanso <b>curto</b>: salto horizontal (−5,46 cm) e potência para subir escada em idosos (−773 W). No ciclismo e no 1RM com volume igualado, nenhuma diferença clara.",
+      "<b>Meta-regressão e sensibilidade:</b> a cada 60 s a mais de diferença, o efeito não mudou de forma clara (membros inferiores 0,75 g, de −2,20 a 3,71). Tirando o estudo de de Salles (2010), o g dos membros inferiores caiu para −0,03 (−0,25 a 0,19); ficando só com os estudos de risco baixo, os dois efeitos ficaram negativos (−0,24 e −0,17), ainda cruzando o zero. No supino, tirar o estudo de Fink (2017) deu +6,48 kg (0,08 a 12,88; p = 0,049), por pouco significativo.",
+      "<b>Certeza:</b> baixa para o 1RM, moderada para o torque do joelho e muito baixa para o leg press. O viés de publicação não pôde ser descartado."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Com a prescrição comum, o descanso longo não mostrou vantagem média clara no 1RM, mas os autores insistem que isso <b>não estabelece equivalência</b>: os intervalos ainda permitem vantagens relevantes para qualquer um dos lados. Juntar exercícios diferentes num único g também mistura movimentos com amplitudes e exigências técnicas diferentes.",
+      "A resposta ficou menos decidida que a da revisão de 2018. Eles atribuem isso a usar só ensaios randomizados, separar o 1RM dos outros testes e levar em conta a incerteza de conjuntos pequenos de estudos. Por isso, dizem, fica difícil sustentar recomendações diferentes para treinados e iniciantes. Citam o ensaio de Schoenfeld (2016), em que homens treinados ganharam mais no supino e no agachamento com 3 minutos do que com 1 minuto.",
+      "Na prescrição comum, descansar mais ajuda a manter a carga e as repetições, e portanto aumenta o trabalho feito; se isso leva a mais força no longo prazo continua incerto. Igualar o volume tem custo: séries extras gastam tempo e geram fadiga, e mesmo com o total igual a distribuição do trabalho entre as séries muda.",
+      "Na prática, sugerem aumentar o descanso quando as séries seguintes perdem carga, repetições ou qualidade de movimento; encurtar quando o tempo da sessão é curto, desde que o trabalho planejado continue sendo feito; e contar o custo de tempo e fadiga se forem acrescentar séries. Pedem ensaios maiores, com análise do nível de treino planejada antes e acompanhamento mais longo."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Com a mesma prescrição de séries e repetições, a evidência atual não diz com segurança nem o tamanho nem a direção da diferença entre descanso longo e curto no ganho de 1RM: vantagens importantes para qualquer lado continuam possíveis e a equivalência não foi demonstrada. O intervalo ideal para uma pessoa, um exercício ou um objetivo continua incerto. O resultado nulo vem de poucos estudos pequenos e mistura iniciantes, idosos e treinados, e por isso não deve ser lido como “o descanso não importa”."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Poucos estudos pequenos por desfecho (88 pessoas nos membros superiores e 165 nos inferiores): os intervalos de confiança são compatíveis tanto com uma vantagem grande do descanso longo (g até 0,8) quanto com uma pequena vantagem do curto.",
+    "Treinados e não treinados (e idosos, atletas sem experiência em musculação, mulheres na pós-menopausa) foram somados sem análise separada pelo nível de treino. A reanálise do Menno com só os treinados aponta para o descanso longo, mas é um recorte feito depois, fora do protocolo, e só fica significativa num teste unilateral.",
+    "“Longo” e “curto” foram definidos dentro de cada ensaio: 80 s pode ser “longo” num estudo (contra 20 s) e 120 s pode ser “curto” em outro (contra 240 s). A meta-regressão por 60 s de diferença foi imprecisa demais para mostrar uma relação dose–resposta.",
+    "O resultado dos membros inferiores depende de um único estudo (sem de Salles 2010, o g vai de 0,23 para −0,03) e muda de sinal só com estudos de risco baixo.",
+    "Parte dos desvios-padrão foi reconstruída com uma correlação suposta, e alguns valores foram tirados de gráficos. O viés de publicação não foi testado.",
+    "Intervenções de 4 a 16 semanas e só desfechos de força e desempenho: a revisão não fala de hipertrofia.",
+    "Não li os apêndices (tabelas de GRADE e resultados por estudo) e não consegui conferir no texto completo as declarações de financiamento e de conflitos."
+   ],
+   "aplicacao": [
+    "Para força máxima em quem já treina, este artigo não autoriza dizer que “o descanso não importa”. Os estudos com treinados e a reanálise do Menno apontam para descanso longo nos exercícios principais (em geral 3 minutos ou mais, ou até sentir que consegue dar o máximo de novo), e o custo é só tempo.",
+    "Use o desempenho da série seguinte como guia, como os autores sugerem: se a carga, as repetições ou a técnica caem muito com o intervalo planejado, aumente o descanso.",
+    "Com pouco tempo, encurte o descanso nos exercícios acessórios e monoarticulares e mantenha o descanso longo nos exercícios principais. Se acrescentar séries para compensar um descanso curto, lembre que elas custam tempo e fadiga.",
+    "Para iniciantes e idosos, intervalos de 1 a 2 minutos parecem suficientes para ganhar força nas primeiras semanas; num estudo com idosos, o descanso curto até rendeu mais potência para subir escada (estudo único).",
+    "Não confunda com <i>cluster sets</i> (pausas dentro da série): esse método ficou fora desta revisão."
+   ],
+   "glossario": [
+    [
+     "Intervalo entre séries",
+     "Tempo de descanso entre o fim de uma série e o começo da próxima do mesmo exercício."
+    ],
+    [
+     "1RM",
+     "Uma repetição máxima: a maior carga que a pessoa levanta uma vez, com técnica correta."
+    ],
+    [
+     "Prescrição comum × igualação ativa do volume",
+     "Comum: os grupos recebem as mesmas séries, repetições e cargas, e o trabalho feito pode diferir. Igualação ativa: o programa compensa a diferença, por exemplo dando séries extras a quem descansa menos."
+    ],
+    [
+     "Volume de carga",
+     "Séries × repetições × carga levantada. Ex.: 3 séries de 10 com 50 kg = 1.500 kg."
+    ],
+    [
+     "Fosfocreatina (PCr)",
+     "Reserva de fosfato de alta energia no músculo. A creatina quinase transfere o fosfato da PCr para o ADP e refaz ATP em segundos; no descanso, a PCr é refeita com ATP vindo da mitocôndria."
+    ],
+    [
+     "g de Hedges",
+     "Diferença entre grupos dividida pelo desvio-padrão, com correção para amostras pequenas. Permite juntar estudos com testes diferentes. Cerca de 0,2 é pequeno, 0,5 moderado e 0,8 grande."
+    ],
+    [
+     "Intervalo de confiança de 95%",
+     "Faixa de valores compatíveis com os dados. Se inclui o zero, o efeito não é estatisticamente claro, mas isso não prova que ele seja zero."
+    ],
+    [
+     "Efeitos aleatórios",
+     "Modelo de meta-análise que aceita que o efeito verdadeiro varia de um estudo para outro e estima a média dessa variação."
+    ],
+    [
+     "I²",
+     "Parte da variação entre os estudos que não se explica pelo acaso. 0% indica estudos coerentes entre si."
+    ],
+    [
+     "Análise de sensibilidade",
+     "Refazer a conta mudando uma escolha (tirar um estudo, ficar só com os de risco baixo) para ver se o resultado se mantém."
+    ],
+    [
+     "Meta-regressão",
+     "Teste de se o efeito muda conforme uma característica dos estudos, aqui a diferença em segundos entre os intervalos."
+    ],
+    [
+     "RoB 2 e GRADE",
+     "RoB 2: ferramenta para julgar o risco de viés de cada ensaio randomizado. GRADE: sistema que classifica a certeza de cada conclusão em alta, moderada, baixa ou muito baixa."
+    ],
+    [
+     "Teste unilateral × bilateral",
+     "O bilateral procura diferença em qualquer direção; o unilateral, só numa direção escolhida antes. Com os mesmos dados, o p unilateral é cerca de metade do bilateral, por isso ele deve ser decidido antes de ver os dados."
+    ]
+   ],
+   "perguntas": [
+    "Por que “os intervalos de confiança cruzaram o zero” não é o mesmo que “o descanso não faz diferença”?",
+    "Se iniciantes melhoram a força por adaptações neurais rápidas com quase qualquer estímulo, por que faz sentido que o descanso longo importe mais em quem já treina?",
+    "Que estudo você desenharia para resolver a dúvida em levantadores treinados, e como trataria o volume de treino?"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Cadeia de raciocínio · Fosfocreatina, descanso e creatina",
+   "banca": "Medicina · Fisiologia e bioquímica do exercício",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-23-menno-descanso-entre-series",
+    "2026-11-28-creatina-treino-forca"
+   ],
+   "enunciado": "Um aluno treinado faz supino com 85% do 1RM, 4 séries de 6 repetições planejadas. Na semana A ele descansa 180 s entre as séries; na semana B, 60 s, e na 3ª e na 4ª séries não consegue mais completar as 6 repetições.\nDados: na fibra muscular, a reação <b>PCr + ADP + H⁺ → ATP + creatina</b>, catalisada pela creatina quinase, refaz ATP em segundos durante o esforço. No descanso, a PCr é refeita pela reação inversa, usando ATP produzido pela fosforilação oxidativa na mitocôndria; por isso a ressíntese fica muito mais lenta quando o fluxo de sangue para o músculo é bloqueado.\nA meta-análise da creatina do app mostrou que a suplementação somada ao treino aumentou a força (g ≈ 0,55, ou ≈ 0,35 depois de corrigir o viés de publicação).\nQual cadeia explica melhor a justificativa fisiológica para o descanso longo, apresentada na introdução da meta-análise do descanso entre séries, e onde a creatina entra nela?",
+   "alternativas": [
+    "Com 60 s, sobra mais lactato no músculo; o lactato é o principal sinal anabólico da fibra, então a semana B deveria dar mais força no longo prazo, e a creatina funcionaria tirando o lactato do sangue entre as séries.",
+    "Com 60 s, a PCr é refeita pela glicólise anaeróbia direto da glicose, sem depender do oxigênio; a queda de repetições vem só de fadiga no cérebro, e a creatina age aumentando a motivação para levantar mais peso.",
+    "Com 60 s, a PCr só é refeita em parte, porque depende do ATP da mitocôndria; a força nas séries seguintes cai, o aluno completa menos trabalho com a mesma carga e o estímulo acumulado pode ser menor; a creatina, ao aumentar a reserva de creatina e PCr, pode atenuar essa queda.",
+    "Durante a série, a creatina quinase gasta ATP para formar PCr; com 60 s sobra mais PCr para a série seguinte, então a queda de repetições na semana B se deve à falta de ADP, que a creatina corrige ao doar fosfato.",
+    "Com 60 s, a fibra sofre mais dano e libera mais creatina quinase no sangue; essa enzima perdida é o que reduz a força ao longo das semanas, e a creatina suplementada repõe a enzima que vazou da fibra."
+   ],
+   "correta": 2,
+   "resposta": "C está correta. A introdução da meta-análise justifica o tema assim: o descanso permite refazer a PCr e recuperar a capacidade de gerar força. A cadeia tem três elos: (1) a ressíntese da PCr no descanso usa ATP oxidativo e leva tempo, então com 60 s ela fica incompleta; (2) com menos PCr (e ainda com produtos da fadiga no músculo), a força cai e o aluno não completa as repetições com a mesma carga; (3) na prescrição comum, isso reduz o trabalho feito, o que poderia reduzir o ganho. A creatina aumenta o estoque de creatina e PCr e pode atenuar a queda entre as séries, o que é coerente com o seu efeito na força. Ressalvas: a meta-análise do descanso não achou diferença clara no 1RM, e nenhum dos dois artigos testou creatina junto com intervalos diferentes. A erra porque a revisão dos mecanismos da carga leve considera improvável que o lactato seja um sinal direto de crescimento em humanos, e a creatina não age “tirando lactato”. B erra a via: a PCr não é refeita pela glicólise a partir da glicose, e o próprio enunciado diz que a ressíntese depende do fluxo de sangue (oxigênio). D inverte o sentido da reação: durante o esforço a PCr é <i>gasta</i> para refazer ATP. E confunde marcador com causa: a creatina quinase no sangue indica dano, não é a causa da perda de força, e creatina não é enzima.",
+   "releia": "Descanso entre séries: “A pergunta”. Creatina: “O que encontraram”. Glossário: fosfocreatina."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Cálculo · Volume de carga e igualação ativa do volume",
+   "banca": "EF referência · Prescrição quantitativa do treino de força",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-23-menno-descanso-entre-series"
+   ],
+   "enunciado": "Um aluno treinado faz agachamento com 100 kg, 4 séries até a falha, em duas condições:\n• Descanso de 180 s: 8, 8, 7 e 7 repetições.\n• Descanso de 60 s: 8, 6, 5 e 4 repetições.\nO treinador quer igualar o volume de carga (séries × repetições × carga) da condição de 60 s ao da de 180 s acrescentando séries com 100 kg, também com 60 s de descanso; ele estima que cada série extra renderá 4 repetições. Considere só o tempo de descanso entre as séries (sem contar o tempo das séries).\nQual alternativa traz os cálculos corretos e a interpretação compatível com a meta-análise?",
+   "alternativas": [
+    "3.000 kg × 2.300 kg; 7 séries extras; descanso total de 540 s × 600 s; igualar o volume deixa o descanso curto mais demorado e, segundo a meta-análise, sem nenhum ganho.",
+    "3.000 kg × 2.300 kg; 2 séries extras; descanso total de 720 s × 360 s; os estudos com volume igualado mostraram que os dois intervalos dão sempre o mesmo resultado em qualquer teste.",
+    "3.000 kg × 2.300 kg; 1 série extra; descanso total de 540 s × 240 s; com o volume igualado, o descanso curto foi superior no torque do joelho, o que mostra que pausas curtas dão mais força.",
+    "3.000 kg × 2.300 kg; 2 séries extras; descanso total de 540 s × 300 s; igualar o volume não garantiu resultado igual em todos os testes: um estudo achou vantagem do descanso longo no torque do joelho e outro não achou diferença no 1RM.",
+    "30 kg × 23 kg; 2 séries extras; descanso total de 540 s × 300 s; como o volume de carga é a soma das repetições, a diferença de 7 repetições prova que o descanso longo dá mais força."
+   ],
+   "correta": 3,
+   "resposta": "D está correta. Volume de carga: 180 s → (8 + 8 + 7 + 7) × 100 = 30 × 100 = 3.000 kg; 60 s → (8 + 6 + 5 + 4) × 100 = 23 × 100 = 2.300 kg. Faltam 700 kg = 7 repetições; com 4 repetições por série extra, 1 série dá 400 kg (não basta) e 2 séries dão 800 kg: são 2 séries extras. Descanso: 4 séries têm 3 intervalos → 3 × 180 = 540 s; com 6 séries são 5 intervalos → 5 × 60 = 300 s. Mesmo com séries extras, a condição curta gasta menos tempo descansando, mas soma mais séries e mais fadiga, custo que os autores pedem para considerar. Interpretação: com volume igualado, Vuk (2024) achou +35,49 N·m (5,21 a 65,77) a favor do descanso longo no torque de extensão do joelho a 60°/s, e Attarieh (2026) não achou diferença clara no 1RM (−0,59 kg; −8,36 a 7,18); são estudos únicos. A erra a conta das séries (confunde 7 repetições com 7 séries) e, por isso, o descanso (10 intervalos de 60 s) e a conclusão. B conta um intervalo depois da última série (4 × 180 = 720 s; 6 × 60 = 360 s) e exagera a interpretação (“sempre o mesmo resultado”). C arredonda para baixo (1 série extra dá só 400 kg e não cobre os 700 kg que faltam) e inverte o resultado de Vuk, que favoreceu o descanso longo. E esquece de multiplicar pela carga e tira uma conclusão de força a partir de volume, o que a meta-análise justamente não confirmou.",
+   "releia": "Descanso entre séries: “A pergunta” (prescrição comum × igualação ativa) e “O que encontraram” (outros testes). Glossário: volume de carga."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Afirmativas · Leitura crítica de meta-análise",
+   "banca": "ENADE · Leitura crítica de estudo (afirmativas I–IV)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-23-menno-descanso-entre-series"
+   ],
+   "enunciado": "Depois de ler a meta-análise do descanso entre séries, um colega publica: “Ciência nova: o intervalo entre as séries não importa para a força. Pode descansar 1 minuto em tudo.”\nDados do artigo: 1RM de membros superiores g = 0,12 (IC 95% −0,60 a 0,85; 4 ensaios, 88 pessoas); inferiores g = 0,23 (IC −0,36 a 0,81; 8 ensaios, 165 pessoas). Sem o estudo de de Salles (2010), o g dos inferiores vira −0,03 (IC −0,25 a 0,19); só com estudos de risco baixo, os efeitos ficam −0,24 e −0,17. Certeza GRADE baixa. Os intervalos comparados iam de 20 a 300 s, e “longo” e “curto” eram definidos dentro de cada ensaio. O Menno, refazendo a conta só com treinados que usaram a mesma carga e o mesmo número de séries, achou todos os estudos a favor do descanso longo, com p = 0,07 (abaixo de 0,05 só num teste unilateral).\nAnalise as afirmativas.\nI. Como os dois intervalos de confiança do 1RM incluem o zero, o artigo demonstra que descanso longo e curto são equivalentes, e o colega está correto.\nII. A mudança do efeito ao retirar um único estudo, e a troca de sinal quando só os estudos de risco baixo entram, mostram que a estimativa é instável e combinam com a certeza baixa.\nIII. A reanálise do Menno foi feita depois da publicação, fora do protocolo registrado, e só fica significativa num teste unilateral; ela deve ser lida como uma hipótese forte a confirmar, embora seja coerente com a fisiologia e com a revisão anterior de 2018.\nIV. Como o efeito médio mistura iniciantes, idosos e treinados e trata como “longo” desde 80 s até 300 s, ele não responde qual intervalo é melhor para um levantador treinado.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "II e IV, apenas.",
+    "II, III e IV, apenas.",
+    "I, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "correta": 2,
+   "resposta": "C está correta. I é falsa: um intervalo que inclui o zero não demonstra equivalência. Os próprios autores escrevem que a equivalência não foi estabelecida, e os intervalos vão até g 0,85 e 0,81, efeitos grandes a favor do descanso longo. É o erro clássico de ler “sem diferença significativa” como “provado que é igual”. II é verdadeira: quando tirar um estudo leva o g de 0,23 a −0,03, e ficar só com os estudos de risco baixo inverte o sinal, a conclusão depende de poucos dados, o que é parte do motivo da certeza GRADE baixa. III é verdadeira: o recorte por nível de treino não estava no protocolo da revisão e foi feito depois de ver os resultados; um teste unilateral precisa ser decidido antes. Isso não torna a reanálise inútil, porque ela segue uma hipótese que já existia (Grgic 2018: mais de 2 minutos para treinados) e tem base fisiológica, mas pede um ensaio planejado para confirmar. IV é verdadeira: a média inclui idosos, mulheres na pós-menopausa e atletas sem experiência em musculação, e a categoria “longo” junta 80 s (contra 20 s) e 240 a 300 s; a meta-regressão por 60 s foi imprecisa. A, D e E incluem I, que é falsa; B deixa de fora III, que é verdadeira.",
+   "releia": "Descanso entre séries: “O que encontraram” (meta-regressão e sensibilidade), “O que os autores discutem” e “Limitações”."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Caso de prescrição · Idosa iniciante com pouco tempo",
+   "banca": "Fisioterapia · Prescrição e progressão de carga em idosos",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-23-menno-descanso-entre-series",
+    "2026-12-05-falha-intensidade-idosos"
+   ],
+   "enunciado": "Dona Marta, 68 anos, nunca treinou força, tem liberação médica e vai treinar 2 vezes por semana, 40 minutos por sessão, em máquinas (leg press, cadeira extensora, supino sentado e puxada). Os objetivos são subir as escadas de casa com mais facilidade e ganhar força nas pernas. O profissional precisa decidir o intervalo entre as séries.\nDados dos artigos do app:\n• Meta-análise do descanso: em idosos (68 anos, sem experiência), 60 s × 240 s durante 8 semanas; a potência para subir escada melhorou mais com o descanso <b>curto</b> (diferença −773 W, IC 95% −1.484 a −63; estudo único). Em mulheres na pós-menopausa, 180 s × 60 s não mudou o torque do joelho (−2,26 N·m; IC −10,01 a 5,49).\n• Idosos frágeis treinando até a falha com <b>1 minuto</b> de intervalo ganharam em média 24,8 kg no 1RM do leg press em 12 semanas.\nQual é a conduta mais adequada?",
+   "alternativas": [
+    "Usar 3 a 5 minutos entre todas as séries, porque a revisão de 2018 mostrou que mais de 2 minutos são necessários para maximizar a força, e isso vale para qualquer idade e nível de treino.",
+    "Começar com 60 a 90 s, que cabem nos 40 minutos e já renderam bons ganhos em idosos, e aumentar o descanso quando as repetições ou a técnica caírem muito nas séries seguintes, lembrando que o resultado da escada vem de um único estudo.",
+    "Usar 20 a 30 s entre as séries para aumentar o estresse metabólico, porque a meta-análise mostrou que o descanso curto dá mais força e mais potência em idosos em todos os testes.",
+    "Usar 240 s, porque no estudo com idosos o descanso longo melhorou mais a potência para subir escada, e esse é o objetivo principal de Dona Marta.",
+    "Deixar o intervalo livre e sem acompanhamento, porque a meta-análise provou que o descanso não muda nenhum resultado de força ou de desempenho em nenhuma população."
+   ],
+   "correta": 1,
+   "resposta": "B está correta. Para iniciantes e idosos, os dados não mostram vantagem do descanso longo: em mulheres na pós-menopausa, 180 s não superou 60 s; em idosos, o descanso curto chegou a render mais potência para subir escada; e os idosos frágeis do outro estudo do app ganharam quase 25 kg no leg press com 1 minuto de intervalo (esse estudo não comparou intervalos, mas mostra que 1 minuto foi suficiente para bons ganhos). Intervalos de 60 a 90 s cabem na sessão de 40 minutos. Ajustar pelo desempenho é a recomendação prática dos autores: se a carga, as repetições ou a técnica caem muito, aumente o descanso. A ressalva sobre o estudo único (intervalo de confiança largo) é necessária. A aplica a idosas iniciantes uma conclusão que a revisão de 2018 restringia a treinados e ignora o tempo disponível. C exagera (“em todos os testes”) e usa intervalos mais curtos que os testados com idosos, com fadiga alta e técnica pior. D inverte o resultado: no estudo com idosos, foi o descanso curto que ganhou na escada. E é o erro de ler “sem diferença clara” como “provado que não muda nada” e ainda abandona o acompanhamento.",
+   "releia": "Descanso entre séries: “O que encontraram” (outros testes) e “Aplicação prática”. Idosos frágeis: “Como fizeram” e “O que encontraram”."
+  },
+  {
+   "id": "q5",
+   "tipo": "discursiva",
+   "estilo": "Discursiva · Caso tutorial com prescrição e crítica de estudo",
+   "banca": "Bahiana · Caso tutorial morfofuncional (músculo esquelético e energia)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-23-menno-descanso-entre-series",
+    "2026-12-18-menno-mecanismos-carga-leve",
+    "2026-11-28-creatina-treino-forca"
+   ],
+   "enunciado": "Rafael, 24 anos, treina musculação há 4 anos e vai disputar um campeonato amador de powerlifting em 12 semanas. Treina 4 vezes por semana, 75 minutos por sessão, e hoje descansa 3 a 4 minutos nos exercícios principais. Um colega mostrou a meta-análise nova e disse: “Pode descansar 1 minuto em tudo, ciência provou que não muda nada.”\nDados para a resposta: num modelo simplificado de aula (os valores reais variam entre pessoas e estudos), considere que a ressíntese da PCr no descanso segue uma curva exponencial com <b>meia-vida de 30 s</b>, isto é, a cada 30 s recupera-se metade do que ainda falta.\nResponda como MG COACH: (a) calcule quanto da PCr gasta Rafael recupera com 60 s e com 180 s e explique, ligando a fibra muscular aos sistemas cardiovascular e respiratório, por que a ressíntese depende de oxigênio; (b) responda ao colega com pelo menos três números ou características do artigo; (c) use a revisão dos mecanismos da carga leve para explicar por que manter a força em cada série poderia importar para a adaptação, e por que a fadiga de um descanso curto não é um estímulo “melhor”; (d) monte a regra de descanso das próximas 12 semanas (exercícios principais e acessórios) cabendo em 75 minutos; (e) diga o que a creatina pode e não pode fazer nesse contexto.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\n<b>(a) Cálculo e fisiologia:</b> com meia-vida de 30 s, 60 s = 2 meias-vidas → recupera 1 − (½)² = 75% da PCr gasta; 180 s = 6 meias-vidas → 1 − (½)⁶ = 1 − 1/64 ≈ 98%. No descanso, a creatina quinase refaz a PCr usando ATP da fosforilação oxidativa na mitocôndria, que precisa de O₂. O O₂ chega pela ventilação e pelas trocas gasosas no alvéolo, é transportado pela hemoglobina e entregue ao músculo pelo débito cardíaco e pela vasodilatação local; é por isso que a frequência cardíaca e a ventilação continuam altas logo depois da série. Com 60 s, Rafael começa a série seguinte com menos PCr (e ainda com produtos da fadiga), gera menos força e faz menos repetições com a mesma carga.\n<b>(b) Resposta ao colega:</b> o artigo não provou que “não muda nada”: g 0,12 (IC −0,60 a 0,85) e 0,23 (IC −0,36 a 0,81) apontam para o descanso longo, com intervalos compatíveis com efeitos grandes; os autores dizem que a equivalência <i>não</i> foi estabelecida; a certeza GRADE é baixa; o resultado muda ao tirar um único estudo; a média mistura iniciantes, idosos e treinados; e os estudos com treinados (Schoenfeld 2016; a reanálise do Menno, que é exploratória) apontam vantagem para o descanso longo, cerca de 7 kg no 1RM em umas 8 semanas segundo o Menno.\n<b>(c) Mecanismos:</b> segundo a revisão da carga leve, o mecanismo mais aceito é a tensão mecânica nas fibras de limiar alto recrutadas. Com descanso longo, cada série começa com mais força disponível e acumula mais repetições pesadas, isto é, mais tensão. Com descanso curto, a fadiga também força o recrutamento, mas metabólitos, lactato e dano não são considerados estímulos diretos melhores; e no powerlifting o que se quer treinar é justamente levantar cargas próximas do máximo, que exigem força total disponível e boa técnica.\n<b>(d) Regra de descanso:</b> agachamento, supino e terra com 3 a 5 minutos ou até sentir que consegue dar o máximo de novo, mais longo perto da competição e nas séries mais pesadas; acessórios e monoarticulares com 60 a 120 s; se a sessão não couber, cortar descanso dos acessórios (ou alternar acessórios de grupos musculares diferentes) antes de cortar o dos principais; acompanhar a queda de repetições, de velocidade ou da técnica e aumentar o descanso quando a queda for grande, como sugerem os autores.\n<b>(e) Creatina:</b> pode aumentar o estoque de creatina e PCr e tem efeito moderado na força junto com o treino (g ≈ 0,55; ≈ 0,35 corrigindo o viés de publicação), o que pode ajudar a manter o desempenho entre as séries. Não substitui o descanso nem transforma 1 minuto em 3 minutos; e nenhum dos artigos testou creatina com intervalos diferentes. Indicação e dose de suplemento devem seguir a orientação de um nutricionista.",
+   "releia": "Descanso entre séries: “A pergunta”, “O que encontraram” e “Limitações”. Mecanismos da carga leve: “O que encontraram” (recrutamento, tensão, metabólitos). Creatina: “O que encontraram”."
+  }
+ ]
+}

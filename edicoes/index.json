@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "edicoes": [
   {
    "id": "2026-12-19",
@@ -303,6 +303,31 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-23-menno",
+   "numero": null,
+   "data": "2026-12-23",
+   "titulo": "Indicados pelo Menno · 23 dez 2026",
+   "chamada": "Descansar mais entre as séries deixa mais forte? A meta-análise que disse “não está claro” e a crítica do Menno",
+   "dica": "",
+   "questoes": 5,
+   "artigos": [
+    {
+     "id": "2026-12-23-menno-descanso-entre-series",
+     "area": "fisiologia",
+     "titulo": "Descanso mais longo × mais curto entre as séries para o ganho de força no treino de força: revisão sistemática e meta-análise de ensaios randomizados",
+     "umaLinha": "Juntando 21 ensaios randomizados (1995 a 2026), descansar mais entre as séries não deu vantagem clara no 1RM: o efeito médio favoreceu o descanso longo nos membros superiores (g 0,12) e inferiores (g 0,23), mas os intervalos de confiança cruzaram o zero e a certeza é baixa. Os autores frisam que isso não prova que os dois descansos sejam equivalentes.",
+     "nota": "Moderada no método, baixa na certeza (revisão registrada e bem feita, mas com poucos estudos pequenos por desfecho, certeza GRADE baixa para o 1RM, resultado sensível à retirada de um único estudo e treinados e não treinados misturados sem análise separada)",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "Frontiers in Physiology",
+     "ano": 2026,
+     "doi": "10.3389/fphys.2026.2032957",
+     "tipo": "Revisão sistemática com meta-análise de ensaios randomizados (21 ensaios incluídos, 10 nas meta-análises)",
+     "post": "https://www.instagram.com/p/DhS5_3TDbfh/"
+    }
+   ]
+  },
   {
    "id": "2026-12-22-menno",
    "numero": null,
