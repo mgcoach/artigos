@@ -1,0 +1,942 @@
+{
+ "id": "2026-12-24-menno",
+ "tipo": "menno",
+ "data": "2026-12-24",
+ "titulo": "Indicados pelo Menno · 24 dez 2026",
+ "chamada": "O cardio queima menos do que parece, magnésio para recuperar, agachar no Smith ou na prancha instável e se algum método de recuperação vence o simples descanso",
+ "artigos": [
+  {
+   "id": "2026-12-24-menno-gasto-energetico-restrito",
+   "area": "fisiologia",
+   "titulo": "As evidências de que o gasto energético total é restrito em humanos e em outros animais",
+   "original": "The evidence for constrained total energy expenditure in humans and other animals",
+   "autores": "Pontzer H, Trexler ET",
+   "revista": "Current Biology",
+   "ano": 2026,
+   "ref": "36(4):1013–1025.e4",
+   "doi": "10.1016/j.cub.2026.01.025",
+   "pmid": "41653928",
+   "pmc": null,
+   "acesso": "Só o resumo no PubMed; texto completo pago na revista (a página da Cell não abriu: ficou presa numa verificação de segurança). Este resumo foi escrito a partir do resumo do artigo, com os números do resumo; os detalhes dos dados humanos citados à parte vêm de uma análise crítica publicada por Alex Hutchinson e estão marcados como tal.",
+   "tipo": "Revisão com modelagem quantitativa (compara as previsões de um modelo aditivo e de um modelo restrito com estudos experimentais e ecológicos em humanos e animais)",
+   "post": "https://www.instagram.com/p/DhV63MYD4op/",
+   "minutos": 10,
+   "nota": "Baixa a moderada (síntese de autores de referência no tema, mas só consegui ler o resumo, não sei se a busca dos estudos foi sistemática e a forma de calcular a compensação foi contestada por uma reanálise independente)",
+   "nivel": 2,
+   "umaLinha": "Comparando dois modelos com estudos que mediram o gasto diário total, os autores concluem que, em programas de exercício aeróbico em humanos, o gasto total subiu só cerca de 30% do que o modelo aditivo previa (ou seja, cerca de 70% de compensação). A compensação pareceu menor com treino de força, maior quando o aeróbico vem junto com dieta restrita, e perto de 100% em animais. A queda da taxa metabólica basal explica parte, não tudo.",
+   "porque": "No post, o Menno disse que, na média de 18 grupos de exercício aeróbico, cerca de 69% das calorias gastas no cardio não viraram aumento do gasto diário, que a compensação chega perto de 100% em quem está em déficit, muito ativo e por muito tempo (ele mesmo viu isso na preparação), que o gasto do treino de força não pareceu restrito nos 3 estudos disponíveis e que, em condições comuns, ele espera uma compensação mais perto de 20% do que de 69%. Para você, o artigo junta o metabolismo energético do 1º semestre (ATP, taxa metabólica basal) com a prescrição para emagrecer, e a polêmica sobre a conta é um ótimo treino de leitura crítica. Conversa com a revisão de recomposição corporal e com a meta-análise do reganho de peso depois dos remédios, dos indicados pelo Menno.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão com modelos quantitativos: os autores escrevem as previsões de um modelo aditivo (o gasto do exercício soma ao resto) e de um modelo restrito (o corpo corta gasto em outras funções) e comparam com estudos experimentais que mudaram a atividade física e com estudos ecológicos de populações em vida livre, em humanos e em animais."
+    ],
+    [
+     "Busca dos estudos",
+     "⚠ Não consegui ler os métodos: não sei se a seleção dos estudos foi sistemática, em que bases buscaram nem com que critérios. O resumo não menciona registro de protocolo."
+    ],
+    [
+     "Participantes (dados humanos)",
+     "⚠ Não informado no resumo. Segundo a reanálise de Alex Hutchinson (Sweat Science, 19/02/2026), a parte humana do aeróbico junta 18 grupos de estudos, com 368 pessoas, todos com gasto total medido por água duplamente marcada antes e depois do programa."
+    ],
+    [
+     "Medida do gasto",
+     "✓ Pelo que a reanálise descreve, o gasto diário total foi medido por água duplamente marcada, o padrão-ouro para vida livre (não por relógio ou esteira)."
+    ],
+    [
+     "Registro, randomização e cegamento",
+     "Não se aplicam a uma revisão. Os estudos originais têm desenhos diferentes; não sei se os autores avaliaram o risco de viés de cada um."
+    ],
+    [
+     "Cálculo amostral",
+     "Não se aplica. ⚠ Para o treino de força, o Menno diz que há só 3 estudos, o que deixa essa conclusão frágil."
+    ],
+    [
+     "Estatística",
+     "⚠ Não consegui ler. Segundo Hutchinson, o “cerca de 30%” sai da média da compensação calculada estudo a estudo, (aumento esperado − aumento observado) ÷ aumento esperado, uma conta que explode quando o aumento esperado fica perto de zero."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ Hutchinson aponta que o maior estudo (Hunter et al. 2015: 140 mulheres numa dieta de 800 kcal/dia com aeróbico, força ou sem exercício) tinha aumento esperado negativo (cerca de −17 kcal/dia, porque a perda de peso derruba o gasto) e deu uma compensação de mais de 260%, puxando a média. Num ajuste ponderado dos mesmos dados, ele obteve um aumento de cerca de 59% do esperado (compensação perto de 40%). Não consegui conferir isso no artigo; é a crítica de um terceiro, não um erro confirmado."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ Não consegui ler as declarações. Os dois autores são da Universidade Duke (EUA). Pontzer é o principal defensor do modelo restrito desde 2015, o que é um interesse acadêmico na conclusão, não um conflito financeiro."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "~30%",
+     "l": "do aumento previsto pelo modelo aditivo foi o que o gasto diário total realmente subiu nas intervenções de exercício aeróbico em humanos"
+    },
+    {
+     "v": "~70%",
+     "l": "compensação correspondente: a parte do gasto do exercício que não apareceu no gasto total (conta: 100% − 30%)"
+    },
+    {
+     "v": "~100%",
+     "l": "compensação típica nos experimentos com animais, que muitas vezes envolvem algum grau de restrição de comida"
+    },
+    {
+     "v": "≈ 59%",
+     "l": "aumento em relação ao esperado obtido por Alex Hutchinson ao refazer a conta dos dados humanos com um ajuste ponderado (crítica externa, não do artigo)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "O gasto energético total de um dia (GET) costuma ser dividido em taxa metabólica basal, efeito térmico dos alimentos e gasto com atividade física. Na nutrição e na ecologia, o modelo mais usado é o <b>aditivo</b>: se você corre e gasta 400 kcal, o GET sobe 400 kcal, e o resto continua igual.",
+      "O modelo <b>restrito</b> (constrained), proposto por Pontzer, diz outra coisa: o corpo trata a energia como um orçamento. Quando a atividade sobe, ele corta gasto em outras tarefas (manutenção, sistema imune, reprodução, metabolismo de repouso), e o GET fica numa faixa estreita.",
+      "Os autores quiseram transformar as duas ideias em previsões numéricas e ver qual delas combina melhor com os dados de estudos que mediram o GET em humanos e em animais."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Pelo resumo, eles montaram um modelo quantitativo para cada hipótese e compararam as previsões com dois tipos de estudo: os <b>experimentais</b>, que aumentam a atividade física de propósito (um programa de treino, por exemplo) e medem o GET antes e depois, e os <b>ecológicos</b>, que medem atividade e gasto em populações vivendo normalmente.",
+      "A medida que importa aqui é a <b>água duplamente marcada</b>: a pessoa bebe água com isótopos de hidrogênio e de oxigênio, e a diferença na velocidade com que eles saem do corpo dá a produção de gás carbônico de 1 a 2 semanas, da qual se calcula o GET. É o padrão para medir gasto em vida livre.",
+      "Separaram os resultados por tipo de exercício (aeróbico ou força), pela presença de restrição alimentar, pela duração das intervenções e por espécie. Também olharam quanto da compensação aparece como queda da taxa metabólica basal e da taxa metabólica durante o sono. Não consegui ler os detalhes do modelo nem os critérios de seleção dos estudos."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Aeróbico em humanos:</b> o GET subiu só cerca de <b>30%</b> do que o modelo aditivo previa. Em outras palavras, de cada 100 kcal gastas no exercício, cerca de 70 não apareceram no gasto do dia.",
+      "<b>Força e dieta:</b> a compensação pareceu <b>menor</b> com treino de força e <b>maior</b> quando o aeróbico foi feito junto com restrição alimentar.",
+      "<b>Animais:</b> nos experimentos, que muitas vezes incluem alguma restrição de comida, a compensação foi em geral de cerca de <b>100%</b>: mais atividade quase não mudou o gasto total. Os estudos ecológicos foram coerentes com os experimentais e sugerem que a compensação é maior quando há pouca comida disponível.",
+      "<b>De onde vem a economia:</b> quedas da taxa metabólica basal e da taxa metabólica do sono contribuem, sobretudo em animais e nos estudos humanos mais longos, mas <b>não explicam toda</b> a compensação observada no GET."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para os autores, o conjunto de dados favorece o modelo restrito: o corpo ajusta outros gastos quando a atividade sobe, e esse ajuste fica mais forte quando falta energia (déficit) e com o tempo.",
+      "Uma reanálise independente pede cautela com o número. Alex Hutchinson, jornalista de ciência, refez a conta dos dados humanos e argumenta que o “cerca de 30%” vem de uma média de porcentagens por estudo, distorcida por um estudo grande de perda de peso em que o aumento esperado era negativo. Com um ajuste ponderado, ele obteve cerca de 59% do esperado: a compensação continua existindo, mas seria perto de 40%, não de 70%. Ele também questiona se um estudo com dieta de 800 kcal deveria entrar na média.",
+      "O próprio Menno, que concorda com a ideia geral, diz no post que espera algo mais perto de 20% de compensação em condições comuns, e que os 69% valem mais para quem está em déficit, muito ativo e por muito tempo."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Os dados de vários estudos sugerem que o gasto diário total não sobe na mesma medida do gasto do exercício aeróbico: parte é compensada, sobretudo com dieta restrita e em intervenções longas, e o treino de força parece compensar menos. O tamanho exato dessa compensação em pessoas comuns é incerto e depende de como se faz a conta; o resumo diz cerca de 70%, e uma reanálise sugere cerca de 40%."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só li o resumo: não sei como os estudos foram escolhidos, como o modelo foi ajustado nem quais foram as faixas de incerteza.",
+    "O número principal (cerca de 30% do esperado) depende da forma de calcular a compensação; uma reanálise ponderada dos mesmos dados chegou a cerca de 59% do esperado.",
+    "Misturar estudos com e sem restrição alimentar é delicado: a perda de peso por si só derruba o gasto e pode ser confundida com “compensação ao exercício”.",
+    "Poucos estudos de treino de força (o Menno fala em 3): a conclusão de que a força compensa menos é ainda preliminar.",
+    "Grande parte dos dados com compensação perto de 100% vem de animais, muitas vezes com comida restrita; não dá para transferir direto para um aluno bem alimentado.",
+    "A compensação média esconde variação grande entre pessoas: o resumo não informa quem compensa mais ou menos."
+   ],
+   "aplicacao": [
+    "Não conte as calorias do relógio ou da esteira como se fossem somar inteiras ao gasto do dia: parte delas é compensada.",
+    "Para perder gordura, a dieta é a ferramenta principal; o aeróbico ajuda, mas menos do que a conta simples sugere, e ainda menos em déficit grande e prolongado.",
+    "Mantenha o treino de força no emagrecimento: ele parece compensar menos e ainda protege a massa muscular (veja a revisão de recomposição corporal).",
+    "Na preparação de fisiculturismo, quando o peso trava, aumentar sem fim o cardio tende a render pouco; vale rever o déficit e a duração da fase.",
+    "O aeróbico continua valendo pela saúde cardiovascular e pela capacidade aeróbica, mesmo que renda menos para o balanço energético."
+   ],
+   "glossario": [
+    [
+     "Gasto energético total (GET)",
+     "Total de energia gasta no dia: taxa metabólica basal + efeito térmico dos alimentos + atividade física (exercício e o resto do movimento)."
+    ],
+    [
+     "Taxa metabólica basal (TMB)",
+     "Gasto em repouso completo, acordado e em jejum, para manter as funções vitais. É a maior parte do GET da maioria das pessoas."
+    ],
+    [
+     "Taxa metabólica do sono",
+     "Gasto medido durante o sono, parecido com a TMB; usada como medida de repouso em câmaras metabólicas."
+    ],
+    [
+     "Modelo aditivo",
+     "Ideia de que o gasto do exercício soma ao resto do gasto do dia, sem mudar os outros componentes."
+    ],
+    [
+     "Modelo restrito",
+     "Ideia de que o corpo mantém o GET numa faixa estreita, cortando gasto em outras funções quando a atividade sobe."
+    ],
+    [
+     "Compensação energética",
+     "Parte do gasto previsto do exercício que não aparece no GET medido. 0% = modelo aditivo; 100% = o GET não muda."
+    ],
+    [
+     "Água duplamente marcada",
+     "Método em que a pessoa bebe água com isótopos de hidrogênio e oxigênio; a diferença de eliminação deles dá a produção de CO₂ e, dela, o GET de 1 a 2 semanas em vida livre."
+    ],
+    [
+     "Estudo ecológico",
+     "Estudo que observa populações vivendo normalmente, sem intervenção, medindo atividade e gasto."
+    ],
+    [
+     "Média de razões × razão de somas",
+     "Calcular a porcentagem em cada estudo e tirar a média pode dar outro resultado que somar tudo e dividir uma vez; estudos com denominador perto de zero distorcem a média de razões."
+    ],
+    [
+     "NEAT",
+     "Gasto com a atividade que não é exercício (andar, ficar em pé, gesticular). É uma das possíveis fontes de compensação, embora o resumo não a cite."
+    ]
+   ],
+   "perguntas": [
+    "Se a compensação é maior em déficit, o que isso sugere para quem tenta emagrecer só aumentando o cardio sem mexer na dieta?",
+    "Por que um estudo com aumento esperado do gasto perto de zero distorce uma média de porcentagens de compensação?",
+    "Que desenho de estudo você faria para testar se o treino de força compensa menos do que o aeróbico com o mesmo gasto de exercício?"
+   ]
+  },
+  {
+   "id": "2026-12-24-menno-magnesio-recuperacao",
+   "area": "bioquimica",
+   "titulo": "Do íon ao ferro: revisão narrativa focada sobre a suplementação de magnésio para a força e a recuperação muscular",
+   "original": "From Ion to Iron: A Focused Narrative Literature Review of Magnesium Supplementation for Muscle Strength and Recovery",
+   "autores": "Domingo V, Chaffee C, Ibarra F Jr",
+   "revista": "Cureus",
+   "ano": 2026,
+   "ref": "18(8):e115503",
+   "doi": "10.7759/cureus.115503",
+   "pmid": "42820058",
+   "pmc": "PMC13625923",
+   "acesso": "Texto completo grátis no PubMed Central e no site da revista (acesso aberto). Li o texto completo; as declarações de financiamento e de conflitos de interesse não apareceram no texto do PMC nem na página da revista que consegui abrir.",
+   "tipo": "Revisão narrativa focada (10 estudos: 6 ensaios randomizados e 4 observacionais), sem meta-análise",
+   "post": "https://www.instagram.com/p/DhVfbxPjbi1/",
+   "minutos": 9,
+   "nota": "Baixa (revisão narrativa com busca só no PubMed e só no título, sem avaliação da qualidade dos estudos, poucos ensaios pequenos e curtos, e algumas conclusões que dizem mais do que os estudos mostram)",
+   "nivel": 1,
+   "umaLinha": "Dos 10 estudos incluídos, os 6 ensaios de suplementação (250 a 600 mg/dia de magnésio, de 7 dias a 8 semanas) tiveram resultados mistos no desempenho, incluindo um em que 600 mg/dia baixaram o VO₂máx e a potência de sprint, e resultados mais favoráveis na dor muscular e na recuperação percebida. Os 4 observacionais ligam mais magnésio na dieta a mais massa muscular, mas não provam causa.",
+   "porque": "No post, o Menno disse que a revisão dá uma evidência razoável para o magnésio como um pequeno reforço da recuperação (menos dor e menos marcadores de dano), sem efeito direto no desempenho, com benefício mais provável em quem tem ingestão baixa; ele também falou em 6 a 7 mg/kg/dia para quem treina e preferiu o citrato ao glicinato, mas esses dois pontos não estão nesta revisão (vêm de outras fontes dele). Para você, o artigo é bioquímica pura do 1º semestre: o magnésio é cofator das reações que usam ATP e regula a contração e o relaxamento junto com o cálcio. Também é um bom treino para separar o que um estudo observacional pode e não pode dizer. Conversa com o ensaio da vitamina K2 e com a meta-análise dos métodos de recuperação deste lote.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão narrativa focada, feita por três autores do Departamento de Educação Biomédica de uma faculdade de medicina osteopática (California Health Sciences University, EUA). Os próprios autores dizem que não é uma revisão sistemática."
+    ],
+    [
+     "Busca dos estudos",
+     "⚠ Só no PubMed, artigos de 2000 a 2025 com “magnesium” e “muscle” no título. ✗ Qualquer estudo relevante sem essas palavras no título ficou de fora; outras bases não foram consultadas. 108 registros → 10 incluídos."
+    ],
+    [
+     "Estudos incluídos",
+     "6 ensaios randomizados (9 a 83 participantes; 2 cruzados) com glicinato, óxido, cloreto ou forma não informada, 250 a 600 mg/dia, de 7 dias a 8 semanas; 4 observacionais (766 a 10.279 pessoas) com ingestão estimada por recordatório alimentar."
+    ],
+    [
+     "Registro prévio",
+     "✗ Nenhum protocolo registrado (não é exigido em revisão narrativa, mas aumenta o risco de escolher o que reportar)."
+    ],
+    [
+     "Qualidade dos estudos",
+     "✗ Não houve avaliação do risco de viés nem da certeza da evidência. Os autores reconhecem amostras pequenas, intervenções curtas e desfechos subjetivos."
+    ],
+    [
+     "Estatística",
+     "✗ Sem meta-análise: os resultados são resumidos em texto e numa tabela, sem tamanhos de efeito nem intervalos de confiança."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ O resumo diz que “vários estudos” mostraram menos marcadores de dano muscular, mas na tabela só um (Córdova 2019) achou mioglobina menor, sem diferença na creatina quinase e na lactato desidrogenase. Um dos ensaios citados como positivo para força (Kheyruri 2021) deu magnésio junto com vitamina D, o que impede separar o efeito do magnésio. Em outro (Moslehi 2013), as melhoras foram só dentro do grupo, sem diferença contra o placebo."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ Não consegui ler as declarações de financiamento e de conflitos de interesse (não estavam no texto do PMC). A revista se apresenta como revisada por pares; o artigo saiu em 31/08/2026."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "10 de 108",
+     "l": "estudos incluídos entre os registros achados no PubMed com “magnesium” e “muscle” no título (2000 a 2025)"
+    },
+    {
+     "v": "6 + 4",
+     "l": "ensaios randomizados + estudos observacionais; os ensaios tiveram de 9 a 83 participantes"
+    },
+    {
+     "v": "250–600 mg/dia",
+     "l": "faixa de dose dos ensaios, por 7 dias a 8 semanas; com 600 mg/dia de cloreto por 9 dias, o VO₂máx e a potência de sprint caíram"
+    },
+    {
+     "v": "+0,04 kg/m²",
+     "l": "aumento do índice de massa muscular a cada 100 mg/dia a mais de magnésio na dieta, num estudo transversal de 10.279 adultos com hipertensão (associação, não causa)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "O magnésio é cofator de mais de 300 reações enzimáticas, entre elas as que produzem e usam ATP, a síntese de proteína e o transporte de íons. Na fibra muscular, ele funciona como um <b>antagonista fisiológico do cálcio</b>, ajudando a regular a excitabilidade, a contração e o relaxamento.",
+      "Por isso há uma base plausível para imaginar que suplementar magnésio ajude o desempenho e a recuperação, sobretudo em quem come pouco do mineral. A dúvida é se isso aparece de fato em estudos com pessoas, e se vale também para quem já come o suficiente.",
+      "Os autores revisaram os estudos sobre ingestão ou suplementação de magnésio e desempenho, recuperação muscular, composição corporal e inflamação."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Buscaram no PubMed artigos de 2000 a 2025 com as palavras “magnesium” e “muscle” no título. Excluíram revisões, meta-análises, estudos em animais, comentários, diretrizes e estudos sem desfecho muscular clínico.",
+      "Dos 108 registros, ficaram 10: seis ensaios randomizados e quatro observacionais. Os resultados foram descritos em texto e numa tabela, agrupados em desempenho, recuperação, inflamação e composição corporal. Não houve meta-análise nem avaliação da qualidade de cada estudo.",
+      "Os ensaios: glicinato 350 mg/dia por 10 dias em 22 universitários (Reno 2022); óxido 250 mg/dia por 8 semanas em 69 mulheres de meia-idade com sobrepeso (Moslehi 2013); óxido 250 mg/dia com vitamina D 50.000 UI por semana por 8 semanas em 83 adultos de meia-idade (Kheyruri 2021); 500 mg/dia por 7 dias, cruzado, em 9 adultos numa corrida de 10 km em descida (Steward 2019); 400 mg/dia por 3 semanas em 18 ciclistas numa prova por etapas (Córdova 2019); cloreto 600 mg/dia por 9 dias, cruzado, em 15 adultos (Bomar 2025)."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Desempenho:</b> resultados inconsistentes. Com glicinato, as repetições até a falha só se aproximaram da significância. Com óxido, o teste de levantar e andar (Timed Get Up and Go) melhorou dentro do grupo magnésio, sem diferença contra o placebo; no estudo que juntou magnésio e vitamina D, a força de preensão e esse teste favoreceram o grupo suplementado. A corrida de 10 km em descida não melhorou, e com 600 mg/dia de cloreto o <b>VO₂máx e a potência média no sprint caíram</b>.",
+      "<b>Recuperação:</b> resultados mais favoráveis. A dor muscular percebida caiu depois da corrida em descida e dentro do grupo glicinato, e a recuperação percebida melhorou. Nos ciclistas, a <b>mioglobina</b> no sangue ficou mais baixa com magnésio, mas creatina quinase, lactato desidrogenase, creatinina e cortisol não diferiram.",
+      "<b>Inflamação:</b> com magnésio caíram a interleucina-6 (na corrida em descida) e a proteína C-reativa ultrassensível (no estudo com vitamina D, o único marcador menor que no placebo).",
+      "<b>Composição corporal:</b> os observacionais (766 adolescentes; 2.570 mulheres; 10.279 adultos com hipertensão; 5.793 adultos) ligaram mais magnésio na dieta a mais massa muscular e menos inflamação. Os ensaios de suplementação não mudaram a composição corporal na comparação com o placebo."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para os autores, a diferença de resultados no desempenho vem da mistura de formas de magnésio (com absorção diferente), de doses, de populações (de mulheres sedentárias com sobrepeso a atletas de endurance) e de testes que medem coisas diferentes. Dose maior não pareceu dar mais benefício.",
+      "Quase nenhum estudo mediu o magnésio de cada pessoa no início, então não dá para saber se quem melhorou estava corrigindo uma deficiência ou recebendo além do necessário. A ideia de que o benefício é maior em quem come pouco é plausível, mas não foi testada.",
+      "Os desfechos de recuperação mais favoráveis são, em boa parte, subjetivos (dor, recuperação e esforço percebidos), sujeitos ao efeito da expectativa. Nos observacionais, quem come mais magnésio também tende a ter dieta melhor e ser mais ativo, então a associação com massa muscular pode não ser causal."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "O magnésio pode ter um papel de apoio na recuperação e na inflamação depois do exercício, mas não é um recurso ergogênico confiável para força ou endurance. A evidência vem de poucos ensaios pequenos e curtos, sem medida do magnésio inicial, e de estudos observacionais que não provam causa. Faltam ensaios maiores, com dose padronizada e com quem tem ingestão baixa."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Busca restrita (só PubMed, só palavras no título): é uma amostra da literatura, não toda ela.",
+    "Sem avaliação do risco de viés e sem meta-análise: não dá para saber o tamanho de nenhum efeito nem o peso de cada estudo.",
+    "Ensaios pequenos (9 a 83 pessoas), curtos (7 dias a 8 semanas), com formas e doses diferentes e populações muito diferentes.",
+    "Um dos ensaios positivos deu magnésio junto com vitamina D; outro só teve melhora dentro do grupo, sem diferença contra o placebo.",
+    "Os desfechos de recuperação mais favoráveis são subjetivos; o único marcador objetivo de dano que melhorou (mioglobina) veio de um estudo de 18 ciclistas, sem mudança na creatina quinase.",
+    "Os estudos observacionais não provam que o magnésio causa mais massa muscular.",
+    "A revisão não fala da dose por peso (6 a 7 mg/kg) nem compara citrato e glicinato, pontos citados pelo Menno no post."
+   ],
+   "aplicacao": [
+    "Antes de pensar em suplemento, olhe a dieta: castanhas, sementes, leguminosas, cereais integrais e folhas verdes são boas fontes de magnésio.",
+    "Para quem come pouco magnésio, suplementar pode ajudar um pouco a dor muscular e a sensação de recuperação; não espere ganho de força ou de VO₂máx.",
+    "Mais não é melhor: com 600 mg/dia de cloreto por 9 dias, o VO₂máx e a potência de sprint pioraram. Doses altas também soltam o intestino.",
+    "Ao ler um estudo de suplemento, confira se a melhora foi contra o placebo ou só dentro do grupo, e se o suplemento veio sozinho ou junto com outro (como a vitamina D).",
+    "Suplementação com doses de medicamento, ou em quem tem doença renal, é assunto para médico ou nutricionista, não para a prescrição do treino."
+   ],
+   "glossario": [
+    [
+     "Magnésio (Mg²⁺)",
+     "Mineral que é cofator de mais de 300 enzimas; boa parte do ATP da célula está ligada a ele (complexo Mg-ATP)."
+    ],
+    [
+     "Antagonista fisiológico do cálcio",
+     "O magnésio compete com o cálcio e ajuda a regular a excitabilidade nervosa e muscular, a contração e o relaxamento."
+    ],
+    [
+     "Revisão narrativa",
+     "Revisão em que os autores descrevem os estudos sem um método sistemático completo de busca, seleção e avaliação de qualidade; é mais sujeita a vieses que a sistemática."
+    ],
+    [
+     "Estudo transversal",
+     "Estudo observacional que mede exposição e desfecho no mesmo momento; mostra associação, não causa nem sentido da relação."
+    ],
+    [
+     "Confundimento",
+     "Quando um terceiro fator (dieta melhor, mais atividade) explica a associação entre a exposição (magnésio) e o desfecho (massa muscular)."
+    ],
+    [
+     "Mioglobina",
+     "Proteína pequena que guarda oxigênio na fibra muscular; quando há dano, sai para o sangue rapidamente e também sai rápido pela urina."
+    ],
+    [
+     "Creatina quinase (CK)",
+     "Enzima da fibra muscular que, no sangue, é usada como marcador de dano; sobe mais devagar e fica alta por dias."
+    ],
+    [
+     "Proteína C-reativa ultrassensível (PCR-us)",
+     "Marcador de inflamação sistêmica de baixo grau medido no sangue."
+    ],
+    [
+     "Interleucina-6 (IL-6)",
+     "Citocina liberada inclusive pelo músculo em exercício; participa da inflamação e do metabolismo."
+    ],
+    [
+     "Estudo cruzado",
+     "Cada participante recebe as duas condições (suplemento e placebo) em fases separadas por um período sem nada (washout)."
+    ],
+    [
+     "Timed Get Up and Go",
+     "Teste funcional: levantar da cadeira, andar 3 metros, voltar e sentar o mais rápido possível."
+    ]
+   ],
+   "perguntas": [
+    "Por que uma melhora só dentro do grupo suplementado, sem diferença contra o placebo, não mostra que o suplemento funcionou?",
+    "Se quem come mais magnésio tem mais massa muscular, que outros fatores poderiam explicar essa associação?",
+    "Como você desenharia um ensaio para testar se o magnésio ajuda a recuperação só de quem tem ingestão baixa?"
+   ]
+  },
+  {
+   "id": "2026-12-24-menno-agachamento-estabilidade",
+   "area": "cinesiologia",
+   "titulo": "Efeitos de curto e de longo prazo do treino de força com diferentes exigências de estabilidade",
+   "original": "The short- and long-term effects of resistance training with different stability requirements",
+   "autores": "Saeterbakken AH, Olsen A, Behm DG, Bardstu HB, Andersen V",
+   "revista": "PLoS ONE",
+   "ano": 2019,
+   "ref": "14(4):e0214302",
+   "doi": "10.1371/journal.pone.0214302",
+   "pmid": "30934001",
+   "pmc": "PMC6443166",
+   "acesso": "Texto completo grátis no PubMed Central e no site da revista (acesso aberto). Li o texto completo e as tabelas; os gráficos e os arquivos de dados suplementares não foram lidos.",
+   "tipo": "Ensaio controlado randomizado com 4 grupos paralelos (59 homens recrutados, 47 analisados; 3 semanas de familiarização + 7 semanas de treino)",
+   "post": "https://www.instagram.com/p/DgIOlHFl9SJ/",
+   "minutos": 11,
+   "nota": "Baixa a moderada (randomizado e com grupo controle, mas pequeno, sem registro, sem cálculo amostral, sem cegamento descrito, análise só de quem terminou e hipertrofia medida só no vasto lateral por ultrassom)",
+   "nivel": 2,
+   "umaLinha": "Em 47 homens que já tinham treinado força, mas não treinavam pernas havia 6 meses, 7 semanas de agachamento no Smith (estável), com barra livre (intermediário) ou com barra livre em cima de pranchas de equilíbrio (instável) aumentaram a espessura do vasto lateral (+6,3%, +3,8% e +4,4%) e o 10RM nos três tipos de agachamento, sem diferença entre os grupos. Só o grupo instável melhorou o salto feito sobre superfície instável.",
+   "porque": "No post, o Menno usou este ensaio contra a moda de deixar todo exercício o mais estável possível: ele lembrou que uma meta-análise de 2023 com 13 estudos achou a mesma hipertrofia com pesos livres e com máquinas, disse que só uma instabilidade de circo (como agachar numa prancha de equilíbrio) atrapalharia o ganho muscular a longo prazo e que, para idosos frágeis, “equilíbrio é força”. Para você, o estudo mexe com cinesiologia (quadríceps, músculos estabilizadores, especificidade da tarefa) e com leitura de tabela, e a medida de hipertrofia é a espessura entre as aponeuroses, tecido conjuntivo denso que você vê na histologia. Conversa com o estudo do ultrassom × ressonância e com o da cadeira extensora × leg press da Edição nº 2.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio controlado randomizado com 4 grupos: agachamento no Smith (estabilidade alta), agachamento livre (média), agachamento livre sobre duas pranchas de equilíbrio (baixa) e controle sem treino de pernas. Feito na Noruega."
+    ],
+    [
+     "Participantes",
+     "59 homens fisicamente ativos (22,7 ± 3,3 anos; 78,9 kg), com 4,7 ± 3,8 anos de treino de força, mas sem treino regular de pernas nos 6 meses anteriores e sem conseguir agachar o dobro do peso do corpo. 47 analisados: 13 Smith, 11 livre, 13 instável e 10 controle."
+    ],
+    [
+     "Registro prévio",
+     "✗ Nenhum registro do ensaio citado. Aprovado pelo comitê de ética regional norueguês (39024/3/HIT)."
+    ],
+    [
+     "Randomização",
+     "⚠ O texto diz que os participantes foram randomizados depois da familiarização, mas não descreve como a sequência foi gerada nem como a alocação foi ocultada."
+    ],
+    [
+     "Cegamento",
+     "✗ Participantes e treinadores não podiam ser cegados; ⚠ o texto não diz se quem fez o ultrassom e os testes sabia o grupo de cada um (o mesmo avaliador fez todas as medidas de eletromiografia)."
+    ],
+    [
+     "Cálculo amostral",
+     "✗ Não foi feito. Os autores reconhecem que, com 10 a 13 pessoas por grupo, o risco de erro tipo II (não achar uma diferença que existe) é alto."
+    ],
+    [
+     "Perdas e análise",
+     "⚠ 12 desistências (4 na familiarização e 8 no treino), por motivos que os autores dizem não ter relação com o estudo; análise só de quem terminou. O volume de treino não diferiu entre os grupos (p = 0,256)."
+    ],
+    [
+     "Estatística",
+     "⚠ ANOVA de dois fatores com post hoc de Bonferroni e tamanho de efeito de Cohen. Sem intervalos de confiança nem diferenças médias entre grupos com sua incerteza."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ Há erros de digitação nas tabelas: na Tabela 2, o 10RM do agachamento instável depois da familiarização aparece como 122,0 kg, igual ao do livre, o que daria 33,9% de ganho e não os 27,3% informados; na Tabela 4, um desvio-padrão do controle aparece como 1825. O texto fala em 6 semanas (12 sessões) e em 7 semanas de treino."
+    ],
+    [
+     "Financiamento e conflitos",
+     "✓ Os autores declaram não ter recebido financiamento específico e não ter conflitos de interesse. Os dados estão nos arquivos suplementares."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+6,3 / +3,8 / +4,4%",
+     "l": "espessura do vasto lateral nos grupos Smith, livre e instável, sem diferença entre eles (p = 0,826 a 1,000); controle −0,1%"
+    },
+    {
+     "v": "+22 a +27%",
+     "l": "10RM depois de só 4 sessões de familiarização com 1 série de cada agachamento, quase o mesmo ganho das 7 semanas de treino (efeito de aprendizagem)"
+    },
+    {
+     "v": "+25,6% × +22,4%",
+     "l": "ganho de 10RM do grupo Smith no agachamento no Smith × no agachamento instável (calculado das médias da Tabela 4); só esse grupo teve ganho maior no exercício treinado"
+    },
+    {
+     "v": "30,9 → 34,1 cm",
+     "l": "salto com contramovimento sobre superfície instável no grupo instável, o único que melhorou nesse teste; ninguém melhorou o salto em superfície estável"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Quem defende o treino instável (pesos livres em vez de máquinas, superfícies instáveis) diz que ele melhora coordenação, propriocepção e ativação muscular. Quem é contra lembra que, numa superfície instável, a pessoa levanta menos carga, gera menos força e menos taxa de desenvolvimento de força, e argumenta que o estímulo para ganhar força e músculo seria menor.",
+      "Os estudos anteriores eram quase todos de efeito agudo, sem familiarização com o exercício instável (o que favorece o exercício estável no teste) e nenhum tinha medido hipertrofia num treino de várias semanas.",
+      "Os autores compararam três níveis de estabilidade no agachamento em duas fases: 3 semanas de familiarização com os três agachamentos e 7 semanas de treino com um só deles, medindo força, explosão, eletromiografia e espessura muscular."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "<b>Familiarização:</b> nas 3 primeiras semanas, todos fizeram 4 sessões, com 1 série de 10RM em cada um dos três agachamentos (Smith, livre e livre sobre duas pranchas de equilíbrio), em ordem sorteada. A profundidade foi controlada por uma fita na altura de 90° de flexão do joelho.",
+      "<b>Treino:</b> depois do teste da semana 3, os participantes foram sorteados para um dos três agachamentos ou para o controle (sem treino de pernas). Os grupos treinaram 2 vezes por semana, 12 sessões: 3 séries de 10RM nas sessões 1 a 4, 4 de 8RM nas sessões 5 a 10 e 4 de 6RM nas sessões 11 e 12, aumentando 2,5 ou 5 kg quando completavam a última série. Dois avaliadores ajudavam em todas as séries.",
+      "<b>Testes</b> (antes, na semana 3 e na semana 10): 10RM nos três agachamentos; força isométrica máxima e taxa de desenvolvimento de força com o joelho a 90°, puxando contra fitas presas a células de carga no chão; eletromiografia de superfície de vasto lateral, vasto medial, reto femoral, bíceps femoral e sóleo; salto com contramovimento em superfície estável e sobre as pranchas; e espessura do <b>vasto lateral</b> por ultrassom, no meio da coxa, como a distância entre as aponeuroses superficial e profunda (coeficiente de variação de 1,1%)."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Familiarização:</b> com só 4 sessões, o 10RM subiu 22,2% no Smith, 21,8% no livre e 27,3% no instável, um ganho maior no exercício mais instável e quase igual ao das 7 semanas de treino. O salto subiu 4,9% na superfície estável e 8,5% na instável. A força isométrica e a eletromiografia do sóleo e do vasto lateral também subiram com o tempo, sem diferença entre os exercícios.",
+      "<b>Força (10RM):</b> os três grupos treinados melhoraram nos três agachamentos, todos mais que o controle (p ≤ 0,001; tamanhos de efeito de 2,32 a 3,92). Só o grupo Smith teve ganho maior no exercício treinado (mais no Smith que no livre, p = 0,044, efeito pequeno de 0,14; contra o instável, p = 0,060). Os grupos livre e instável melhoraram de forma parecida nos exercícios treinados e não treinados.",
+      "<b>Hipertrofia:</b> a espessura do vasto lateral subiu 6,3% no Smith, 3,8% no livre e 4,4% no instável (p de < 0,001 a 0,049), sem diferença entre os grupos (p = 0,826 a 1,000); no controle, −0,1%.",
+      "<b>Força isométrica, taxa de força e eletromiografia:</b> sem diferença entre grupos. <b>Salto:</b> ninguém melhorou em superfície estável; na superfície instável, só o grupo instável melhorou (30,9 → 34,1 cm), mais que o grupo livre e o controle (p = 0,014 a 0,020)."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O ganho enorme da familiarização, com volume mínimo, vem quase todo de <b>aprendizagem</b> (coordenação entre músculos), não de hipertrofia. Por isso, estudos que comparam exercícios estáveis e instáveis sem familiarizar os participantes tendem a subestimar o exercício instável.",
+      "A falta de especificidade nos grupos livre e instável surpreendeu os autores. Uma explicação é que treinar com instabilidade ensina a gerar força enquanto se estabiliza as articulações, o que transfere para condições mais estáveis; o grupo do Smith treinou só “empurrar a barra” e perdeu um pouco de vantagem quando precisou se equilibrar. Outra é que a familiarização já tinha tornado os três exercícios manejáveis.",
+      "Este foi o primeiro estudo a medir espessura muscular num treino com diferentes exigências de estabilidade, e contraria a ideia de que a carga menor no exercício instável limitaria a hipertrofia. Os autores reconhecem que 7 semanas, um só exercício e volume baixo podem ter sido pouco para achar diferença.",
+      "Na prática, eles sugerem que o treino instável pode servir a esportes em superfície instável (como o vôlei de praia) e que idosos e pacientes, não testados aqui, talvez se beneficiem mais. Não houve lesões, mas sempre havia dois ajudantes."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em homens jovens que já tinham treinado força, agachar no Smith, com barra livre ou com barra livre sobre pranchas de equilíbrio deu ganhos parecidos de força, de espessura do vasto lateral e de explosão em 7 semanas; só o treino instável melhorou o salto em superfície instável, e só o treino no Smith foi mais específico ao próprio exercício. O estudo é pequeno demais para provar que os três são equivalentes, mas não mostra perda de hipertrofia com a instabilidade."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Pequeno (10 a 13 por grupo), sem cálculo amostral: “sem diferença” não prova que os três agachamentos sejam iguais.",
+    "Hipertrofia medida só no vasto lateral, num ponto, por ultrassom; o reto femoral (biarticular), os adutores e o glúteo máximo não foram medidos, e o ultrassom subestima o crescimento visto na ressonância.",
+    "Os participantes não eram iniciantes nem treinados em pernas: tinham anos de treino, mas sem treinar pernas havia 6 meses, o que pode facilitar o reganho.",
+    "Um só exercício, 2 vezes por semana, por 7 semanas: pouco volume e pouco tempo para diferenças de hipertrofia aparecerem.",
+    "Sem registro, sem cegamento descrito e com erros de digitação nas tabelas.",
+    "Só homens jovens e saudáveis; não vale direto para mulheres, idosos ou pacientes.",
+    "A prancha de equilíbrio sob a barra pesada exigiu dois ajudantes em todas as séries; isso não é a realidade da maioria das academias."
+   ],
+   "aplicacao": [
+    "Para hipertrofia do quadríceps, Smith ou barra livre servem: escolha pelo conforto, pela técnica e pela segurança do aluno, não por ser “mais estável”.",
+    "Instabilidade moderada (barra livre, cabos, exercícios em pé, unilaterais) não parece atrapalhar o ganho muscular; superfícies instáveis com carga alta trazem risco e pedem ajudante.",
+    "Ao trocar de exercício, conte com 2 a 3 semanas de ganho rápido de carga por aprendizagem; não confunda isso com hipertrofia.",
+    "Se o aluno compete em superfície instável (areia, por exemplo), um pouco de treino instável pode ajudar o desempenho específico.",
+    "Treinar só no Smith pode deixar a força um pouco mais presa ao próprio Smith; se o objetivo inclui força em pesos livres, inclua pesos livres."
+   ],
+   "glossario": [
+    [
+     "10RM",
+     "Maior carga que a pessoa consegue levantar por 10 repetições com boa técnica."
+    ],
+    [
+     "Exigência de estabilidade",
+     "Quanto o exercício obriga a pessoa a controlar o equilíbrio e as articulações: baixa no Smith (a barra corre num trilho), maior com barra livre e ainda maior em superfície instável."
+    ],
+    [
+     "Prancha de equilíbrio (wobble board)",
+     "Plataforma com a base arredondada que balança em todas as direções."
+    ],
+    [
+     "Especificidade da tarefa",
+     "O ganho de força é maior no exercício treinado do que em exercícios parecidos que não foram treinados."
+    ],
+    [
+     "Familiarização",
+     "Sessões para aprender o exercício e o teste antes de começar a medir o efeito do treino; reduz o ganho que é só aprendizagem."
+    ],
+    [
+     "Taxa de desenvolvimento de força (TDF)",
+     "Quão rápido a força sobe no início de uma contração; aqui, nos primeiros 0,2 s."
+    ],
+    [
+     "Contração voluntária isométrica máxima (CVIM)",
+     "Maior força que a pessoa gera sem movimento, contra uma resistência fixa."
+    ],
+    [
+     "Eletromiografia de superfície",
+     "Registro da atividade elétrica do músculo por eletrodos na pele; mostra ativação, não hipertrofia."
+    ],
+    [
+     "Espessura muscular por ultrassom",
+     "Distância entre a aponeurose superficial e a profunda num ponto do músculo; é um índice indireto do tamanho do músculo."
+    ],
+    [
+     "Aponeurose",
+     "Lâmina larga de tecido conjuntivo denso, rica em colágeno tipo I, onde as fibras musculares se inserem."
+    ],
+    [
+     "Vasto lateral",
+     "Cabeça lateral do quadríceps; monoarticular (só estende o joelho), ao contrário do reto femoral, que também flexiona o quadril."
+    ],
+    [
+     "Erro tipo II",
+     "Concluir que não há diferença quando ela existe; é mais provável com amostras pequenas."
+    ]
+   ],
+   "perguntas": [
+    "Por que o ganho de 22 a 27% em 4 sessões não pode ser hipertrofia, e o que isso ensina sobre estudos sem familiarização?",
+    "Se o reto femoral tivesse sido medido, você esperaria o mesmo resultado que no vasto lateral? Por quê?",
+    "Que pergunta de treino o resultado do salto em superfície instável responde, e qual ele não responde?"
+   ]
+  },
+  {
+   "id": "2026-12-24-menno-metodos-recuperacao-endurance",
+   "area": "fisiologia",
+   "titulo": "Métodos físicos de recuperação em atletas de endurance competitivos e de elite: revisão sistemática e meta-análise em rede com pouca evidência de benefício sobre o repouso passivo",
+   "original": "Physical recovery modalities in competitive and elite endurance athletes: a systematic review and network meta-analysis finding limited evidence of benefit over passive recovery",
+   "autores": "Jin Y, Pan D, Li M, Zhu D, Wen J",
+   "revista": "Frontiers in Sports and Active Living",
+   "ano": 2026,
+   "ref": "8:1876924",
+   "doi": "10.3389/fspor.2026.1876924",
+   "pmid": "42683395",
+   "pmc": "PMC13531764",
+   "acesso": "Texto completo grátis no PubMed Central e no site da revista (acesso aberto). Li o texto completo e as declarações; as tabelas e figuras suplementares (com a avaliação de cada comparação) não foram lidas.",
+   "tipo": "Revisão sistemática com meta-análise em rede de ensaios randomizados (16 ensaios, 273 atletas; 8 desfechos)",
+   "post": "https://www.instagram.com/p/DgDFPC2lyez/",
+   "minutos": 12,
+   "nota": "Moderada no método, baixa a muito baixa na certeza (revisão registrada, transparente e autocrítica, mas com poucos ensaios pequenos por desfecho, quase todos sem cegamento nem placebo, e uma versão anterior com erros de codificação corrigidos na revisão por pares)",
+   "nivel": 2,
+   "umaLinha": "Juntando 16 ensaios randomizados com 273 atletas de endurance, nenhum método físico de recuperação (imersão em água fria, crioterapia de corpo inteiro, massagem, roupas de compressão, recuperação ativa, eletroestimulação e outros) superou o repouso passivo em nenhum dos 8 desfechos. Para o desempenho esportivo, o nulo é informativo: compressão, recuperação ativa e eletroestimulação têm intervalos que descartam um efeito importante.",
+   "porque": "No post, o Menno disse que nada, nem banheira de gelo, massagem ou compressão, teve evidência convincente de melhorar uma medida objetiva de recuperação, como o desempenho ou a creatina quinase, só evidência fraca para a dor; citou outra meta-análise ainda não revisada, de 61 estudos, com a mesma conclusão, lembrou que o frio pode atrapalhar a hipertrofia e resumiu o “protocolo” dele em boa refeição, descanso e 7,5 horas ou mais de sono. Para você, é a melhor aula do app até agora sobre como ler uma meta-análise em rede: ranking não é eficácia, um estudo só não é evidência e um placebo bem feito muda tudo. Conversa com o magnésio e com a vitamina K2 (recuperação depois de dano muscular) e com o efeito protetor contralateral.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise em rede, seguindo o PRISMA para meta-análise em rede. Junta comparações diretas (método × repouso) e indiretas (método A × método B passando pelo repouso)."
+    ],
+    [
+     "Registro prévio",
+     "✓ Registrada no PROSPERO (CRD420261368621). As mudanças feitas durante a revisão por pares (recodificação dos grupos e inclusão da avaliação da certeza) foram registradas lá."
+    ],
+    [
+     "Busca e seleção",
+     "✓ PubMed, Embase, CENTRAL e Web of Science, do início até abril de 2026, sem restrição de idioma; 1.790 registros, 63 textos lidos por inteiro, 16 ensaios incluídos. Duas pessoas selecionaram os estudos, com uma terceira para desempatar."
+    ],
+    [
+     "Participantes",
+     "⚠ 273 atletas de corrida, ciclismo, esqui cross-country, natação e triatlo. O critério era VO₂máx acima de 55 (homens) ou 50 mL/kg/min (mulheres), mas só 7 ensaios informaram o VO₂máx, um deles abaixo do critério, e 4 grupos eram adolescentes (13,6 a 17,7 anos)."
+    ],
+    [
+     "Risco de viés dos ensaios",
+     "⚠ Pela RoB 2, 6 ensaios com risco baixo e 10 com algumas preocupações, quase todas por falta de cegamento (impossível em métodos físicos). Só um ensaio tinha um placebo (imersão em água a 27 °C)."
+    ],
+    [
+     "Estatística",
+     "✓ Meta-análise em rede frequentista de efeitos aleatórios (pacote netmeta, R), diferença média padronizada com IC 95% e P-scores. Certeza avaliada pelo CINeMA, com diferença mínima importante de 0,5. Análises de sensibilidade pré-definidas."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ Os autores dizem que, na versão enviada à revista, 4 ensaios estavam codificados com intervenções erradas e 4 resultados não tinham dados correspondentes; tudo foi refeito e os dados e o código estão disponíveis. Alguns valores foram “estimados” e não extraídos, e o resultado da dor muscular depende deles."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Financiada por dois projetos de esporte de alto rendimento da China (um sobre eliminação da fadiga em esquiadores de cross-country para os Jogos de Inverno de Milão e outro do Centro de Treinamento de Elite de Xangai). Os autores declaram não ter conflitos de interesse e não ter usado IA generativa no texto."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "0 de 47",
+     "l": "comparações com o repouso passivo em que algum método mostrou benefício confiável (3 intervalos não cruzaram o zero, mas os autores os consideram artefatos)"
+    },
+    {
+     "v": "35 de 55",
+     "l": "nós da rede (64%) que dependiam de um único ensaio"
+    },
+    {
+     "v": "0,04 (−0,37 a 0,45)",
+     "l": "efeito das roupas de compressão no desempenho esportivo, único resultado com certeza moderada: elas não melhoram o desempenho seguinte"
+    },
+    {
+     "v": "2 de 5",
+     "l": "ensaios da rede de dor muscular que, retirados, invertem a conclusão (de nenhum efeito para efeitos de quase 3 desvios-padrão)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Em provas por etapas, em competições com várias baterias no mesmo dia e em blocos intensos de treino, o atleta de endurance tem pouco tempo para se recuperar. As equipes investem muito em imersão em água fria, crioterapia de corpo inteiro, massagem, roupas e botas de compressão, recuperação ativa, eletroestimulação e infravermelho.",
+      "A maioria dos ensaios compara um método com o repouso; quase nenhum compara métodos entre si, e quase nenhum usa um placebo. Além disso, atletas de elite talvez se recuperem mais rápido do que as pessoas comuns em que muitos desses métodos foram testados.",
+      "Os autores fizeram três perguntas: algum método supera o repouso passivo em atletas de endurance competitivos ou de elite? Quanta evidência randomizada sustenta cada comparação? E dá para separar o efeito fisiológico do efeito da expectativa?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Incluíram ensaios randomizados (paralelos ou cruzados) com atletas de endurance competitivos, de elite ou profissionais, que comparassem um método físico de recuperação com repouso passivo, placebo ou outro método.",
+      "Os desfechos principais foram a <b>dor muscular tardia</b> e a <b>creatina quinase</b>; os secundários, a recuperação do desempenho esportivo, o lactato no sangue, o esforço percebido, a interleucina-6, a flexibilidade e o salto ou a força isométrica.",
+      "Numa <b>meta-análise em rede</b>, cada método é um nó, e as comparações diretas e indiretas são combinadas. Usaram a diferença média padronizada (DMP), com valores negativos a favor do método, e o <b>P-score</b>, que ordena os métodos pela chance de estar entre os melhores, mas não diz se algum funciona.",
+      "A certeza de cada comparação foi avaliada pelo CINeMA, considerando 0,5 desvio-padrão como a menor diferença importante. Também testaram o que acontece ao ficar só com atletas de elite confirmados, só com ensaios de risco baixo, sem adolescentes e sem os valores estimados."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>A rede é menor do que parece:</b> cada ensaio mediu só 2 ou 3 dos 8 desfechos. A rede de dor muscular teve 5 ensaios; a de creatina quinase, 4; a de desempenho, 11. Dos 55 nós, 35 (64%) dependiam de um só ensaio.",
+      "<b>Dor muscular:</b> nenhum método diferiu do repouso; os intervalos tinham cerca de 4 desvios-padrão de largura e a heterogeneidade foi extrema (I² = 90,2%). Retirando os 2 ensaios com valores estimados, quatro métodos passaram a parecer muito superiores (DMP de −2,5 a −3,0), puxados por um único ensaio com um grupo controle estranho. Os autores não tiram conclusão de nenhuma das duas versões.",
+      "<b>Creatina quinase:</b> nenhum método diferiu do repouso; sem estudos repetidos, a variação entre estudos não pôde ser estimada e os intervalos ficam mais estreitos do que deveriam. <b>Desempenho esportivo:</b> nenhum método diferiu do repouso, sem heterogeneidade (I² = 0%); a crioterapia ficou em primeiro no ranking (DMP −0,71; −1,62 a 0,19) com base em um ensaio, e a água fria, com três, deu −0,27 (−0,70 a 0,16).",
+      "<b>Lactato:</b> o repouso passivo ficou acima da recuperação ativa no ranking (P-scores 0,62 × 0,48), mas a rede misturava medidas diferentes de lactato. <b>Placebo:</b> a imersão em água a 27 °C ficou em primeiro na flexibilidade, em terceiro de 11 no desempenho e acima das duas massagens no salto.",
+      "<b>Certeza:</b> muito baixa em 31 das 47 comparações, baixa em 15 e moderada em uma: as roupas de compressão não melhoram o desempenho esportivo (DMP 0,04; −0,37 a 0,45). Recuperação ativa (−0,01; −0,39 a 0,36) e eletroestimulação (0,00; −0,40 a 0,40) também tiveram intervalos que descartam um efeito importante no desempenho. Ficando só com atletas de elite confirmados, 4 dos 8 desfechos não tinham mais rede."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para o desempenho, o resultado nulo é <b>informativo</b>: com 11 ensaios, sem heterogeneidade e com intervalos dentro da faixa de efeitos sem importância, dá para dizer com alguma confiança que compressão, recuperação ativa e eletroestimulação não melhoram a próxima performance. Nos outros desfechos, o nulo é só <b>falta de evidência</b>.",
+      "Um placebo indo tão bem ou melhor que os métodos ativos é o que se esperaria se boa parte do efeito fosse expectativa. Métodos físicos não podem ser cegados, e os desfechos mais usados (dor e esforço percebidos) são justamente os mais sensíveis à expectativa.",
+      "Revisões anteriores acharam benefícios da massagem, da água fria e da crioterapia para a dor. Os autores explicam a diferença por terem ficado só com atletas de endurance, exigido dados numéricos com desvio-padrão e avaliado a certeza da evidência, o que nenhuma revisão anterior da área tinha feito.",
+      "Na prática, a escolha de um método não pode se basear em eficácia comprovada; preferência do atleta, sensação de benefício e custo são critérios legítimos e, dado o resultado do placebo, talvez os mais honestos. Para a pesquisa, pedem menos ensaios pequenos e mais ensaios grandes, com placebo e com desfechos registrados antes."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em atletas de endurance competitivos e de elite, nenhum método físico de recuperação mostrou superar o repouso passivo em nenhum desfecho. Para o desempenho esportivo, compressão, recuperação ativa e eletroestimulação provavelmente não trazem benefício importante; para a dor e os marcadores de dano, a evidência é pequena e instável demais para recomendar um método específico."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Poucos ensaios por desfecho e muitos métodos apoiados num ensaio só: rankings instáveis por construção.",
+    "Atletas heterogêneos: só 7 ensaios informaram o VO₂máx, um abaixo do critério, e 4 grupos eram adolescentes; ficando só com a elite confirmada, metade dos desfechos sumiu.",
+    "Alguns valores foram estimados, e não extraídos dos artigos, e a conclusão sobre a dor depende deles.",
+    "Algumas redes juntaram medidas que não se comparam (lactato de recuperação, de pico e pós-prova; salto em cm, em mudança e em % da força).",
+    "Quase nenhum ensaio teve placebo ou cegamento, então o efeito da expectativa não pode ser separado.",
+    "A primeira versão do trabalho tinha erros de codificação, corrigidos na revisão por pares; os autores deixaram dados e código disponíveis, o que é um ponto a favor.",
+    "Só atletas de endurance: não responde sobre recuperação no treino de força, em que o frio logo depois do treino pode até atrapalhar a hipertrofia (tema que não foi estudado aqui)."
+   ],
+   "aplicacao": [
+    "A base da recuperação é a que tem fisiologia sólida: comer (carboidrato e proteína), hidratar e dormir bem, e dosar a carga de treino.",
+    "Se o atleta gosta de massagem, compressão ou água fria e isso o faz se sentir melhor, não há por que proibir, mas não venda como algo que melhora o desempenho.",
+    "Antes de gastar com câmara de crioterapia ou botas de compressão, saiba que nenhum desses métodos superou o simples repouso nos ensaios com atletas de endurance.",
+    "No treino de força com foco em hipertrofia, evite banho de gelo logo depois do treino, por precaução.",
+    "Ao ler um ranking de métodos, olhe o intervalo de confiança e quantos ensaios há por trás de cada um, não a posição no ranking."
+   ],
+   "glossario": [
+    [
+     "Meta-análise em rede",
+     "Meta-análise que compara vários tratamentos ao mesmo tempo, juntando comparações diretas e indiretas (A × repouso e B × repouso permitem estimar A × B)."
+    ],
+    [
+     "Nó",
+     "Cada tratamento (ou o repouso) numa meta-análise em rede."
+    ],
+    [
+     "P-score",
+     "Número de 0 a 1 que ordena os tratamentos pela chance de estarem entre os melhores; não informa se algum funciona."
+    ],
+    [
+     "Diferença média padronizada (DMP)",
+     "Diferença entre grupos dividida pelo desvio-padrão, para juntar estudos que usaram escalas diferentes. 0,5 foi usado aqui como a menor diferença importante."
+    ],
+    [
+     "Repouso passivo",
+     "Ficar parado ou sentado, sem nenhuma intervenção de recuperação."
+    ],
+    [
+     "Recuperação ativa",
+     "Exercício leve depois do esforço (pedalar ou trotar devagar), usado para acelerar a remoção do lactato."
+    ],
+    [
+     "Crioterapia de corpo inteiro",
+     "Exposição curta do corpo a ar muito frio numa câmara."
+    ],
+    [
+     "Imersão termoneutra (placebo)",
+     "Ficar na água a cerca de 27 °C, que não esfria nem aquece; serve para imitar o ritual da imersão sem o frio."
+    ],
+    [
+     "Heterogeneidade (I²)",
+     "Quanto da variação entre os estudos não se explica pelo acaso; acima de 50% é considerada alta."
+    ],
+    [
+     "CINeMA",
+     "Método para avaliar a certeza de cada comparação numa meta-análise em rede (viés, imprecisão, heterogeneidade, incoerência, viés de publicação e evidência indireta)."
+    ],
+    [
+     "Nulo informativo × falta de evidência",
+     "Informativo: o intervalo exclui efeitos importantes, então dá para dizer que não há benefício relevante. Falta de evidência: o intervalo é largo demais para dizer qualquer coisa."
+    ],
+    [
+     "Dor muscular tardia (DMT)",
+     "Dor que aparece de 24 a 72 horas depois de um exercício pouco habitual, sobretudo excêntrico."
+    ]
+   ],
+   "perguntas": [
+    "Qual é a diferença entre “não há evidência de efeito” e “há evidência de que não há efeito importante”? Em que desfecho deste estudo cada uma se aplica?",
+    "Por que um placebo de água a 27 °C ter ido tão bem quanto os métodos ativos é um sinal de alerta sobre os desfechos subjetivos?",
+    "Se você fosse planejar um ensaio sobre botas de compressão, que grupo controle usaria e que desfecho escolheria como principal?"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Cálculo · Balanço energético com e sem compensação",
+   "banca": "EF referência · Fisiologia do exercício quantitativa",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-24-menno-gasto-energetico-restrito",
+    "2026-12-21-menno-recomposicao-corporal"
+   ],
+   "enunciado": "Uma aluna tem gasto energético total de 2.400 kcal/dia, medido por água duplamente marcada, e peso estável. Ela começa a correr 5 vezes por semana, e o relógio indica 500 kcal por sessão acima do que ela gastaria parada. A dieta não muda por 12 semanas.\nConsidere que todo o déficit vira perda de tecido adiposo e que perder 1 kg desse tecido exige um déficit de cerca de 7.700 kcal (valor usado na revisão de recomposição corporal do app).\nCalcule a perda de gordura prevista em 12 semanas (1) pelo modelo aditivo, (2) pelo resultado do resumo de Pontzer e Trexler, em que o gasto total subiu só cerca de 30% do previsto pelo modelo aditivo, e (3) pelo palpite do Menno para condições comuns, uma compensação de cerca de 20%.\nQual alternativa traz os três valores e a interpretação corretos?",
+   "alternativas": [
+    "3,9 kg; 2,7 kg; 0,8 kg. A compensação de 30% do resumo e a de 20% do Menno dão perdas parecidas, então o tamanho exato da compensação pouco importa para a previsão.",
+    "3,9 kg; 1,2 kg; 3,1 kg. A previsão muda em quase 2 kg conforme o tamanho da compensação, que ainda é incerto, e por isso o controle da dieta continua sendo a ferramenta mais previsível.",
+    "3,3 kg; 1,0 kg; 2,7 kg. Como a gordura tem 9 kcal por grama, cada quilo perdido exige 9.000 kcal, e a corrida renderia ainda menos do que o relógio indica.",
+    "5,5 kg; 1,6 kg; 4,4 kg. A corrida diária soma 42.000 kcal em 12 semanas, e mesmo com compensação a aluna perderia mais de 1,5 kg sem mudar a dieta.",
+    "3,9 kg; 1,2 kg; 3,1 kg. O modelo restrito mostra que correr praticamente não ajuda a emagrecer, então o melhor seria ela parar o aeróbico e só fazer dieta."
+   ],
+   "correta": 1,
+   "resposta": "B está correta. Gasto previsto do exercício: 500 kcal × 5 sessões × 12 semanas = 30.000 kcal. (1) Modelo aditivo: tudo vira déficit → 30.000 ÷ 7.700 ≈ 3,9 kg. (2) Resumo do artigo: o gasto total sobe só cerca de 30% do previsto → 0,30 × 30.000 = 9.000 kcal → 9.000 ÷ 7.700 ≈ 1,2 kg. (3) Palpite do Menno: compensação de 20%, então sobram 80% → 24.000 kcal → ≈ 3,1 kg. A distância entre 1,2 e 3,1 kg mostra que o tamanho da compensação, contestado até por uma reanálise dos mesmos dados (cerca de 59% do esperado, que daria ≈ 2,3 kg), muda muito a previsão; a dieta é o lado do balanço que o aluno controla melhor. A erra porque troca as porcentagens: usa 70% como a parte que fica (deveria ser 30%) e 20% como a parte que fica (deveria ser 80%). C usa 9 kcal/g, que vale para gordura pura; o tecido adiposo tem água e outras estruturas, por isso se usa cerca de 7.700 kcal/kg. D conta 7 dias por semana (500 × 84 = 42.000) em vez de 5. E tem as contas certas, mas a interpretação errada: mesmo no cenário do resumo a corrida ainda gera déficit, e o aeróbico vale pela saúde e pela capacidade aeróbica; o artigo diz que ele rende menos, não que não rende nada.",
+   "releia": "Gasto energético restrito: “O que encontraram” e “O que os autores discutem” (reanálise). Recomposição corporal: “Números” (custo de 1 kg de gordura)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Metodologia · Média de razões × razão de somas",
+   "banca": "EF referência · Metodologia científica e estatística",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-24-menno-gasto-energetico-restrito"
+   ],
+   "enunciado": "Num exercício de leitura crítica, três estudos de exercício aeróbico mediram o gasto total antes e depois do programa (valores em kcal/dia):\n• Estudo A (30 pessoas): aumento esperado pelo gasto do exercício +300; aumento observado +150.\n• Estudo B (20 pessoas): esperado +200; observado +100.\n• Estudo C (140 pessoas, com dieta de perda de peso, que por si só baixa o gasto): esperado +20; observado −30.\nCompensação de cada estudo = (aumento esperado − aumento observado) ÷ aumento esperado.\nUma reanálise do artigo de Pontzer e Trexler argumenta que o número do resumo (gasto subindo só ~30% do esperado) depende de como os estudos são juntados.\nQual afirmação avalia corretamente esses dados?",
+   "alternativas": [
+    "A compensação média dos três estudos é de 116,7%; como passa de 100%, a conclusão correta é que o exercício aeróbico diminui o gasto energético total do dia.",
+    "Tirando o estudo C, a compensação fica em 0%, porque A e B tiveram aumento observado positivo, e isso confirma que o modelo aditivo está correto.",
+    "A média das porcentagens dá 116,7%, mas a soma dá 220 ÷ 520 ≈ 42% do esperado (≈ 58% de compensação); o estudo C, com esperado perto de zero, distorce a média, e o método precisa ser justificado.",
+    "A razão das somas dá 42% de compensação, menor que a média por estudo; logo, os estudos A e B, sozinhos, mostram que quase todo o gasto do exercício aparece no gasto total.",
+    "Ponderar a média das porcentagens pelo número de participantes resolve o problema, porque assim o estudo C, por ter mais participantes, passa a pesar menos no resultado final."
+   ],
+   "correta": 2,
+   "resposta": "C está correta. Compensações por estudo: A = (300 − 150) ÷ 300 = 50%; B = (200 − 100) ÷ 200 = 50%; C = (20 − (−30)) ÷ 20 = 50 ÷ 20 = 250%. Média simples = (50 + 50 + 250) ÷ 3 ≈ 116,7%. Razão das somas: observado total 150 + 100 − 30 = 220; esperado total 300 + 200 + 20 = 520; 220 ÷ 520 ≈ 42% do esperado, ou seja, compensação ≈ 58%. O estudo C tem um denominador minúsculo (+20), e qualquer queda do gasto causada pela dieta vira uma porcentagem enorme. É o mesmo tipo de crítica que Alex Hutchinson fez ao artigo: o maior estudo (perda de peso com dieta de 800 kcal) tinha aumento esperado negativo e passou de 260% de compensação; com um ajuste ponderado ele obteve cerca de 59% do esperado, não 30%. Nenhum dos dois números é “a verdade” sem justificar o método. A erra porque toma a média distorcida como fato fisiológico. B erra a conta: A e B têm 50% de compensação, não 0%. D confunde “42% do esperado” com “42% de compensação” e conclui o contrário do que A e B mostram. E piora o problema: ponderando por n, C pesa ainda mais, (50 × 30 + 50 × 20 + 250 × 140) ÷ 190 ≈ 197%.",
+   "releia": "Gasto energético restrito: “Ficha” (estatística e conferência dos dados) e glossário (média de razões × razão de somas)."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Cadeia de raciocínio · Platô na preparação de fisiculturismo",
+   "banca": "Medicina · Fisiologia metabólica aplicada ao exercício",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-24-menno-gasto-energetico-restrito"
+   ],
+   "enunciado": "Um atleta de fisiculturismo está na 16ª semana de preparação, com déficit calórico grande, musculação 5 vezes por semana e 60 minutos de cardio por dia. O peso parou de cair nas últimas 3 semanas, e o treinador quer dobrar o cardio.\nDados do resumo de Pontzer e Trexler: no aeróbico, o gasto total subiu só cerca de 30% do previsto pelo modelo aditivo; a compensação pareceu maior quando o aeróbico vem com restrição alimentar e menor com treino de força; quedas da taxa metabólica basal e da taxa metabólica do sono contribuem, sobretudo nos estudos mais longos, mas não explicam toda a compensação.\nQual cadeia explica melhor o platô e orienta a decisão?",
+   "alternativas": [
+    "O déficit e a longa duração reduzem a compensação, então dobrar o cardio agora deve render quase todo o gasto previsto; o platô se explica apenas por retenção de líquido, que logo vai passar.",
+    "A compensação vem inteira da queda da taxa metabólica basal; medindo essa taxa por bioimpedância, dá para calcular quanto cardio a mais é preciso para anular a queda e voltar a perder peso.",
+    "O treino de força é o componente que mais compensa; trocar parte da musculação por mais cardio reduziria a compensação total e destravaria a perda de gordura sem mexer na dieta.",
+    "Déficit longo com muita atividade é o cenário de maior compensação, só em parte explicada pela queda da taxa basal e do sono; dobrar o cardio renderia pouco, e é melhor rever o déficit mantendo a musculação.",
+    "Como o gasto é restrito, o déficit da dieta é compensado na mesma proporção que o cardio; cortar mais comida, portanto, renderia tão pouco quanto aumentar o cardio, e a única saída é aceitar o platô."
+   ],
+   "correta": 3,
+   "resposta": "D está correta. Os três elos vêm do resumo: (1) a compensação é maior com restrição alimentar e em intervenções longas, exatamente o caso de uma preparação de 16 semanas; (2) parte dela aparece como queda da taxa metabólica basal e da taxa do sono, mas essas quedas não explicam tudo (outros ajustes, que o resumo não detalha, completam a economia); (3) por isso, mais cardio tende a render bem menos que o previsto, e o treino de força, que pareceu compensar menos, deve ser mantido, até para proteger a massa muscular. Rever o tamanho do déficit e a duração da fase é a decisão coerente. A inverte o efeito da restrição e da duração. B diz que a basal explica toda a compensação, o que o resumo nega, e a bioimpedância estima composição corporal, não mede gasto de repouso (isso se faz por calorimetria indireta). C inverte o papel do treino de força. E estende ao déficit da dieta uma compensação que o artigo descreve para a atividade física; reduzir a ingestão continua sendo a ferramenta principal, embora a perda de peso também reduza o gasto com o tempo.",
+   "releia": "Gasto energético restrito: “O que encontraram” e “Aplicação”."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Afirmativas · Leitura da evidência de um suplemento",
+   "banca": "Nutrição · Suplementação baseada em evidência",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-24-menno-magnesio-recuperacao"
+   ],
+   "enunciado": "Um aluno pergunta se deve tomar magnésio “para ficar mais forte e ganhar músculo”, porque leu a revisão de Domingo e colaboradores. Dados da revisão:\n• Kheyruri 2021: 83 adultos; óxido de magnésio 250 mg/dia <b>junto com</b> vitamina D 50.000 UI por semana, 8 semanas; preensão e teste de levantar e andar melhores que no placebo.\n• Moslehi 2013: 69 mulheres com sobrepeso; óxido 250 mg/dia, 8 semanas; teste de levantar e andar e percentual de gordura melhoraram dentro do grupo magnésio, sem diferença contra o placebo.\n• Wang 2024 (transversal): 10.279 adultos; a cada 100 mg/dia a mais de magnésio na dieta, +0,04 kg/m² no índice de massa muscular.\n• Bomar 2025 (cruzado): 15 adultos; cloreto 600 mg/dia, 9 dias; VO₂máx e potência média de sprint caíram.\nAnalise as afirmativas.\nI. No estudo de Kheyruri, não dá para atribuir a melhora só ao magnésio, porque o grupo também recebeu vitamina D.\nII. No estudo de Moslehi, a melhora apenas dentro do grupo, sem diferença contra o placebo, não mostra que o magnésio foi superior ao placebo.\nIII. O estudo de Wang mostra que comer mais magnésio causa aumento da massa muscular.\nIV. O estudo de Bomar contraria a ideia de que dose maior traz mais benefício, o que combina com a observação dos autores sobre as doses.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "III e IV, apenas.",
+    "I, II e IV, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "correta": 2,
+   "resposta": "C está correta. I é verdadeira: com dois suplementos juntos contra placebo, o efeito pode ser da vitamina D, do magnésio ou dos dois; o desenho não separa. II é verdadeira: o placebo também melhorou, e o que importa é a diferença entre as mudanças dos dois grupos, que não existiu. É o erro de ler efeito “dentro do grupo” como efeito do tratamento. III é falsa: um estudo transversal mostra associação; quem come mais magnésio tende a ter dieta melhor e ser mais ativo (confundimento), e os ensaios de suplementação da revisão não mudaram a composição corporal contra o placebo. IV é verdadeira: 600 mg/dia, a maior dose da revisão, piorou o VO₂máx e a potência de sprint, e os autores dizem que doses maiores não necessariamente dão mais benefício. A deixa de fora IV; B inclui III e exclui I e II; D inclui III; E inclui III.",
+   "releia": "Magnésio: “O que encontraram” e “Ficha” (conferência dos dados)."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Integração · Marcadores de dano muscular e recuperação",
+   "banca": "Biomedicina · Marcadores bioquímicos de dano muscular",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-24-menno-magnesio-recuperacao",
+    "2026-12-24-menno-metodos-recuperacao-endurance",
+    "2026-11-28-vitamina-k2"
+   ],
+   "enunciado": "O resumo da revisão do magnésio diz que vários estudos mostraram “menos marcadores de dano muscular”. Na tabela da revisão, o único estudo com marcador de dano é o de Córdova 2019: 18 ciclistas numa prova de 3 semanas, 400 mg/dia de magnésio ou placebo; a <b>mioglobina</b> ficou mais baixa no grupo magnésio, e creatina quinase (CK), lactato desidrogenase, creatinina e cortisol não diferiram.\nDados de apoio: a mioglobina (≈ 17 kDa) sai da fibra lesada e é eliminada pelo rim em poucas horas; a CK (≈ 80 kDa) sobe mais devagar e tem pico de 1 a 4 dias depois de exercício com dano.\nNa meta-análise em rede dos métodos de recuperação, nenhum método reduziu a CK mais que o repouso (4 ensaios). No ensaio da vitamina K2 do app, 12 semanas de suplemento não melhoraram a recuperação da força, a dor nem a inflamação.\nQual é a avaliação mais adequada da frase do resumo?",
+   "alternativas": [
+    "Como a mioglobina é menor e sai mais rápido que a CK, ela é o marcador mais fiel do dano; a CK igual deve ser desconsiderada, e o estudo confirma que o magnésio reduz o dano muscular.",
+    "A CK não mudou porque o magnésio, como cofator das reações com ATP, inibe a creatina quinase no sangue; assim, a CK igual e a mioglobina menor apontam juntas para menos dano.",
+    "A mioglobina mais baixa mostra que o magnésio acelerou a filtração renal; o efeito é renal, não muscular, e por isso o estudo deve ser excluído de qualquer conclusão sobre o músculo.",
+    "Como a rede de CK da meta-análise teve intervalos estreitos, ela prova que nenhuma estratégia reduz a CK em atletas, e o resultado do magnésio na mioglobina é necessariamente um erro.",
+    "Um só ensaio pequeno, com 1 de 5 marcadores diferente, não sustenta “vários estudos”; um marcador isolado pode diferir por acaso e não é função recuperada, como lembram os nulos da rede e da vitamina K2."
+   ],
+   "correta": 4,
+   "resposta": "E está correta. A frase do resumo generaliza a partir de um único ensaio de 18 ciclistas em que só a mioglobina diferiu, enquanto CK, lactato desidrogenase, creatinina e cortisol não. Com vários marcadores testados, um resultado isolado pode ser acaso; além disso, um marcador no sangue reflete quanto saiu da fibra e quanto foi eliminado, não quanto a força ou o desempenho se recuperaram. O padrão do app é coerente: quando o desfecho é objetivo, os benefícios somem (nenhum método físico reduziu a CK na meta-análise em rede; a vitamina K2 não mudou força, dor nem inflamação). A erra ao escolher o marcador que deu “positivo” e descartar o que deu “negativo” (viés de escolha), e as diferenças de tamanho e de cinética servem para interpretar o momento da coleta, não para eleger um marcador. B inventa um mecanismo: o magnésio é cofator de enzimas que usam ATP, inclusive da própria CK na célula, e não há dado na revisão de que iniba a CK no sangue. C é especulação sem nenhum dado de função renal no estudo (a creatinina nem mudou). D lê mal a meta-análise: os autores dizem que, sem estudos repetidos, os intervalos da rede de CK são mais estreitos do que a evidência justifica, e uma rede de 4 ensaios não “prova” nada; além disso, o magnésio nem entrou nessa meta-análise.",
+   "releia": "Magnésio: “Ficha” (conferência dos dados) e glossário (mioglobina, CK). Métodos de recuperação: “O que encontraram” (creatina quinase). Vitamina K2: “Uma linha”."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Leitura de tabela · Especificidade da tarefa",
+   "banca": "EF referência · Treino de força e leitura de dados",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-24-menno-agachamento-estabilidade"
+   ],
+   "enunciado": "No ensaio de Saeterbakken e colaboradores, o 10RM (kg, médias) da semana 3 para a semana 10 foi:\n• Grupo Smith — no Smith: 127,7 → 160,4; no livre: 116,4 → 144,2; no instável: 110,0 → 134,6.\n• Grupo instável — no Smith: 132,5 → 155,4; no livre: 125,2 → 148,9; no instável: 116,9 → 145,8.\nOs autores relatam ganho maior no exercício treinado só no grupo Smith (Smith × livre: p = 0,044, tamanho de efeito 0,14); a espessura do vasto lateral subiu 6,3% (Smith) e 4,4% (instável), sem diferença entre os grupos.\nCalcule os ganhos percentuais a partir das médias e escolha a interpretação correta.",
+   "alternativas": [
+    "Smith: +25,6%, +23,9% e +22,4%; instável: +17,3%, +18,9% e +24,7%. Nos dois grupos o maior ganho foi no exercício treinado, mas a especificidade só foi significativa no Smith, e a hipertrofia medida não diferiu.",
+    "Smith: +32,7, +27,8 e +24,6 kg; instável: +22,9, +23,7 e +28,9 kg. Como o grupo Smith levantou mais quilos, o Smith é o melhor agachamento para hipertrofia, porque mais carga levantada significa mais estímulo.",
+    "Smith: +17,3%, +18,9% e +24,7%; instável: +25,6%, +23,9% e +22,4%. O grupo instável ganhou mais em todos os agachamentos, o que prova que a instabilidade aumenta a transferência de força.",
+    "Smith: +25,6%, +23,9% e +22,4%; instável: +17,3%, +18,9% e +24,7%. Como o grupo instável ganhou 24,7% no exercício treinado, o estudo prova especificidade forte e significativa nos dois grupos.",
+    "Smith: +25,6%, +23,9% e +22,4%; instável: +17,3%, +18,9% e +24,7%. O grupo instável quase não melhorou no Smith porque treinou com menos carga, e por isso teve menos hipertrofia."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Ganho % = (pós − semana 3) ÷ semana 3. Smith: 32,7 ÷ 127,7 ≈ 25,6%; 27,8 ÷ 116,4 ≈ 23,9%; 24,6 ÷ 110,0 ≈ 22,4%. Instável: 22,9 ÷ 132,5 ≈ 17,3%; 23,7 ÷ 125,2 ≈ 18,9%; 28,9 ÷ 116,9 ≈ 24,7%. Pelas médias, os dois grupos ganharam mais no exercício que treinaram, mas o teste estatístico só confirmou isso no grupo Smith (e com efeito pequeno, 0,14); no instável, os autores relatam ganhos parecidos nos exercícios treinados e não treinados. Para hipertrofia, o desfecho certo é a espessura muscular, que não diferiu. B usa quilos absolutos, que dependem do ponto de partida (o Smith permite mais carga), e repete o erro “mais carga levantada = mais estímulo”. C troca os grupos. D tem as contas certas, mas trata a diferença de médias como especificidade comprovada, o que a estatística do artigo não mostrou no grupo instável. E erra o dado (17,3% não é “quase nada”) e a conclusão (a espessura não diferiu).",
+   "releia": "Agachamento e estabilidade: “O que encontraram” (força e hipertrofia) e “Números”."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Caso morfofuncional · Como se mede a hipertrofia",
+   "banca": "Bahiana · Sistema osteomioarticular (caso integrado)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-24-menno-agachamento-estabilidade",
+    "2026-11-28-ultrassom-ressonancia",
+    "2026-11-28-extensora-legpress"
+   ],
+   "enunciado": "Na tutoria, um colega diz: “O estudo de Saeterbakken provou que agachar no Smith, com barra livre ou sobre prancha de equilíbrio faz o quadríceps inteiro crescer igual.”\nDados: no estudo, a hipertrofia foi medida só no <b>vasto lateral</b>, por ultrassom, no meio da coxa, como a distância entre as aponeuroses superficial e profunda (+6,3%, +3,8% e +4,4%; p entre grupos de 0,826 a 1,000; 10 a 13 pessoas por grupo). No estudo do app que comparou ultrassom e ressonância, a espessura no ultrassom subiu 4,3% enquanto o volume do quadríceps na ressonância subiu 12,4%, e o ganho de cada pessoa num método não se relacionava com o outro (r ≈ −0,1). No estudo da cadeira extensora × leg press, o reto femoral cresceu 13,2% com a extensora e só 1,1% com o leg press.\nQual avaliação é a mais adequada?",
+   "alternativas": [
+    "O colega está certo: a eletromiografia do quadríceps também não mudou entre os grupos, e ativação muscular igual significa hipertrofia igual em todas as cabeças do quadríceps.",
+    "Vale para a média do vasto lateral, num ponto; não para o quadríceps inteiro: o reto femoral é biarticular e pode responder diferente, o ultrassom subestima o crescimento e grupos pequenos não provam igualdade.",
+    "O colega está certo: como as quatro cabeças do quadríceps se inserem no mesmo tendão e todas estendem o joelho, elas sempre crescem na mesma proporção, e medir uma basta para conhecer as outras.",
+    "O estudo não serve para nada, porque o ultrassom mede o número de fibras musculares e não o tamanho delas; só a biópsia permitiria saber se houve hipertrofia em algum grupo.",
+    "O colega está certo: o grupo controle não mudou (−0,1%) e os três grupos treinados mudaram, e isso basta para concluir que os três tipos de agachamento são equivalentes para o quadríceps."
+   ],
+   "correta": 1,
+   "resposta": "B está correta. A medida é a espessura de um único músculo (vasto lateral, monoarticular) num ponto: a distância entre duas aponeuroses, lâminas de tecido conjuntivo denso onde as fibras se inserem. Três elos impedem a generalização: (1) o reto femoral cruza o quadril e o joelho; no agachamento e no leg press, quadril e joelho flexionam e estendem juntos, o comprimento dele muda pouco e ele pode crescer pouco (1,1% no leg press × 13,2% na extensora); (2) o ultrassom num ponto subestimou o crescimento real e não acompanhou o ganho individual visto na ressonância; (3) com 10 a 13 por grupo e sem cálculo amostral, “sem diferença” não é “provado que é igual”. A confunde ativação na eletromiografia com hipertrofia. C ignora a diferença entre músculo monoarticular e biarticular. D erra o que o ultrassom mede (espessura do músculo, não número de fibras) e exagera: o estudo mostra um aumento de espessura, só não permite as conclusões do colega. E confunde “os três funcionam mais que nada” com “os três são equivalentes”.",
+   "releia": "Agachamento e estabilidade: “Como fizeram” e “Limitações”. Ultrassom × ressonância: “Uma linha”. Extensora × leg press: “Números”."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Afirmativas · Leitura de meta-análise em rede",
+   "banca": "Fisioterapia · Recursos de recuperação no esporte",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-24-menno-metodos-recuperacao-endurance"
+   ],
+   "enunciado": "Uma equipe de ciclismo quer escolher um recurso de recuperação para uma prova por etapas com base na meta-análise em rede de Jin e colaboradores (16 ensaios, 273 atletas; menor diferença importante definida em 0,5 desvio-padrão; valores negativos favorecem o método).\nAnalise as afirmativas.\nI. Para o desempenho esportivo, as roupas de compressão tiveram diferença de 0,04 (IC 95% −0,37 a 0,45); como o intervalo fica todo entre −0,5 e +0,5, dá para dizer com certeza moderada que elas não melhoram de forma importante o desempenho seguinte.\nII. A crioterapia de corpo inteiro ficou em primeiro no ranking do desempenho (P-score 0,879; diferença −0,71, IC −1,62 a 0,19), o que a torna o melhor recurso e a escolha recomendada para a equipe.\nIII. Na dor muscular tardia, a conclusão passa de “nenhum efeito” para “efeitos de quase 3 desvios-padrão” ao retirar 2 de 5 ensaios, por isso não se deve tirar conclusão sobre esse desfecho.\nIV. Uma imersão em água a 27 °C, usada como placebo, ficou acima da maioria dos métodos ativos em três desfechos, o que é compatível com um efeito de expectativa num campo em que os métodos não podem ser cegados.\nV. Ao ficar só com atletas de elite confirmados, os resultados ficaram mais fortes e os rankings se mantiveram.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e III, apenas.",
+    "II e V, apenas.",
+    "I, II e IV, apenas.",
+    "I, III e IV, apenas.",
+    "I, III, IV e V."
+   ],
+   "correta": 3,
+   "resposta": "D está correta. I é verdadeira: é o único resultado de certeza moderada da revisão, um nulo informativo, porque o intervalo exclui efeitos importantes nas duas direções. II é falsa: o P-score ordena, mas não mostra eficácia; o intervalo cruza o zero e a estimativa vem de um único ensaio. III é verdadeira: a rede de dor (5 ensaios, I² = 90,2%) muda de sinal ao retirar os 2 ensaios com valores estimados, e os autores não concluem nada em nenhuma das duas versões. IV é verdadeira: o placebo ficou em primeiro na flexibilidade, em terceiro de 11 no desempenho e acima das massagens no salto; os autores dizem que isso é o que um efeito de expectativa preveria, sem tirar conclusão sobre a imersão em si. V é falsa: ficando só com a elite confirmada, 4 dos 8 desfechos ficaram sem rede e o desempenho caiu para 3 ensaios. A deixa de fora IV; B junta as duas falsas; C inclui II; E inclui V.",
+   "releia": "Métodos de recuperação: “O que encontraram”, “O que os autores discutem” e glossário (P-score; nulo informativo × falta de evidência)."
+  },
+  {
+   "id": "q9",
+   "tipo": "discursiva",
+   "estilo": "Estudo de caso · Recuperação, suplemento e emagrecimento numa equipe de triatlo",
+   "banca": "ENADE · Discursiva (situação-problema e prescrição)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-24-menno-metodos-recuperacao-endurance",
+    "2026-12-24-menno-magnesio-recuperacao",
+    "2026-12-24-menno-gasto-energetico-restrito"
+   ],
+   "enunciado": "Você assume a preparação física de uma equipe de triatlo de 8 atletas. O diretor quer gastar o orçamento do ano em: (1) uma câmara de crioterapia de corpo inteiro, (2) botas de compressão pneumática para todos e (3) magnésio para todos, 600 mg/dia, “para recuperar mais rápido”. Uma das atletas quer perder 3 kg de gordura antes do campeonato, em 10 semanas, acrescentando 1 hora de corrida leve por dia, sem mudar a dieta.\nEscreva um parecer técnico (até 20 linhas) que: a) avalie cada um dos três investimentos com base nas evidências do app; b) proponha um plano de recuperação para a equipe; c) avalie e reformule o plano da atleta que quer emagrecer, explicando o papel do gasto energético restrito; d) diga como você decidiria se algum atleta deve tomar magnésio.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\n<b>a) Investimentos.</b> Crioterapia e compressão: na meta-análise em rede com atletas de endurance, nenhum método físico superou o repouso passivo em nenhum dos 8 desfechos; a crioterapia só aparece no topo de rankings com base em 1 ensaio e com intervalos que cruzam o zero; para compressão, há certeza moderada de que não melhora o desempenho seguinte (0,04; −0,37 a 0,45). Os métodos não podem ser cegados e um placebo (água a 27 °C) foi tão bem quanto eles. Magnésio a 600 mg/dia: a revisão é narrativa e fraca; o benefício provável é pequeno, na dor e na recuperação percebidas, mais em quem come pouco; justamente com 600 mg/dia de cloreto o VO₂máx e a potência de sprint caíram, e dose alta solta o intestino. Conclusão: não justificam o orçamento como “recuperação comprovada”.\n<b>b) Plano de recuperação.</b> Sono suficiente (o Menno fala em 7,5 h ou mais), refeição pós-treino com carboidrato e proteína, hidratação, dosagem da carga e monitoramento (desempenho, sensação de recuperação). Se um atleta gosta de massagem ou de compressão e se sente melhor, pode usar, sabendo que é preferência, não ganho de desempenho comprovado. Bônus: dizer que o frio logo após o treino pode atrapalhar a hipertrofia se houver musculação.\n<b>c) Atleta que quer emagrecer.</b> Pelo modelo aditivo, 1 h de corrida leve por dia renderia um déficit grande, mas o gasto total sobe bem menos que o gasto do exercício (no resumo, cerca de 30% do previsto; numa reanálise, cerca de 59%), e a compensação é maior com déficit, muita atividade e longa duração, que é o caso de uma triatleta em preparação. Além disso, mais volume aumenta a fadiga e o risco de lesão antes do campeonato. Reformular: déficit moderado pela dieta, com proteína alta, manter o treino de força, ajustar a meta ao prazo (3 kg em 10 semanas pode ser possível, mas sem sacrificar o treino) e acompanhar peso e desempenho.\n<b>d) Magnésio.</b> Avaliar a ingestão pela dieta (recordatório, de preferência com nutricionista); suplementar só quem come pouco, em dose moderada, e observar sintomas intestinais; lembrar que o magnésio no sangue representa uma parte muito pequena do magnésio do corpo e pode estar normal mesmo com estoque baixo; casos com doença renal ou dose alta vão para o médico. Não esperar ganho de desempenho.\n<b>Erros que tiram pontos:</b> usar o ranking (P-score) como prova de eficácia; tratar “sem diferença” como benefício; somar o gasto do relógio como se fosse todo déficit; recomendar a dose de 600 mg/dia; prometer ganho de força com magnésio.",
+   "releia": "Métodos de recuperação: “O que os autores discutem” e “Aplicação”. Magnésio: “Conclusão” e “Aplicação”. Gasto energético restrito: “O que encontraram”."
+  }
+ ]
+}

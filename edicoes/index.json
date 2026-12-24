@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "edicoes": [
   {
    "id": "2026-12-19",
@@ -303,6 +303,73 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-24-menno",
+   "numero": null,
+   "data": "2026-12-24",
+   "titulo": "Indicados pelo Menno · 24 dez 2026",
+   "chamada": "O cardio queima menos do que parece, magnésio para recuperar, agachar no Smith ou na prancha instável e se algum método de recuperação vence o simples descanso",
+   "dica": "",
+   "questoes": 9,
+   "artigos": [
+    {
+     "id": "2026-12-24-menno-gasto-energetico-restrito",
+     "area": "fisiologia",
+     "titulo": "As evidências de que o gasto energético total é restrito em humanos e em outros animais",
+     "umaLinha": "Comparando dois modelos com estudos que mediram o gasto diário total, os autores concluem que, em programas de exercício aeróbico em humanos, o gasto total subiu só cerca de 30% do que o modelo aditivo previa (ou seja, cerca de 70% de compensação). A compensação pareceu menor com treino de força, maior quando o aeróbico vem junto com dieta restrita, e perto de 100% em animais. A queda da taxa metabólica basal explica parte, não tudo.",
+     "nota": "Baixa a moderada (síntese de autores de referência no tema, mas só consegui ler o resumo, não sei se a busca dos estudos foi sistemática e a forma de calcular a compensação foi contestada por uma reanálise independente)",
+     "nivel": 2,
+     "minutos": 10,
+     "revista": "Current Biology",
+     "ano": 2026,
+     "doi": "10.1016/j.cub.2026.01.025",
+     "tipo": "Revisão com modelagem quantitativa (compara as previsões de um modelo aditivo e de um modelo restrito com estudos experimentais e ecológicos em humanos e animais)",
+     "post": "https://www.instagram.com/p/DhV63MYD4op/"
+    },
+    {
+     "id": "2026-12-24-menno-magnesio-recuperacao",
+     "area": "bioquimica",
+     "titulo": "Do íon ao ferro: revisão narrativa focada sobre a suplementação de magnésio para a força e a recuperação muscular",
+     "umaLinha": "Dos 10 estudos incluídos, os 6 ensaios de suplementação (250 a 600 mg/dia de magnésio, de 7 dias a 8 semanas) tiveram resultados mistos no desempenho, incluindo um em que 600 mg/dia baixaram o VO₂máx e a potência de sprint, e resultados mais favoráveis na dor muscular e na recuperação percebida. Os 4 observacionais ligam mais magnésio na dieta a mais massa muscular, mas não provam causa.",
+     "nota": "Baixa (revisão narrativa com busca só no PubMed e só no título, sem avaliação da qualidade dos estudos, poucos ensaios pequenos e curtos, e algumas conclusões que dizem mais do que os estudos mostram)",
+     "nivel": 1,
+     "minutos": 9,
+     "revista": "Cureus",
+     "ano": 2026,
+     "doi": "10.7759/cureus.115503",
+     "tipo": "Revisão narrativa focada (10 estudos: 6 ensaios randomizados e 4 observacionais), sem meta-análise",
+     "post": "https://www.instagram.com/p/DhVfbxPjbi1/"
+    },
+    {
+     "id": "2026-12-24-menno-agachamento-estabilidade",
+     "area": "cinesiologia",
+     "titulo": "Efeitos de curto e de longo prazo do treino de força com diferentes exigências de estabilidade",
+     "umaLinha": "Em 47 homens que já tinham treinado força, mas não treinavam pernas havia 6 meses, 7 semanas de agachamento no Smith (estável), com barra livre (intermediário) ou com barra livre em cima de pranchas de equilíbrio (instável) aumentaram a espessura do vasto lateral (+6,3%, +3,8% e +4,4%) e o 10RM nos três tipos de agachamento, sem diferença entre os grupos. Só o grupo instável melhorou o salto feito sobre superfície instável.",
+     "nota": "Baixa a moderada (randomizado e com grupo controle, mas pequeno, sem registro, sem cálculo amostral, sem cegamento descrito, análise só de quem terminou e hipertrofia medida só no vasto lateral por ultrassom)",
+     "nivel": 2,
+     "minutos": 11,
+     "revista": "PLoS ONE",
+     "ano": 2019,
+     "doi": "10.1371/journal.pone.0214302",
+     "tipo": "Ensaio controlado randomizado com 4 grupos paralelos (59 homens recrutados, 47 analisados; 3 semanas de familiarização + 7 semanas de treino)",
+     "post": "https://www.instagram.com/p/DgIOlHFl9SJ/"
+    },
+    {
+     "id": "2026-12-24-menno-metodos-recuperacao-endurance",
+     "area": "fisiologia",
+     "titulo": "Métodos físicos de recuperação em atletas de endurance competitivos e de elite: revisão sistemática e meta-análise em rede com pouca evidência de benefício sobre o repouso passivo",
+     "umaLinha": "Juntando 16 ensaios randomizados com 273 atletas de endurance, nenhum método físico de recuperação (imersão em água fria, crioterapia de corpo inteiro, massagem, roupas de compressão, recuperação ativa, eletroestimulação e outros) superou o repouso passivo em nenhum dos 8 desfechos. Para o desempenho esportivo, o nulo é informativo: compressão, recuperação ativa e eletroestimulação têm intervalos que descartam um efeito importante.",
+     "nota": "Moderada no método, baixa a muito baixa na certeza (revisão registrada, transparente e autocrítica, mas com poucos ensaios pequenos por desfecho, quase todos sem cegamento nem placebo, e uma versão anterior com erros de codificação corrigidos na revisão por pares)",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "Frontiers in Sports and Active Living",
+     "ano": 2026,
+     "doi": "10.3389/fspor.2026.1876924",
+     "tipo": "Revisão sistemática com meta-análise em rede de ensaios randomizados (16 ensaios, 273 atletas; 8 desfechos)",
+     "post": "https://www.instagram.com/p/DgDFPC2lyez/"
+    }
+   ]
+  },
   {
    "id": "2026-12-23-menno",
    "numero": null,

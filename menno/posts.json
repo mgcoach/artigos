@@ -1,9 +1,27 @@
 {
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
- "ultimoLoteAntigos": "2026-12-21",
- "ultimaVerificacao": "2026-12-23T19:31",
+ "ultimoLoteAntigos": "2026-12-24",
+ "ultimaVerificacao": "2026-12-24T19:30",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/DhV63MYD4op/",
+   "data": "2026-12-24",
+   "tema": "Gasto energético restrito: o cardio aumenta o gasto diário bem menos do que queima (revisão com modelos quantitativos)",
+   "status": "publicado",
+   "doi": "10.1016/j.cub.2026.01.025",
+   "pmid": "41653928",
+   "lote": "2026-12-24-menno"
+  },
+  {
+   "post": "https://www.instagram.com/p/DhVfbxPjbi1/",
+   "data": "2026-12-24",
+   "tema": "Suplementação de magnésio para força e recuperação muscular (revisão narrativa)",
+   "status": "publicado",
+   "doi": "10.7759/cureus.115503",
+   "pmid": "42820058",
+   "lote": "2026-12-24-menno"
+  },
   {
    "post": "https://www.instagram.com/p/DhS5_3TDbfh/",
    "data": "2026-12-23",
@@ -38,7 +56,7 @@
    "status": "fila",
    "doi": "10.1016/j.jsams.2026.12.011",
    "conferido": true,
-   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026, 22/12/2026 e 23/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
+   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026, 22/12/2026, 23/12/2026 e 24/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
   },
   {
    "post": "https://www.instagram.com/p/DhLMNZoCLAS/",
@@ -325,10 +343,11 @@
   {
    "post": "https://www.instagram.com/p/DgIOlHFl9SJ/",
    "data": "2026-11-24",
-   "tema": "Exercícios mais estáveis (tendência do TikTok)",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Exercícios estáveis × instáveis: agachamento livre, no Smith e em plataforma instável (ensaio randomizado de 7 semanas)",
+   "status": "publicado",
+   "doi": "10.1371/journal.pone.0214302",
+   "pmid": "30934001",
+   "lote": "2026-12-24-menno"
   },
   {
    "post": "https://www.instagram.com/p/DgFqSP5jYC_/",
@@ -339,10 +358,11 @@
   {
    "post": "https://www.instagram.com/p/DgDFPC2lyez/",
    "data": "2026-11-22",
-   "tema": "Métodos de recuperação em atletas de endurance (meta-análise em rede de 16 ensaios)",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Métodos de recuperação física em atletas de endurance: nenhum supera o repouso passivo (meta-análise em rede de 16 ensaios)",
+   "status": "publicado",
+   "doi": "10.3389/fspor.2026.1876924",
+   "pmid": "42683395",
+   "lote": "2026-12-24-menno"
   },
   {
    "post": "https://www.instagram.com/p/DgAgTf0DLl8/",
