@@ -1,6 +1,56 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-26",
  "edicoes": [
+  {
+   "id": "2026-12-26",
+   "numero": 7,
+   "data": "2026-12-26",
+   "titulo": "Edição nº 7",
+   "chamada": "Por que o VO₂máx sobe quando os braços entram, quanto carboidrato enche o glicogênio do músculo e se ganhar força explica a melhora da dor na frente do joelho",
+   "dica": "Cada ponto é uma pessoa ou um grupo? Cuidado com a falácia ecológica",
+   "questoes": 13,
+   "artigos": [
+    {
+     "id": "2026-12-26-vo2max-corpo-inteiro",
+     "area": "fisiologia",
+     "titulo": "O VO₂máx é maior no exercício de corpo inteiro do que só com as pernas por causa do maior transporte convectivo de O₂, e não do difusivo",
+     "umaLinha": "Em 14 triatletas, o VO₂máx foi 8% maior subindo uma esteira inclinada com bastões de esqui (braços e pernas) do que pedalando (só pernas): 5,07 × 4,70 L/min. A diferença veio do coração, que bombeou mais sangue (débito cardíaco 13% maior, por volume sistólico maior e com a mesma frequência máxima), e não de os músculos extraírem ou difundirem mais O₂.",
+     "nota": "Moderada (comparação dentro da mesma pessoa, com cálculo amostral, intervalos de confiança e correção para múltiplas comparações; mas sem registro prévio, ordem dos testes balanceada sem sorteio descrito, n = 11 nas medidas do coração e parte do resultado vem de um modelo com suposições)",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "Medicine & Science in Sports & Exercise",
+     "ano": 2027,
+     "doi": "10.1249/MSS.0000000000004122",
+     "tipo": "Estudo experimental cruzado: 14 triatletas fizeram os dois testes máximos (bicicleta e esteira inclinada com bastões)"
+    },
+    {
+     "id": "2026-12-26-glicogenio-carga-carboidrato",
+     "area": "bioquimica",
+     "titulo": "Ingestão de carboidrato e glicogênio muscular: revisão sistemática e meta-análise para definir a melhor estratégia de carga de carboidrato",
+     "umaLinha": "Em estudos com biópsia muscular, passar de uma ingestão de carboidrato baixa a moderada (< 6,5 g/kg/dia) para alta (> 6,5 g/kg/dia) por pelo menos 24 h aumentou o glicogênio do músculo em cerca de 192 mmol/kg de músculo seco. A quantidade de carboidrato foi o fator que mais pesou; os autores sugerem mais de 8 g/kg/dia por 36 a 48 h antes de provas de endurance, mas avisam que os estudos variam muito entre si.",
+     "nota": "Moderada (protocolo registrado, busca ampla e atualizada, RoB 2 e ROBINS-I; mas heterogeneidade enorme, I² = 94%, subgrupos com pouquíssimos estudos e misturados entre si, sem GRADE e regressões feitas com grupos de estudo, não com pessoas)",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "Scandinavian Journal of Medicine & Science in Sports",
+     "ano": 2026,
+     "doi": "10.1111/sms.70379",
+     "tipo": "Revisão sistemática com meta-análise (63 experimentos na síntese descritiva; 18 ensaios randomizados na meta-análise)"
+    },
+    {
+     "id": "2026-12-26-forca-dor-patelofemoral",
+     "area": "cinesiologia",
+     "titulo": "Revisão sistemática com meta-análise da associação entre o ganho de força muscular e a melhora clínica na dor patelofemoral",
+     "umaLinha": "Juntando 82 ensaios randomizados com 4.023 pessoas com dor na frente do joelho (dor patelofemoral), os grupos que mais ganharam força nos extensores do joelho e nos abdutores do quadril foram também os que mais reduziram a dor e melhoraram a função. A associação é entre grupos, não entre pessoas, e não prova que a força seja a causa da melhora.",
+     "nota": "Baixa a moderada (protocolo registrado, PRISMA, RoB 2 e GRADE; mas 74% dos ensaios com alto risco de viés, e a associação foi calculada entre grupos de ensaios, não entre pessoas, com covariâncias estimadas de outros estudos)",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "Sports Medicine",
+     "ano": 2026,
+     "doi": "10.1007/s40279-026-02473-w",
+     "tipo": "Revisão sistemática com meta-análise de associação (82 ensaios randomizados, 4.023 pessoas; modelagem de equações estruturais em dois estágios)"
+    }
+   ]
+  },
   {
    "id": "2026-12-19",
    "numero": 6,

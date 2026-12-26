@@ -1,0 +1,859 @@
+{
+ "id": "2026-12-26",
+ "numero": 7,
+ "data": "2026-12-26",
+ "titulo": "Edição nº 7",
+ "chamada": "Por que o VO₂máx sobe quando os braços entram, quanto carboidrato enche o glicogênio do músculo e se ganhar força explica a melhora da dor na frente do joelho",
+ "dica": {
+  "titulo": "Cada ponto é uma pessoa ou um grupo? Cuidado com a falácia ecológica",
+  "texto": [
+   "Muitas revisões fazem gráficos e correlações em que cada ponto é a <b>média de um grupo</b> de um estudo, e não uma pessoa. Uma associação assim mostra que os grupos que mais mudaram numa coisa também mudaram mais na outra. Ela <b>não</b> mostra que, dentro dos grupos, as pessoas que mais mudaram numa coisa foram as que mais mudaram na outra. Tirar a conclusão individual a partir da associação entre grupos é a <b>falácia ecológica</b>.",
+   "Por que engana: os grupos diferem em muitas coisas ao mesmo tempo (duração, supervisão, tipo de intervenção, nível de treino, qualidade do estudo). Um programa longo e bem supervisionado pode melhorar força e dor juntos sem que uma cause a outra. E correlações entre médias costumam ser muito mais altas do que entre pessoas, porque a média apaga a variação individual.",
+   "Esta semana há dois exemplos. Na revisão da dor patelofemoral, cada ponto é um grupo de um ensaio, e os r chegam a 0,98. Na do glicogênio, as regressões usam grupos de estudo (r² = 0,49). Os autores das duas avisam que isso não prova causa, e uma carta publicada na Sports Medicine critica exatamente esse ponto na revisão patelofemoral: o título diz que associações entre braços de ensaios não são associações entre participantes.",
+   "Como checar: procure no método frases como “cada grupo foi tratado como uma unidade” ou veja o que é cada ponto do gráfico. Repare também que a mesma revisão do glicogênio tem uma parte mais forte: a meta-análise de ensaios randomizados, em que a quantidade de carboidrato foi sorteada. Para saber se o ganho de força explica a melhora de cada pessoa, seriam precisos dados individuais e uma análise de mediação dentro de um ensaio randomizado."
+  ]
+ },
+ "artigos": [
+  {
+   "id": "2026-12-26-vo2max-corpo-inteiro",
+   "area": "fisiologia",
+   "titulo": "O VO₂máx é maior no exercício de corpo inteiro do que só com as pernas por causa do maior transporte convectivo de O₂, e não do difusivo",
+   "original": "Maximal O2 Uptake Is Higher during Whole-Body Compared with Lower-Body Exercise due to Higher Convective, but not Diffusive, O2 Transport",
+   "autores": "Lehtonen EMA, Peltonen JE, Rissanen AE, Rajala V, Mikkola T, Gagnon DD",
+   "revista": "Medicine & Science in Sports & Exercise",
+   "ano": 2027,
+   "ref": "59(1):66–84 (fascículo de janeiro de 2027; publicado on-line em 28/08/2026)",
+   "doi": "10.1249/MSS.0000000000004122",
+   "pmid": "42663404",
+   "pmc": "PMC13850788",
+   "acesso": "Texto completo grátis no PubMed Central (acesso aberto). Li o texto completo e as declarações; as figuras e o material suplementar (com a análise de sensibilidade detalhada) não foram lidos.",
+   "tipo": "Estudo experimental cruzado: 14 triatletas fizeram os dois testes máximos (bicicleta e esteira inclinada com bastões)",
+   "minutos": 13,
+   "nota": "Moderada (comparação dentro da mesma pessoa, com cálculo amostral, intervalos de confiança e correção para múltiplas comparações; mas sem registro prévio, ordem dos testes balanceada sem sorteio descrito, n = 11 nas medidas do coração e parte do resultado vem de um modelo com suposições)",
+   "nivel": 2,
+   "umaLinha": "Em 14 triatletas, o VO₂máx foi 8% maior subindo uma esteira inclinada com bastões de esqui (braços e pernas) do que pedalando (só pernas): 5,07 × 4,70 L/min. A diferença veio do coração, que bombeou mais sangue (débito cardíaco 13% maior, por volume sistólico maior e com a mesma frequência máxima), e não de os músculos extraírem ou difundirem mais O₂.",
+   "porque": "É o seu Biomorfofuncional I inteiro num estudo só: hemoglobina e saturação (conteúdo arterial de O₂), débito cardíaco = frequência × volume sistólico, retorno venoso e Frank-Starling, diferença arteriovenosa e difusão do capilar para a fibra (a parte histológica: capilares, mioglobina, mitocôndrias). Também é prático para quem quer ler exames de atletas: mostra por que o VO₂máx de um laudo depende do ergômetro em que o teste foi feito. E conversa com a meta-análise de sprints em hipóxia da Edição nº 6, que mexe justamente na saturação do sangue.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Experimento cruzado (cada atleta é o próprio controle): dois testes em rampa até a exaustão, um na bicicleta ergométrica e outro em esteira com velocidade e inclinação crescentes, usando bastões de esqui. Feito na Clínica de Medicina do Esporte de Helsinque (HULA), Finlândia, com intervalo mediano de 3 dias entre os testes e na mesma hora do dia."
+    ],
+    [
+     "Participantes",
+     "14 triatletas homens bem treinados e competitivos (34,9 ± 4,2 anos; 78,6 ± 6,5 kg), classificados no nível 3 (“altamente treinado/nível nacional”) de uma escala de 0 a 5 de nível esportivo."
+    ],
+    [
+     "Ordem dos testes",
+     "⚠ Balanceada (metade começou por cada modalidade), mas o texto não diz que a ordem foi sorteada."
+    ],
+    [
+     "Registro prévio",
+     "✗ Aprovado pelo comitê de ética do Distrito Hospitalar de Helsinque e Uusimaa, mas os autores informam que o estudo não foi registrado em base pública."
+    ],
+    [
+     "Cegamento",
+     "Não é possível cegar a modalidade do teste. ⚠ O texto não diz se a análise dos dados foi cega."
+    ],
+    [
+     "Cálculo amostral",
+     "✓ Feito no G*Power a partir de um estudo piloto (diferença de 0,25 L/min no VO₂máx; d = 0,96): eram necessários 11 participantes. ⚠ Foi calculado só para o VO₂máx; para a condutância difusiva, o próprio artigo admite que pode ter faltado poder."
+    ],
+    [
+     "Medidas",
+     "✓ Gases respiração a respiração, oxímetro de pulso e hemoglobina no sangue. ⚠ Débito cardíaco estimado por cardiografia de impedância (PhysioFlow), validada contra o método de Fick direto, mas 3 participantes tiveram valores impossíveis (O₂ entregue menor que o consumido) e saíram dessas análises (n = 11). NIRS no vasto lateral sem calibração por oclusão."
+    ],
+    [
+     "Modelagem",
+     "⚠ A condutância difusiva e a pressão venosa de O₂ foram calculadas (Helsinki O₂ Pathway Tool) supondo PO₂ mitocondrial ≈ 0 no máximo, k = 2,0, temperatura de 38,5 °C e pH 7,15, valores não medidos. Uma análise de sensibilidade variou esses valores e a conclusão principal se manteve."
+    ],
+    [
+     "Estatística",
+     "✓ Médias com IC 95%, tamanho de efeito dz com intervalo, teste t pareado ou Wilcoxon e correção para múltiplas comparações (taxa de falsas descobertas, valor q). Todos os 14 tiveram VO₂máx maior no corpo inteiro."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Financiado pelo Ministério da Educação e Cultura da Finlândia e pela fundação Urheiluopistosäätiö. Os autores declaram não ter conflitos de interesse. Eles também declaram que usaram um modelo de IA (Claude, da Anthropic) só para revisar a linguagem e organizar a resposta aos revisores, não para coletar ou analisar dados."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "5,07 × 4,70 L/min",
+     "l": "VO₂máx no corpo inteiro × na bicicleta (+8%; dz = 1,83, IC 95% 0,95 a 2,69), maior em todos os 14"
+    },
+    {
+     "v": "31,2 × 26,7 L/min",
+     "l": "débito cardíaco máximo (medianas, n = 11): volume sistólico 169 × 149 mL e frequência máxima igual (186 × 184 bpm)"
+    },
+    {
+     "v": "6,02 × 5,39 L/min",
+     "l": "fluxo convectivo de O₂ (débito cardíaco × conteúdo arterial de O₂), 12% maior no corpo inteiro"
+    },
+    {
+     "v": "147 × 169",
+     "l": "condutância difusiva de O₂ (mL/min/mmHg), sem diferença (q = 0,176; dz −0,34, IC −0,94 a 0,28)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "O VO₂máx é o maior volume de oxigênio que o corpo consegue captar e usar por minuto. Ele depende de toda a “via do O₂”: os pulmões passam o O₂ para o sangue, o coração leva esse sangue até os músculos (transporte <b>convectivo</b>, carregado pelo fluxo) e, nos capilares, o O₂ atravessa até as mitocôndrias das fibras (transporte <b>difusivo</b>, a favor da diferença de pressão).",
+      "Já se sabia que o VO₂máx costuma ser 5% a 15% maior correndo em subida ou usando braços e pernas do que pedalando. Os estudos antigos discordavam sobre o porquê (mais débito cardíaco? mais extração de O₂ pelos músculos?), e nenhum tinha olhado as duas partes ao mesmo tempo: o <b>princípio de Fick</b> (VO₂ = débito cardíaco × diferença arteriovenosa de O₂) e a <b>lei de difusão de Fick</b> (VO₂ = condutância difusiva × diferença de pressão de O₂ entre o capilar e a mitocôndria).",
+      "A hipótese dos autores: no corpo inteiro o VO₂máx seria maior por causa de mais transporte convectivo; sobre a parte difusiva, eles não arriscaram direção."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Os 14 triatletas fizeram dois testes até a exaustão, com intervalo mediano de 3 dias: um na bicicleta ergométrica (só pernas) e outro numa esteira que aumentava a velocidade e depois a inclinação (até 13,8°), andando ou correndo com bastões de esqui (pernas e braços). Metade começou por cada teste, e os dois protocolos foram desenhados para o VO₂ subir no mesmo ritmo.",
+      "Mediram os gases respiração a respiração (VO₂ e ventilação), a saturação de O₂ no lóbulo da orelha, a hemoglobina no sangue venoso, e a frequência cardíaca, o volume sistólico e o débito cardíaco por <b>cardiografia de impedância</b> (eletrodos no tórax que estimam o volume ejetado pela variação da resistência elétrica a cada batimento). No vasto lateral, usaram <b>espectroscopia no infravermelho próximo</b> (NIRS), que estima quanto da hemoglobina e da mioglobina sob o sensor está com ou sem O₂.",
+      "Com isso calcularam o conteúdo arterial de O₂ (1,34 × hemoglobina × saturação), a diferença arteriovenosa (VO₂ ÷ débito cardíaco) e o conteúdo venoso misto. Um programa (Helsinki O₂ Pathway Tool) estimou a pressão de O₂ no sangue venoso e a condutância difusiva no esforço máximo, supondo que a pressão de O₂ na mitocôndria fica perto de zero em atletas no máximo e usando temperatura e pH tirados da literatura. Outros valores foram testados numa análise de sensibilidade.",
+      "Três participantes tiveram um débito cardíaco estimado tão baixo que o O₂ entregue ficava menor que o O₂ consumido, o que é fisicamente impossível; eles saíram das análises que usam o débito cardíaco (n = 11). As comparações usaram teste t pareado ou de Wilcoxon, com correção para muitas comparações (valor q)."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>VO₂máx:</b> 5,07 L/min no corpo inteiro × 4,70 L/min na bicicleta (+8%), maior em todos os 14 (dz = 1,83; IC 95% 0,95 a 2,69). Todos tiveram platô do VO₂ no fim dos dois testes, sinal de que chegaram ao máximo verdadeiro.",
+      "<b>Coração:</b> o débito cardíaco máximo foi 31,2 × 26,7 L/min (medianas; maior no corpo inteiro em todos os 11), porque o volume sistólico foi maior (169 × 149 mL). A frequência cardíaca máxima foi igual (186 × 184 bpm; q = 0,274). Como a hemoglobina (150 × 151 g/L) e a saturação (97% × 98%) não mudaram, o conteúdo arterial de O₂ ficou igual (194 × 196 mL/L), e o fluxo convectivo de O₂ subiu 12% (6,02 × 5,39 L/min).",
+      "<b>Extração e difusão:</b> no máximo, não diferiram a diferença arteriovenosa (159 × 179 mL/L, medianas; q = 0,106), a condutância difusiva (147 × 169 mL/min/mmHg; q = 0,176; dz −0,34, IC −0,94 a 0,28) nem a pressão venosa de O₂ (19 × 16 mmHg; q = 0,069). Ao longo do teste, para o mesmo VO₂, o corpo inteiro usou mais fluxo de sangue e extraiu menos O₂ de cada litro.",
+      "<b>Vasto lateral (NIRS):</b> a saturação mínima do tecido foi igual (51% nos dois), mas o volume de sangue sob o sensor subiu menos no corpo inteiro (variação máxima da hemoglobina total 4,5 × 10,5 μM). A ventilação-minuto máxima foi um pouco maior na bicicleta (201 × 188; q = 0,010)."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O volume sistólico maior viria da <b>pré-carga</b>: com mais músculos contraindo, a bomba muscular devolve mais sangue venoso ao coração, o ventrículo enche mais na diástole e, pelo mecanismo de Frank-Starling, ejeta mais a cada batimento. Eles citam também a chance de uma pós-carga menor, já que um estudo antigo encontrou pressão arterial média mais alta pedalando.",
+      "Na bicicleta, quase todo o trabalho fica no quadríceps, que extrai muito O₂. No corpo inteiro, o trabalho e o sangue se dividem entre mais músculos, inclusive os dos braços, que extraem menos O₂ por litro; e parece haver alguma vasoconstrição nas pernas para o coração conseguir perfundir tudo sem a pressão cair. Isso explicaria o vasto lateral com menos sangue sob o sensor, mesmo com o VO₂ total maior.",
+      "O estudo foi dimensionado para o VO₂máx. Para a condutância difusiva, o intervalo largo mostra que pode ter faltado poder: uma diferença pequena não foi descartada e, se existir, tende a ser menor no corpo inteiro. Em nenhum cenário da análise de sensibilidade a difusão ficou maior no corpo inteiro, então a conclusão principal se sustenta.",
+      "Os autores lembram que usaram métodos não invasivos e um modelo com suposições, e que estudaram só triatletas homens. Em destreinados, a capacidade das mitocôndrias também pode limitar o VO₂máx, e a explicação poderia ser outra."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em triatletas treinados, o VO₂máx foi maior no exercício de corpo inteiro do que no ciclismo porque o coração entregou mais O₂ (débito cardíaco e volume sistólico maiores), e não porque os músculos extraíram ou difundiram mais O₂. Na prática, o ergômetro do teste muda o número do VO₂máx."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Sem registro prévio e com ordem dos testes balanceada, mas sem sorteio descrito.",
+    "O débito cardíaco foi estimado por impedância torácica: 3 dos 14 tiveram valores impossíveis e saíram dessas análises (n = 11). Um erro no débito passa direto para o fluxo de O₂ e, no sentido contrário, para a condutância difusiva calculada.",
+    "Condutância difusiva e pressão venosa de O₂ são calculadas, não medidas, com suposições (PO₂ mitocondrial ≈ 0, k = 2,0, temperatura e pH tirados da literatura).",
+    "“Sem diferença” na difusão não quer dizer “igual”: o intervalo vai de −0,94 a 0,28, e o poder foi calculado só para o VO₂máx.",
+    "O NIRS olha um pedaço pequeno do vasto lateral, sem calibração por oclusão; não representa todos os músculos ativos.",
+    "Só 14 triatletas homens, treinados em braços e pernas: não vale direto para mulheres, destreinados ou ciclistas puros."
+   ],
+   "aplicacao": [
+    "Para comparar o VO₂máx de atletas, ou do mesmo atleta ao longo do tempo, use sempre o mesmo ergômetro: esteira inclinada e bicicleta deram cerca de 8% de diferença.",
+    "Teste no gesto do esporte: corredores e atletas de modalidades de corpo inteiro na esteira; ciclistas na bicicleta. As zonas de treino tiradas do teste dependem disso.",
+    "Ao ler um laudo de teste cardiopulmonar, lembre que VO₂ = débito cardíaco × diferença arteriovenosa: dois atletas com o mesmo VO₂máx podem ter corações e músculos bem diferentes.",
+    "Exercícios com muita massa muscular ativa (remo, esqui, corrida em subida, bicicleta com braços) exigem mais do débito cardíaco; boa escolha quando o objetivo é estimular o sistema cardiovascular central.",
+    "Não extrapole para o treino: o estudo compara testes de um dia; não mostra que treinar com o corpo inteiro aumenta mais o VO₂máx ao longo das semanas."
+   ],
+   "glossario": [
+    [
+     "VO₂máx",
+     "Maior volume de O₂ captado e usado por minuto num esforço máximo. O platô do VO₂ no fim do teste indica que o máximo verdadeiro foi atingido."
+    ],
+    [
+     "Princípio de Fick",
+     "VO₂ = débito cardíaco × (conteúdo arterial − conteúdo venoso misto de O₂). Liga o coração à extração de O₂ pelos tecidos."
+    ],
+    [
+     "Conteúdo arterial de O₂ (CaO₂)",
+     "Quanto O₂ vai em cada litro de sangue arterial: cerca de 1,34 mL por grama de hemoglobina saturada (CaO₂ ≈ 1,34 × Hb × SaO₂), mais uma parte pequena dissolvida, ignorada aqui."
+    ],
+    [
+     "Diferença arteriovenosa de O₂",
+     "Quanto O₂ os tecidos retiram de cada litro de sangue que passa por eles."
+    ],
+    [
+     "Transporte convectivo de O₂",
+     "O₂ carregado pelo fluxo de sangue: débito cardíaco × conteúdo arterial de O₂."
+    ],
+    [
+     "Condutância difusiva (lei de Fick da difusão)",
+     "Facilidade com que o O₂ passa do capilar até a mitocôndria. Depende da área de troca (densidade de capilares), da distância e da mioglobina."
+    ],
+    [
+     "Volume sistólico",
+     "Volume de sangue ejetado pelo ventrículo esquerdo a cada batimento. Débito cardíaco = frequência cardíaca × volume sistólico."
+    ],
+    [
+     "Pré-carga e Frank-Starling",
+     "Quanto mais o ventrículo enche na diástole (pré-carga), mais o miocárdio é estirado e mais forte se contrai, até um limite."
+    ],
+    [
+     "Bomba muscular",
+     "A contração rítmica dos músculos comprime as veias profundas; com as válvulas venosas, isso empurra o sangue de volta ao coração."
+    ],
+    [
+     "Cardiografia de impedância",
+     "Método não invasivo que estima o volume sistólico pela variação da resistência elétrica do tórax a cada batimento."
+    ],
+    [
+     "NIRS",
+     "Espectroscopia no infravermelho próximo: luz que atravessa o músculo e estima a fração de hemoglobina e mioglobina com O₂ (saturação do tecido) numa pequena região."
+    ],
+    [
+     "Valor q",
+     "Valor de p ajustado para muitas comparações, controlando a taxa de falsas descobertas. Aqui, q < 0,05 foi tratado como resultado."
+    ]
+   ],
+   "perguntas": [
+    "Se o coração é o que limita o VO₂máx dos triatletas, o que você esperaria encontrar num ciclista que treina só as pernas?",
+    "Por que a diferença arteriovenosa pode ficar igual no máximo mesmo com o vasto lateral recebendo menos sangue no exercício de corpo inteiro?",
+    "Como você explicaria a um atleta que o VO₂máx do laudo da academia (bicicleta) é menor que o do laboratório (esteira), sem que ele tenha piorado?"
+   ]
+  },
+  {
+   "id": "2026-12-26-glicogenio-carga-carboidrato",
+   "area": "bioquimica",
+   "titulo": "Ingestão de carboidrato e glicogênio muscular: revisão sistemática e meta-análise para definir a melhor estratégia de carga de carboidrato",
+   "original": "Dietary Carbohydrate Intake and Skeletal Muscle Glycogen: A Systematic Review and Meta-Analysis to Determine Optimal Carbohydrate Loading Strategies",
+   "autores": "Jones RO, Areta JL, Fortis HO, Pugh J, Louis JB",
+   "revista": "Scandinavian Journal of Medicine & Science in Sports",
+   "ano": 2026,
+   "ref": "36(10):e70379",
+   "doi": "10.1111/sms.70379",
+   "pmid": "42828472",
+   "pmc": "PMC13633599",
+   "acesso": "Texto completo grátis no PubMed Central (acesso aberto). Li o texto completo e as declarações; as tabelas de risco de viés (que estão em imagem) e o material suplementar não foram lidos.",
+   "tipo": "Revisão sistemática com meta-análise (63 experimentos na síntese descritiva; 18 ensaios randomizados na meta-análise)",
+   "minutos": 13,
+   "nota": "Moderada (protocolo registrado, busca ampla e atualizada, RoB 2 e ROBINS-I; mas heterogeneidade enorme, I² = 94%, subgrupos com pouquíssimos estudos e misturados entre si, sem GRADE e regressões feitas com grupos de estudo, não com pessoas)",
+   "nivel": 2,
+   "umaLinha": "Em estudos com biópsia muscular, passar de uma ingestão de carboidrato baixa a moderada (< 6,5 g/kg/dia) para alta (> 6,5 g/kg/dia) por pelo menos 24 h aumentou o glicogênio do músculo em cerca de 192 mmol/kg de músculo seco. A quantidade de carboidrato foi o fator que mais pesou; os autores sugerem mais de 8 g/kg/dia por 36 a 48 h antes de provas de endurance, mas avisam que os estudos variam muito entre si.",
+   "porque": "Glicogênio é bioquímica pura (Lehninger): glicogênio sintase, GLUT4, insulina e o papel das fibras tipo I, que você vai rever em Fisiologia do Exercício. É também uma das perguntas que mais aparecem para quem trabalha com corredores, ciclistas e triatletas, e o artigo dá números concretos em g/kg/dia. Faz contraste com a Edição nº 1, em que mais carboidrato não mudou a hipertrofia, e é ótimo para treinar a leitura de heterogeneidade e de regressões com grupos de estudo (veja a dica da semana).",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise. Síntese descritiva de 63 experimentos (61 artigos, 641 participantes) e meta-análise de 18 ensaios randomizados (13 cruzados e 5 paralelos). Liverpool John Moores University (Reino Unido) e Flinders University (Austrália)."
+    ],
+    [
+     "Registro prévio",
+     "✓ Protocolo registrado no Open Science Framework em dezembro de 2023; PRISMA e manual Cochrane consultados."
+    ],
+    [
+     "Busca",
+     "✓ 5 bases (PubMed, Web of Science, Cochrane, SPORTDiscus e Scopus), feitas por 2 pesquisadores em 2022 e 2024 e atualizadas em junho de 2026. ⚠ Só artigos em inglês e revisados por pares."
+    ],
+    [
+     "Critério da meta-análise",
+     "✓ Só ensaios randomizados com no máximo um domínio de “algumas preocupações”, comparando < 6,5 × > 6,5 g/kg/dia pelo mesmo tempo e com biópsia. Ensaios cruzados e paralelos foram analisados separados, e a correlação entre as medidas repetidas foi considerada."
+    ],
+    [
+     "Risco de viés",
+     "⚠ Dos 42 experimentos randomizados, 24 com algumas preocupações (sorteio e ocultação da alocação mal descritos) e 18 com baixo risco. Dos 21 não randomizados, 13 com risco grave por confusão. Só 8 experimentos tinham algum cegamento."
+    ],
+    [
+     "Heterogeneidade",
+     "✗ I² = 94% nos cruzados e 92% nos paralelos. Os subgrupos (diferença de carboidrato, duração e nível de treino) reduziram pouco e não explicaram a variação."
+    ],
+    [
+     "Certeza da evidência",
+     "✗ Não usaram GRADE; os próprios autores reconhecem que, além da heterogeneidade, não avaliaram imprecisão, evidência indireta nem viés de publicação."
+    ],
+    [
+     "Dados",
+     "⚠ Valores de 17 estudos foram lidos de gráficos com um digitalizador (erro médio testado de cerca de 2 a 6 mmol/kg). As regressões usam grupos de estudo como pontos, alguns do mesmo estudo em momentos diferentes; fizeram análise de sensibilidade para isso."
+    ],
+    [
+     "Amostras",
+     "⚠ Só 12% de mulheres (74 de 641), 83% dos experimentos com pessoas de 18 a 30 anos e nenhum grupo acima de 37 anos; em 65% dos estudos os participantes ficaram em repouso durante a carga, o que não é a rotina real dos atletas."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Os autores escrevem que não têm financiamento a declarar e que não têm conflitos de interesse."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+192 mmol/kg",
+     "l": "aumento do glicogênio (músculo seco) com > 6,5 × < 6,5 g/kg/dia nos ensaios cruzados (IC 95% 143 a 241; 111 pessoas; I² = 94%)"
+    },
+    {
+     "v": "+108 (−10 a 226)",
+     "l": "o mesmo nos ensaios paralelos (81 pessoas; p = 0,07; I² = 92%)"
+    },
+    {
+     "v": "r² = 0,49",
+     "l": "parte da variação do glicogênio entre grupos de estudo explicada pela ingestão em treinados de endurance (0,33 em ativos; 0,09, sem significância, em bem treinados)"
+    },
+    {
+     "v": "> 8 g/kg/dia · 36–48 h",
+     "l": "recomendação final dos autores antes de provas de endurance (24–36 h com treino que esvazie o glicogênio e carboidrato de alto índice glicêmico)"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "O glicogênio é a forma de guardar glicose dentro das células: em repouso, cerca de 400 g no músculo e 100 a 120 g no fígado. Em provas de endurance de intensidade moderada a alta, ele é o principal combustível, e esvaziar o estoque derruba a capacidade de manter o ritmo.",
+      "Desde os anos 1960 se usa a <b>carga de carboidrato</b>: comer muito carboidrato e reduzir o treino nos dias antes da prova para encher o músculo acima do normal (a <b>supercompensação</b>). O protocolo clássico chegava a cerca de 800 mmol/kg de músculo seco, e as diretrizes atuais pedem 10 a 12 g/kg/dia por 36 a 48 h. Só que estudos com protocolos parecidos acharam valores muito diferentes (de 450 a 800 mmol/kg), e o tema nunca tinha sido revisado de forma sistemática para cargas de 24 a 72 h.",
+      "A pergunta: qual é a relação entre a quantidade de carboidrato ingerida e o glicogênio guardado no músculo, e que outros fatores (duração, nível de treino, exercício, sexo) mexem nisso?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Buscaram, sem limite de data, estudos com adultos saudáveis de 18 a 60 anos em que a ingestão de carboidrato (em g/kg/dia) e o exercício estivessem descritos por pelo menos 24 h antes de uma <b>biópsia muscular</b> com dosagem bioquímica do glicogênio. Só sobraram biópsias do vasto lateral e do gastrocnêmio.",
+      "Usaram os estudos de duas formas. Na <b>síntese descritiva</b>, 63 experimentos entraram em regressões em que cada ponto era um grupo de estudo (carboidrato ingerido no eixo x, glicogênio no y), separados por nível de treino. Na <b>meta-análise</b>, entraram só 18 ensaios randomizados de menor risco de viés que comparavam ingestão baixa a moderada (< 6,5 g/kg/dia) com alta a muito alta (> 6,5 g/kg/dia) pelo mesmo tempo.",
+      "Calcularam a diferença média em mmol/kg de músculo seco, com modelo de efeitos aleatórios, e analisaram ensaios cruzados e paralelos separados. Fizeram subgrupos pela diferença de carboidrato entre as condições (em g/kg/dia e em gramas por dia), pela duração da carga e pelo nível de treino. O risco de viés foi avaliado por dois pesquisadores com RoB 2 e ROBINS-I."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Meta-análise:</b> nos ensaios cruzados (111 pessoas), comer mais carboidrato aumentou o glicogênio em 191,9 mmol/kg de músculo seco (IC 95% 142,8 a 241,1). Nos paralelos (81 pessoas), o aumento foi de 107,6 (IC −10,5 a 225,7; p = 0,07). A heterogeneidade foi enorme nos dois: I² = 94% e 92%.",
+      "<b>Dose:</b> quanto maior a diferença de carboidrato entre as condições, maior o ganho; com mais de 500 g/dia a mais, o glicogênio subiu cerca de 401 mmol/kg. Nas regressões, a ingestão explicou 33% da variação entre grupos em pessoas ativas e 49% em treinados de endurance, mas só 9% (sem significância) em atletas bem treinados, que tinham poucos grupos e pouca variação de ingestão.",
+      "<b>Duração:</b> 24 e 48 h deram ganhos maiores que 72 e 96 h, mas o subgrupo de 24 h tinha 2 comparações com 4 pessoas, e a dose de carboidrato era diferente entre os subgrupos; o resultado não é confiável. <b>Treino e exercício:</b> estudos isolados mostram que treinados guardam mais glicogênio que destreinados, e que exercício que esvazia o glicogênio antes da carga aumenta o estoque no músculo exercitado. <b>Sexo:</b> com a mesma ingestão relativa, homens e mulheres guardaram o mesmo.",
+      "<b>Qualidade:</b> dos 42 experimentos randomizados, 24 tinham algumas preocupações e 18, baixo risco; 13 dos 21 não randomizados tinham risco grave de confusão. Só 8 experimentos tinham cegamento, e só 12% dos participantes eram mulheres."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "A quantidade de carboidrato é o fator principal, numa relação que parece linear e sem um teto claro até 10 a 12 g/kg/dia (há poucos dados acima disso). Por isso, defendem que o “teto” de 7 a 10 g/kg/dia sugerido antes pode ser mais alto em atletas de endurance.",
+      "Treinados guardam mais glicogênio porque têm mais <b>GLUT4</b> (o transportador que leva a glicose para dentro da fibra) e mais atividade da <b>glicogênio sintase</b> depois do exercício, e mais fibras tipo I, onde o glicogênio se acumula entre as miofibrilas. O exercício antes da carga ativa a glicogênio sintase no próprio músculo que trabalhou.",
+      "Carboidrato de alto índice glicêmico eleva mais a glicemia e a insulina e acelera a síntese quando o tempo é curto (menos de 24 a 36 h); em cargas mais longas, uma dieta mista basta. Fontes com pouca fibra ajudam o intestino a tolerar ingestões muito altas.",
+      "Os autores admitem que os subgrupos são observacionais, que não fizeram meta-regressão porque os fatores estavam misturados entre os estudos e que não avaliaram a certeza da evidência além da heterogeneidade. Lembram ainda que em esportes coletivos e provas mais curtas basta normalizar o estoque, com 6 a 10 g/kg/dia."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Comer bem mais carboidrato nos dias antes da prova aumenta o glicogênio do músculo, e a quantidade é o que mais pesa. A sugestão prática é mais de 8 g/kg/dia por 36 a 48 h (ou 24 a 36 h com um treino que esvazie o glicogênio e carboidrato de alto índice glicêmico). Mas a variação entre estudos é tão grande que o número ideal ainda não é conhecido, e a revisão mediu glicogênio, não desempenho."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "I² de 92% a 94%: os estudos discordam muito sobre o tamanho do efeito, e os +192 mmol/kg são a média de situações bem diferentes.",
+    "Sem GRADE: não há avaliação formal de imprecisão, de evidência indireta nem de viés de publicação.",
+    "As regressões usam grupos de estudo, não pessoas, e incluem pontos que não são independentes. Um r² alto entre grupos não diz quanto a dieta explica do glicogênio de cada atleta (veja a dica).",
+    "Os subgrupos de duração e de treino têm poucos estudos e doses diferentes entre si: o efeito da duração está misturado com o da quantidade.",
+    "Mediram glicogênio, não desempenho: mais glicogênio não garante prova melhor.",
+    "Amostras pequenas, quase só homens jovens, muitos estudos antigos e parte dos números lida de gráficos."
+   ],
+   "aplicacao": [
+    "Antes de prova longa de endurance (maratona, triatlo longo, ciclismo acima de cerca de 90 min): mais de 8 g/kg/dia de carboidrato por 36 a 48 h, com treinos leves e curtos (até cerca de 60 min) nesses dias. Exemplo: atleta de 70 kg → mais de 560 g por dia.",
+    "Se o tempo for curto (24 a 36 h), um treino que esvazie o glicogênio seguido de carboidrato de alto índice glicêmico acelera a recarga.",
+    "Com quantidades muito altas, prefira fontes com pouca fibra (arroz branco, massas, pães brancos, bebidas com carboidrato) e teste o plano em treinos longos, nunca pela primeira vez na semana da prova.",
+    "Para hipertrofia e treino de força isso não se aplica: na Edição nº 1, mais carboidrato não aumentou a hipertrofia com proteína igual, e uma sessão de musculação gasta bem menos glicogênio que uma prova longa.",
+    "Plano alimentar individual é atribuição do nutricionista: use estes números para orientar, conversar com o atleta e encaminhar."
+   ],
+   "glossario": [
+    [
+     "Glicogênio",
+     "Polímero ramificado de glicose guardado no músculo e no fígado. O do músculo é usado pelo próprio músculo; o do fígado mantém a glicemia."
+    ],
+    [
+     "Supercompensação",
+     "Estoque de glicogênio acima do normal depois de esvaziar e recarregar com muito carboidrato."
+    ],
+    [
+     "Carga de carboidrato",
+     "Aumentar muito o carboidrato e reduzir o treino nos dias antes de uma prova para encher o glicogênio."
+    ],
+    [
+     "mmol/kg de músculo seco",
+     "Unidades de glicose do glicogênio por quilo de músculo sem a água. Em condições normais, fica por volta de 400; supercompensado, costuma passar de 700."
+    ],
+    [
+     "Biópsia muscular",
+     "Retirada de um fragmento de músculo com agulha, sob anestesia local, para dosar o glicogênio."
+    ],
+    [
+     "Glicogênio sintase",
+     "Enzima que alonga a cadeia de glicogênio. É ativada pela insulina e pelo próprio esvaziamento do glicogênio depois do exercício."
+    ],
+    [
+     "GLUT4",
+     "Transportador de glicose do músculo e do tecido adiposo. Vai para a membrana com a insulina e também com a contração muscular."
+    ],
+    [
+     "Índice glicêmico",
+     "Quanto um alimento eleva a glicemia em comparação com glicose pura. Alto índice = absorção rápida."
+    ],
+    [
+     "Heterogeneidade (I²)",
+     "Parte da variação entre os resultados dos estudos que não se explica pelo acaso. Acima de 75% é considerada muito alta."
+    ],
+    [
+     "Ensaio cruzado",
+     "A mesma pessoa passa pelas duas condições (por exemplo, dieta baixa e alta em carboidrato), em ordem sorteada."
+    ],
+    [
+     "ROBINS-I",
+     "Ferramenta da Cochrane para avaliar o risco de viés de estudos não randomizados."
+    ],
+    [
+     "Regressão com dados agregados",
+     "Regressão em que cada ponto é a média de um grupo ou estudo, não uma pessoa."
+    ]
+   ],
+   "perguntas": [
+    "Por que o efeito do carboidrato sobre o glicogênio pode ser grande e real mesmo com I² = 94%?",
+    "Se a ingestão explicou 49% da variação entre grupos de treinados, você consegue dizer quanto ela explica do glicogênio de um atleta? Por quê?",
+    "Que estudo você faria para saber se o glicogênio extra se traduz em prova melhor?"
+   ]
+  },
+  {
+   "id": "2026-12-26-forca-dor-patelofemoral",
+   "area": "cinesiologia",
+   "titulo": "Revisão sistemática com meta-análise da associação entre o ganho de força muscular e a melhora clínica na dor patelofemoral",
+   "original": "A Systematic Review with Meta-analysis of the Association between Changes in Muscle Strength and Clinical Outcome Changes in Patellofemoral Pain",
+   "autores": "Nunes GS, Solner MW, de Oliveira J, Wageck B, Dangui AJM",
+   "revista": "Sports Medicine",
+   "ano": 2026,
+   "ref": "56(11):2717–2731 (publicado on-line em 16/06/2026)",
+   "doi": "10.1007/s40279-026-02473-w",
+   "pmid": "42301594",
+   "pmc": "PMC13672437",
+   "acesso": "Texto completo grátis no PubMed Central. Li o texto completo; as declarações de financiamento e de conflitos de interesse não estavam no texto disponível, e a página da revista não abriu. O material suplementar (com o GRADE de cada análise e as correlações usadas) não foi lido.",
+   "tipo": "Revisão sistemática com meta-análise de associação (82 ensaios randomizados, 4.023 pessoas; modelagem de equações estruturais em dois estágios)",
+   "minutos": 12,
+   "nota": "Baixa a moderada (protocolo registrado, PRISMA, RoB 2 e GRADE; mas 74% dos ensaios com alto risco de viés, e a associação foi calculada entre grupos de ensaios, não entre pessoas, com covariâncias estimadas de outros estudos)",
+   "nivel": 2,
+   "umaLinha": "Juntando 82 ensaios randomizados com 4.023 pessoas com dor na frente do joelho (dor patelofemoral), os grupos que mais ganharam força nos extensores do joelho e nos abdutores do quadril foram também os que mais reduziram a dor e melhoraram a função. A associação é entre grupos, não entre pessoas, e não prova que a força seja a causa da melhora.",
+   "porque": "É cinesiologia aplicada a uma queixa que você vai encontrar muito em alunos que correm e agacham: quadríceps, glúteo médio e mínimo, rotadores do quadril, a patela deslizando no sulco do fêmur e o “joelho que entra” (valgo dinâmico). Reabilitação você ainda não estudou, então o texto explica o necessário. É de um grupo brasileiro (Universidade Federal de Santa Maria) e é o melhor exemplo da semana para a dica: a própria Sports Medicine publicou, em dezembro de 2026, uma carta de outros pesquisadores dizendo que associações entre grupos de ensaios não são associações entre participantes, e a resposta dos autores.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise de associação, por modelagem de equações estruturais em dois estágios com efeitos aleatórios. Universidade Federal de Santa Maria e Hospital Universitário de Santa Maria (RS)."
+    ],
+    [
+     "Registro prévio",
+     "✓ PROSPERO (CRD42023420875); PRISMA e manual Cochrane. ⚠ Desvio declarado: usaram GRADE no lugar do método previsto (van Tulder)."
+    ],
+    [
+     "Busca e seleção",
+     "✓ 5 bases até abril de 2026, mais listas de referências e citações; 16.750 registros, 82 ensaios incluídos (71 nas meta-análises). Seleção e extração por 2 revisores independentes, com contato com os autores dos ensaios. ⚠ Só artigos em inglês."
+    ],
+    [
+     "Risco de viés",
+     "✗ 74% dos ensaios com alto risco (principalmente sem análise por intenção de tratar e sem avaliador cego), 10% com algumas preocupações e só 16% com baixo risco (RoB 2)."
+    ],
+    [
+     "Unidade de análise",
+     "✗ Cada grupo de cada ensaio (inclusive os grupos controle e tratamentos que nem buscam força, como bandagem e educação) virou um ponto. A associação é entre médias de grupos; não mostra se as pessoas que mais ganharam força foram as que mais melhoraram."
+    ],
+    [
+     "Covariâncias",
+     "⚠ Os ensaios não informam a correlação entre mudança de força e de dor; ela foi estimada a partir de correlações de estudos transversais anteriores. Pontos extremos foram excluídos para melhorar a normalidade."
+    ],
+    [
+     "Estatística",
+     "⚠ r e β com IC 95% e I² de 66% a 97% nos desfechos clínicos. Os r são muito altos com intervalos muito estreitos (ex.: −0,91, IC −0,92 a −0,90), e r e β têm tamanhos bem diferentes (ex.: r = 0,98 com β = 0,06), sem explicação no texto."
+    ],
+    [
+     "Certeza da evidência",
+     "GRADE de baixa a alta conforme o músculo e o desfecho; a maioria das análises com certeza baixa a moderada."
+    ],
+    [
+     "Debate publicado",
+     "A Sports Medicine publicou em dezembro de 2026 uma carta (Yan e colaboradores, “Trial-Arm Associations Are Not Participant-Level Associations”) e a resposta dos autores. Não consegui ler as duas: no PubMed só há os títulos."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ Não estavam no texto do PubMed Central e a página da revista não abriu; não consegui conferir."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "r = −0,75 · β = −0,21",
+     "l": "extensores do joelho × dor (112 grupos, 2.594 pessoas): cada 1 desvio-padrão a mais de ganho de força ↔ 0,21 desvio-padrão a menos de dor"
+    },
+    {
+     "v": "r = −0,91 · β = −0,31",
+     "l": "abdutores do quadril × dor (70 grupos, 1.760 pessoas), a associação mais forte com a dor"
+    },
+    {
+     "v": "β = 0,04 (−0,01 a 0,09)",
+     "l": "rotadores externos do quadril × função: sem associação (extensores do quadril × função também não: r = 0,05)"
+    },
+    {
+     "v": "74%",
+     "l": "dos 82 ensaios com alto risco de viés"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "A <b>dor patelofemoral</b> é a dor na frente do joelho, em volta ou atrás da patela, que piora em atividades que carregam a articulação entre a patela e o fêmur: agachar, subir e descer escadas, correr, ficar muito tempo sentado com o joelho dobrado. É comum em adolescentes, mulheres e militares, e quem tem costuma ter menos força no quadríceps, nos isquiotibiais e nos músculos do quadril.",
+      "As diretrizes já recomendam exercício para o joelho e o quadril como primeira opção, e ele funciona. A dúvida é <b>por quê</b>. Se a melhora vier do ganho de força, o programa precisa de carga suficiente para ganhar força; se não vier, ela viria de outras coisas, como adaptação à carga, controle do movimento ou menos medo de se mexer.",
+      "Os autores juntaram ensaios randomizados que mediram força e também dor ou função, para ver se as mudanças andam juntas, músculo por músculo."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Buscaram em 5 bases, até abril de 2026, ensaios randomizados com pessoas com dor patelofemoral que testaram qualquer tratamento sem cirurgia e sem remédio (fortalecimento, exercício com outras terapias, bandagem, educação, eletroterapia, terapia manual, alongamento) e mediram a força e pelo menos a dor ou a função. Dois revisores selecionaram e extraíram os dados de forma independente.",
+      "O detalhe que define tudo: <b>cada grupo de cada ensaio</b>, inclusive os grupos controle, virou um ponto (um <i>cluster</i>). Para cada ponto, calcularam o tamanho de efeito (g de Hedges) da mudança de força e da mudança de dor ou função do início ao fim.",
+      "Para relacionar as duas mudanças usaram uma <b>modelagem de equações estruturais em dois estágios</b> (uma meta-análise multivariada): primeiro juntam as correlações, depois estimam um coeficiente β, que diz quantos desvios-padrão a dor muda para cada desvio-padrão de ganho de força. Como os ensaios não informam a correlação entre as duas mudanças, as covariâncias foram estimadas com correlações de estudos anteriores. Pontos extremos foram excluídos para melhorar a normalidade.",
+      "O risco de viés foi avaliado com RoB 2 e a certeza com GRADE. Dor e função vieram de questionários respondidos pelo paciente; para a função, a escala de dor anterior do joelho (AKPS) foi a preferida."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "Entraram 82 ensaios (4.023 pessoas), 71 nas meta-análises. 74% tinham alto risco de viés, sobretudo por não analisar por intenção de tratar e não cegar o avaliador; só 16% tinham baixo risco.",
+      "<b>Dor:</b> ganhar força se associou a menos dor em todos os grupos musculares analisados. As associações mais fortes foram com abdutores do quadril (r = −0,91; β = −0,31), rotadores internos do quadril (r = −0,79; β = −0,31) e extensores do joelho (r = −0,75; β = −0,21; 112 grupos, 2.594 pessoas). As mais fracas, com rotadores externos (r = −0,24; β = −0,06) e adutores (r = −0,26; β = −0,19).",
+      "<b>Função:</b> houve associação com extensores e flexores do joelho e com abdutores, adutores e rotadores internos do quadril (abdutores, por exemplo: r = 0,94; β = 0,15). Para rotadores externos (β = 0,04; IC −0,01 a 0,09) e extensores do quadril (r = 0,05), não houve associação.",
+      "Em média, os tratamentos mudaram muito mais a dor (g de cerca de −1,5 a −2,0) do que a força (g de 0,2 a 0,5), e a heterogeneidade dos desfechos clínicos foi alta (I² de 66% a 97%). A certeza da evidência variou de baixa a alta conforme o músculo e o desfecho."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Os autores dizem com clareza que os dados não permitem falar em causa nem em mediação: o mesmo programa pode melhorar força, dor e função por caminhos em comum, sem que a força seja o motor da melhora.",
+      "Mesmo assim, há mecanismos plausíveis. Abdutores e rotadores do quadril fracos deixariam o fêmur aduzir e rodar para dentro na fase de apoio (o joelho “entra”, o valgo dinâmico), o que aumenta a força lateral sobre a patela. Quadríceps fraco mudaria o deslizamento da patela no sulco entre os côndilos do fêmur.",
+      "Como cerca de 80% dos ensaios duraram menos de 8 semanas, o ganho de força seria mais neural (recrutar mais unidades motoras e coordená-las melhor) do que hipertrofia. Por isso, concluem que não é preciso um programa voltado para hipertrofia para aliviar a dor: vale um fortalecimento progressivo, ajustado à tolerância de cada pessoa.",
+      "Eles mesmos citam como limitações as covariâncias estimadas de outros estudos, a mistura de tipos de contração nos testes de força, o alto risco de viés da maioria dos ensaios e a heterogeneidade alta."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Nos ensaios sobre dor patelofemoral, os grupos que mais ganharam força no joelho e no quadril foram os que mais melhoraram a dor e a função, principalmente com extensores do joelho e abdutores do quadril. É uma associação entre grupos, com ensaios de qualidade baixa em sua maioria: reforça o fortalecimento como tratamento, mas não prova que o ganho de força de cada pessoa seja o que tira a dor."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Associação entre grupos de ensaios, não entre pessoas: não diz se o paciente que mais ganhou força foi o que mais melhorou (falácia ecológica; veja a dica). Uma carta publicada na própria revista faz essa crítica.",
+    "Grupos controle e tratamentos que nem buscam força entraram como pontos. Grupos que melhoram em tudo (mais longos, mais supervisionados, com mais expectativa) puxam a correlação para cima por outros motivos.",
+    "Covariâncias emprestadas de estudos transversais e exclusão de pontos extremos podem distorcer o tamanho das associações.",
+    "r muito altos com intervalos estreitíssimos, e r e β com tamanhos muito diferentes, sem explicação: o β (quanto a dor muda por unidade de força) é mais útil que o r.",
+    "74% dos ensaios com alto risco de viés; dor e função só por questionário; só artigos em inglês.",
+    "Não consegui conferir financiamento e conflitos de interesse."
+   ],
+   "aplicacao": [
+    "Para alunos com dor na frente do joelho já avaliados por médico ou fisioterapeuta, fortalecer o quadríceps e os abdutores do quadril (glúteo médio e mínimo) tem sustentação: inclua os dois.",
+    "Exemplos: cadeira extensora e leg press em amplitudes toleradas, agachamento com profundidade ajustada à dor, abdução do quadril deitado de lado ou em pé com cabo ou elástico, step-up e descida do step controlando o joelho alinhado sobre o pé.",
+    "Progrida a carga para ganhar força de verdade, sem precisar de um programa de hipertrofia: a melhora apareceu em programas curtos e com cargas variadas.",
+    "Meça a força (dinamômetro, repetições máximas) e a dor ao longo do programa. Se a força sobe e a dor não melhora, reavalie junto com o fisioterapeuta ou o médico.",
+    "O diagnóstico é clínico: o papel do profissional de Educação Física é o exercício, em conjunto com a equipe de saúde."
+   ],
+   "glossario": [
+    [
+     "Dor patelofemoral",
+     "Dor na frente do joelho, em volta ou atrás da patela, sem trauma, que piora ao agachar, subir e descer escadas, correr ou ficar sentado com o joelho dobrado."
+    ],
+    [
+     "Articulação patelofemoral",
+     "Articulação entre a face posterior da patela, revestida de cartilagem hialina, e o sulco entre os côndilos do fêmur (face patelar)."
+    ],
+    [
+     "Abdutores do quadril",
+     "Principalmente glúteo médio e glúteo mínimo, que nascem na face externa do ílio e se inserem no trocanter maior; na fase de apoio, seguram a pelve nivelada."
+    ],
+    [
+     "Valgo dinâmico",
+     "O joelho “entra” durante o movimento, pela combinação de adução e rotação interna do fêmur com abdução do joelho."
+    ],
+    [
+     "Cluster (unidade de análise)",
+     "Aqui, cada grupo de cada ensaio, tratado como um ponto na análise."
+    ],
+    [
+     "Falácia ecológica",
+     "Concluir algo sobre pessoas a partir de uma associação medida entre grupos."
+    ],
+    [
+     "Coeficiente de correlação (r)",
+     "Mede o quanto duas variáveis andam juntas, de −1 a 1. Não diz quanto uma muda quando a outra muda."
+    ],
+    [
+     "Coeficiente β padronizado",
+     "Quantos desvios-padrão o desfecho muda para cada desvio-padrão de mudança na outra variável."
+    ],
+    [
+     "Modelagem de equações estruturais",
+     "Família de métodos que estima relações entre várias variáveis ao mesmo tempo; aqui, aplicada a resultados de muitos ensaios."
+    ],
+    [
+     "Intenção de tratar",
+     "Analisar todos os sorteados no grupo para o qual foram sorteados, inclusive quem desistiu."
+    ],
+    [
+     "GRADE",
+     "Sistema que classifica a certeza da evidência (alta, moderada, baixa, muito baixa) por risco de viés, inconsistência, evidência indireta, imprecisão e viés de publicação."
+    ],
+    [
+     "AKPS",
+     "Escala de dor anterior do joelho (Kujala), um questionário de função de 0 a 100 muito usado na dor patelofemoral."
+    ]
+   ],
+   "perguntas": [
+    "Por que incluir os grupos controle como pontos pode deixar a correlação entre força e dor mais forte do que ela é dentro das pessoas?",
+    "Se os ganhos de força em menos de 8 semanas são mais neurais, o que isso sugere sobre o tipo de carga do programa?",
+    "Que dados um ensaio precisaria coletar para testar se o ganho de força medeia a melhora da dor?"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Raciocínio fisiológico com cálculo · Princípio de Fick",
+   "banca": "Medicina · Fisiologia cardiovascular e respiratória",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-26-vo2max-corpo-inteiro"
+   ],
+   "enunciado": "Um triatleta de 30 anos faz um teste cardiopulmonar na esteira inclinada com bastões. No pico do esforço: VO₂ = 5,0 L/min; débito cardíaco = 30 L/min; hemoglobina = 150 g/L; SpO₂ = 97%.\nUse CaO₂ = 1,34 × [Hb] × SaO₂ (em mL de O₂ por litro de sangue, com a hemoglobina em g/L), despreze o O₂ dissolvido e aplique o princípio de Fick.\nQual alternativa traz os valores corretos do conteúdo arterial de O₂, da diferença arteriovenosa e do conteúdo venoso misto?",
+   "alternativas": [
+    "CaO₂ ≈ 195 mL/L; diferença arteriovenosa ≈ 6 mL/L; conteúdo venoso misto ≈ 189 mL/L.",
+    "CaO₂ ≈ 201 mL/L; diferença arteriovenosa ≈ 167 mL/L; conteúdo venoso misto ≈ 34 mL/L.",
+    "CaO₂ ≈ 195 mL/L; diferença arteriovenosa ≈ 167 mL/L; conteúdo venoso misto ≈ 28 mL/L.",
+    "CaO₂ ≈ 195 mL/L; diferença arteriovenosa ≈ 28 mL/L; conteúdo venoso misto ≈ 167 mL/L.",
+    "CaO₂ ≈ 19,5 mL/L; diferença arteriovenosa ≈ 167 mL/L; conteúdo venoso misto negativo."
+   ],
+   "correta": 2,
+   "resposta": "CaO₂ = 1,34 × 150 × 0,97 ≈ 195 mL/L. Pelo princípio de Fick, VO₂ = DC × (CaO₂ − CvO₂), então a diferença arteriovenosa = VO₂ ÷ DC = 5.000 mL/min ÷ 30 L/min ≈ 167 mL/L, e o conteúdo venoso misto = 195 − 167 ≈ 28 mL/L. Os números batem com os do artigo no corpo inteiro (CaO₂ 194 mL/L, diferença 159 mL/L e conteúdo venoso cerca de 30 mL/L, medianas). É essa mesma conta que os autores usaram para excluir 3 participantes: quando DC × CaO₂ dava menos que o VO₂ medido, o conteúdo venoso ficaria negativo, o que é impossível.\nA divide o débito pelo VO₂ (30 ÷ 5 = 6), invertendo a fórmula. B esquece a saturação (1,34 × 150 = 201), como se o sangue arterial estivesse 100% saturado. D troca a diferença arteriovenosa pelo conteúdo venoso: o músculo no máximo extrai a maior parte do O₂, e não só 28 mL/L. E mistura unidades: 19,5 é o valor em mL por decilitro (com a hemoglobina em g/dL); em mL por litro são 195.",
+   "releia": "VO₂máx: “Como fizeram” (como calcularam o CaO₂ e a diferença arteriovenosa) e “O que encontraram” (Coração; Extração e difusão)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Caso tutorial · Sistema cardiovascular",
+   "banca": "Bahiana · Biomorfofuncional (cardiovascular)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-26-vo2max-corpo-inteiro"
+   ],
+   "enunciado": "Na tutoria, o caso é de um triatleta que fez dois testes máximos: na bicicleta e subindo a esteira com bastões de esqui. No segundo, o débito cardíaco máximo foi maior (31,2 × 26,7 L/min), com volume sistólico de 169 × 149 mL e frequência cardíaca máxima praticamente igual (186 × 184 bpm). O grupo precisa explicar a diferença.\nQual cadeia de causas é a mais coerente com os dados e com a fisiologia cardiovascular?",
+   "alternativas": [
+    "Mais massa muscular ativa aumenta a descarga simpática no nó sinoatrial; a frequência cardíaca máxima sobe e, com o mesmo volume sistólico, o débito cardíaco aumenta no exercício de corpo inteiro.",
+    "O exercício de corpo inteiro provoca hipertrofia aguda do ventrículo esquerdo durante o teste; com a parede mais espessa e a cavidade maior, o volume sistólico aumenta antes do fim da rampa.",
+    "No corpo inteiro a resistência periférica (pós-carga) sobe; para vencê-la, o ventrículo contrai com mais força e ejeta mais sangue, o que aumenta o volume sistólico e o débito cardíaco.",
+    "Mais músculos contraindo comprimem as veias profundas, que têm válvulas; o retorno venoso aumenta, o ventrículo enche mais na diástole (pré-carga) e, por Frank-Starling, ejeta mais a cada batimento.",
+    "A ventilação maior no corpo inteiro eleva a pressão dentro do tórax; essa pressão positiva empurra o sangue das veias cavas para o átrio direito e aumenta o enchimento do ventrículo."
+   ],
+   "correta": 3,
+   "resposta": "Com a frequência máxima igual, a diferença no débito cardíaco (DC = FC × VS) tem que vir do volume sistólico. A explicação dos autores é a pré-carga: a bomba muscular (contração rítmica que comprime as veias profundas, com as válvulas impedindo o refluxo) devolve mais sangue ao coração quando há mais músculos ativos; o volume diastólico final aumenta e, pelo mecanismo de Frank-Starling, o miocárdio mais estirado contrai com mais força. Eles citam ainda a possibilidade de pós-carga menor no corpo inteiro.\nA contradiz os dados: a frequência máxima não mudou. B é impossível: hipertrofia é adaptação estrutural de semanas a meses, não acontece num teste. C inverte o efeito da pós-carga: resistência maior reduz o volume ejetado, e os autores sugerem pós-carga menor, não maior, no corpo inteiro. E erra duas vezes: a ventilação máxima foi maior na bicicleta (201 × 188), e o que ajuda o retorno venoso é a pressão negativa da inspiração (bomba respiratória), não pressão positiva no tórax, que atrapalha o enchimento.",
+   "releia": "VO₂máx: “O que encontraram” (Coração) e o primeiro parágrafo de “O que os autores discutem”."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Metodologia científica · Interpretação de resultado nulo",
+   "banca": "EF referência · Metodologia e estatística",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-26-vo2max-corpo-inteiro"
+   ],
+   "enunciado": "No estudo do VO₂máx, a condutância difusiva de O₂ no máximo foi de 169 (IC 95% 130 a 208) mL/min/mmHg na bicicleta e de 147 (IC 95% 113 a 181) no corpo inteiro, com q = 0,176 e tamanho de efeito pareado dz = −0,34 (IC 95% −0,94 a 0,28). O cálculo amostral foi feito para o VO₂máx, esperando um efeito grande (d = 0,96), e deu 11 participantes; a condutância foi calculada em 11.\nQual é a leitura mais adequada desse resultado?",
+   "alternativas": [
+    "O estudo provou que a difusão é igual nas duas modalidades, porque o valor q ficou acima de 0,05 e, nesse caso, aceita-se a hipótese nula como verdadeira para a população.",
+    "Não se detectou diferença, mas o estudo não mostra que a difusão é igual: o intervalo vai de uma queda grande a um aumento pequeno no corpo inteiro, e a amostra foi calculada para outro desfecho.",
+    "A difusão é menor no corpo inteiro, porque a média caiu cerca de 13% (de 169 para 147); o valor q alto só reflete a amostra pequena e pode ser ignorado na conclusão.",
+    "Como os intervalos de confiança das duas modalidades se sobrepõem bastante (130 a 208 e 113 a 181), dá para afirmar que não existe diferença real entre elas.",
+    "O estudo tem poder suficiente para todos os desfechos, porque o VO₂máx deu dz = 1,83; logo, se houvesse diferença na difusão, ela teria sido detectada com certeza."
+   ],
+   "correta": 1,
+   "resposta": "Ausência de evidência não é evidência de ausência. O dz de −0,34 com intervalo de −0,94 a 0,28 é compatível com uma redução grande da difusão no corpo inteiro, com nenhuma diferença e com um aumento pequeno; os próprios autores dizem que o estudo pode ter tido pouco poder para esse desfecho, porque o cálculo amostral mirou um efeito grande no VO₂máx. O que dá para dizer com mais segurança é que um aumento grande da difusão no corpo inteiro é improvável (o limite superior é 0,28), o que sustenta a conclusão de que o VO₂máx maior veio do transporte convectivo.\nA confunde “não rejeitar” a hipótese nula com prová-la. C faz o erro contrário: trata uma diferença incerta como certa. D usa a sobreposição de intervalos de cada grupo, que não serve para comparar médias, ainda mais num desenho pareado, em que o que importa é o intervalo da diferença dentro de cada pessoa. E confunde poder com o efeito observado em outro desfecho: poder depende do tamanho do efeito procurado, e efeitos pequenos exigem amostras bem maiores.",
+   "releia": "VO₂máx: a ficha (Cálculo amostral) e o terceiro parágrafo de “O que os autores discutem”. Releia também a dica da Edição nº 3 (“Como ler um resultado sem diferença”)."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Raciocínio fisiológico em cadeia · Integração de artigos",
+   "banca": "Medicina · Fisiologia respiratória",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-26-vo2max-corpo-inteiro",
+    "2026-12-19-sprints-hipoxia"
+   ],
+   "enunciado": "No esforço máximo, o VO₂ tem de satisfazer ao mesmo tempo duas equações: a convectiva (VO₂ = DC × [CaO₂ − CvO₂]) e a difusiva (VO₂ = condutância difusiva × k × PO₂ venosa). O VO₂máx é o ponto em que as duas se cruzam.\nUm dos triatletas do estudo repete o teste na bicicleta respirando ar com FiO₂ de cerca de 14,5%, como nos treinos de sprints em hipóxia da Edição nº 6. A SpO₂ no pico cai de 98% para 85%; a hemoglobina (151 g/L), o débito cardíaco máximo e a condutância difusiva não mudam.\nO que se espera?",
+   "alternativas": [
+    "O VO₂máx não muda, porque os músculos compensam totalmente a queda do CaO₂ extraindo mais O₂ de cada litro; a diferença arteriovenosa aumenta na mesma proporção da queda.",
+    "O VO₂máx aumenta, porque a hipóxia estimula na hora a liberação de eritropoetina, o que eleva a hemoglobina durante o teste e compensa a saturação menor.",
+    "O VO₂máx diminui, mas só porque o débito cardíaco máximo cai muito em hipóxia aguda; o conteúdo arterial de O₂ não muda, já que a hemoglobina continua a mesma.",
+    "O VO₂máx diminui porque as mitocôndrias perdem a capacidade oxidativa em poucos minutos de hipóxia, e a PO₂ mitocondrial passa a ser o limite principal do sistema.",
+    "O CaO₂ cai cerca de 13%, o fluxo de O₂ entregue cai junto, a PO₂ venosa no máximo fica menor e, com a mesma condutância, passa menos O₂ para a fibra: o VO₂máx diminui."
+   ],
+   "correta": 4,
+   "resposta": "Com Hb e saturação: CaO₂ normal ≈ 1,34 × 151 × 0,98 ≈ 198 mL/L; em hipóxia ≈ 1,34 × 151 × 0,85 ≈ 172 mL/L, cerca de 13% a menos. Com o mesmo débito cardíaco, o O₂ entregue cai na mesma proporção. Como o músculo já extrai quase tudo no máximo, a PO₂ venosa (que reflete a pressão nos capilares) cai, e com ela o “empurrão” para a difusão: com a mesma condutância, menos O₂ chega às mitocôndrias. As duas curvas se cruzam num VO₂ menor. É o que se observa de forma consistente em atletas expostos a hipóxia aguda, e é por isso que os sprints em hipóxia da Edição nº 6 ficam mais difíceis com a mesma carga.\nA supõe compensação total pela extração, que não existe no máximo: o conteúdo venoso já é baixo (cerca de 22 a 30 mL/L no estudo). B confunde agudo com crônico: a eritropoetina sobe em horas, mas a hemoglobina só aumenta depois de dias a semanas. C contradiz o enunciado (débito igual) e esquece que o CaO₂ depende da saturação, não só da hemoglobina. D atribui a queda às mitocôndrias, que não perdem capacidade em minutos; em atletas, o limite está no transporte de O₂.",
+   "releia": "VO₂máx: “A pergunta” e “Como fizeram” (as duas equações e o cálculo do CaO₂). Hipóxia (Edição nº 6): “A pergunta” e os números de FiO₂."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Bioquímica metabólica · Regulação do glicogênio",
+   "banca": "Medicina · Bioquímica (metabolismo do glicogênio)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-26-glicogenio-carga-carboidrato"
+   ],
+   "enunciado": "Informações úteis: a <b>glicogênio sintase</b> alonga o glicogênio e fica mais ativa quando desfosforilada, o que acontece com a insulina e também quando o glicogênio da fibra está baixo; o <b>GLUT4</b> vai para a membrana da fibra com a insulina e, por um caminho independente, com a contração; o músculo não tem glicose-6-fosfatase, por isso não libera glicose para o sangue.\nNum estudo citado pela revisão, voluntários pedalaram até a exaustão com <b>uma perna só</b> e depois comeram a mesma dieta rica em carboidrato por alguns dias. Na biópsia, a perna exercitada tinha muito mais glicogênio do que a outra.\nQual explicação é correta?",
+   "alternativas": [
+    "A perna exercitada recebeu sangue com mais insulina que a outra, porque o pâncreas libera o hormônio direto para os músculos que trabalharam; por isso só ela ativou a síntese de glicogênio.",
+    "O fígado mandou parte do próprio glicogênio pelo sangue até a perna exercitada, que o incorporou inteiro; a perna em repouso não recebeu, porque não tinha gasto o estoque.",
+    "Na perna exercitada, glicogênio baixo e contração deixaram mais GLUT4 na membrana e a glicogênio sintase mais ativa; com a mesma glicemia e insulina, ela captou e guardou mais glicose.",
+    "Na perna exercitada, a glicogênio fosforilase ficou mais ativa nos dias seguintes; como essa enzima monta a cadeia de glicogênio, a perna acumulou mais que a outra.",
+    "A perna exercitada transformou o lactato do exercício em glicose dentro da própria fibra e a liberou para o sangue com a glicose-6-fosfatase, voltando a captá-la depois como glicogênio."
+   ],
+   "correta": 2,
+   "resposta": "O sangue que chega às duas pernas é o mesmo: mesma glicemia, mesma insulina. A diferença está dentro da fibra. O esvaziamento do glicogênio e a contração (por vias independentes da insulina) aumentam o GLUT4 na membrana e a atividade da glicogênio sintase, então a perna exercitada capta mais glicose e a guarda como glicogênio. É o efeito local do exercício citado pela revisão (estudos de uma perna só, em destreinados) e a base da recomendação de fazer um treino que esvazie o glicogênio antes de uma carga curta.\nA está errada porque a insulina cai na circulação sistêmica e chega igual às duas pernas. B erra a bioquímica: o fígado libera glicose, não glicogênio, e o glicogênio não circula no sangue. D inverte a enzima: a fosforilase quebra o glicogênio. E contradiz o enunciado: o músculo não tem glicose-6-fosfatase e a gliconeogênese a partir do lactato ocorre principalmente no fígado (ciclo de Cori).",
+   "releia": "Glicogênio: “O que encontraram” (Treino e exercício) e o segundo parágrafo de “O que os autores discutem”."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Nutrição esportiva · Cálculo e prescrição",
+   "banca": "Nutrição · Nutrição esportiva",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-26-glicogenio-carga-carboidrato"
+   ],
+   "enunciado": "Uma maratonista de 60 kg, que normalmente come cerca de 5 g/kg/dia de carboidrato, corre a prova no domingo às 7h. O nutricionista dela pediu sua ajuda para ajustar os treinos aos últimos dias.\nQual plano está mais de acordo com as conclusões da meta-análise do glicogênio?",
+   "alternativas": [
+    "Manter os 5 g/kg/dia até sábado e, no jantar de véspera, comer uma refeição grande de massa com cerca de 200 g de carboidrato, que basta para encher o glicogênio.",
+    "Três dias de treinos exaustivos com menos de 1 g/kg/dia, seguidos de três dias com 6 g/kg/dia, imitando o protocolo clássico de esvaziar e recarregar dos anos 1960.",
+    "A partir da manhã de sexta, 8 g/kg/dia (≈ 480 g), mas mantendo os dois treinos intervalados intensos de 90 min previstos para sexta e sábado, para não perder o condicionamento.",
+    "A partir da manhã de sexta (cerca de 48 h), 9 g/kg/dia (≈ 540 g), com treinos leves de até 40 min e mais fontes de pouca fibra e alto índice glicêmico perto da prova.",
+    "Nos dois últimos dias, 4 g/kg/dia de carboidrato e 3 g/kg/dia de proteína, porque a proteína extra vira glicogênio muscular com a mesma eficiência e evita o peso da água."
+   ],
+   "correta": 3,
+   "resposta": "Os autores concluem que mais de 8 g/kg/dia por 36 a 48 h é a forma prática de aumentar bem o glicogênio, com treinos leves e curtos (até cerca de 60 min) durante a carga, e com fontes de alto índice glicêmico e pouca fibra para acelerar a síntese e o intestino tolerar. Para 60 kg, 9 g/kg/dia ≈ 540 g por dia.\nA não chega nem perto: 200 g numa refeição são cerca de 3,3 g/kg, e o total do dia continua moderado. B tem dois erros: a recarga com 6 g/kg/dia fica abaixo do corte de 6,5 g/kg/dia que definiu “ingestão alta” na revisão, e as cargas modernas mostram que não é preciso a fase de depleção pesada (que ainda cansa a atleta antes da prova). C acerta a quantidade, mas os treinos intensos e longos gastam glicogênio durante a carga; a revisão só viu efeito neutro com exercício leve e curto. E erra a bioquímica e a dose: proteína não é substrato eficiente para glicogênio muscular, e 4 g/kg/dia de carboidrato é ingestão moderada.\nObservação: o plano alimentar é do nutricionista; o papel do treinador é ajustar o treino e reforçar a orientação.",
+   "releia": "Glicogênio: a Conclusão, os números e a aplicação prática."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Interpretação de laudo e de método · Afirmativas",
+   "banca": "Biomedicina · Interpretação de dados de pesquisa",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-26-glicogenio-carga-carboidrato"
+   ],
+   "enunciado": "Leia as afirmativas sobre a meta-análise do glicogênio.\nI. Nos ensaios cruzados, o aumento médio estimado foi de cerca de 192 mmol/kg de músculo seco, e os dados são compatíveis com aumentos de cerca de 143 a 241 mmol/kg.\nII. Nos ensaios paralelos (+107,6; IC 95% −10,5 a 225,7; p = 0,07), o resultado não exclui efeito nulo, mas também é compatível com um aumento grande.\nIII. O I² de 94% indica que 94% dos atletas responderam à carga de carboidrato e 6% não responderam.\nIV. O r² de 0,49 em treinados de endurance significa que a ingestão explicou cerca de metade da variação do glicogênio entre grupos de estudo, o que não é o mesmo que explicar metade da variação entre atletas.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e III, apenas.",
+    "I, II e IV, apenas.",
+    "II e III, apenas.",
+    "III e IV, apenas.",
+    "I, III e IV, apenas."
+   ],
+   "correta": 1,
+   "resposta": "I está certa: é a leitura do intervalo de confiança de 95% da diferença média nos cruzados. II está certa: o intervalo cruza o zero (por isso p = 0,07), mas vai até 225,7, então um efeito grande continua plausível; “sem significância” não é “sem efeito”. III está errada: o I² não fala de pessoas que respondem ou não; ele estima quanto da variação entre os resultados dos estudos vem de diferenças reais entre eles (e não do acaso). Aqui, 94% quer dizer que os estudos encontraram efeitos de tamanhos muito diferentes. IV está certa: cada ponto da regressão era um grupo de estudo; uma associação entre médias de grupos costuma ser bem mais forte do que entre pessoas e pode ter outras causas em comum (duração, exercício, método), o tema da dica da semana.",
+   "releia": "Glicogênio: “O que encontraram” (Meta-análise e Dose), as limitações e a dica da semana."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Cinesiologia clínica · Caso de avaliação e escolha de exercício",
+   "banca": "Fisioterapia · Cinesiologia clínica do quadril e do joelho",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-26-forca-dor-patelofemoral"
+   ],
+   "enunciado": "Uma corredora de 24 anos, com diagnóstico de dor patelofemoral no joelho direito, faz um teste de descida de degrau apoiada só na perna direita. Durante a descida, a pelve cai do lado esquerdo (o lado sem apoio) e o joelho direito desvia para dentro, em direção à linha média.\nQual alternativa liga corretamente o achado, o músculo, o mecanismo e a escolha de exercício, de acordo com a revisão desta edição?",
+   "alternativas": [
+    "Fraqueza dos adutores do quadril direito: sem eles, o fêmur é puxado para dentro e o joelho entra. Fortalecer os adutores primeiro, porque o ganho de força deles teve a associação mais forte com menos dor.",
+    "Fraqueza do glúteo médio esquerdo, que é o lado em que a pelve caiu: ele não consegue levantar a pelve no ar. Fortalecer a abdução do quadril esquerdo e manter a direita sem exercício para não irritar o joelho.",
+    "Fraqueza dos rotadores externos do quadril direito: o fêmur roda para dentro e o joelho entra. Treinar só rotação externa, porque foi o grupo com a associação mais forte com a melhora da função.",
+    "Fraqueza do tensor da fáscia lata direito, principal rotador externo do quadril: o fêmur roda para dentro. Priorizar o tensor, porque o seu ganho de força teve a maior associação com a função.",
+    "Fraqueza do glúteo médio direito (do ílio ao trocanter maior): não segura a pelve no apoio, o fêmur aduz e roda para dentro e o joelho entra. Fortalecer os abdutores, os de associação mais forte com menos dor."
+   ],
+   "correta": 4,
+   "resposta": "No apoio unipodal, os abdutores do lado do apoio (glúteo médio e mínimo, que vão da face externa do ílio ao trocanter maior) seguram a pelve nivelada. Se estão fracos, a pelve cai do lado oposto (sinal de Trendelenburg), o fêmur do apoio aduz e roda internamente e o joelho entra (valgo dinâmico), o que aumenta a força lateral sobre a patela. Na revisão, o ganho de força dos abdutores teve a associação mais forte com menos dor (r = −0,91; β = −0,31) e também com função (r = 0,94). Exercícios: abdução de quadril deitado de lado ou com cabo, caminhada lateral com elástico, step-up e descida controlando o alinhamento.\nA inverte a mecânica (adutores fracos não puxam o fêmur para dentro) e o resultado (adutores tiveram associação fraca com a dor, r = −0,26). B erra o lado: no Trendelenburg, o músculo fraco é o do lado do apoio, não o do lado que cai. C erra o dado: rotadores externos não se associaram à função (β = 0,04; IC −0,01 a 0,09). D erra a anatomia: o tensor da fáscia lata é flexor, abdutor e rotador interno do quadril.",
+   "releia": "Dor patelofemoral: “O que encontraram” (Dor e Função), o segundo parágrafo de “O que os autores discutem” e o glossário (abdutores do quadril, valgo dinâmico)."
+  },
+  {
+   "id": "q9",
+   "tipo": "multipla",
+   "estilo": "Biomecânica articular · Transferência para prescrição",
+   "banca": "Ortopedia · Biomecânica da articulação patelofemoral",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-26-forca-dor-patelofemoral",
+    "2026-11-28-extensora-legpress"
+   ],
+   "enunciado": "Dados de biomecânica (consolidados nos livros de cinesiologia): a tensão na articulação patelofemoral (força de compressão ÷ área de contato da patela) se comporta de forma oposta nos dois tipos de exercício.\n• Cadeira extensora (cadeia aberta, carga no tornozelo): a tensão é maior perto da extensão completa (cerca de 0° a 30° de flexão), porque o braço de momento da carga externa é maior e a área de contato da patela é pequena.\n• Agachamento e leg press (cadeia fechada): a tensão cresce com a flexão do joelho, ficando alta além de cerca de 60°, porque o momento flexor produzido pelo peso aumenta muito.\nUm aluno com dor patelofemoral precisa fortalecer o quadríceps, e você quer incluir também o reto femoral, que na Edição nº 3 cresceu com a extensora (+13,2%) e quase nada com o leg press (+1,1%).\nQual plano faz mais sentido no início?",
+   "alternativas": [
+    "Extensora só nos últimos 30° (de 30° a 0°), em que o reto femoral trabalha mais, e agachamento profundo, abaixo de 90°, em que a área de contato da patela é maior.",
+    "Extensora de cerca de 90° a 45° de flexão e leg press ou agachamento de 0° a cerca de 45° a 60°, progredindo a amplitude conforme a dor permitir.",
+    "Retirar todos os exercícios de cadeia aberta, que sempre sobrecarregam mais a patela, e usar só agachamento profundo, que é mais funcional e protege o joelho em qualquer amplitude.",
+    "Extensora em amplitude completa (de 90° a 0°) com carga máxima, porque a revisão mostrou que só a força importa, independentemente da tensão na articulação.",
+    "Leg press só de 60° a 110° de flexão, faixa em que o reto femoral cresceu mais na Edição nº 3, e nenhuma extensora, para evitar a tensão alta perto da extensão."
+   ],
+   "correta": 1,
+   "resposta": "As duas curvas de tensão se cruzam: na cadeia aberta, a tensão é menor no arco de 90° a cerca de 45°; na cadeia fechada, é menor do 0° a cerca de 45° a 60°. Combinar os dois arcos permite carregar o quadríceps (associado a menos dor na revisão: r = −0,75; β = −0,21) com menos tensão na patela, e a extensora garante o estímulo ao reto femoral, que é biarticular e fica encurtado no quadril fletido do leg press. Depois, a amplitude pode ser ampliada conforme a tolerância.\nA escolhe justamente as faixas de maior tensão nos dois exercícios (a área de contato aumenta na flexão profunda, mas a força cresce muito mais). C generaliza de forma errada: a cadeia aberta no arco certo tem tensão baixa, e o agachamento profundo é a faixa de maior tensão na cadeia fechada. D tira da revisão uma conclusão que ela não permite (associação entre grupos não diz que a tensão não importa) e ignora a tolerância à dor. E erra o dado da Edição nº 3 (o reto femoral quase não cresceu com o leg press) e escolhe a faixa de maior tensão do leg press.",
+   "releia": "Dor patelofemoral: “O que encontraram” (Dor) e a aplicação prática. Edição nº 3: os números da extensora × leg press (reto femoral)."
+  },
+  {
+   "id": "q10",
+   "tipo": "multipla",
+   "estilo": "Estilo ENADE · Afirmativas e leitura crítica",
+   "banca": "ENADE · Leitura crítica de estudos",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-26-forca-dor-patelofemoral",
+    "2026-12-26-glicogenio-carga-carboidrato"
+   ],
+   "enunciado": "Considere as duas revisões desta edição: a da dor patelofemoral, que tratou cada grupo de cada ensaio como um ponto, e a do glicogênio, que fez regressões com grupos de estudo e uma meta-análise de ensaios randomizados.\nI. Na revisão patelofemoral, o r = −0,91 para os abdutores do quadril mostra que, em cada paciente, quanto mais força ele ganha, menos dor sente.\nII. Na revisão do glicogênio, algumas regressões usaram pontos do mesmo estudo em momentos diferentes, o que viola a independência das observações; os autores fizeram uma análise de sensibilidade para checar isso.\nIII. Na revisão do glicogênio, a comparação de < 6,5 × > 6,5 g/kg/dia vem de ensaios randomizados e, por isso, sustenta melhor uma relação de causa entre carboidrato e glicogênio do que as regressões entre grupos da mesma revisão.\nIV. Os grupos controle incluídos como pontos na revisão patelofemoral não influenciam a correlação, porque ficam perto do zero nos dois eixos.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I e IV, apenas.",
+    "III e IV, apenas.",
+    "I, II e III, apenas."
+   ],
+   "correta": 1,
+   "resposta": "I está errada: é a falácia ecológica. A correlação foi calculada entre médias de grupos de ensaios; ela não diz o que acontece dentro das pessoas, e os próprios autores afirmam que não dá para falar em causa ou mediação (uma carta publicada na revista faz exatamente essa crítica). II está certa: os autores reconhecem a violação da independência e fizeram análise de sensibilidade. III está certa: na meta-análise, a quantidade de carboidrato foi sorteada dentro de cada ensaio, o que protege contra confusão; nas regressões entre grupos, a ingestão vem junto com outras diferenças entre os estudos. IV está errada: pontos que quase não mudam em nada ficam num extremo do gráfico e “esticam” a nuvem de pontos, o que tende a aumentar a correlação entre as mudanças; eles influenciam, e muito.",
+   "releia": "Dor patelofemoral: “Como fizeram” (segundo parágrafo) e as limitações. Glicogênio: “Como fizeram” e as limitações. E a dica da semana."
+  },
+  {
+   "id": "q11",
+   "tipo": "multipla",
+   "estilo": "Raciocínio fisiológico e bioquímico · Integração de artigos",
+   "banca": "Medicina · Fisiologia e bioquímica do exercício",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-26-vo2max-corpo-inteiro",
+    "2026-12-26-glicogenio-carga-carboidrato"
+   ],
+   "enunciado": "Um triatleta treinado leu as duas revisões desta edição e pergunta: “Se eu fizer carga de carboidrato (cerca de 9 g/kg/dia por 48 h) antes do teste de VO₂máx, meu VO₂máx vai subir?”\nDados úteis: no estudo do VO₂máx, os autores consideram que, em atletas treinados, o VO₂máx é limitado principalmente pelo transporte de O₂; a oxidação de carboidrato rende um pouco mais de ATP por litro de O₂ do que a de gordura (quociente respiratório 1,0 × 0,7).\nQual resposta é a mais correta?",
+   "alternativas": [
+    "Deve subir na mesma proporção do glicogênio extra, porque mais substrato disponível na fibra significa mais oxidação e, portanto, mais O₂ consumido por minuto no pico do teste.",
+    "Deve subir, porque o glicogênio guarda água e essa água vai para o plasma, aumentando a concentração de hemoglobina e o conteúdo arterial de O₂ durante o teste.",
+    "Deve cair, porque oxidar carboidrato consome mais O₂ para cada ATP do que oxidar gordura; com mais glicogênio, o atleta chega antes ao limite de O₂ do sistema.",
+    "Não deve subir de forma relevante: a carga aumenta o combustível guardado e ajuda a sustentar intensidades altas por mais tempo, mas não muda o débito cardíaco nem o O₂ do sangue, que limitam o VO₂máx.",
+    "Deve subir, porque o glicogênio extra aumenta a densidade de capilares em volta das fibras tipo I e, com isso, a condutância difusiva do O₂ para as mitocôndrias."
+   ],
+   "correta": 3,
+   "resposta": "O VO₂máx é o teto da via do O₂ (débito cardíaco, conteúdo arterial, difusão e uso pelas mitocôndrias); no estudo, o que mudou o VO₂máx foi o transporte convectivo. A carga de carboidrato muda o estoque de combustível (cerca de +192 mmol/kg na meta-análise), o que importa para quanto tempo o atleta sustenta intensidades altas, não para o máximo de O₂ que o sistema transporta. Começar o teste com o glicogênio muito baixo poderia atrapalhar chegar ao máximo verdadeiro, mas encher acima do normal não deve elevar o teto. E lembre: a revisão mediu glicogênio, não desempenho.\nA supõe que o combustível limita o VO₂máx, o que não acontece em treinados. B erra o compartimento: a água ligada ao glicogênio fica no músculo, e aumentar o volume de plasma diluiria a hemoglobina, não a concentraria. C inverte a bioquímica: o carboidrato rende mais ATP por litro de O₂ (por isso o quociente respiratório é maior). E confunde adaptação crônica ao treino (capilarização, semanas) com efeito de dieta em 48 h.",
+   "releia": "VO₂máx: “A pergunta” e a Conclusão. Glicogênio: “A pergunta”, a Conclusão e as limitações (glicogênio não é desempenho)."
+  },
+  {
+   "id": "q12",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Caso de prescrição e crítica de estudo",
+   "banca": "Fisioterapia · Discursiva (reabilitação e prescrição de exercício)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-26-forca-dor-patelofemoral"
+   ],
+   "enunciado": "Você é consultor de performance de uma corredora amadora de 27 anos, encaminhada pelo fisioterapeuta com diagnóstico de dor patelofemoral no joelho esquerdo. Ela sente dor ao descer escadas e depois de cerca de 40 min de corrida, e quer voltar a correr 10 km. Leu nas redes que “a revisão da Sports Medicine provou que é só ganhar força que a dor some”.\na) Proponha um bloco de 8 semanas de fortalecimento (músculos, exemplos de exercícios, amplitudes, progressão de carga e frequência).\nb) Diga o que você vai medir para acompanhar a evolução e quando reencaminhar.\nc) Explique a ela, em linguagem simples, o que a revisão mostra e o que não mostra.\nd) Desenhe, em linhas gerais, um estudo capaz de testar se o ganho de força é o que explica a melhora da dor.",
+   "resposta": "Padrão de resposta (a resposta completa contém):\na) Músculos: quadríceps (extensores do joelho) e abdutores do quadril (glúteo médio e mínimo), os grupos com associações mais consistentes; pode incluir extensores do quadril e isquiotibiais. Exemplos: cadeira extensora de cerca de 90° a 45°, leg press e agachamento de 0° a cerca de 45° a 60° no início, abdução do quadril deitado de lado ou com cabo, caminhada lateral com elástico, ponte, step-up e descida do step com o joelho alinhado sobre o pé. Frequência de 2 a 3 vezes por semana; progressão de carga e de amplitude guiada pela dor (por exemplo, aceitar dor leve que não piora no dia seguinte); a corrida volta de forma gradual, em conjunto com o fisioterapeuta.\nb) Medir força (dinamômetro ou repetições máximas na extensora e na abdução), dor numa escala de 0 a 10 em tarefas-chave (descer escada, agachar, após a corrida) e função (por exemplo, a escala AKPS aplicada pelo fisioterapeuta). Reencaminhar se a dor piorar, se aparecer inchaço, travamento ou falseio, ou se a força subir sem melhora da dor.\nc) A revisão juntou 82 ensaios e viu que os grupos que mais ganharam força foram os que mais melhoraram; isso apoia o fortalecimento, mas não prova que a força de cada pessoa seja a causa da melhora, porque a comparação foi entre médias de grupos (falácia ecológica), a maioria dos ensaios tinha alto risco de viés e outros fatores (adaptação à carga, controle do movimento, menos medo) podem explicar parte do efeito.\nd) Ensaio randomizado com dados individuais: sortear fortalecimento × controle ativo; medir força e dor várias vezes ao longo do programa; analisar mediação no nível do participante (o ganho de força medido antes explica a melhora da dor depois, dentro do grupo tratado?), com registro prévio, avaliador cego, análise por intenção de tratar e cálculo amostral para o efeito indireto.",
+   "releia": "Dor patelofemoral: “Como fizeram”, “O que os autores discutem”, as limitações e a aplicação prática."
+  },
+  {
+   "id": "q13",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Leitura crítica de subgrupos",
+   "banca": "Nutrição · Discursiva (leitura crítica de evidência)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-26-glicogenio-carga-carboidrato"
+   ],
+   "enunciado": "Um colega de academia compartilha a tabela abaixo, da meta-análise do glicogênio (ensaios cruzados), e conclui: “Fazer carga de carboidrato por mais de 24 a 48 h é inútil, a ciência mostrou que 24 h dão mais glicogênio que 72 h.”\nDuração | diferença média de carboidrato entre as dietas | comparações (pessoas) | aumento do glicogênio (mmol/kg) | I²\n24 h | 3,1 g/kg/dia | 2 (4) | +207,7 | 0%\n48 h | 6,0 g/kg/dia | 7 (56) | +255,0 | 97%\n72 h | 4,1 g/kg/dia | 5 (38) | +148,0 | 85%\n96 h | 3,4 g/kg/dia | 3 (13) | +106,4 | 40%\nAvalie a conclusão do colega, apontando pelo menos quatro problemas de leitura, e diga o que é razoável recomendar com base na revisão.",
+   "resposta": "Padrão de resposta (a resposta completa contém):\n1. Tamanho: o subgrupo de 24 h tem 2 comparações com 4 pessoas; não sustenta nenhuma conclusão firme.\n2. Confusão: a diferença de carboidrato entre as dietas não é a mesma nos subgrupos (o de 48 h tem a maior dose, 6,0 g/kg/dia); o efeito da duração está misturado com o da quantidade, que é o fator mais importante.\n3. Heterogeneidade: I² de 97% e 85% em 48 e 72 h; dentro de cada subgrupo os estudos discordam muito.\n4. Subgrupo é comparação observacional entre estudos diferentes: a duração não foi sorteada dentro dos ensaios. Os próprios autores dizem que o resultado não é confiável e que não dá para definir a duração ideal.\n5. Estudos que compararam durações dentro do mesmo experimento mostraram aumento contínuo de 24 h para 48 a 72 h com mais de 8 g/kg/dia.\n6. Glicogênio não é desempenho: a revisão não mediu a prova.\nRecomendação razoável: mais de 8 g/kg/dia por 36 a 48 h antes de provas longas de endurance; 24 a 36 h podem bastar com um treino que esvazie o glicogênio e carboidrato de alto índice glicêmico; testar a tolerância intestinal nos treinos; plano individual com nutricionista.",
+   "releia": "Glicogênio: “O que encontraram” (Duração), o terceiro parágrafo de “O que os autores discutem” e as limitações."
+  }
+ ]
+}
