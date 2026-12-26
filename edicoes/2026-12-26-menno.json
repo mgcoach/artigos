@@ -1,0 +1,311 @@
+{
+ "id": "2026-12-26-menno",
+ "tipo": "menno",
+ "data": "2026-12-26",
+ "titulo": "Indicados pelo Menno · 26 dez 2026",
+ "chamada": "10 ou 15 repetições para idosas: o ganho é parecido, e o “não respondedor” pode ser só erro de medida",
+ "artigos": [
+  {
+   "id": "2026-12-26-menno-10rm-15rm-idosas",
+   "area": "fisiologia",
+   "titulo": "Resposta do ganho de massa muscular a diferentes intensidades de carga no treino de força em mulheres idosas: estudo cruzado randomizado",
+   "original": "Responsiveness of muscle mass gain to different load intensities of resistance training in older women: A randomized crossover study",
+   "autores": "Ribeiro AS, Sansone G, Cunha PM, Kassiano W, Nascimento MA, Silva AM, Buzzachera CF, Coelho-e-Silva MJ, Sardinha LB, Cyrino ES",
+   "revista": "Experimental Gerontology",
+   "ano": 2026,
+   "ref": "223:113261",
+   "doi": "10.1016/j.exger.2026.113261",
+   "pmid": "42551773",
+   "pmc": null,
+   "acesso": "Acesso aberto no site da revista (licença CC BY); não está no PubMed Central. Li o texto completo, o fluxograma (Figura 2) e o gráfico de correlação (Figura 5); os outros gráficos foram lidos só pelo que o texto descreve.",
+   "tipo": "Ensaio cruzado randomizado (30 mulheres sorteadas para duas sequências, 27 analisadas): 8 semanas com uma carga, 12 semanas sem treino e 8 semanas com a outra",
+   "post": "https://www.instagram.com/p/Dhaotr3peCf/",
+   "minutos": 10,
+   "nota": "Baixa a moderada (randomizado e com avaliador do DXA cego ao momento, mas pequeno, sem registro, sem cálculo amostral descrito, sem dizer como foi feito o sorteio, com o período sem treino que não zerou os ganhos e sem análise do efeito residual; a massa muscular é estimada por equação a partir do DXA)",
+   "nivel": 2,
+   "umaLinha": "Em 27 idosas que fizeram 8 semanas de musculação com 15RM e 8 semanas com 10RM (em ordem sorteada, separadas por 12 semanas sem treino), a massa muscular estimada pelo DXA subiu nas duas condições (+0,62 kg com 15RM e +0,43 kg com 10RM), sem diferença significativa. A maioria manteve a mesma classificação de “respondedora” ou “não respondedora” nas duas cargas, e o ganho de cada mulher numa condição não previu o ganho na outra (r = 0,15).",
+   "porque": "No post, o Menno usou este estudo para dizer que as pessoas respondem de forma muito parecida à intensidade do treino, que a maior parte da variação que vemos entre elas vem de ruído e de fatores do dia a dia, e que um “funcionou para mim” depois de 4 semanas vale menos que um estudo de 8 semanas com 20 pessoas. Para você, é uma aula prática de leitura crítica (desenho cruzado, erro de medida, o que significa “respondedor”) e de composição corporal (o que o DXA mede de verdade), e conversa com o estudo da falha com várias intensidades em idosos frágeis da Edição nº 4 e com a revisão dos mecanismos da carga leve.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio cruzado randomizado em 36 semanas: 2 semanas de avaliação, 8 semanas de treino com 15RM ou 10RM, 2 de avaliação, 12 semanas sem exercício (para “lavar” os ganhos), 2 de avaliação, 8 semanas com a outra carga e 2 de avaliação final. Feito na Universidade Estadual de Londrina, com autores do Brasil, de Portugal e da Itália."
+    ],
+    [
+     "Participantes",
+     "40 mulheres avaliadas, 30 sorteadas e 27 analisadas (67,7 ± 4,9 anos; 65,7 ± 10,6 kg; 154,5 ± 5,8 cm; IMC 27,5 ± 4,4 kg/m²): independentes, sem problema cardíaco ou ortopédico, sem reposição hormonal e sem exercício regular mais de 1 vez por semana nos 6 meses anteriores. Todas fizeram teste de esforço com eletrocardiograma."
+    ],
+    [
+     "Registro prévio",
+     "✗ Não foi registrado antes (os autores reconhecem). Aprovado pelo comitê de ética da universidade."
+    ],
+    [
+     "Randomização",
+     "⚠ O texto diz só que as participantes foram distribuídas ao acaso entre as duas sequências (15 em cada); não diz como a sequência foi gerada nem como a alocação foi ocultada. Analisadas: 13 na sequência 15RM → 10RM e 14 na 10RM → 15RM."
+    ],
+    [
+     "Cegamento",
+     "⚠ As participantes e os professores não podiam ser cegados. ✓ O técnico do DXA não sabia de que momento do estudo era cada exame."
+    ],
+    [
+     "Cálculo amostral",
+     "✗ Não há cálculo amostral descrito. Os autores admitem que a amostra pequena deixa instáveis as proporções de respondedoras, principalmente nos subgrupos com poucas mulheres."
+    ],
+    [
+     "Perdas e análise",
+     "⚠ 3 desistências (2 na sequência que começou com 15RM, 1 na que começou com 10RM), por motivos pessoais; análise só de quem completou tudo. Frequência acima de 90% nas duas condições."
+    ],
+    [
+     "Período sem treino e efeito residual",
+     "⚠ Depois das 12 semanas sem treino, a massa estimada ainda estava 0,34 kg acima do início (IC 95%: 0,02 a 0,85; p = 0,04): cerca de dois terços do ganho continuavam lá. Não houve análise formal do efeito residual (carryover) nem do efeito da ordem."
+    ],
+    [
+     "Estatística",
+     "⚠ ANOVA de dois fatores com medidas repetidas, tamanho de efeito dentro da pessoa (dz) com IC 95% e correlação de Pearson. O texto não traz a diferença entre as duas cargas com o seu intervalo de confiança, e não consegui reproduzir exatamente os dz a partir das médias e dos desvios-padrão arredondados."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ O resumo diz que 61,1% das <b>participantes</b> responderam em pelo menos uma condição, mas 61,1% são 33 de 54 <b>observações</b> (27 mulheres × 2 condições). Pelos números dos resultados, 20 das 27 mulheres (74,1%) responderam em pelo menos uma condição e 7 (25,9%) em nenhuma. Este artigo também não traz dados de força, embora o post do Menno fale de força."
+    ],
+    [
+     "Financiamento e conflitos",
+     "✓ Os autores declaram não ter recebido financiamento externo e não ter conflitos de interesse. Dados disponíveis a pedido."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+0,62 × +0,43 kg",
+     "l": "massa muscular estimada pelo DXA com 15RM × 10RM em 8 semanas; as duas subiram, sem diferença significativa entre elas"
+    },
+    {
+     "v": "0,29 kg",
+     "l": "erro-padrão da medida do DXA no laboratório, usado como corte: ganhou mais que isso, foi classificada como respondedora"
+    },
+    {
+     "v": "13 + 7 de 27",
+     "l": "mulheres com a mesma classificação nas duas cargas (13 respondedoras nas duas, 7 em nenhuma); 7 mudaram (5 só com 15RM, 2 só com 10RM)"
+    },
+    {
+     "v": "r = 0,15",
+     "l": "correlação entre o ganho de cada mulher com 15RM e com 10RM (p = 0,46): quem ganhou mais numa carga não ganhou necessariamente mais na outra"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Com o envelhecimento, a massa muscular esquelética cai, e isso se liga a quedas, fraturas, perda de autonomia e mortalidade; as mulheres idosas parecem ser um grupo especialmente vulnerável. A musculação é a ferramenta mais recomendada para frear essa perda, mas a resposta varia muito de pessoa para pessoa: algumas crescem bastante, outras quase nada.",
+      "Uma hipótese antiga é que parte dos “não respondedores” seja culpa do estímulo, e que trocar a carga resolveria. Cargas de 10RM (mais tensão por repetição) e de 15RM (mais repetições e mais volume total) são as duas faixas mais receitadas para idosos. O mesmo grupo já tinha mostrado que, na média, as duas dão ganhos parecidos, mas a média pode esconder pessoas que respondem a uma e não à outra.",
+      "Por isso, os autores fizeram cada mulher treinar com as duas cargas, em ordem sorteada, e compararam não só a média, mas a classificação individual de respondedora ou não respondedora em cada condição."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "<b>Desenho:</b> metade começou com 15RM e metade com 10RM; cada bloco durou 8 semanas, com 12 semanas sem nenhum exercício entre eles, para que os ganhos se desfizessem antes da troca. Avaliações de 2 semanas no início e no fim de cada fase.",
+      "<b>Treino:</b> supervisionado por profissionais de Educação Física, 3 vezes por semana (segunda, quarta e sexta, de manhã), corpo inteiro, com 8 exercícios nesta ordem: supino na máquina, leg press horizontal, remada sentada, cadeira extensora, rosca Scott com peso livre, mesa flexora, tríceps no pulley e panturrilha sentada. Três séries de 15RM ou de 10RM, cada uma até a falha técnica ou voluntária, com a carga ajustada série a série para manter as repetições no alvo. Descanso de 1 a 2 min entre séries e de 2 a 3 min entre exercícios; cerca de 1 s na subida e 2 s na descida.",
+      "<b>Medida:</b> DXA de corpo inteiro (Lunar Prodigy Advance), em jejum, de manhã, com temperatura da sala controlada. O aparelho dá o tecido mole magro dos braços e das pernas (sem osso e sem gordura), e a massa muscular esquelética foi <b>estimada</b> pela equação de Kim: massa muscular (kg) = 1,19 × tecido magro apendicular − 1,65. No laboratório, o exame repetido em 13 idosas teve erro-padrão da medida de 0,29 kg e coeficiente de correlação intraclasse de 0,99.",
+      "<b>Classificação:</b> ganhou mais que 0,29 kg, respondedora; ganhou 0,29 kg ou menos, não respondedora. Os próprios autores dizem que essa divisão é operacional, uma forma prática de estudar a variação, e não prova de que uma pessoa tem ou não tem capacidade biológica de crescer."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Média:</b> a massa muscular estimada subiu de 16,5 para 17,1 kg com 15RM e de 16,5 para 16,9 kg com 10RM (+0,62 ± 0,4 e +0,43 ± 0,3 kg), sem diferença significativa entre as cargas. Os tamanhos de efeito dentro da pessoa foram grandes nas duas: dz = 1,28 com 15RM e 1,15 com 10RM.",
+      "<b>Período sem treino:</b> do início ao fim do primeiro bloco, o ganho médio foi de 0,51 kg; depois das 12 semanas paradas, a massa caiu um pouco (0,19 kg, sem significância) e continuou 0,34 kg acima do início. Ou seja, cerca de um terço do ganho foi perdido e dois terços ficaram.",
+      "<b>Respondedoras:</b> com 15RM, 18 mulheres (66,7%) responderam (média de +0,84 kg) e 9 não (+0,18 kg); com 10RM, 15 (55,6%) responderam (+0,69 kg) e 12 não (+0,10 kg). Cruzando as duas condições: 13 responderam nas duas, 7 em nenhuma, 5 só com 15RM e 2 só com 10RM.",
+      "<b>Consistência individual:</b> a correlação entre o ganho de cada mulher nas duas cargas foi de r = 0,15 (p = 0,46). Em análises exploratórias, nem a gordura inicial nem a mudança da gordura se relacionaram com o ganho de massa muscular."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para eles, a carga entre 10RM e 15RM não muda a classificação da maioria das mulheres: quem não respondeu a uma carga em geral também não respondeu à outra. Como as duas condições foram feitas perto da falha, as fibras de limiar alto devem ter sido recrutadas nas duas, e o volume maior do 15RM pode ter compensado a carga menor.",
+      "Eles atribuem boa parte da variação a fatores biológicos (genética, células satélites, capacidade de síntese de proteína, perfil hormonal e inflamatório) e a fatores não controlados, como a dieta, a proteína ingerida e a atividade física fora do treino, que não foram medidos.",
+      "Lembram que não responder em massa muscular não quer dizer que o treino foi inútil: no envelhecimento, manter a massa já é um ganho, e as não respondedoras não perderam massa. Algumas talvez sejam “respondedoras tardias”, que cresceriam com mais tempo de treino; um grupo controle sem exercício ajudaria a interpretar esse subgrupo.",
+      "Reconhecem que o período sem treino não zerou os ganhos e que não fizeram análise de efeito residual, mas argumentam que a estabilidade das classificações torna improvável que o residual explique tudo."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em mulheres idosas que começam a treinar, 8 semanas com 10RM ou com 15RM, sempre perto da falha, aumentaram a massa muscular estimada de forma parecida, e trocar a carga não transformou a maioria das não respondedoras em respondedoras. O estudo é pequeno, a massa muscular é estimada e o efeito residual não foi controlado, então “sem diferença” não prova que as cargas sejam iguais; mas não há sinal de que uma das duas seja a escolha certa para um tipo especial de pessoa."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Pequeno (27 mulheres) e sem cálculo amostral: a diferença de 0,19 kg a favor do 15RM pode existir e não ter sido detectada, e as proporções de respondedoras são instáveis.",
+    "As 12 semanas sem treino não zeraram os ganhos (0,34 kg acima do início), e não houve análise de efeito residual nem de ordem.",
+    "A massa muscular é estimada por equação a partir do tecido magro do DXA, que inclui água, glicogênio, pele e tecido conjuntivo; não é medida direta de músculo como a ressonância.",
+    "O corte de 0,29 kg (um erro-padrão da medida) é baixo: o critério mais usado para ter 95% de confiança de que a mudança é real (1,96 × √2 × 0,29 ≈ 0,80 kg) deixaria muitas “respondedoras” abaixo do limite.",
+    "Sem grupo controle e sem registro; dieta, proteína e atividade física não foram medidas.",
+    "Só 8 semanas por condição, só mulheres idosas iniciantes, e sem dados de força neste artigo.",
+    "O resumo apresenta 61,1% como porcentagem de participantes, quando é porcentagem de observações."
+   ],
+   "aplicacao": [
+    "Para idosas iniciantes, 10RM e 15RM servem para ganhar massa muscular, desde que as séries cheguem perto da falha; escolha pela tolerância, pelo conforto articular e pela preferência da aluna.",
+    "Não rotule uma aluna como “não respondedora” por causa de um exame de 8 semanas: o ganho esperado (cerca de meio quilo) está perto do erro da medida.",
+    "Trocar só a faixa de repetições dificilmente resolve uma resposta fraca; revise antes a progressão, o esforço real das séries, o volume, a frequência, a proteína da dieta e o tempo de treino.",
+    "Em idosos, manter a massa muscular já é resultado; acompanhe também força e testes funcionais, que mudam mais rápido e importam para a autonomia.",
+    "Ao ler estudos de “respondedores”, confira se o corte usa o erro da medida ou a menor mudança detectável e se há grupo controle."
+   ],
+   "glossario": [
+    [
+     "RM (repetição máxima)",
+     "15RM é a maior carga que a pessoa consegue levantar 15 vezes com boa técnica; 10RM, a maior carga para 10 repetições (uma carga mais pesada)."
+    ],
+    [
+     "Estudo cruzado (crossover)",
+     "Desenho em que cada participante recebe as duas intervenções, em ordem sorteada, e serve de controle de si mesmo."
+    ],
+    [
+     "Período de lavagem (washout)",
+     "Intervalo entre as intervenções de um estudo cruzado para que o efeito da primeira desapareça antes da segunda."
+    ],
+    [
+     "Efeito residual (carryover)",
+     "Parte do efeito da primeira intervenção que ainda está presente durante a segunda e pode distorcer a comparação."
+    ],
+    [
+     "DXA",
+     "Absorciometria por raios X de dupla energia: separa o corpo em osso, gordura e tecido mole magro."
+    ],
+    [
+     "Tecido mole magro apendicular",
+     "Tecido sem gordura e sem osso dos braços e das pernas; é principalmente músculo, mas inclui água, pele, tendões e outros tecidos."
+    ],
+    [
+     "Erro-padrão da medida (EPM)",
+     "Quanto uma medida varia por acaso quando repetida na mesma pessoa sem mudança real; aqui, 0,29 kg."
+    ],
+    [
+     "Menor mudança detectável",
+     "Menor mudança que supera o erro da medida com 95% de confiança, calculada como 1,96 × √2 × EPM."
+    ],
+    [
+     "Respondedor × não respondedor",
+     "Classificação de quem teve ou não teve um ganho maior que um corte; neste estudo, é uma categoria prática, não um tipo biológico."
+    ],
+    [
+     "Tamanho de efeito dz",
+     "Mudança média dividida pelo desvio-padrão das mudanças, usado quando a mesma pessoa é medida antes e depois."
+    ],
+    [
+     "Sarcopenia",
+     "Perda de massa e de força musculares com o envelhecimento."
+    ],
+    [
+     "Falha voluntária",
+     "Ponto da série em que a pessoa não consegue completar outra repetição com boa técnica."
+    ]
+   ],
+   "perguntas": [
+    "Por que o fato de 7 mulheres terem mudado de classificação não prova que elas “respondem melhor” a uma das cargas?",
+    "O que a correlação de 0,15 entre os ganhos nas duas condições sugere sobre quanto da variação individual é real e quanto é ruído?",
+    "Se você pudesse refazer o estudo, o que mudaria para lidar com o efeito residual e com o erro da medida do DXA?"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Leitura de tabela · Respondedores, concordância e acaso",
+   "banca": "EF referência · Metodologia científica e estatística",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-26-menno-10rm-15rm-idosas"
+   ],
+   "enunciado": "No estudo de Ribeiro e colaboradores, 27 idosas treinaram 8 semanas com 15RM e 8 semanas com 10RM. Cada uma foi classificada, em cada condição, como respondedora (R) ou não respondedora (NR) pelo ganho de massa muscular estimada:\n• R nas duas cargas: 13\n• R só com 15RM: 5\n• R só com 10RM: 2\n• NR nas duas cargas: 7\nO resumo afirma que “61,1% das participantes foram respondedoras em pelo menos uma condição”. A correlação entre o ganho de cada mulher nas duas cargas foi r = 0,15 (p = 0,46).\nLembre que, se as classificações nas duas cargas fossem independentes, a concordância esperada só pelo acaso seria P(R com 15RM) × P(R com 10RM) + P(NR com 15RM) × P(NR com 10RM).\nQual interpretação está correta?",
+   "alternativas": [
+    "Responderam em pelo menos uma carga 20 de 27 mulheres (74,1%); os 61,1% são 33 de 54 observações. A concordância foi de 74%, contra cerca de 52% esperados ao acaso, e, com r = 0,15, boa parte da diferença individual pode ser ruído.",
+    "Os 61,1% estão certos e 38,9% das mulheres não responderam a nenhuma carga. Como 25,9% mudaram de classificação, a carga decide a resposta de uma em cada quatro idosas, e a prescrição deveria ser individualizada.",
+    "A concordância de 74% prova que responder ao treino é uma característica biológica estável: quem responde a uma carga responde à outra, e a correlação de 0,15, por ser positiva, confirma esse padrão individual.",
+    "As 5 mulheres que só responderam com 15RM, contra 2 só com 10RM, mostram que repetições altas são superiores para idosas; não respondedoras ao 10RM deveriam passar para 15RM para garantir o ganho.",
+    "Os 74,1% de quem respondeu em pelo menos uma carga estão errados, porque o denominador correto são as 54 observações: 20 ÷ 54 = 37%, e por isso a maioria das idosas não respondeu ao treino."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Mulheres que responderam em pelo menos uma condição: 13 + 5 + 2 = 20 de 27 = 74,1%; só 7 (25,9%) não responderam em nenhuma. Os 61,1% do resumo vêm de 33 classificações R (18 com 15RM + 15 com 10RM) em 54 observações (27 × 2): é porcentagem de observações, não de participantes. Concordância observada: (13 + 7) ÷ 27 = 74,1%. Esperada ao acaso: P(R 15RM) = 18/27 = 0,667 e P(R 10RM) = 15/27 = 0,556 → 0,667 × 0,556 + 0,333 × 0,444 ≈ 0,370 + 0,148 = 0,519, ou seja, cerca de 52%. A concordância é só moderadamente maior que a do acaso (kappa ≈ 0,46), e a correlação de 0,15, não significativa, mostra que o tamanho do ganho numa carga quase não prevê o da outra: parte do que parece “resposta individual” é erro de medida e variação de um período para outro, como o Menno destacou no post. B repete o erro do resumo (38,9% são observações; as NR nas duas são 25,9%) e trata a troca de classificação como efeito da carga, quando pode ser ruído perto do corte de 0,29 kg. C ignora que r = 0,15 é fraca e não significativa; ela vai contra um traço individual forte. D tira conclusão de 5 contra 2 pessoas, numa diferença entre cargas que não foi significativa e com efeito residual não controlado. E troca o denominador: a pergunta é sobre mulheres, então divide-se por 27.",
+   "releia": "10RM × 15RM em idosas: “O que encontraram”, “Ficha” (conferência dos dados) e “Números”."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Cálculo · Composição corporal por DXA e erro de medida",
+   "banca": "Nutrição · Leitura de composição corporal",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-26-menno-10rm-15rm-idosas",
+    "2026-11-28-ultrassom-ressonancia"
+   ],
+   "enunciado": "Uma aluna de 69 anos fez 8 semanas de musculação com 10RM. No DXA, o tecido mole magro apendicular (braços + pernas, sem osso e sem gordura) passou de 14,8 para 15,2 kg. Como no estudo de Ribeiro e colaboradores, a massa muscular esquelética é estimada pela equação de Kim:\nmassa muscular (kg) = 1,19 × tecido magro apendicular − 1,65\nO erro-padrão da medida (EPM) do laboratório é 0,29 kg. A menor mudança detectável com 95% de confiança é calculada como 1,96 × √2 × EPM.\nQual alternativa traz o cálculo e a interpretação corretos?",
+   "alternativas": [
+    "Ganho estimado de 0,48 kg: acima do EPM, ela seria respondedora pelo critério do artigo, mas abaixo da menor mudança detectável (≈ 0,80 kg); e parte do tecido magro pode ser água e glicogênio, não só proteína contrátil.",
+    "Ganho estimado de −1,17 kg, porque a equação aplicada à diferença dá 1,19 × 0,4 − 1,65; ela perdeu massa muscular no período, e o treino com 10RM deve ser trocado por 15RM.",
+    "Ganho estimado de 0,48 kg: como passa do EPM de 0,29 kg, fica provado com 95% de confiança que ela ganhou miofibrilas, e o DXA confirma hipertrofia das fibras do tipo II.",
+    "Ganho estimado de 0,40 kg, porque o fator 1,19 só se aplica ao valor inicial; por ficar acima do EPM, ela é respondedora, e o resultado dispensa qualquer outra avaliação de força ou função.",
+    "Ganho estimado de 0,48 kg: como fica abaixo da menor mudança detectável, ela é não respondedora e o treino não funcionou, então o certo é trocar a carga para 15RM nas próximas 8 semanas."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Antes: 1,19 × 14,8 − 1,65 = 17,61 − 1,65 = 15,96 kg. Depois: 1,19 × 15,2 − 1,65 = 18,09 − 1,65 = 16,44 kg. Ganho = 0,48 kg (o mesmo que 1,19 × 0,4, porque a constante −1,65 se cancela na diferença). Pelo critério do artigo (ganho > 0,29 kg), ela é respondedora. Menor mudança detectável: 1,96 × 1,414 × 0,29 ≈ 0,80 kg; 0,48 kg fica abaixo, então não se pode descartar, com 95% de confiança, que parte da mudança seja erro de medida. Além disso, o tecido magro do DXA inclui água, glicogênio (que, no músculo, vem acompanhado de água), pele e tecido conjuntivo; no início do treino, parte do aumento pode ser líquido. É a mesma lição do estudo do ultrassom × ressonância do app: um método indireto não enxerga o ganho de cada pessoa com precisão. B aplica a constante à diferença, erro de álgebra. C confunde passar do EPM com 95% de confiança (isso exige a menor mudança detectável) e o DXA não distingue tipos de fibra nem miofibrilas. D erra a conta: o fator multiplica os dois valores. E acerta a conta, mas confunde “não detectável com segurança” com “não aconteceu” e propõe trocar a carga, o que o próprio estudo mostra que raramente muda a classificação.",
+   "releia": "10RM × 15RM em idosas: “Como fizeram” (medida e classificação), glossário e “Limitações”. Ultrassom × ressonância: “O que encontraram”."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Caso morfofuncional · Fibras, unidades motoras e envelhecimento",
+   "banca": "Bahiana · Sistema osteomioarticular (caso integrado)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-26-menno-10rm-15rm-idosas",
+    "2026-12-18-menno-mecanismos-carga-leve"
+   ],
+   "enunciado": "Dona Lúcia, 68 anos, sedentária, quer saber por que a professora diz que tanto faz treinar com 10 ou com 15 repetições, desde que cada série termine perto da falha. Para responder, considere:\n• Pelo princípio do tamanho (Henneman), as unidades motoras são recrutadas das menores (limiar baixo, fibras do tipo I, oxidativas) para as maiores (limiar alto, fibras do tipo II, glicolíticas e de maior força) conforme a força exigida aumenta.\n• Na sarcopenia, a atrofia é maior nas fibras do tipo II do que nas do tipo I.\n• No estudo de Ribeiro e colaboradores, idosas ganharam +0,62 kg de massa muscular estimada com 15RM e +0,43 kg com 10RM, sem diferença significativa; todas as séries iam até a falha técnica ou voluntária.\nQual cadeia de raciocínio explica melhor esse resultado?",
+   "alternativas": [
+    "Perto da falha, as unidades de limiar baixo fadigam, o sistema nervoso recruta as de limiar alto (fibras do tipo II, as mais atrofiadas na idade), e elas passam a sofrer tensão; isso ocorre com 10RM e com 15RM, por isso o ganho é parecido.",
+    "Com 15RM, o trabalho recai sobre as fibras do tipo I, que são as mais atrofiadas na sarcopenia; por isso o 15RM rendeu um pouco mais de massa, e o 10RM, que só recruta fibras do tipo II, compensou pelo dano muscular.",
+    "O 10RM recruta as fibras do tipo II desde a primeira repetição e o 15RM nunca chega a recrutá-las; o ganho parecido vem do lactato acumulado no 15RM, que estimula sozinho a síntese de proteína nas fibras do tipo I.",
+    "Em idosas, o músculo cresce principalmente por hiperplasia (divisão das fibras), que depende só do número de séries; como as duas condições tiveram 3 séries por exercício, o ganho de massa foi o mesmo.",
+    "O ganho parecido mostra que, depois dos 60 anos, a tensão mecânica deixa de importar e o crescimento depende só dos hormônios liberados no treino, que sobem de forma igual com 10 ou com 15 repetições."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Cadeia: série até perto da falha → as fibras recrutadas no início (tipo I, limiar baixo) perdem força → para manter o movimento, o sistema nervoso recruta unidades de limiar alto (tipo II) → essas fibras, justamente as que mais atrofiam com a idade, passam a receber tensão mecânica → estímulo de hipertrofia. Com 10RM, as unidades grandes entram mais cedo na série; com 15RM, entram no fim, pela fadiga; nas duas, elas trabalham. É a hipótese que a revisão dos mecanismos da carga leve considera a mais provável e a explicação que Ribeiro e colaboradores dão para o ganho parecido (com o volume maior do 15RM podendo compensar a carga menor). B inverte o tipo de fibra mais atrofiado na sarcopenia e usa o dano muscular, que a revisão considera mecanismo improvável. C nega a fadiga: o 15RM até a falha recruta as fibras do tipo II no fim da série, e o lactato não é considerado causa direta de hipertrofia. D erra o mecanismo: a hipertrofia no adulto é aumento do tamanho das fibras (mais miofibrilas), não hiperplasia relevante. E contraria a revisão, que considera os hormônios pouco importantes e a tensão nas fibras recrutadas o elo central.",
+   "releia": "Mecanismos da carga leve: “O que encontraram” (recrutamento e tensão). 10RM × 15RM em idosas: “O que os autores discutem”."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Crítica de desenho · Estudo cruzado, lavagem e efeito residual",
+   "banca": "Medicina · Epidemiologia clínica e desenho de estudo (residência)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-26-menno-10rm-15rm-idosas",
+    "2026-12-10-menno-lisa-forca-idosos"
+   ],
+   "enunciado": "Num ensaio cruzado, cada participante recebe as duas intervenções em ordem sorteada, com um período de lavagem (washout) entre elas. No estudo de Ribeiro e colaboradores:\n• 13 idosas fizeram 15RM → 12 semanas sem treino → 10RM, e 14 fizeram a ordem inversa;\n• do início ao fim do primeiro bloco, a massa muscular estimada subiu 0,51 kg em média; depois das 12 semanas sem treino, ainda estava 0,34 kg acima do início (IC 95%: 0,02 a 0,85; p = 0,04);\n• a interação tempo × condição na fase de lavagem teve p = 0,08, e não houve análise formal do efeito residual (carryover).\nNo estudo LISA, também no app, um ano de treino pesado deixou a força do quadríceps acima da do grupo controle 3 anos depois do fim da intervenção.\nQual avaliação desse desenho está correta?",
+   "alternativas": [
+    "A lavagem foi incompleta. Um residual igual depois das duas cargas age como efeito de período e quase se anula com as sequências equilibradas (13 × 14), mas um residual diferente conforme a carga inicial enviesaria a comparação e não foi testado.",
+    "Como a interação teve p = 0,08, não houve efeito residual, e o desenho cruzado dispensa ressalvas; o resultado do LISA não se aplica, porque força e massa muscular são adaptações sem nenhuma relação entre si.",
+    "Para achar o efeito verdadeiro da segunda carga, basta descontar 0,34 kg do ganho medido no segundo bloco de cada mulher, já que esse valor é a parte do ganho que vem do primeiro bloco de treino.",
+    "Manter dois terços do ganho mostra que as 12 semanas foram suficientes, porque o objetivo da lavagem num estudo cruzado é preservar as adaptações da primeira intervenção até o início da segunda.",
+    "O residual afeta só a comparação entre as duas sequências, nunca a classificação de cada mulher como respondedora, porque o ganho de cada bloco é calculado a partir do seu próprio exame inicial."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. O residual de 0,34 kg (dois terços do ganho) mostra que a lavagem não devolveu as mulheres ao ponto de partida, e o LISA reforça que adaptações do treino podem durar muito mais que 12 semanas. No modelo do estudo cruzado, um residual igual nas duas sequências se confunde com o efeito de período e, como cada carga aparece em segundo lugar em cerca de metade da amostra, ele quase se cancela na comparação entre as cargas. O problema é o residual diferencial (por exemplo, sobrar mais depois do 15RM do que depois do 10RM), que distorce a comparação e só seria detectado com análise de sequência e período, que não foi feita; usar só o primeiro período como comparação em paralelo seria uma checagem possível. B confunde “não significativo” com “ausente” (p = 0,08 com 27 pessoas tem pouco poder) e erra ao dizer que força e massa não se relacionam. C trata o residual como ganho a descontar: o ganho do segundo bloco já é medido a partir do novo exame inicial; o residual muda o ponto de partida (efeito teto ou “memória muscular”), não soma ao ganho. D inverte o objetivo da lavagem, que é eliminar o efeito da primeira intervenção. E esquece que partir de um nível já treinado pode mudar o tamanho do ganho no segundo bloco e, portanto, a classificação individual.",
+   "releia": "10RM × 15RM em idosas: “Ficha” (período sem treino e efeito residual) e “O que encontraram” (período sem treino). LISA: “O que encontraram”."
+  },
+  {
+   "id": "q5",
+   "tipo": "discursiva",
+   "estilo": "Situação-problema · Interpretar resultado individual e prescrever",
+   "banca": "ENADE · Discursiva (situação-problema e prescrição)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-26-menno-10rm-15rm-idosas",
+    "2026-12-05-falha-intensidade-idosos"
+   ],
+   "enunciado": "Você acompanha Dona Célia, 70 anos, que nunca tinha treinado. Ela fez 8 semanas de musculação com 3 séries de 10RM em 8 exercícios, 3 vezes por semana, e o DXA mostrou ganho de 0,1 kg na massa muscular estimada (erro-padrão da medida do aparelho: 0,29 kg). No mesmo período, o 1RM dela no leg press subiu 15 kg. A filha leu na internet que existem “não respondedores à carga pesada” e pede que você troque tudo para 15RM.\nEscreva uma resposta técnica para a família (até 15 linhas) que:\na) interprete o resultado do DXA, levando em conta o erro de medida e o que ele mede;\nb) diga, com base nos estudos do app, se trocar para 15RM tende a resolver;\nc) proponha o plano das próximas 12 semanas e como você vai acompanhar o resultado.",
+   "resposta": "Padrão de resposta (uma resposta completa precisa conter):\na) Interpretação: 0,1 kg está abaixo do erro-padrão da medida (0,29 kg) e muito abaixo da menor mudança detectável (1,96 × √2 × 0,29 ≈ 0,80 kg), então o exame não consegue dizer se ela ganhou ou não; “não detectado” não é “não aconteceu”. O DXA estima o músculo a partir do tecido magro (que inclui água, glicogênio e outros tecidos) por uma equação. Em idosas, manter a massa já é resultado, e a força subiu bem (+15 kg no leg press), o que mostra resposta ao treino, em grande parte neural nas primeiras semanas.\nb) Troca de carga: no estudo de Ribeiro e colaboradores, 10RM e 15RM perto da falha deram ganhos parecidos (+0,43 × +0,62 kg, sem diferença), a maioria manteve a mesma classificação nas duas cargas, e o ganho numa carga não previu o da outra (r = 0,15). No estudo da falha com idosos frágeis, cargas de 25% a 80% do 1RM até a falha deram ganhos de força parecidos. Logo, trocar só a faixa de repetições tende a não resolver; pode ser feito por preferência ou conforto, não como “cura”. Rotular alguém como não respondedor com um só exame de 8 semanas é frágil.\nc) Plano: manter séries perto da falha (com 10RM, 15RM ou mistura, conforme a preferência dela), garantir progressão de carga e conferir o esforço real (repetições na reserva); considerar aumentar o volume aos poucos (por exemplo, de 3 para 4 séries nos grupos prioritários) se ela tolerar; orientar a ingestão de proteína com nutricionista; dar tempo (resposta pode ser tardia). Acompanhar força (1RM ou RM estimado), testes funcionais (sentar e levantar, velocidade de marcha) e repetir o DXA após um período maior, nas mesmas condições (jejum, horário, mesmo aparelho e técnico), interpretando a mudança contra a menor mudança detectável.\nErros que tiram pontos: dizer que ela é não respondedora com certeza; trocar a carga como solução principal; ignorar o erro de medida; desprezar o ganho de força e a manutenção da massa.",
+   "releia": "10RM × 15RM em idosas: “O que encontraram”, “Aplicação” e glossário (menor mudança detectável). Falha com várias intensidades em idosos frágeis: “O que encontraram”."
+  }
+ ]
+}

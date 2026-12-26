@@ -354,6 +354,31 @@
  ],
  "menno": [
   {
+   "id": "2026-12-26-menno",
+   "numero": null,
+   "data": "2026-12-26",
+   "titulo": "Indicados pelo Menno · 26 dez 2026",
+   "chamada": "10 ou 15 repetições para idosas: o ganho é parecido, e o “não respondedor” pode ser só erro de medida",
+   "dica": "",
+   "questoes": 5,
+   "artigos": [
+    {
+     "id": "2026-12-26-menno-10rm-15rm-idosas",
+     "area": "fisiologia",
+     "titulo": "Resposta do ganho de massa muscular a diferentes intensidades de carga no treino de força em mulheres idosas: estudo cruzado randomizado",
+     "umaLinha": "Em 27 idosas que fizeram 8 semanas de musculação com 15RM e 8 semanas com 10RM (em ordem sorteada, separadas por 12 semanas sem treino), a massa muscular estimada pelo DXA subiu nas duas condições (+0,62 kg com 15RM e +0,43 kg com 10RM), sem diferença significativa. A maioria manteve a mesma classificação de “respondedora” ou “não respondedora” nas duas cargas, e o ganho de cada mulher numa condição não previu o ganho na outra (r = 0,15).",
+     "nota": "Baixa a moderada (randomizado e com avaliador do DXA cego ao momento, mas pequeno, sem registro, sem cálculo amostral descrito, sem dizer como foi feito o sorteio, com o período sem treino que não zerou os ganhos e sem análise do efeito residual; a massa muscular é estimada por equação a partir do DXA)",
+     "nivel": 2,
+     "minutos": 10,
+     "revista": "Experimental Gerontology",
+     "ano": 2026,
+     "doi": "10.1016/j.exger.2026.113261",
+     "tipo": "Ensaio cruzado randomizado (30 mulheres sorteadas para duas sequências, 27 analisadas): 8 semanas com uma carga, 12 semanas sem treino e 8 semanas com a outra",
+     "post": "https://www.instagram.com/p/Dhaotr3peCf/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-24-menno",
    "numero": null,
    "data": "2026-12-24",

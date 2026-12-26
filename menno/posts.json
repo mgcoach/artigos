@@ -2,8 +2,17 @@
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
  "ultimoLoteAntigos": "2026-12-24",
- "ultimaVerificacao": "2026-12-26T08:01",
+ "ultimaVerificacao": "2026-12-26T19:30",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/Dhaotr3peCf/",
+   "data": "2026-12-26",
+   "tema": "10RM × 15RM em idosas: ganho de massa parecido e a mesma classificação de respondedora na maioria (estudo cruzado)",
+   "status": "publicado",
+   "doi": "10.1016/j.exger.2026.113261",
+   "pmid": "42551773",
+   "lote": "2026-12-26-menno"
+  },
   {
    "post": "https://www.instagram.com/reel/DhYD4KRTZBO/",
    "data": "2026-12-25",
