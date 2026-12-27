@@ -1,0 +1,743 @@
+{
+ "id": "2026-12-27-menno",
+ "tipo": "menno",
+ "data": "2026-12-27",
+ "titulo": "Indicados pelo Menno · 27 dez 2026",
+ "chamada": "Óleos de sementes fazem mal? Se mexer entre as séries rende mais repetições? E quanta musculação se associa a viver mais",
+ "artigos": [
+  {
+   "id": "2026-12-27-menno-oleos-sementes",
+   "area": "bioquimica",
+   "titulo": "Efeitos dos óleos de sementes no perfil lipídico, nos marcadores inflamatórios e oxidativos e no controle glicêmico de pessoas com diabetes e dislipidemia: revisão sistemática de estudos clínicos",
+   "original": "Evaluating the effects of seed oils on lipid profile, inflammatory and oxidative markers, and glycemic control of diabetic and dyslipidemic patients: a systematic review of clinical studies",
+   "autores": "Fornari Laurindo L, Fornari Laurindo L, Dogani Rodrigues V, da Silva Camarinha Oliveira J, Leme Boaro B, Cressoni Araújo A, Landgraf Guiguer E, Rucco Penteado Detregiachi C, Maria Cavallari Strozze Catharin V, Federighi Baisi Chagas E, Cavallari Strozze Catharin V, Direito R, Barbalho SM",
+   "revista": "Frontiers in Nutrition",
+   "ano": 2025,
+   "ref": "12:1502815 (publicado on-line em 07/02/2025)",
+   "doi": "10.3389/fnut.2025.1502815",
+   "pmid": "39996006",
+   "pmc": "PMC11849496",
+   "acesso": "Texto completo grátis no PubMed Central (acesso aberto). Li o texto completo e a Tabela 1. A Tabela 2 (risco de viés) é feita de ícones coloridos que não consegui ler, e as declarações finais (financiamento, conflitos, registro) não vieram no texto do PubMed Central; só vi um resumo delas pela página da revista. Conferi no PubMed os resumos de dois estudos incluídos (Mirmiran 2010 e Asghari 2012).",
+   "tipo": "Revisão sistemática sem meta-análise (síntese narrativa de 11 estudos clínicos, 2010 a 2023)",
+   "minutos": 12,
+   "nota": "Baixa (sem registro prévio, sem data da busca, sem meta-análise e sem avaliação da certeza; ferramenta de risco de viés descrita de um jeito e aplicada de outro; um mesmo ensaio contado como dois estudos, óleo de romã chamado de óleo de perilla e conclusões sobre inflamação apoiadas em só 2 estudos)",
+   "nivel": 1,
+   "umaLinha": "Reunindo 11 estudos clínicos pequenos e curtos (4 semanas a 3 meses) em pessoas com diabetes tipo 2, síndrome metabólica ou colesterol alto, os autores concluem que óleos de canola, linhaça, gergelim, romã e perilla tendem a melhorar o colesterol, os triglicerídeos e a glicemia, sem piorar a inflamação. Mas não há meta-análise, só 2 estudos mediram inflamação, e um dos “11” é o mesmo ensaio publicado duas vezes.",
+   "porque": "No post, o Menno disse que a fama de vilões dos óleos de sementes, muito forte entre os adeptos da dieta carnívora, não se sustenta: o ômega-6 é mais neutro do que inflamatório, o perigo real é a fritura por imersão (que forma gordura trans), e mesmo assim ele prefere o azeite extravirgem, por ter mais nutrientes e saciar mais. Para você, é a bioquímica dos lipídios aplicada (ácidos graxos, eicosanoides, estresse oxidativo, lipoproteínas, HbA1c) e um ótimo treino de leitura crítica, porque dá para achar sozinho os erros da revisão. Conversa direto com a revisão sobre gordura saturada do lote de 10/12.",
+   "post": "https://www.instagram.com/p/DhdNwTvIL5F/",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com síntese narrativa (cada estudo descrito separadamente, sem juntar os números numa estimativa única). Autores da Universidade de Marília e da FAMEMA (São Paulo, Brasil) e da Universidade de Lisboa."
+    ],
+    [
+     "Busca",
+     "PubMed, Scopus, Web of Science, Cochrane Library e Google Scholar, com palavras como “seed oils”, “dyslipidemia” e “type 2 diabetes”. ⚠ Não encontrei no texto a data em que a busca terminou nem a estratégia completa. ⚠ Só estudos em inglês (2 foram excluídos por idioma)."
+    ],
+    [
+     "Seleção",
+     "258 registros de bases e 78 de registros de ensaios → 75 triados → 19 lidos na íntegra → 11 incluídos. Triagem e extração feitas por dois revisores, com um terceiro para desempates."
+    ],
+    [
+     "Registro prévio",
+     "✗ O texto não cita registro (PROSPERO ou outro) nem protocolo publicado antes."
+    ],
+    [
+     "Risco de viés",
+     "⚠ O método diz que seguiu o manual Cochrane para ensaios (seleção, desempenho, detecção, perdas e relato), mas a Tabela 2 usa os 7 domínios de uma ferramenta feita para estudos <b>não randomizados</b> (confusão, seleção de participantes etc.). Os julgamentos estão em ícones que não consegui ler; pelo texto, nenhum estudo foi excluído por viés."
+    ],
+    [
+     "Síntese",
+     "✗ Sem meta-análise, sem tamanho de efeito combinado e sem avaliação da certeza da evidência (GRADE)."
+    ],
+    [
+     "Estudos incluídos",
+     "11 estudos (Irã 6, China 2, Paquistão, Canadá e Índia 1 cada), de 36 a 143 participantes, com 4 semanas a 3 meses de duração. Óleos testados: canola, gergelim (óleo ou semente inteira), mistura de farelo de arroz + linhaça + gergelim, linhaça, perilla e óleo de semente de romã em cápsulas (0,8 a 1 g/dia). ⚠ Girassol, soja e azeite refinado, que estão entre os óleos mais criticados ou mais consumidos, aparecem quase só como <b>comparação</b>."
+    ],
+    [
+     "Conferência dos dados",
+     "⚠ Asghari 2012 e Mirmiran 2010 são o mesmo ensaio: 51 pessoas com colesterol e triglicerídeos altos, 400 mg de óleo de romã 2 vezes ao dia por 4 semanas, mesmos autores e os mesmos triglicerídeos (3,45 → 2,75 mmol/L). A revisão os conta como dois estudos. ⚠ No texto, os estudos de Khajebishak e Asghari (óleo de romã) são chamados de estudos com óleo de perilla. ⚠ O estudo de Aslam aparece como randomizado na tabela e como aberto na discussão, e o de Akrami é descrito como sem marcadores oxidativos, embora a tabela traga o MDA."
+    ],
+    [
+     "Inflamação",
+     "⚠ Só 2 dos 11 estudos mediram marcadores inflamatórios: Wei (perilla, com e sem exercício) e Asghari (TNF-α sem mudança). Em Wei, a PCR ultrassensível caiu quase igual nos três grupos (3,43 → 2,76; 3,41 → 2,74; 3,38 → 2,77 mg/L)."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ Não consegui ler as declarações no texto. Pelo resumo da página da revista, os autores declaram não ter recebido financiamento nem ter conflitos de interesse, mas isso não foi conferido no original."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "11 (na verdade 10)",
+     "l": "estudos incluídos, com 778 participantes somados; dois deles são o mesmo ensaio de 51 pessoas publicado duas vezes"
+    },
+    {
+     "v": "2 de 11",
+     "l": "estudos que mediram inflamação: PCR-us, PAI-1 e TNF-α caíram parecido nos 3 grupos de Wei; o TNF-α não mudou com óleo de romã"
+    },
+    {
+     "v": "−0,20 × +0,04 mmol/L",
+     "l": "LDL no maior estudo (Jenkins, 141 pessoas com diabetes, 3 meses): dieta de baixa carga glicêmica com 31 g/dia de canola × dieta com pão integral"
+    },
+    {
+     "v": "0",
+     "l": "estimativas combinadas: a revisão não fez meta-análise nem avaliou a certeza da evidência"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Óleos de sementes (girassol, canola, soja, gergelim, linhaça e outros) são ricos em gorduras <b>poli-insaturadas</b> e, por isso, viraram alvo de duas críticas: o ômega-6 seria inflamatório e as duplas ligações oxidariam com facilidade. Ao mesmo tempo, trocar gordura saturada por poli-insaturada costuma baixar o LDL.",
+      "Diabetes tipo 2 e dislipidemia (colesterol ou triglicerídeos alterados) andam junto com inflamação crônica de baixo grau e estresse oxidativo. Os autores queriam saber, só nessas pessoas, o que os estudos clínicos mostram sobre o efeito dos óleos de sementes em quatro grupos de marcadores: lipídios do sangue, glicemia, inflamação e oxidação."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Buscaram em cinco bases de dados estudos em humanos, em inglês, que testassem um óleo de semente em pessoas com diabetes tipo 2 ou dislipidemia e medissem algum desses marcadores. Aceitavam ensaios randomizados, coortes e estudos de caso-controle; revisões e estudos em animais ficaram de fora.",
+      "Dois revisores triaram os títulos, leram os textos completos e extraíram os dados (desenho, número de pessoas, óleo, dose, duração e resultados); outros dois conferiram. O risco de viés foi julgado pelos mesmos revisores, com um terceiro para desempates.",
+      "Os resultados foram apresentados estudo por estudo, numa tabela e em texto corrido, agrupados por desfecho. Não houve meta-análise: nenhum número foi combinado entre os estudos."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "Entraram 11 estudos publicados de 2010 a 2023, a maioria do Irã. As doses iam de cápsulas de menos de 1 g por dia (óleo de romã) a 25–35 mL (ou g) por dia de óleo (linhaça, gergelim) e 40 g por dia de sementes de gergelim.",
+      "<b>Glicemia:</b> houve queda da glicose de jejum ou da HbA1c com canola enriquecida com gama-orizanol (só esse grupo, não a canola comum), com óleo de gergelim (Aslam; e Sankar, junto com o remédio glibenclamida), com óleo de romã (Khajebishak, que também viu mais expressão do gene do transportador GLUT-4) e no estudo de Jenkins (HbA1c −5,15 mmol/mol), em que a canola fazia parte de uma dieta de baixa carga glicêmica.",
+      "<b>Lipídios:</b> a maioria mostrou queda do colesterol total, do LDL ou dos triglicerídeos. No maior estudo (Jenkins), o LDL caiu 0,20 mmol/L na dieta com canola e subiu 0,04 mmol/L no controle. Com óleo de romã, os triglicerídeos caíram de 3,45 para 2,75 mmol/L e o HDL subiu um pouco, sem mudança no LDL. Em Akrami, linhaça e girassol baixaram os lipídios de forma parecida.",
+      "<b>Inflamação e oxidação:</b> só Wei e Asghari mediram inflamação. Em Wei, os três grupos (perilla, exercício e os dois juntos) tiveram queda parecida de PCR, PAI-1 e TNF-α; em Asghari, o TNF-α não mudou. Os marcadores de oxidação (TBARS e MDA, que medem lipídios oxidados, e as enzimas antioxidantes SOD, catalase e glutationa peroxidase) melhoraram com gergelim e, em parte, com linhaça."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Para os autores, óleos de canola, linhaça e gergelim podem ajudar no controle do diabetes e da dislipidemia, sobretudo nos lipídios e na glicemia, e o óleo de gergelim pareceu reduzir o estresse oxidativo. Eles reconhecem que os resultados nem sempre concordam.",
+      "Apontam problemas dos próprios estudos: tempos curtos, amostras pequenas, alguns estudos abertos (sem cegamento), doses muito diferentes (de miligramas a dezenas de gramas) e falta de análise da composição química dos óleos usados. Em vários estudos, o óleo veio junto com outra mudança (fibra, dieta de baixa carga glicêmica, exercício, remédio), o que impede separar o efeito do óleo.",
+      "Propõem estudos mais longos, com dose-resposta, populações mais variadas e marcadores mais completos, e citam a nutrigenômica como caminho futuro."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em pessoas com diabetes tipo 2 ou dislipidemia, os estudos curtos reunidos não mostram piora dos lipídios, da glicemia ou da inflamação com óleos de sementes, e vários mostram melhora. Mas a evidência é fraca: sem meta-análise, com poucos estudos por óleo, quase nada sobre inflamação, erros de extração e óleos que pouco têm a ver com o óleo de cozinha comum. O estudo não serve para afirmar que óleos de sementes fazem bem; serve, no máximo, para dizer que não há sinal de que façam mal nesses marcadores."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Sem registro prévio, sem data final da busca e só com estudos em inglês.",
+    "Sem meta-análise e sem avaliação da certeza: a conclusão é uma contagem de “quem melhorou”, e estudos pequenos com resultado positivo pesam o mesmo que estudos grandes.",
+    "Um mesmo ensaio (51 pessoas, óleo de romã) foi contado como dois estudos, e há trocas de nomes de óleos e descrições contraditórias entre a tabela e o texto.",
+    "Inflamação medida em só 2 estudos; num deles, a queda foi igual nos três grupos, então não dá para atribuí-la ao óleo.",
+    "Os óleos “de sementes” incluídos são muito diferentes entre si (perilla é rica em ômega-3, o de romã é rico em ácido punícico, cápsulas de 1 g não são óleo de cozinha), e os óleos ricos em ômega-6 que geram a polêmica aparecem quase só como comparação.",
+    "Muitos efeitos vieram junto com outra intervenção (dieta de baixa carga glicêmica, fibra, exercício, remédio) e são comparações dentro do grupo, não contra o controle.",
+    "Nada sobre desfechos clínicos (infarto, morte), nada sobre fritura e nada sobre pessoas saudáveis ou atletas."
+   ],
+   "aplicacao": [
+    "Para um aluno que pergunta se precisa cortar óleo de canola ou de girassol por medo de inflamação: os estudos clínicos não mostram piora dos marcadores, e o mais importante é a qualidade geral da dieta.",
+    "Fritura por imersão é outra história: o aquecimento repetido do óleo forma compostos oxidados e gordura trans; vale reduzir frituras, seja qual for o óleo.",
+    "O efeito de uma gordura depende do que ela substitui: trocar manteiga ou gordura saturada por óleo vegetal tende a baixar o LDL; adicionar óleo em cima da dieta só acrescenta calorias.",
+    "Para quem quer perder gordura, óleo é muito calórico (cerca de 9 kcal/g, perto de 120 kcal por colher de sopa) e sacia pouco: medir a quantidade costuma importar mais do que o tipo.",
+    "Ao ler um exame de um aluno com diabetes ou dislipidemia, não espere que trocar de óleo resolva HbA1c ou triglicerídeos: os estudos que mostraram melhora grande tinham dieta, exercício ou remédio junto."
+   ],
+   "glossario": [
+    [
+     "Óleo de semente",
+     "Óleo extraído de sementes (girassol, soja, canola, milho, gergelim, linhaça). Em geral é rico em gordura poli-insaturada, mas a composição muda muito de um para outro."
+    ],
+    [
+     "Ácido linoleico",
+     "Principal ômega-6 da dieta (18 carbonos, 2 duplas ligações). É essencial: o corpo não fabrica."
+    ],
+    [
+     "Ácido araquidônico",
+     "Ômega-6 de 20 carbonos, formado a partir do linoleico por enzimas dessaturases e elongases. Dele saem prostaglandinas e leucotrienos, mediadores da inflamação."
+    ],
+    [
+     "Ômega-3 (ALA, EPA, DHA)",
+     "Família de ácidos graxos poli-insaturados. Compete com o ômega-6 pelas mesmas enzimas e gera mediadores menos inflamatórios. O óleo de perilla e o de linhaça são ricos em ALA."
+    ],
+    [
+     "Revisão sistemática × meta-análise",
+     "A revisão sistemática busca e avalia todos os estudos de uma pergunta com método explícito; a meta-análise é o passo estatístico que combina os resultados num número único. Esta revisão não fez meta-análise."
+    ],
+    [
+     "HbA1c (hemoglobina glicada)",
+     "Parte da hemoglobina que se liga à glicose; reflete a glicemia média dos últimos 2 a 3 meses."
+    ],
+    [
+     "LDL, HDL e triglicerídeos",
+     "Lipoproteínas que transportam colesterol (LDL, da qual o excesso se deposita na parede das artérias; HDL, que devolve colesterol ao fígado) e as gorduras que circulam no sangue (triglicerídeos)."
+    ],
+    [
+     "PCR ultrassensível",
+     "Proteína C reativa medida com método sensível; marcador de inflamação de baixo grau, produzido pelo fígado."
+    ],
+    [
+     "TBARS e MDA",
+     "Medidas de produtos da oxidação de lipídios (o malondialdeído é o principal). Sobem quando há mais peroxidação lipídica."
+    ],
+    [
+     "SOD, catalase e glutationa peroxidase",
+     "Enzimas antioxidantes que desmontam o superóxido e o peróxido de hidrogênio."
+    ],
+    [
+     "Gama-orizanol",
+     "Mistura de compostos antioxidantes do farelo de arroz, usada para enriquecer o óleo de canola em um dos estudos."
+    ]
+   ],
+   "perguntas": [
+    "Se o ácido linoleico é precursor do araquidônico, por que comer mais linoleico não aumenta necessariamente a inflamação?",
+    "Por que contar duas publicações do mesmo ensaio como dois estudos é um problema, mesmo sem meta-análise?",
+    "Que estudo você desenharia para responder de verdade se o óleo de soja de cozinha piora a saúde de quem treina?"
+   ]
+  },
+  {
+   "id": "2026-12-27-menno-fnp-entre-series",
+   "area": "fisiologia",
+   "titulo": "Efeitos agudos do alongamento por facilitação neuromuscular proprioceptiva entre as séries no desempenho de repetições e no lactato sanguíneo de homens jovens treinados",
+   "original": "Acute Effects of Interset Proprioceptive Neuromuscular Facilitation Stretching on Repetition Performance and Blood Lactate Responses in Resistance-Trained Young Men",
+   "autores": "Şahbaz A, Pancar Z, Ilhan MT, Karaca B, Hadded Z, Diler K, Batrakoulis A",
+   "revista": "International Journal of Sports Physiology and Performance",
+   "ano": 2027,
+   "ref": "22(1):96–107 (fascículo de janeiro de 2027; publicado on-line em 05/10/2026)",
+   "doi": "10.1123/ijspp.2025-0684",
+   "pmid": "42838125",
+   "pmc": null,
+   "acesso": "Só o resumo. O artigo é pago, não está no PubMed Central e a página da revista não abriu. Tudo o que está aqui vem do resumo no PubMed; números de séries, carga e descanso que aparecem só no post do Menno estão marcados como tal.",
+   "tipo": "Ensaio cruzado randomizado (12 homens treinados, cada um fez as 4 formas de descanso entre as séries)",
+   "minutos": 7,
+   "nota": "Baixa (cruzado e randomizado, mas com 12 pessoas, sem registro prévio, sem cegamento possível e sem grupo de recuperação ativa sem alongamento; os próprios autores chamam o resultado de exploratório; avaliado só pelo resumo)",
+   "nivel": 1,
+   "umaLinha": "Em 12 homens treinados que fizeram crucifixo na máquina e puxada até a falha, gastar o descanso entre as séries com contrações concêntricas seguidas de alongamento passivo (contrai-relaxa) deu mais repetições e mais carga total do que ficar parado ou fazer contrações isométricas seguidas de alongamento (mantém-relaxa), com esforço percebido menor. É um estudo de uma sessão, pequeno e sem registro.",
+   "porque": "No post, o Menno usou o estudo para dizer que se mexer entre as séries rende mais do que ficar sentado, mas duvidou que o alongamento FNP seja o segredo: para ele, o que importa é aumentar o fluxo de sangue sem criar mais fadiga, e por isso os protocolos mais dinâmicos foram melhores. Para você, junta fisiologia do Biomorfofuncional I (bomba muscular, fluxo sanguíneo durante a contração isométrica, órgão tendinoso de Golgi) com leitura crítica de um estudo pequeno, e conversa com três artigos do app: o descanso entre as séries (23/12), os métodos de recuperação em atletas de endurance (24/12) e o papel do lactato na revisão da carga leve (18/12).",
+   "post": "https://www.instagram.com/p/DgAgTf0DLl8/",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio cruzado randomizado: cada participante fez as 4 sessões, em ordem sorteada, e serviu de controle para si mesmo. Autores de universidades da Turquia (Gaziantep, Aydın Adnan Menderes) e do Chipre (European University Cyprus)."
+    ],
+    [
+     "Participantes",
+     "12 homens treinados em musculação: 20,8 ± 1,0 anos, 1,79 ± 0,04 m, 73,5 ± 5,6 kg, IMC 23,0 ± 1,7 kg/m²."
+    ],
+    [
+     "Intervenção",
+     "4 formas de descanso entre as séries: repouso passivo; mantém-relaxa (contração isométrica do músculo treinado e depois alongamento passivo); contrai-relaxa (contração concêntrica e depois alongamento passivo); e o combinado, alternando os dois. Exercícios: crucifixo na máquina (voador) e puxada, com todas as séries até a falha muscular. ⚠ Segundo o post do Menno, eram 3 séries de cerca de 13RM com 2 minutos de descanso, contrações de 5 s e alongamentos de 10 s; o resumo não traz esses detalhes."
+    ],
+    [
+     "Desfechos",
+     "Repetições, carga total (carga × repetições), lactato no sangue em vários momentos e percepção subjetiva de esforço (PSE)."
+    ],
+    [
+     "Registro prévio",
+     "✗ Os autores dizem que o estudo não foi registrado antes."
+    ],
+    [
+     "Cegamento",
+     "Não é possível cegar a forma de descanso. ⚠ Pelo resumo, não dá para saber se quem contava as repetições sabia o protocolo do dia."
+    ],
+    [
+     "Cálculo amostral",
+     "⚠ Não aparece no resumo; os autores chamam a amostra de pequena."
+    ],
+    [
+     "Grupo de comparação",
+     "⚠ Não houve recuperação ativa sem alongamento (por exemplo, caminhar ou contrair sem alongar). Sem isso, não dá para saber se o ganho vem do alongamento FNP ou só do movimento."
+    ],
+    [
+     "Estatística",
+     "⚠ O resumo traz só valores de p (P < 0,05), sem médias, tamanhos de efeito ou intervalos de confiança, e o lactato foi diferente só “em momentos selecionados”."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ Não consegui ler as declarações (só o resumo estava acessível)."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "12",
+     "l": "homens treinados (20,8 anos em média), cada um testado nas 4 formas de descanso"
+    },
+    {
+     "v": "2 de 2",
+     "l": "exercícios (crucifixo e puxada) em que o contrai-relaxa deu mais repetições e mais carga total que o repouso passivo e que o mantém-relaxa"
+    },
+    {
+     "v": "1 de 2",
+     "l": "exercícios em que o protocolo combinado superou o repouso passivo (só no crucifixo)"
+    },
+    {
+     "v": "T3",
+     "l": "momento depois do exercício em que o lactato do contrai-relaxa e do combinado ficou mais baixo que o do repouso passivo"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "No treino com várias séries até a falha, a fadiga acumulada faz as repetições caírem de uma série para a outra. O descanso entre as séries costuma ser passivo (sentado, parado). A ideia testada é que fazer algo ativo nesse tempo poderia ajudar o músculo a se recuperar melhor.",
+      "O alongamento por <b>facilitação neuromuscular proprioceptiva</b> (FNP) combina uma contração do músculo com um alongamento passivo logo depois. Os autores queriam saber se diferentes formas de FNP no intervalo mudam as repetições, a carga total, o lactato no sangue e o esforço percebido, em comparação com o repouso passivo."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Doze homens treinados fizeram a mesma sessão em 4 dias, em ordem sorteada. Em cada dia, usaram uma forma de descanso: parado; <b>mantém-relaxa</b> (contração isométrica, sem movimento, do músculo que acabou de trabalhar, seguida de alongamento passivo); <b>contrai-relaxa</b> (contração concêntrica, com movimento, seguida de alongamento passivo); ou o <b>combinado</b>, alternando os dois.",
+      "Os exercícios foram o crucifixo na máquina (peitoral) e a puxada (dorsais), com todas as séries até a falha. Contaram as repetições, calcularam a carga total, colheram sangue para medir o lactato em vários momentos (até depois do exercício, o momento T3) e perguntaram o esforço percebido.",
+      "O resumo não informa o número de séries, a carga, a duração do intervalo nem a análise estatística em detalhe; pelo post do Menno, foram 3 séries de cerca de 13RM com 2 minutos de intervalo."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Repetições e carga total:</b> o contrai-relaxa rendeu mais repetições e mais carga total do que o repouso passivo e do que o mantém-relaxa, nos dois exercícios. O combinado superou o repouso passivo só no crucifixo.",
+      "<b>Lactato:</b> o combinado teve lactato mais baixo que o repouso passivo e que o mantém-relaxa em alguns momentos, e, depois do exercício (T3), o combinado e o contrai-relaxa tiveram lactato mais baixo que o repouso passivo.",
+      "<b>Esforço percebido:</b> foi maior no combinado e no mantém-relaxa; no contrai-relaxa, o esforço foi menor mesmo com mais repetições.",
+      "O resumo não traz os valores médios nem os tamanhos dessas diferenças."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Pelo resumo, os autores consideram o contrai-relaxa o protocolo com o melhor equilíbrio entre desempenho e fadiga (mais repetições com menos esforço percebido) e o combinado o mais favorável do ponto de vista metabólico (lactato mais baixo), embora mais cansativo na percepção.",
+      "Eles mesmos pedem cautela: o resultado é exploratório e serve para gerar hipóteses, porque a amostra é pequena e o estudo não foi registrado. Sugerem que treinadores escolham o protocolo pelo objetivo, em treinos de membros superiores com várias séries até a falha.",
+      "O Menno discorda da explicação: não há mecanismo estabelecido para o alongamento FNP melhorar a recuperação, e o estudo não comparou FNP com outra recuperação ativa. Para ele, o mais provável é que o movimento aumente o fluxo de sangue e ajude a remover metabólitos, e por isso os protocolos dinâmicos foram melhores que os isométricos."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Numa única sessão, em 12 homens treinados, descansar entre as séries com contrações concêntricas seguidas de alongamento passivo permitiu mais repetições do que ficar parado. Como não houve comparação com recuperação ativa sem alongamento, o estudo não mostra que o alongamento FNP seja necessário, e não diz nada sobre ganhos de força ou de massa ao longo de semanas."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só 12 homens jovens treinados, sem registro prévio; os autores chamam o resultado de exploratório.",
+    "Avaliado só pelo resumo: sem médias, tamanhos de efeito nem detalhes da carga, das séries e do intervalo.",
+    "Sem grupo de recuperação ativa sem alongamento: não separa o efeito do movimento do efeito do alongamento.",
+    "Não dá para cegar a condição, e repetições até a falha dependem de motivação; não se sabe se o avaliador era cego.",
+    "Mede uma sessão (efeito agudo): mais repetições num dia não garantem mais hipertrofia ou força ao longo de semanas.",
+    "Lactato no sangue é um marcador do metabolismo, não a causa da fadiga; lactato mais baixo não prova recuperação melhor.",
+    "Só dois exercícios de membros superiores em máquina; não vale direto para agachamento, terra ou exercícios de pernas."
+   ],
+   "aplicacao": [
+    "Entre as séries, em vez de ficar sentado no celular, o aluno pode se mexer de leve: andar, fazer alguns movimentos sem carga do mesmo músculo. É barato e não atrapalha.",
+    "Se quiser usar o contrai-relaxa, mantenha as contrações leves e curtas: o objetivo é ajudar o sangue a circular, não acrescentar outra série.",
+    "Evite contrações isométricas fortes no intervalo: no estudo, o mantém-relaxa aumentou o esforço percebido e não melhorou as repetições.",
+    "Em academia cheia, sair da máquina durante o intervalo também libera o aparelho para outra pessoa, como o Menno brincou no post.",
+    "Não venda o alongamento FNP entre as séries como método de hipertrofia: o estudo só mostra mais repetições numa sessão."
+   ],
+   "glossario": [
+    [
+     "FNP (facilitação neuromuscular proprioceptiva)",
+     "Técnicas que combinam contração e alongamento do músculo para ganhar amplitude de movimento. Nasceram na reabilitação neurológica."
+    ],
+    [
+     "Mantém-relaxa",
+     "Contração isométrica (sem movimento) do músculo que será alongado, seguida de relaxamento e alongamento passivo."
+    ],
+    [
+     "Contrai-relaxa",
+     "Contração com movimento (aqui, concêntrica) do músculo, seguida de relaxamento e alongamento passivo."
+    ],
+    [
+     "Órgão tendinoso de Golgi",
+     "Receptor na junção entre músculo e tendão que detecta tensão. A explicação clássica da FNP é que ele inibiria o próprio músculo depois da contração (inibição autogênica); hoje essa explicação é discutida."
+    ],
+    [
+     "Inibição recíproca",
+     "Quando um músculo contrai, a medula inibe o seu antagonista; por exemplo, contrair o bíceps relaxa o tríceps."
+    ],
+    [
+     "Bomba muscular",
+     "A contração e o relaxamento rítmicos dos músculos comprimem e soltam as veias; com as válvulas venosas, isso empurra o sangue de volta ao coração e melhora o fluxo no músculo."
+    ],
+    [
+     "Fluxo sanguíneo na contração isométrica",
+     "Na contração isométrica forte, a pressão dentro do músculo comprime os vasos e reduz o fluxo de sangue enquanto a contração dura."
+    ],
+    [
+     "Lactato sanguíneo",
+     "Produto da glicólise que sai do músculo para o sangue. Sobe em esforços intensos e é removido sobretudo por outros músculos, coração e fígado; não é a causa principal da fadiga."
+    ],
+    [
+     "Carga total (volume-carga)",
+     "Carga × repetições somadas de todas as séries de uma sessão."
+    ],
+    [
+     "Percepção subjetiva de esforço (PSE)",
+     "Nota que a pessoa dá ao esforço numa escala (por exemplo, de 0 a 10)."
+    ],
+    [
+     "Ensaio cruzado",
+     "Cada participante passa por todas as condições, em ordem sorteada, e serve de controle para si mesmo."
+    ]
+   ],
+   "perguntas": [
+    "Que grupo a mais você colocaria no estudo para saber se o alongamento importa ou se basta se mexer?",
+    "Por que uma contração isométrica forte no intervalo poderia atrapalhar a recuperação, pensando no fluxo de sangue?",
+    "Mais repetições numa sessão significam mais hipertrofia em 10 semanas? O que seria preciso medir?"
+   ]
+  },
+  {
+   "id": "2026-12-27-menno-musculacao-mortalidade",
+   "area": "fisiologia",
+   "titulo": "Treino de força ao longo da vida e mortalidade por todas as causas e por causas específicas: dose-resposta e associação conjunta com a atividade aeróbia",
+   "original": "Long-term resistance training with all-cause and cause-specific mortality: assessing dose-response and joint associations with aerobic physical activity",
+   "autores": "Zhang Y, Lee DH, Rezende LFM, Ma Y, Giovannucci E",
+   "revista": "British Journal of Sports Medicine",
+   "ano": 2026,
+   "ref": "60(12):874–883 (publicado on-line em 12/06/2026)",
+   "doi": "10.1136/bjsports-2025-110503",
+   "pmid": "42230125",
+   "pmc": "PMC13397323",
+   "acesso": "Texto completo grátis no PubMed Central. Li o texto, as Tabelas 1, 2 e 3 e as legendas das figuras. O material suplementar não foi lido, e as declarações de financiamento e de conflitos de interesse não vieram no texto do PubMed Central.",
+   "tipo": "Estudo de coorte prospectivo: análise conjunta de 3 coortes dos Estados Unidos (147.374 pessoas, até 30 anos de seguimento)",
+   "minutos": 13,
+   "nota": "Moderada para uma associação (muito grande, com medidas repetidas do treino ao longo de décadas, defasagem de 2 anos, confundidores escolhidos com diagrama causal e causa da morte definida às cegas; mas é observacional, o treino é autorrelatado e sem intensidade, e os participantes são profissionais de saúde quase todos brancos)",
+   "nivel": 2,
+   "umaLinha": "Em 147 mil profissionais de saúde acompanhados por até 30 anos, quem fazia 90 a 119 minutos de musculação por semana teve risco de morte 13% menor do que quem não fazia, já descontando o aeróbio; acima de 120 minutos não houve ganho extra. O menor risco apareceu com bastante aeróbio e musculação juntos (−45%), mas, com 45 MET-h ou mais de aeróbio por semana, a musculação não acrescentou nada. É associação, não prova de causa.",
+   "porque": "No post, o Menno destacou que o benefício máximo apareceu com bastante exercício (aeróbio até cerca de 45 MET-h por semana, mais até 2 horas de musculação, perto de uma hora por dia), mas lembrou que a maior parte das pesquisas mostra retornos decrescentes depois de umas 5 horas por semana e que a saúde cardiometabólica também melhora por outros caminhos: ficar magro, se mexer no dia a dia, comer e dormir bem e fazer treinos de corpo inteiro com superséries. Para você, é epidemiologia aplicada ao exercício (razão de riscos, confusão, causalidade reversa, MET-hora) e conversa com os estudos de massa muscular e mortalidade (07/12), de massa livre de gordura e mortalidade e do horário do café (13/12).",
+   "post": "https://www.instagram.com/p/Df4yCWBFzhV/",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Coorte prospectiva: análise conjunta do Health Professionals Follow-up Study (homens, 1992–2022), do Nurses' Health Study (enfermeiras, 2002–2021) e do Nurses' Health Study II (enfermeiras mais jovens, 2003–2021). Escola de Saúde Pública de Harvard, com um autor da UNIFESP."
+    ],
+    [
+     "Participantes",
+     "147.374 pessoas (31.540 homens e 115.834 mulheres), sem câncer, doença do coração ou AVC no início; idade mediana de 54 anos; 96–97% brancos. 35.798 mortes no seguimento."
+    ],
+    [
+     "Exposição",
+     "Tempo semanal de musculação (“aparelhos/treino de força”) e de aeróbio, perguntado por questionário a cada 2 a 4 anos, em 10 faixas. Usaram a <b>média acumulada</b> de todas as respostas até cada momento, para representar o hábito de longo prazo. ✓ No estudo dos homens, o questionário de musculação concordou bem com um diário de 1 semana (r = 0,79). ⚠ Nas enfermeiras, não houve validação própria."
+    ],
+    [
+     "Desfecho",
+     "✓ Morte confirmada por familiares, autópsia e pelo registro nacional de óbitos (mais de 98% das mortes identificadas). Causa definida por médicos do estudo que não sabiam os hábitos de exercício de cada pessoa."
+    ],
+    [
+     "Confusão",
+     "✓ Fatores escolhidos com base na literatura e em diagrama causal (DAG): idade, ano, coorte, raça, história familiar, tabagismo, álcool, calorias, qualidade da dieta (AHEI), hormônios na menopausa e, num modelo à parte, o aeróbio e o IMC. ⚠ Quem fazia mais musculação era mais jovem, mais magro, fumava menos, comia melhor e fazia o dobro de aeróbio: sobra risco de confusão residual."
+    ],
+    [
+     "Causalidade reversa",
+     "✓ Excluíram quem já tinha câncer ou doença cardiovascular e deixaram 2 anos entre a medida do treino e o período de risco; análises com 4, 8 e 12 anos de defasagem deram resultados parecidos."
+    ],
+    [
+     "Estatística",
+     "✓ Modelos de Cox com razão de riscos (HR) e IC 95%, curvas de dose-resposta (splines), análise conjunta com 20 combinações de aeróbio × musculação e teste de interação aditiva (RERI). Sem heterogeneidade entre as 3 coortes."
+    ],
+    [
+     "O que não mediu",
+     "⚠ Intensidade, carga, séries, repetições e intervalo não foram perguntados; calistenia e pilates não entraram."
+    ],
+    [
+     "Registro prévio",
+     "⚠ O texto não cita protocolo de análise registrado antes (comum em coortes antigas, mas é uma limitação)."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ As declarações não vieram no texto do PubMed Central que li."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "HR 0,87 (0,81–0,95)",
+     "l": "morte por qualquer causa com 90–119 min/semana de musculação × nenhuma, ajustando pelo aeróbio (−13%); com 120 min ou mais: 0,92 (0,86–0,98)"
+    },
+    {
+     "v": "HR 0,81 e 0,73",
+     "l": "morte cardiovascular (0,67–0,97) e por doença neurológica (0,58–0,92) com 90–119 min/semana"
+    },
+    {
+     "v": "HR 0,55 (0,50–0,60)",
+     "l": "30 a < 45 MET-h de aeróbio + 60–119 min de musculação por semana × pouco aeróbio e nenhuma musculação"
+    },
+    {
+     "v": "35.798",
+     "l": "mortes em 147.374 pessoas acompanhadas por até 30 anos"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Os benefícios do exercício aeróbio sobre o risco de morte já são bem conhecidos. Para a musculação, as diretrizes pedem 2 ou mais dias por semana, mas os estudos usavam quase sempre uma única pergunta no início (“faz ou não faz”, “menos ou mais de 2 vezes”) e não diziam quanto tempo de treino é o ideal.",
+      "Os autores queriam saber três coisas: se a musculação feita ao longo de muitos anos se associa a menor mortalidade (geral, cardiovascular, por câncer, respiratória e neurológica), qual é a forma da curva dose-resposta e como a musculação e o aeróbio se combinam."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Usaram três grandes coortes de profissionais de saúde dos Estados Unidos, que respondem questionários a cada 2 anos há décadas. A partir de 1990 (homens) e 2000–2001 (enfermeiras), as perguntas incluíram o tempo semanal de musculação e de vários aeróbios (caminhada, corrida, bicicleta, natação etc.). Cada aeróbio recebeu um valor de MET, e somaram as <b>MET-horas</b> por semana.",
+      "Para representar o hábito, usaram a média de todas as respostas dadas até cada momento (média acumulada), em vez de uma resposta só. Para diminuir a causalidade reversa (a doença fazer a pessoa parar de treinar), excluíram quem já tinha câncer ou doença cardiovascular e só contaram mortes a partir de 2 anos depois de cada medida.",
+      "A musculação foi dividida em 6 faixas (0, 1–29, 30–59, 60–89, 90–119 e 120 ou mais minutos por semana) e comparada com o grupo que não fazia. Os modelos de Cox foram ajustados por idade, tabagismo, álcool, dieta e outros fatores, depois pelo aeróbio e, por fim, pelo IMC. Na análise conjunta, cruzaram 5 faixas de aeróbio com 4 de musculação, usando como referência quem fazia menos de 7,5 MET-h de aeróbio e nada de musculação."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>Quem treinava:</b> 46% fizeram alguma musculação no seguimento. Quem fazia mais era mais jovem, mais magro, fumava menos, comia melhor e fazia mais aeróbio (44 × 18 MET-h por semana entre o grupo de 120 minutos ou mais e o de nenhuma musculação). A correlação entre musculação e aeróbio foi de 0,36.",
+      "<b>Morte por qualquer causa:</b> o risco caiu à medida que a musculação aumentava até 90–119 minutos por semana (HR 0,87; IC 95% 0,81–0,95, já ajustado pelo aeróbio) e não caiu mais com 120 minutos ou mais (0,92; 0,86–0,98). Antes do ajuste pelo aeróbio, o HR dessa faixa era 0,76; o ajuste pelo IMC quase não mudou nada (0,88).",
+      "<b>Causas específicas:</b> com 90–119 minutos, a morte cardiovascular foi 19% menor (0,81; 0,67–0,97) e a por doença neurológica, quase toda demência, 27% menor (0,73; 0,58–0,92). Para câncer, só as doses baixas se associaram a menos risco (1–29 min: 0,91; 30–59 min: 0,88), e as altas não.",
+      "<b>Musculação e aeróbio juntos:</b> só musculação, sem aeróbio suficiente, teve redução pequena (1–59 min: 0,93). Só aeróbio, a partir de 7,5 MET-h, teve redução bem maior (0,74 a 0,57). O menor risco foi com os dois em nível alto (por exemplo, 0,55 com 30 a < 45 MET-h de aeróbio e 60–119 min de musculação) ou com 45 MET-h ou mais de aeróbio, com ou sem musculação (0,53 a 0,58). A interação aditiva não foi significativa (RERI 0,07; IC −0,37 a 0,52)."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Os resultados batem com meta-análises anteriores, que viram cerca de 15% menos mortalidade em quem faz alguma musculação e uma curva em J, com o maior benefício perto de 40 a 60 minutos por semana. Aqui, o platô ficou perto de 120 minutos.",
+      "Para o câncer, levantam a hipótese de que doses altas de treino aumentem o IGF-1, ligado a alguns cânceres, mas reconhecem que é especulação. Para a doença neurológica, alertam para a causalidade reversa: a demência começa décadas antes do diagnóstico e reduz a atividade física antes; mesmo com 8 a 12 anos de defasagem, isso não some de vez, e a demência é mal registrada nos atestados de óbito.",
+      "Concluem que tanto o aeróbio quanto a musculação sozinhos se associam a menos mortalidade, com efeito maior do aeróbio, e que somar musculação reduz o risco em todos os níveis de aeróbio até cerca de 45 MET-h por semana.",
+      "Como limitações, citam o autorrelato, a falta de intensidade e de estrutura do treino, a falta de validação do questionário nas enfermeiras e uma população de profissionais de saúde, quase toda branca e de meia-idade ou mais velha."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em adultos de meia-idade e idosos, fazer musculação com regularidade por muitos anos, em torno de 1 a 2 horas por semana, se associou a menor mortalidade geral, cardiovascular e neurológica, com platô perto de 2 horas. O menor risco apareceu com bastante aeróbio e musculação juntos. Por ser observacional, o estudo não prova que a musculação causa a redução: quem treina também vive de forma mais saudável em vários outros aspectos."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Observacional: mesmo com muitos ajustes, quem treina difere em muitas coisas (idade, peso, dieta, tabagismo, renda, cuidado com a saúde) e sobra confusão residual.",
+    "Treino autorrelatado, em faixas de tempo e sem intensidade, carga, séries ou intervalos: não diz que tipo de musculação.",
+    "Questionário de musculação validado só nos homens (r = 0,79); nas enfermeiras, a validade foi suposta.",
+    "População de profissionais de saúde, 96–97% brancos e de meia-idade ou mais velhos: não vale direto para jovens, atletas ou outras populações brasileiras.",
+    "Poucas mortes nas faixas altas de musculação sem aeróbio (por exemplo, 58 mortes no grupo de pouco aeróbio e 120 minutos ou mais), o que deixa os intervalos largos.",
+    "Causas específicas e tipos de câncer têm poucos casos e muitas comparações: parte dos achados pode ser acaso.",
+    "Morte neurológica sujeita a causalidade reversa (a demência reduz a atividade anos antes) e a erro de registro."
+   ],
+   "aplicacao": [
+    "Uma meta realista para saúde de longo prazo: 1 a 2 horas de musculação por semana (por exemplo, 2 ou 3 sessões de 40 minutos) junto com aeróbio regular.",
+    "O aeróbio teve associação mais forte do que a musculação sozinha: para um aluno que só faz musculação, vale incluir caminhada rápida, bicicleta ou corrida.",
+    "MET-hora ajuda a prescrever: caminhada rápida (cerca de 4 MET) por 30 minutos, 5 vezes por semana, dá 4 × 2,5 h = 10 MET-h por semana.",
+    "Mais de 2 horas de musculação por semana pode valer para hipertrofia ou desempenho, mas não apareceu como ganho extra de longevidade neste estudo.",
+    "Para quem tem pouco tempo, treinos de corpo inteiro com superséries e pouco descanso juntam estímulo de força e algum estímulo cardiovascular, como o Menno sugeriu.",
+    "Ao explicar a um aluno, troque “a musculação reduz a morte em 13%” por “quem faz musculação regularmente teve 13% menos risco, comparado a quem não faz, com outros fatores parecidos”."
+   ],
+   "glossario": [
+    [
+     "Coorte prospectiva",
+     "Estudo que acompanha um grupo ao longo do tempo, medindo os hábitos antes de os desfechos acontecerem."
+    ],
+    [
+     "Razão de riscos (HR)",
+     "Quanto a taxa de um evento num grupo equivale à do grupo de referência a cada momento. HR 0,87 = taxa 13% menor; HR 1,20 = 20% maior."
+    ],
+    [
+     "Intervalo de confiança de 95%",
+     "Faixa de valores compatíveis com os dados. Se o intervalo do HR não inclui 1, a associação é estatisticamente significativa."
+    ],
+    [
+     "MET e MET-hora",
+     "MET é o gasto da atividade em múltiplos do repouso (1 MET ≈ 3,5 mL de O₂ por kg por minuto). MET-hora = MET × horas; 7,5 MET-h por semana equivalem a 150 minutos de atividade de 3 MET."
+    ],
+    [
+     "Confusão (confundimento)",
+     "Quando um terceiro fator ligado à exposição e ao desfecho cria ou distorce uma associação. Exemplo: quem faz musculação também faz mais aeróbio."
+    ],
+    [
+     "Confusão residual",
+     "A parte da confusão que sobra depois dos ajustes, por fatores não medidos ou medidos com erro."
+    ],
+    [
+     "Causalidade reversa",
+     "Quando o desfecho (ou a doença que leva a ele) causa a mudança na exposição, e não o contrário."
+    ],
+    [
+     "Média acumulada",
+     "Média de todas as medidas de uma pessoa até aquele momento; representa melhor o hábito do que uma medida só."
+    ],
+    [
+     "Defasagem (lag)",
+     "Intervalo deixado entre a medida da exposição e o início da contagem dos desfechos, para reduzir a causalidade reversa."
+    ],
+    [
+     "Curva em J e platô",
+     "Formas de dose-resposta: o risco cai até certo ponto e depois volta a subir (J) ou fica estável (platô)."
+    ],
+    [
+     "RERI",
+     "Medida de interação aditiva: diz se o risco de ter duas exposições ruins juntas é maior do que a soma dos riscos de cada uma."
+    ]
+   ],
+   "perguntas": [
+    "Por que o HR da musculação ficou mais perto de 1 quando os autores ajustaram pelo aeróbio?",
+    "Como a causalidade reversa poderia explicar parte da associação com a morte por demência?",
+    "Como você montaria uma semana de 4 horas de exercício para um aluno de 50 anos usando estes resultados?"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Cadeia bioquímica · Ômega-6, eicosanoides e inflamação",
+   "banca": "Medicina · Bioquímica (Lehninger) aplicada à nutrição",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-27-menno-oleos-sementes"
+   ],
+   "enunciado": "Um influenciador afirma: “óleo de semente é rico em ácido linoleico (ômega-6, 18:2); o linoleico vira ácido araquidônico (20:4), que gera prostaglandinas e leucotrienos inflamatórios; logo, quanto mais óleo de semente, mais inflamação”.\nConsidere os dados:\n• Em humanos, a conversão de linoleico em araquidônico é muito regulada (dessaturases Δ6 e Δ5); estudos de intervenção mostram que aumentar bastante o linoleico da dieta quase não muda o araquidônico dos fosfolipídios do plasma.\n• O ômega-3 (ALA, EPA) compete pelas mesmas enzimas e gera mediadores menos inflamatórios. O óleo de perilla é rico em ALA.\n• Na revisão de Fornari Laurindo e colaboradores, só 2 dos 11 estudos mediram inflamação. Em Wei (perilla), a PCR ultrassensível foi de 3,43 → 2,76 mg/L com perilla + exercício, 3,41 → 2,74 só com exercício e 3,38 → 2,77 só com perilla. Em Asghari (óleo de romã), o TNF-α foi de 14,73 → 13,28 pg/mL, sem diferença significativa.\nQual conclusão é a mais bem apoiada?",
+   "alternativas": [
+    "A cadeia do influenciador falha no segundo elo, porque mais linoleico não significa mais araquidônico; e a revisão tem pouca evidência direta: Wei testou um óleo rico em ômega-3 e teve quedas iguais nos 3 grupos, e Asghari mediu um só marcador.",
+    "A cadeia está certa em todos os elos, pois o linoleico é precursor obrigatório do araquidônico; os estudos da revisão só não mostraram inflamação porque as doses eram pequenas e o efeito pró-inflamatório precisa de anos para aparecer.",
+    "A revisão prova que óleos de sementes são anti-inflamatórios: em Wei, a PCR ultrassensível caiu cerca de 20% com perilla, e essa queda só pode ter vindo do óleo, já que o grupo de exercício também usava a mesma dieta.",
+    "A ausência de diferença no TNF-α em Asghari demonstra que o óleo de romã tem efeito igual ao do placebo na inflamação, o que confirma, com segurança, que os óleos ricos em ômega-6 são neutros para o sistema imune.",
+    "A cadeia falha no terceiro elo, porque o araquidônico não gera eicosanoides em humanos; por isso qualquer óleo poli-insaturado, inclusive o de soja usado em fritura repetida, pode ser considerado seguro e anti-inflamatório."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Cadeia proposta: mais linoleico → mais araquidônico → mais eicosanoides inflamatórios → mais inflamação. Os dados dados no enunciado quebram o segundo elo (a conversão é regulada e o araquidônico do plasma quase não muda). Na revisão, a evidência direta é mínima: Wei testou perilla, que é rica em ômega-3 e nem testa a hipótese do ômega-6, e a PCR caiu praticamente igual nos três grupos (−0,67, −0,67 e −0,61 mg/L), então a queda não pode ser atribuída ao óleo; Asghari mediu só o TNF-α, que não mudou. “Neutro” é compatível com isso, mas não está demonstrado. B ignora o dado sobre a conversão regulada e inventa uma explicação sem dados. C atribui ao óleo uma queda que também aconteceu no grupo só de exercício. D comete o erro “sem diferença significativa = provado que é igual” (51 pessoas, 4 semanas, um marcador) e ainda generaliza de óleo de romã, rico em ácido punícico, para todos os óleos ricos em ômega-6. E erra a bioquímica (o araquidônico é substrato das cicloxigenases e lipoxigenases) e ignora que a fritura repetida forma compostos oxidados e gordura trans, ponto que o próprio Menno ressalvou.",
+   "releia": "Óleos de sementes: “Ficha” (inflamação e conferência dos dados), “O que encontraram” e glossário (ácido linoleico, araquidônico, ômega-3)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Afirmativas I–IV · Crítica de revisão sistemática",
+   "banca": "Biomedicina · Leitura crítica de evidência clínica",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-27-menno-oleos-sementes"
+   ],
+   "enunciado": "Você revisa a revisão sistemática de Fornari Laurindo e colaboradores sobre óleos de sementes em pessoas com diabetes tipo 2 ou dislipidemia. Dados para conferir:\n• Mirmiran 2010: 51 pessoas com colesterol e triglicerídeos altos, 400 mg de óleo de romã 2 vezes ao dia por 4 semanas; triglicerídeos de 3,45 → 2,75 mmol/L no grupo do óleo.\n• Asghari 2012: 51 pessoas com colesterol e triglicerídeos altos, 400 mg de óleo de romã 2 vezes ao dia por 4 semanas, com Mirmiran e Asghari entre os autores dos dois artigos; a revisão lista para ele os mesmos triglicerídeos (3,45 → 2,75 mmol/L).\n• A revisão não fez meta-análise nem avaliou a certeza da evidência; usou na tabela de viés domínios de uma ferramenta para estudos não randomizados.\n• Óleos testados: canola, gergelim (óleo e sementes inteiras, 40 g/dia), linhaça, perilla, mistura de farelo de arroz + linhaça + gergelim e cápsulas de óleo de romã (0,8–1 g/dia). Girassol e soja aparecem como comparação.\n• Em Aslam (aberto), a glicemia foi de 185 → 218 mg/dL no grupo que usou óleo de soja e de 189 → 138 mg/dL no grupo de óleo de gergelim.\nAfirmativas:\nI. Mirmiran 2010 e Asghari 2012 parecem ser o mesmo ensaio; contá-los como dois estudos infla a impressão de consistência da evidência.\nII. Como nenhum estudo foi excluído por viés, a conclusão de que os óleos de sementes melhoram os lipídios tem alta certeza.\nIII. Os óleos mais criticados por serem ricos em ômega-6 quase não foram testados como intervenção, e parte das intervenções nem é óleo de cozinha; a revisão responde mal à pergunta “o óleo de cozinha faz mal?”.\nIV. Em Aslam, a piora da glicemia com óleo de soja mostra que os óleos de sementes ricos em ômega-6 pioram o diabetes.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e IV, apenas.",
+    "III e IV, apenas.",
+    "I, II e III, apenas."
+   ],
+   "correta": 1,
+   "resposta": "B está correta (I e III). I: mesmo número de pessoas, mesma dose, mesma duração, autores em comum e os mesmos triglicerídeos indicam duas publicações do mesmo ensaio (uma sobre lipídios, outra sobre TNF-α); contar como dois faz um resultado parecer repetido quando não foi. III: girassol e soja aparecem quase só como comparação; cápsulas de 1 g de óleo de romã e 40 g de sementes inteiras de gergelim não representam o óleo usado na cozinha; perilla é rica em ômega-3. Logo, a revisão diz pouco sobre a polêmica do ômega-6. II está errada: não excluir estudos por viés não é o mesmo que ter certeza alta; sem meta-análise, sem GRADE, com estudos pequenos, curtos, alguns abertos e com cointervenções (dieta, exercício, remédio), a certeza é baixa. Além disso, a ferramenta usada na tabela não é a adequada para ensaios randomizados. IV está errada: o óleo de soja é ele mesmo um óleo de semente; a piora é uma mudança dentro do grupo, num estudo aberto de 46 pessoas, e uma subida de 33 mg/dL em 90 dias com um simples óleo é pouco plausível e não foi replicada. Não se tira dela uma conclusão sobre toda a classe.",
+   "releia": "Óleos de sementes: “Ficha” (risco de viés, estudos incluídos, conferência dos dados) e “Limitações”."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Cálculo e interpretação · Substituição de gorduras e LDL",
+   "banca": "Nutrição · Nutrição baseada em evidência (lipídios)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-27-menno-oleos-sementes",
+    "2026-12-10-menno-gordura-saturada"
+   ],
+   "enunciado": "No maior estudo da revisão sobre óleos de sementes (Jenkins, 141 adultos com diabetes tipo 2, 3 meses), o grupo teste seguiu uma dieta de baixa carga glicêmica que incluía 31 g/dia de óleo de canola (dentro de pães enriquecidos); o grupo controle seguiu uma dieta com pão integral. Mudança do LDL: teste −0,20 mmol/L; controle +0,04 mmol/L.\nNa revisão sobre gordura saturada do app, a maior meta-análise de coortes mostrou que trocar 5% das calorias de gordura saturada por poli-insaturada se associou a risco de morte 15% menor (RR 0,85; IC 95% 0,75–0,97).\nUse: 1 mmol/L de colesterol ≈ 38,7 mg/dL.\nQual alternativa traz o cálculo e a interpretação corretos?",
+   "alternativas": [
+    "A diferença entre os grupos foi de −0,24 mmol/L, cerca de −9 mg/dL; mas a dieta teste mudou ao mesmo tempo a carga glicêmica e o tipo de gordura, e o efeito de um óleo depende do nutriente que ele substitui, então não dá para atribuir tudo à canola.",
+    "A diferença entre os grupos foi de −0,16 mmol/L, cerca de −6 mg/dL, obtida somando as duas mudanças; como o grupo teste recebeu óleo de canola, essa queda do LDL pode ser atribuída inteiramente ao ômega-6 do óleo.",
+    "A diferença entre os grupos foi de −0,24 mmol/L, cerca de −9 mg/dL; isso, somado ao RR 0,85 das coortes, prova que acrescentar 31 g/dia de óleo de canola à dieta reduz a mortalidade em 15% em quem tem diabetes.",
+    "A diferença foi de −0,20 mmol/L, cerca de −8 mg/dL, porque só a mudança do grupo teste deve entrar no cálculo; o controle com pão integral não serve de comparação, já que também é uma dieta considerada saudável.",
+    "A diferença entre os grupos foi de −0,24 mmol/L, cerca de −0,6 mg/dL; uma mudança tão pequena mostra que a troca de gorduras não tem efeito sobre o LDL e que a recomendação de trocar saturada por poli-insaturada é infundada."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Diferença entre grupos = −0,20 − (+0,04) = −0,24 mmol/L; × 38,7 ≈ −9,3 mg/dL. Interpretação: é uma comparação de dieta contra dieta; o grupo teste teve ao mesmo tempo menos carga glicêmica, menos pão e mais canola, então a queda não pode ser atribuída só ao óleo. A revisão da gordura saturada mostra a mesma lógica: o benefício aparece quando a poli-insaturada substitui a saturada. Acrescentar óleo sem substituir nada só soma calorias (cerca de 9 kcal/g; 31 g ≈ 280 kcal). B erra a conta (somar −0,20 e +0,04 ignora o sentido da mudança do controle) e atribui ao ômega-6 um efeito de uma dieta inteira; a canola, aliás, é rica em gordura monoinsaturada. C transforma uma associação de coortes sobre substituição numa prova causal sobre acrescentar óleo, e mistura desfechos diferentes (LDL × morte). D ignora o grupo controle, que é justamente o que permite separar o efeito da dieta do efeito do tempo e da atenção do estudo. E erra a conversão (multiplicou por 2,5 em vez de 38,7) e conclui o oposto do que os dados mostram.",
+   "releia": "Óleos de sementes: “O que encontraram” (lipídios) e “Aplicação”. Gordura saturada: “Números” e “O que encontraram”."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Caso clínico-funcional · Recuperação ativa entre as séries",
+   "banca": "Fisioterapia · Cinesiologia clínica e fisiologia do músculo",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-27-menno-fnp-entre-series"
+   ],
+   "enunciado": "Num estudo cruzado, 12 homens treinados fizeram crucifixo na máquina e puxada até a falha, com 4 formas de descanso entre as séries:\n• Repouso passivo.\n• Mantém-relaxa (HR): contração isométrica do músculo trabalhado e depois alongamento passivo.\n• Contrai-relaxa (CR): contração concêntrica, com movimento, e depois alongamento passivo.\n• Combinado: alternando HR e CR.\nResultados: o CR deu mais repetições e mais carga total que o repouso passivo e que o HR nos dois exercícios, com esforço percebido menor; depois do exercício, o lactato do CR e do combinado ficou mais baixo que o do repouso passivo. O estudo não teve um grupo de recuperação ativa sem alongamento.\nLembre: na contração isométrica forte, a pressão dentro do músculo comprime os vasos e reduz o fluxo; contrações e relaxamentos rítmicos funcionam como bomba muscular.\nUma fisioterapeuta quer usar o intervalo de 2 minutos no treino de um paciente em fase final de reabilitação de ombro. Qual conduta e justificativa são mais coerentes com o estudo?",
+   "alternativas": [
+    "Preferir movimentos leves e dinâmicos no intervalo, como o CR, porque alternar contração e relaxamento favorece o fluxo de sangue sem acrescentar muita fadiga; sem dizer ao paciente que o alongamento em si foi provado como a causa.",
+    "Preferir o HR no intervalo, porque a contração isométrica ativa o órgão tendinoso de Golgi, cuja inibição autogênica aumenta a força do músculo na série seguinte e explica as repetições extras.",
+    "Preferir o combinado no intervalo, porque o esforço percebido mais alto indica estímulo maior, e estímulo maior entre as séries é o que garante mais hipertrofia ao longo das semanas de reabilitação.",
+    "Manter o repouso passivo no intervalo, porque o lactato acumulado é a causa da fadiga; qualquer contração no intervalo produz mais lactato e, por isso, tende a diminuir as repetições da série seguinte.",
+    "Preferir alongamento estático longo no intervalo, porque o estudo mostrou que o alongamento passivo isolado foi o componente responsável pelas repetições extras nas duas formas de FNP testadas."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. O protocolo dinâmico (CR) foi o melhor em repetições e esforço percebido, e o HR, com contração isométrica, não ajudou. A explicação mais coerente com a fisiologia (e a do Menno) é o fluxo: contração e relaxamento rítmicos ajudam a bomba muscular e a perfusão, enquanto a isométrica forte comprime os vasos. Como não houve grupo de recuperação ativa sem alongamento, não dá para afirmar que o alongamento é o ingrediente ativo; e o estudo foi em jovens treinados, numa sessão, então a fisioterapeuta deve aplicar com cautela. B inverte o efeito: a inibição autogênica, se existir, diminuiria a ativação do músculo, não aumentaria a força; e o HR foi pior que o CR. C confunde esforço percebido com estímulo e extrapola uma sessão para hipertrofia. D usa a ideia ultrapassada do lactato como causa da fadiga e contradiz o resultado (o CR teve mais repetições e lactato mais baixo). E atribui o resultado a um componente que o estudo não isolou e propõe algo que não foi testado; o alongamento estático longo entre séries, aliás, tende a reduzir a força.",
+   "releia": "FNP entre as séries: “Como fizeram”, “O que encontraram”, “Ficha” (grupo de comparação) e glossário (bomba muscular, fluxo na contração isométrica)."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Crítica de estudo · Efeito agudo × adaptação crônica",
+   "banca": "EF referência · Metodologia científica e fisiologia do exercício",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-27-menno-fnp-entre-series",
+    "2026-12-23-menno-descanso-entre-series",
+    "2026-12-24-menno-metodos-recuperacao-endurance",
+    "2026-12-18-menno-mecanismos-carga-leve"
+   ],
+   "enunciado": "Um perfil de treino publica: “Ciência comprova: alongamento FNP entre as séries dá mais hipertrofia, porque tira o lactato do músculo e aumenta o volume”. A fonte é o estudo de Şahbaz e colaboradores (12 homens, uma sessão, sem registro, resultado chamado de exploratório pelos autores).\nOutros artigos do app:\n• Descanso entre as séries: em 21 ensaios, descansar mais deu vantagem incerta no 1RM (g 0,12 e 0,23, intervalos cruzando o zero).\n• Métodos de recuperação em atletas de endurance: em 16 ensaios, nenhum método físico, incluindo a recuperação ativa, superou o repouso passivo entre sessões.\n• Mecanismos da carga leve: lactato e metabólitos parecem pouco importantes para a hipertrofia; o mais provável é a fadiga levar ao recrutamento de fibras de limiar alto, que recebem tensão.\nQual é a avaliação mais adequada da frase do perfil?",
+   "alternativas": [
+    "A frase extrapola: o estudo mediu repetições numa sessão, não hipertrofia; lactato mais baixo não é o alvo da hipertrofia; e os outros artigos tratam de contextos diferentes (descanso longo, recuperação entre sessões), sem confirmar nem negar o efeito crônico.",
+    "A frase está correta, porque mais repetições numa sessão sempre significam mais volume semanal, e a revisão do descanso entre as séries já mostrou que mais volume por sessão é o que garante mais hipertrofia e força.",
+    "A frase está errada, porque a meta-análise de endurance provou que a recuperação ativa não funciona; logo, o resultado de Şahbaz deve ser um falso positivo e o contrai-relaxa não aumenta as repetições.",
+    "A frase está correta, porque o estudo é cruzado e randomizado, desenho que elimina todos os vieses; com 12 pessoas servindo de controle para si mesmas, o resultado equivale ao de um ensaio grande e registrado.",
+    "A frase está correta quanto ao mecanismo, porque a revisão da carga leve mostrou que o lactato é o principal sinal da hipertrofia; reduzir o lactato no intervalo deixa o músculo pronto para acumular mais lactato na série seguinte."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. O estudo de Şahbaz é agudo (uma sessão), pequeno, sem registro e mede repetições e lactato, não hipertrofia. A revisão dos mecanismos da carga leve diz que o lactato parece pouco importante para a hipertrofia, então baixar o lactato não é, por si, um ganho. A revisão do descanso entre as séries mostra que nem mesmo dobrar o descanso, que aumenta as repetições, deu vantagem clara no 1RM ao longo de semanas. A de endurance trata de recuperação entre sessões, outro contexto; não serve para negar o resultado entre séries. B supõe que mais repetições numa sessão viram, automaticamente, mais hipertrofia, o que a própria revisão do descanso não mostrou. C usa um estudo de outro contexto para descartar um resultado; isso também é extrapolação. D superestima o desenho: o cruzamento controla diferenças entre pessoas, mas não resolve amostra pequena, falta de cegamento, falta de registro e muitas comparações. E inverte a conclusão da revisão da carga leve.",
+   "releia": "FNP entre as séries: “Limitações” e “Conclusão”. Descanso entre as séries: “Números”. Métodos de recuperação em endurance: “umaLinha”. Mecanismos da carga leve: “O que encontraram”."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Leitura de tabela · Confusão em estudo de coorte",
+   "banca": "ENADE · Leitura de estudo epidemiológico (saúde coletiva)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-27-menno-musculacao-mortalidade"
+   ],
+   "enunciado": "No estudo de Zhang e colaboradores (147.374 pessoas, até 30 anos), a razão de riscos (HR) de morte por qualquer causa para quem fazia 90–119 minutos de musculação por semana, comparado a quem não fazia, mudou assim conforme os ajustes:\n• Só idade, ano e coorte: 0,66 (0,61–0,72)\n• + tabagismo, álcool, dieta, história familiar e outros: 0,76 (0,70–0,82)\n• + atividade aeróbia: 0,87 (0,81–0,95)\n• + IMC: 0,88 (0,81–0,95)\nDados da Tabela 1: quem não fazia musculação fazia 17,5 MET-h de aeróbio por semana; quem fazia 120 minutos ou mais fazia 44,1 MET-h. A correlação entre musculação e aeróbio foi de 0,36.\nSobre esses dados, é correto afirmar que:",
+   "alternativas": [
+    "O HR se aproximou de 1 com o ajuste pelo aeróbio porque parte da associação crua vinha de quem faz musculação fazer também mais aeróbio; o 0,87 indica taxa de morte 13% menor, e o IMC quase não mudou o resultado.",
+    "O HR se aproximou de 1 com o ajuste pelo aeróbio porque o aeróbio anula o efeito da musculação; o 0,87 indica que quem faz musculação tem 87% menos risco de morrer, e o IMC confirma isso ao não mudar.",
+    "O ajuste pelo IMC deveria ter levado o HR a 1, porque o peso é o verdadeiro mecanismo da musculação; como isso não aconteceu, o efeito observado deve ser atribuído a um erro de medida do questionário.",
+    "Como o HR continuou abaixo de 1 depois de todos os ajustes, fica provado que a musculação causa a redução da mortalidade, já que todos os fatores que poderiam explicar a associação foram controlados.",
+    "O HR se afastou de 1 a cada ajuste, mostrando que os fatores de confusão escondiam um efeito maior da musculação; sem eles, o benefício verdadeiro seria uma redução de 34% no risco de morte."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Confusão: o aeróbio se associa à musculação (r = 0,36; 44 × 18 MET-h) e, independentemente, a menor mortalidade; sem ajuste, parte do benefício do aeróbio aparece como se fosse da musculação. Ao ajustar, o HR vai de 0,76 para 0,87 (mais perto de 1). HR 0,87 = taxa de morte 13% menor, a cada momento, comparando pessoas parecidas nos fatores medidos. O IMC mudou pouco (0,88): o peso explica pouco da associação (os autores o tratam como possível mediador, por isso num modelo à parte). B lê o HR como redução de 87% (é 13%) e diz que o aeróbio “anula” a musculação, o que os dados não mostram. C supõe que o IMC deveria explicar tudo; não há motivo para isso, e a mudança pequena não indica erro de medida. D confunde ajuste com prova de causa: sobra confusão residual por fatores não medidos ou medidos com erro (renda, cuidado com a saúde, intensidade do aeróbio). E inverte o sentido: o HR se aproximou de 1 (0,66 → 0,88); o 0,66 cru é o mais confundido, não o verdadeiro.",
+   "releia": "Musculação e mortalidade: “O que encontraram” (quem treinava e morte por qualquer causa), “Ficha” (confusão) e glossário (HR, confusão, confusão residual)."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Raciocínio em cadeia · Causalidade reversa e defasagem",
+   "banca": "Medicina · Epidemiologia clínica (raciocínio de residência)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-27-menno-musculacao-mortalidade",
+    "2026-12-13-menno-cafe-horario"
+   ],
+   "enunciado": "No estudo de Zhang e colaboradores, quem fazia 90–119 minutos de musculação por semana teve HR 0,73 (0,58–0,92) para morte por doença neurológica, quase toda por demência. Os autores excluíram quem tinha câncer ou doença cardiovascular no início, deixaram 2 anos entre a medida do treino e a contagem das mortes e repetiram a análise com 8 e 12 anos de defasagem, com resultados parecidos. Eles lembram que a demência tem uma fase silenciosa (pródromo) de muitos anos, em que a pessoa já reduz a atividade física, e que a demência é pouco registrada nos atestados de óbito.\nNo estudo do horário do café (NHANES), o hábito foi medido por 1 ou 2 dias de recordatório e o padrão matinal se associou a menor mortalidade cardiovascular (HR 0,69).\nQual raciocínio é o mais adequado?",
+   "alternativas": [
+    "Parte da associação pode ser causalidade reversa: a demência ainda não diagnosticada reduz o treino, e essas pessoas morrem mais de demência; a defasagem de 8–12 anos reduz esse viés, mas não o elimina se o pródromo for mais longo.",
+    "A associação é necessariamente causal, porque a defasagem de 12 anos é maior que qualquer pródromo de demência; a musculação aumenta o volume do hipocampo, e isso basta para explicar os 27% de redução observados.",
+    "Como a demência é pouco registrada nos atestados, o HR verdadeiro deve ser ainda menor que 0,73, pois o subregistro sempre exagera o benefício aparente do exercício nos estudos de coorte prospectivos.",
+    "A causalidade reversa só ocorre em estudos com uma única medida, como o do café; no estudo da musculação, as medidas repetidas a cada 2 anos eliminam esse viés, mesmo sem a defasagem.",
+    "O resultado do café mostra que hábitos medidos uma vez são mais confiáveis que médias acumuladas, porque representam o comportamento atual; por isso o HR do café é mais forte que o da musculação."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Cadeia: doença neurodegenerativa inicial (sem diagnóstico) → menos atividade e menos musculação → classificação no grupo “pouca musculação” → morte por demência anos depois. Isso cria uma associação protetora sem causa. Excluir doentes conhecidos e usar defasagem de 8–12 anos diminui o problema, mas, se o pródromo durar mais que isso, parte do viés continua; por isso os próprios autores pedem cautela. B transforma plausibilidade biológica em prova e afirma um fato não sustentado (o pródromo pode passar de 12 anos). C supõe que o subregistro “sempre” exagera o benefício; se o subregistro não depende do treino, ele em geral não cria nem aumenta o benefício (tende a deixar o HR igual ou mais perto de 1), e o sentido do viés não é garantido. D erra: medidas repetidas melhoram a representação do hábito, mas não resolvem a causalidade reversa; a defasagem e a exclusão de doentes servem para isso. E inverte a lógica: 1 ou 2 dias de recordatório medem o hábito com mais erro, e comparar HRs de estudos, populações e exposições diferentes não diz qual é mais confiável.",
+   "releia": "Musculação e mortalidade: “O que os autores discutem”, “Ficha” (causalidade reversa) e “Limitações”. Horário do café: “umaLinha”."
+  },
+  {
+   "id": "q8",
+   "tipo": "discursiva",
+   "estilo": "Caso de prescrição · Dose de exercício para saúde e uso do intervalo",
+   "banca": "ENADE · Discursiva com padrão de resposta (prescrição)",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-27-menno-musculacao-mortalidade",
+    "2026-12-27-menno-fnp-entre-series"
+   ],
+   "enunciado": "Seu Roberto, 52 anos, contador, sedentário, sem doença cardiovascular conhecida, liberado pelo médico para exercício, tem 4 horas livres por semana (4 dias de 60 minutos). Ele leu que “musculação reduz a mortalidade” e quer usar o tempo da melhor forma para viver mais.\nUse estes valores aproximados de MET: caminhada rápida = 4 MET; bicicleta moderada = 6 MET; corrida leve = 7 MET.\nDados de Zhang e colaboradores (HR de morte por qualquer causa, referência: menos de 7,5 MET-h de aeróbio e nenhuma musculação):\n• 15 a < 30 MET-h de aeróbio + 0 min de musculação: 0,68\n• 15 a < 30 MET-h + 60–119 min de musculação: 0,56\n• ≥ 45 MET-h + 0 min de musculação: 0,57\n• < 7,5 MET-h + 60–119 min de musculação: 0,89 (0,76–1,05)\na) Monte a semana dele nas 4 horas, dizendo quantos minutos de musculação e de aeróbio, qual aeróbio e quantas MET-h por semana ele acumula (mostre a conta). Justifique com os dados acima.\nb) Explique como ele pode usar o intervalo entre as séries da musculação, com base no estudo do alongamento FNP entre as séries, e qual é o limite dessa evidência.\nc) Explique ao Seu Roberto, em linguagem simples, o que o estudo de Zhang pode e o que não pode afirmar.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\na) Um plano que combine musculação na faixa de 60 a 119 minutos por semana (por exemplo, 2 sessões de 45 minutos = 90 min) com aeróbio suficiente para chegar a pelo menos 15 MET-h. Exemplo de conta: sobram 150 minutos (2,5 h). Só caminhada rápida: 4 × 2,5 = 10 MET-h (ainda na faixa de 7,5 a 15). Bicicleta moderada: 6 × 2,5 = 15 MET-h. Combinando, por exemplo, 60 min de corrida leve (7 × 1 = 7 MET-h) e 90 min de bicicleta (6 × 1,5 = 9 MET-h) = 16 MET-h; ou 150 min de corrida leve, se ele tolerar, = 7 × 2,5 = 17,5 MET-h. A justificativa deve usar a tabela: com 15–30 MET-h, somar 60–119 min de musculação levou o HR de 0,68 para 0,56; musculação sozinha, com pouco aeróbio, teve HR 0,89 com intervalo que inclui 1; 45 MET-h só de aeróbio (0,57) exigiria cerca de 6,4 h de corrida leve (45 ÷ 7) ou 7,5 h de bicicleta, mais do que ele tem. Deve mencionar progressão: um sedentário de 52 anos começa com caminhada e cargas leves e aumenta aos poucos (por exemplo, caminhada nas primeiras semanas e corrida ou bicicleta mais tarde).\nb) Usar o intervalo de forma ativa e leve: andar, fazer movimentos sem carga ou contrações concêntricas leves seguidas de alongamento curto (como o contrai-relaxa), evitando contrações isométricas fortes; isso pode permitir mais repetições com menos esforço percebido. Pode citar superséries de corpo inteiro para economizar tempo. Limite: um estudo de uma sessão, com 12 homens jovens treinados, sem registro, avaliado pelo resumo, que mediu repetições e lactato e não comparou com recuperação ativa sem alongamento; não mostra ganho de saúde, força ou massa a longo prazo.\nc) Explicar que o estudo acompanhou 147 mil profissionais de saúde dos Estados Unidos por até 30 anos e viu que quem fazia musculação regularmente, em torno de 1 a 2 horas por semana, morreu menos (cerca de 13% menos com 90–119 minutos), e que o menor risco foi de quem juntava aeróbio e musculação. Mas é uma associação: quem treina também fuma menos, come melhor e é mais magro, e os ajustes não eliminam tudo; o estudo não mediu intensidade nem o tipo de treino; os participantes eram quase todos brancos e da área da saúde. Mais de 2 horas de musculação não trouxe benefício extra de longevidade, embora possa trazer força e massa muscular.",
+   "releia": "Musculação e mortalidade: “O que encontraram” (musculação e aeróbio juntos), “Aplicação” e glossário (MET-hora). FNP entre as séries: “Aplicação” e “Limitações”."
+  }
+ ]
+}

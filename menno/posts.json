@@ -1,9 +1,18 @@
 {
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
- "ultimoLoteAntigos": "2026-12-24",
- "ultimaVerificacao": "2026-12-26T19:30",
+ "ultimoLoteAntigos": "2026-12-27",
+ "ultimaVerificacao": "2026-12-27T19:42",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/DhdNwTvIL5F/",
+   "data": "2026-12-27",
+   "tema": "Óleos de sementes não são a ameaça que os carnívoros dizem (revisão sistemática de 11 estudos clínicos), mas o Menno ainda prefere azeite",
+   "status": "publicado",
+   "doi": "10.3389/fnut.2025.1502815",
+   "pmid": "39996006",
+   "lote": "2026-12-27-menno"
+  },
   {
    "post": "https://www.instagram.com/p/Dhaotr3peCf/",
    "data": "2026-12-26",
@@ -72,7 +81,7 @@
    "status": "fila",
    "doi": "10.1016/j.jsams.2026.12.011",
    "conferido": true,
-   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026, 22/12/2026, 23/12/2026, 24/12/2026 e 26/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
+   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026, 22/12/2026, 23/12/2026, 24/12/2026, 26/12/2026 e 27/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
   },
   {
    "post": "https://www.instagram.com/p/DhLMNZoCLAS/",
@@ -383,10 +392,11 @@
   {
    "post": "https://www.instagram.com/p/DgAgTf0DLl8/",
    "data": "2026-11-21",
-   "tema": "Estratégia de recuperação pós-treino em estudo novo",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Alongamento FNP (contrai-relaxa) entre as séries: mais repetições que o descanso parado em 12 homens treinados",
+   "status": "publicado",
+   "doi": "10.1123/ijspp.2025-0684",
+   "pmid": "42838125",
+   "lote": "2026-12-27-menno"
   },
   {
    "post": "https://www.instagram.com/reel/Df97clskhzA/",
@@ -397,18 +407,18 @@
   {
    "post": "https://www.instagram.com/p/Df7Wyvol8_U/",
    "data": "2026-11-19",
-   "tema": "Meta-análise de 95 estudos (preprint)",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Meta-análise de 95 estudos sobre ingestão de proteína, hipertrofia e força (preprint)",
+   "status": "nao-achado",
+   "motivo": "O post comenta um preprint (meta-análise de 95 estudos sobre proteína, ainda não publicado em revista). Em 27/12/2026 não havia versão indexada no PubMed para identificar e explicar com segurança."
   },
   {
    "post": "https://www.instagram.com/p/Df4yCWBFzhV/",
    "data": "2026-11-18",
-   "tema": "Volume de exercício e saúde em 30 anos de dados",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Musculação ao longo da vida e mortalidade em 147 mil americanos (3 coortes, até 30 anos): platô perto de 2 h por semana",
+   "status": "publicado",
+   "doi": "10.1136/bjsports-2025-110503",
+   "pmid": "42230125",
+   "lote": "2026-12-27-menno"
   },
   {
    "post": "https://www.instagram.com/p/Df2NN5al5BQ/",

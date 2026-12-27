@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "edicoes": [
   {
    "id": "2026-12-26",
@@ -353,6 +353,59 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-27-menno",
+   "numero": null,
+   "data": "2026-12-27",
+   "titulo": "Indicados pelo Menno · 27 dez 2026",
+   "chamada": "Óleos de sementes fazem mal? Se mexer entre as séries rende mais repetições? E quanta musculação se associa a viver mais",
+   "dica": "",
+   "questoes": 8,
+   "artigos": [
+    {
+     "id": "2026-12-27-menno-oleos-sementes",
+     "area": "bioquimica",
+     "titulo": "Efeitos dos óleos de sementes no perfil lipídico, nos marcadores inflamatórios e oxidativos e no controle glicêmico de pessoas com diabetes e dislipidemia: revisão sistemática de estudos clínicos",
+     "umaLinha": "Reunindo 11 estudos clínicos pequenos e curtos (4 semanas a 3 meses) em pessoas com diabetes tipo 2, síndrome metabólica ou colesterol alto, os autores concluem que óleos de canola, linhaça, gergelim, romã e perilla tendem a melhorar o colesterol, os triglicerídeos e a glicemia, sem piorar a inflamação. Mas não há meta-análise, só 2 estudos mediram inflamação, e um dos “11” é o mesmo ensaio publicado duas vezes.",
+     "nota": "Baixa (sem registro prévio, sem data da busca, sem meta-análise e sem avaliação da certeza; ferramenta de risco de viés descrita de um jeito e aplicada de outro; um mesmo ensaio contado como dois estudos, óleo de romã chamado de óleo de perilla e conclusões sobre inflamação apoiadas em só 2 estudos)",
+     "nivel": 1,
+     "minutos": 12,
+     "revista": "Frontiers in Nutrition",
+     "ano": 2025,
+     "doi": "10.3389/fnut.2025.1502815",
+     "tipo": "Revisão sistemática sem meta-análise (síntese narrativa de 11 estudos clínicos, 2010 a 2023)",
+     "post": "https://www.instagram.com/p/DhdNwTvIL5F/"
+    },
+    {
+     "id": "2026-12-27-menno-fnp-entre-series",
+     "area": "fisiologia",
+     "titulo": "Efeitos agudos do alongamento por facilitação neuromuscular proprioceptiva entre as séries no desempenho de repetições e no lactato sanguíneo de homens jovens treinados",
+     "umaLinha": "Em 12 homens treinados que fizeram crucifixo na máquina e puxada até a falha, gastar o descanso entre as séries com contrações concêntricas seguidas de alongamento passivo (contrai-relaxa) deu mais repetições e mais carga total do que ficar parado ou fazer contrações isométricas seguidas de alongamento (mantém-relaxa), com esforço percebido menor. É um estudo de uma sessão, pequeno e sem registro.",
+     "nota": "Baixa (cruzado e randomizado, mas com 12 pessoas, sem registro prévio, sem cegamento possível e sem grupo de recuperação ativa sem alongamento; os próprios autores chamam o resultado de exploratório; avaliado só pelo resumo)",
+     "nivel": 1,
+     "minutos": 7,
+     "revista": "International Journal of Sports Physiology and Performance",
+     "ano": 2027,
+     "doi": "10.1123/ijspp.2025-0684",
+     "tipo": "Ensaio cruzado randomizado (12 homens treinados, cada um fez as 4 formas de descanso entre as séries)",
+     "post": "https://www.instagram.com/p/DgAgTf0DLl8/"
+    },
+    {
+     "id": "2026-12-27-menno-musculacao-mortalidade",
+     "area": "fisiologia",
+     "titulo": "Treino de força ao longo da vida e mortalidade por todas as causas e por causas específicas: dose-resposta e associação conjunta com a atividade aeróbia",
+     "umaLinha": "Em 147 mil profissionais de saúde acompanhados por até 30 anos, quem fazia 90 a 119 minutos de musculação por semana teve risco de morte 13% menor do que quem não fazia, já descontando o aeróbio; acima de 120 minutos não houve ganho extra. O menor risco apareceu com bastante aeróbio e musculação juntos (−45%), mas, com 45 MET-h ou mais de aeróbio por semana, a musculação não acrescentou nada. É associação, não prova de causa.",
+     "nota": "Moderada para uma associação (muito grande, com medidas repetidas do treino ao longo de décadas, defasagem de 2 anos, confundidores escolhidos com diagrama causal e causa da morte definida às cegas; mas é observacional, o treino é autorrelatado e sem intensidade, e os participantes são profissionais de saúde quase todos brancos)",
+     "nivel": 2,
+     "minutos": 13,
+     "revista": "British Journal of Sports Medicine",
+     "ano": 2026,
+     "doi": "10.1136/bjsports-2025-110503",
+     "tipo": "Estudo de coorte prospectivo: análise conjunta de 3 coortes dos Estados Unidos (147.374 pessoas, até 30 anos de seguimento)",
+     "post": "https://www.instagram.com/p/Df4yCWBFzhV/"
+    }
+   ]
+  },
   {
    "id": "2026-12-26-menno",
    "numero": null,
