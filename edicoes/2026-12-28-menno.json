@@ -1,0 +1,292 @@
+{
+ "id": "2026-12-28-menno",
+ "tipo": "menno",
+ "data": "2026-12-28",
+ "titulo": "Indicados pelo Menno · 28 dez 2026",
+ "chamada": "Parcial no alongamento curta demais? Descer só 25° × 50° na rosca Scott excêntrica",
+ "artigos": [
+  {
+   "id": "2026-12-28-menno-amplitude-excentrica-alongada",
+   "area": "biomecanica",
+   "titulo": "Efeitos da amplitude de movimento no treino excêntrico dos flexores do cotovelo em comprimento muscular longo sobre a força e a espessura do músculo",
+   "original": "Effects of Range of Motion During Long Muscle-Length Eccentric Exercise Training of the Elbow Flexors on Muscle Strength and Thickness",
+   "autores": "Sato S, Yoshida R, Murakami Y, Kasahara K, Nosaka K, Nakamura M",
+   "revista": "Journal of Strength and Conditioning Research",
+   "ano": 2026,
+   "ref": "publicação antecipada on-line (22 dez 2026)",
+   "doi": "10.1519/JSC.0000000000005783",
+   "pmid": "43237337",
+   "pmc": null,
+   "acesso": "Só o resumo no PubMed. O texto completo é pago e a página da revista não abriu (verificação de segurança do site). Este resumo foi escrito apenas a partir do resumo do artigo.",
+   "tipo": "Ensaio randomizado com dois grupos paralelos (5 semanas), em jovens sem treino",
+   "minutos": 9,
+   "nota": "Baixa a moderada (randomizado, mas pequeno, curto e em iniciantes; só li o resumo, então não deu para conferir cegamento, cálculo amostral, registro, esforço das séries, financiamento e conflitos)",
+   "nivel": 2,
+   "umaLinha": "Em 24 jovens sem treino, 5 semanas de rosca Scott só na descida, com o mesmo halter e o mesmo número de repetições, deram cerca do dobro de ganho de espessura muscular e de força quando a descida percorria os últimos 50° antes da extensão completa do cotovelo, em vez de só os últimos 25°. Ficar só no trecho mais alongado não bastou: a amplitude maior, dentro da região de músculo comprido, rendeu mais.",
+   "porque": "No post, o Menno chamou o estudo de primeira derrota das parciais no alongamento: o grupo que fazia só o finalzinho da descida ganhou mais ou menos metade do tamanho e da força do grupo com o dobro de amplitude, mesmo passando mais tempo na parte mais alongada. Ele ficou surpreso com um resultado tão claro num estudo pequeno, sugeriu que a amplitude extra depois do ponto mais difícil do exercício pode ser um volume que sai de graça e deixou uma dúvida em aberto: o esforço dos dois grupos foi mesmo igual? Para você, é biomecânica pura (torque, braço de momento e trabalho mecânico em radianos), anatomia do bíceps biarticular e do braquial e um ótimo treino de leitura crítica. Conversa com as parciais no alongamento da edição de 27/11 (Havers), com a rosca só na descida do lote de 13/12 (Shibata) e com a rosca de ombro estendido de 05/12 (Larsen).",
+   "post": "https://www.instagram.com/p/Dhfy7XZJWRu/",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Ensaio com dois grupos paralelos, com sorteio (o resumo diz que os participantes foram distribuídos aleatoriamente). Autores de universidades e clínicas do Japão e da Edith Cowan University (Austrália). ⚠ O resumo não diz como foi feito o sorteio nem se ele foi ocultado."
+    ],
+    [
+     "Participantes",
+     "24 jovens sem treino: ET25 com 12 pessoas (5 homens e 7 mulheres, 21,0 ± 1,5 anos) e ET50 com 12 (6 homens e 6 mulheres, 20,8 ± 0,9 anos). Não vale automaticamente para quem já treina."
+    ],
+    [
+     "Protocolo",
+     "Rosca com halter no banco Scott, só a fase excêntrica (descida), 2 vezes por semana por 5 semanas (10 sessões), 3 séries de 10 contrações. ET25 descia de 25° de flexão do cotovelo até 0° (extensão completa); ET50, de 50° até 0°. Pausa de 2 s entre as contrações e de 180 s entre as séries. O halter subiu de 30% para 100% do torque isométrico máximo medido antes do treino, igual nos dois grupos. ⚠ O resumo não diz quanto tempo durava cada descida (o Menno informa cerca de 2 s nos dois grupos), nem como o halter voltava para cima sem fase concêntrica."
+    ],
+    [
+     "Medidas",
+     "Torque máximo isométrico, concêntrico e excêntrico dos flexores do cotovelo e espessura muscular dos flexores do cotovelo, antes e depois. ⚠ O resumo não diz o aparelho, os ângulos e as velocidades dos testes, nem em que ponto do braço e de quais músculos foi medida a espessura."
+    ],
+    [
+     "Estatística",
+     "Comparação das mudanças entre os grupos (p < 0,05). ⚠ O resumo não informa cálculo amostral nem tamanho de efeito. Fazendo a conta com as médias e os desvios do resumo, a diferença entre os grupos dá um efeito grande (d ≈ 1,3 na espessura e de 1,3 a 1,7 nas forças): é o tamanho que um estudo de 12 por grupo consegue detectar, e efeitos assim, em amostras pequenas, costumam vir superestimados."
+    ],
+    [
+     "Esforço",
+     "⚠ As séries tinham número fixo de repetições, sem ir até a falha, e o resumo não cita escala de esforço percebido. Não dá para saber se os dois grupos treinaram com o mesmo esforço, que é justamente a dúvida do Menno."
+    ],
+    [
+     "Cegamento e registro",
+     "⚠ Não mencionados no resumo."
+    ],
+    [
+     "Financiamento e conflitos",
+     "⚠ Não foi possível avaliar: as declarações estão no texto completo, que não consegui abrir."
+    ],
+    [
+     "Revista e grupo",
+     "Journal of Strength and Conditioning Research, revista da NSCA, tradicional em treinamento de força. Nosaka e Nakamura são referências em exercício excêntrico; é o mesmo grupo de pesquisa de outros estudos com excêntrico que já estão no app."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "+10,8% × +5,3%",
+     "l": "espessura muscular dos flexores do cotovelo: descida de 50° × descida de 25° (p < 0,05)"
+    },
+    {
+     "v": "+19,0% × +6,8%",
+     "l": "torque concêntrico máximo, mesmo sem nenhum dos grupos ter treinado a fase concêntrica"
+    },
+    {
+     "v": "+12,8% × +5,4%",
+     "l": "torque isométrico máximo; no excêntrico máximo, +16,9% × +6,3%"
+    },
+    {
+     "v": "12 × 12",
+     "l": "jovens sem treino por grupo; 10 sessões em 5 semanas, 3 × 10 descidas com o mesmo halter"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Vários estudos recentes mostraram que treinar com o músculo em <b>comprimento longo</b> (a parte da amplitude em que ele está mais alongado) dá hipertrofia igual ou maior do que treinar em comprimento curto, e às vezes igual à da amplitude completa. Daí veio a moda das <b>parciais no alongamento</b> (<i>lengthened partials</i>): fazer só o trecho mais alongado do exercício.",
+      "A contração excêntrica, em que o músculo produz força enquanto é alongado, é a que mais combina com essa ideia, porque junta tensão ativa e tensão passiva no músculo comprido. Os autores perguntaram: se o treino excêntrico é feito em comprimento longo, uma amplitude pequena (25°) já basta, ou uma amplitude maior (50°) rende mais força e mais músculo?",
+      "A hipótese deles era que 25° seriam suficientes."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Vinte e quatro jovens sem treino foram sorteados em dois grupos de 12. Os dois fizeram rosca com halter no banco Scott (o banco inclinado em que o braço fica apoiado à frente do corpo), só na descida, 2 vezes por semana por 5 semanas.",
+      "No grupo <b>ET25</b>, a descida começava com o cotovelo a 25° de flexão e terminava na extensão completa (0°). No grupo <b>ET50</b>, começava a 50° e terminava também em 0°. Os dois grupos ficaram, portanto, na faixa de comprimento longo dos flexores do cotovelo; o ET50 apenas percorria o dobro de ângulo.",
+      "Cada sessão teve 3 séries de 10 descidas, com 2 segundos de pausa entre as descidas e 3 minutos entre as séries. O peso do halter era igual para os dois grupos e subiu ao longo das 10 sessões de 30% até 100% do torque isométrico máximo que cada pessoa tinha no começo. Como só havia descida, ninguém treinou a fase de subida (concêntrica).",
+      "Antes e depois, mediram o torque máximo dos flexores do cotovelo em três tipos de contração (isométrica, concêntrica e excêntrica) e a espessura muscular dos flexores do cotovelo. O resumo não dá os detalhes do aparelho, dos ângulos dos testes nem do local da imagem."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "Os dois grupos melhoraram em tudo: força isométrica, concêntrica e excêntrica e espessura muscular aumentaram de forma significativa.",
+      "Mas o ET50 melhorou mais em todas as medidas: espessura muscular +10,8 ± 5,0% contra +5,3 ± 3,2%; força isométrica +12,8 ± 6,6% contra +5,4 ± 3,3%; força concêntrica +19,0 ± 8,9% contra +6,8 ± 4,7%; força excêntrica +16,9 ± 10,6% contra +6,3 ± 5,5%. Em todas, a diferença entre os grupos foi significativa.",
+      "Em números redondos, a amplitude menor deu de metade a pouco mais de um terço do ganho da amplitude maior. Chama a atenção que o maior ganho de força foi justamente no tipo de contração que nenhum grupo treinou, a concêntrica."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "O resultado contrariou a hipótese: 25° de amplitude excêntrica em comprimento longo não foram suficientes para render o mesmo que 50°. Para os autores, mesmo quando o treino excêntrico é feito com o músculo comprido, uma amplitude maior é mais eficaz para as adaptações neuromusculares (força e tamanho).",
+      "O resumo não traz a discussão dos mecanismos. Duas explicações aparecem logo quando se olha o desenho: com o mesmo halter e as mesmas 10 repetições, o ET50 fez cerca do dobro de <b>trabalho mecânico</b> por repetição; e, no banco Scott, a faixa de 25° a 50° tende a ser a de maior braço de momento do halter (depende da inclinação do banco), ou seja, a parte mais pesada da descida, que o ET25 nunca percorreu. O Menno acrescenta a dúvida sobre o esforço: se descer 50° com o mesmo peso foi mais difícil, o estudo comparou também esforços diferentes, e não só amplitudes."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Em iniciantes, no treino só excêntrico dos flexores do cotovelo, descer pelos últimos 50° da amplitude deu mais força e mais espessura muscular do que descer só pelos últimos 25°, com a mesma carga e o mesmo número de repetições. O estudo não diz que treinar alongado é ruim: os dois grupos treinaram alongados e os dois cresceram. Ele mostra que encurtar demais a parcial, ficando só no finalzinho do movimento, desperdiça estímulo. Por ser pequeno, curto, em iniciantes e sem controle claro do esforço, é um sinal a confirmar, não uma regra."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Só tive acesso ao resumo: forma de sorteio, cegamento, cálculo amostral, registro, local da medida de espessura, duração de cada descida, financiamento e conflitos não puderam ser conferidos.",
+    "Amostra pequena (12 por grupo) e só 5 semanas: diferenças grandes num estudo pequeno podem ser exageradas pelo acaso, e parte do ganho de força inicial é neural.",
+    "Participantes sem treino; o resultado pode não valer para quem já treina e já tem músculo maior.",
+    "Mesmo halter e mesmo número de repetições, sem séries até a falha: o ET50 fez mais trabalho e provavelmente mais esforço, então o estudo não separa o efeito da amplitude do efeito da dose de treino.",
+    "Treino só excêntrico e com 25° muito curtos: não testa as parciais no alongamento como costumam ser usadas (subida e descida, até a falha, em faixas maiores).",
+    "Hipertrofia medida por espessura no ultrassom, que, como mostrou o artigo de 28/11, pode subestimar o crescimento e acompanhar mal o ganho de cada pessoa."
+   ],
+   "aplicacao": [
+    "Não encurte demais as parciais: se for usar parcial no alongamento, faça uma faixa que passe pela parte mais pesada do exercício, e não só os últimos graus perto da extensão.",
+    "Na rosca Scott, o maior torque costuma ficar entre a extensão completa e o meio do movimento (depende da inclinação do banco); é ali que vale controlar a descida.",
+    "Mais amplitude com a mesma carga significa mais trabalho por repetição. Ao comparar métodos, pense em dose (carga, repetições, amplitude e proximidade da falha), não só em comprimento muscular.",
+    "Para iniciantes, a amplitude completa, ou quase completa, com descida controlada continua sendo a escolha mais simples e segura.",
+    "Treino só excêntrico causa mais dor muscular tardia nas primeiras sessões; por isso o estudo começou com 30% da força isométrica. Comece leve e suba aos poucos."
+   ],
+   "glossario": [
+    [
+     "Amplitude de movimento (ADM)",
+     "Quantos graus uma articulação percorre num exercício. Aqui, 25° ou 50° de flexão do cotovelo, sempre terminando na extensão completa (0°)."
+    ],
+    [
+     "Parcial no alongamento",
+     "Repetição que usa só a parte da amplitude em que o músculo está mais comprido (<i>lengthened partial</i>). Na rosca, é a parte perto do cotovelo estendido."
+    ],
+    [
+     "Contração excêntrica",
+     "O músculo produz força enquanto é alongado, freando o movimento, como na descida da rosca."
+    ],
+    [
+     "Banco Scott",
+     "Banco inclinado em que o braço fica apoiado à frente do corpo, com o ombro flexionado; usado na rosca Scott (<i>preacher curl</i>)."
+    ],
+    [
+     "Torque",
+     "Tendência de uma força girar uma articulação: força × braço de momento (distância perpendicular da linha da força até o eixo). Medido em N·m."
+    ],
+    [
+     "Trabalho mecânico",
+     "Numa rotação, é o torque multiplicado pelo ângulo percorrido em radianos (180° = π rad). Mesma carga por um ângulo maior = mais trabalho."
+    ],
+    [
+     "Ponto de maior dificuldade",
+     "Faixa da amplitude em que o exercício fica mais pesado para o músculo (<i>sticking region</i>), em geral onde o braço de momento da carga é maior."
+    ],
+    [
+     "Contração voluntária máxima (CVM)",
+     "A maior força que a pessoa consegue fazer; pode ser medida parada (isométrica), encurtando (concêntrica) ou alongando (excêntrica)."
+    ],
+    [
+     "Espessura muscular",
+     "Distância entre a superfície e o fundo do músculo numa imagem de ultrassom; usada como índice de hipertrofia."
+    ],
+    [
+     "Erro tipo I",
+     "Achar uma diferença que, na verdade, não existe (falso positivo)."
+    ]
+   ],
+   "perguntas": [
+    "Por que o grupo de 50° fez mais que o dobro de trabalho por repetição, e não exatamente o dobro, numa rosca Scott?",
+    "Como você desenharia um estudo para separar o efeito da amplitude do efeito do esforço e do trabalho mecânico?",
+    "Por que a força concêntrica aumentou tanto num grupo que nunca treinou a fase concêntrica?"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Cálculo biomecânico · Torque, braço de momento e trabalho na rosca Scott",
+   "banca": "EF referência · Biomecânica com cálculo",
+   "nivel": "aplicar",
+   "artigos": [
+    "2026-12-28-menno-amplitude-excentrica-alongada"
+   ],
+   "enunciado": "No estudo de Sato e colaboradores, os dois grupos fizeram rosca Scott só na descida, com o mesmo halter: o ET25 descia de 25° de flexão do cotovelo até 0° (extensão completa) e o ET50, de 50° até 0°.\nUse um modelo simplificado:\n• Halter de 10 kg (peso de 98 N), a 0,30 m do eixo do cotovelo; ignore o peso do antebraço.\n• Neste banco, com o cotovelo a 0°, o antebraço aponta 45° abaixo da horizontal; ele fica horizontal com o cotovelo a 45° de flexão. O torque do halter é 98 × 0,30 × cos φ, em que φ é o ângulo do antebraço com a horizontal.\n• O trabalho excêntrico de uma descida, entre a flexão inicial Θ e 0°, é 29,4 × [sen 45° − sen(45° − Θ)], em joules.\n• Cada descida dura 2 s, em velocidade constante, nos dois grupos. Use sen 45° = 0,707; sen 20° = 0,342; sen(−5°) = −0,087.\nQual alternativa está correta?",
+   "alternativas": [
+    "Por descida, o ET25 faz cerca de 10,7 J e o ET50 cerca de 23,4 J (razão ≈ 2,2, maior que a razão de ângulos), porque a faixa extra tem maior braço de momento; e o ET25 passa 2 s por repetição entre 25° e 0°, contra 1 s do ET50.",
+    "Por descida, o ET25 faz cerca de 10,7 J e o ET50 exatamente 21,4 J, porque o trabalho depende só do ângulo percorrido e o torque do halter é o mesmo em toda a rosca; os dois grupos passam o mesmo tempo entre 25° e 0°.",
+    "Por descida, o ET25 faz cerca de 735 J e o ET50 cerca de 1.470 J, multiplicando o torque de 29,4 N·m pelos ângulos em graus; o ET25 passa 2 s por repetição entre 25° e 0°, contra 1 s do ET50.",
+    "O trabalho de cada repetição é zero nos dois grupos, porque o halter termina mais baixo de onde começou e só a subida faz trabalho; a diferença entre os grupos está apenas no tempo em que o músculo fica alongado.",
+    "O ET25 faz mais trabalho por descida do que o ET50, porque passa o dobro do tempo na faixa mais alongada, e o trabalho é o torque multiplicado pelo tempo sob tensão; por isso o ET25 deveria crescer mais."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. ET25 (Θ = 25°): 29,4 × (0,707 − 0,342) = 29,4 × 0,365 ≈ 10,7 J. ET50 (Θ = 50°): 29,4 × (0,707 + 0,087) = 29,4 × 0,794 ≈ 23,4 J. A razão é 23,4 ÷ 10,7 ≈ 2,2, maior que 50 ÷ 25 = 2, porque entre 25° e 50° o antebraço passa perto da horizontal, onde o braço de momento do halter é máximo (0,30 m); entre 25° e 0°, ele cai até 0,30 × cos 45° ≈ 0,21 m. Em 30 descidas por sessão, são cerca de 320 J contra 700 J. Tempo: o ET25 percorre 25° em 2 s; o ET50 percorre 50° em 2 s, ou seja, 25° em 1 s. É o ponto do Menno: o ET25 passou o dobro do tempo no trecho mais alongado e, ainda assim, cresceu cerca de metade (+5,3% × +10,8%). B supõe torque constante, o que não vale para um halter numa articulação que gira. C usa graus em vez de radianos: trabalho angular exige radianos (25° ≈ 0,44 rad). D confunde o trabalho do ciclo completo com o da fase excêntrica: na descida, o músculo absorve energia (trabalho negativo), e ele não é zero. E confunde trabalho com tempo sob tensão: tempo não entra na fórmula do trabalho, e os dados do estudo contradizem a conclusão.",
+   "releia": "Amplitude excêntrica (Sato): “Como fizeram”, “O que os autores discutem” e glossário (torque, trabalho mecânico, ponto de maior dificuldade)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Cinesiologia clínica · Bíceps biarticular, braquial e comprimento muscular",
+   "banca": "Fisioterapia · Cinesiologia clínica (mono × biarticular)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-28-menno-amplitude-excentrica-alongada",
+    "2026-12-05-rosca-ombro-estendido"
+   ],
+   "enunciado": "Um aluno quer “alongar ao máximo o bíceps” e pergunta se a rosca Scott com parcial no alongamento é a melhor opção. Considere:\n• A cabeça longa do bíceps braquial se origina no tubérculo supraglenoidal da escápula e cruza o ombro pela frente; o bíceps se insere na tuberosidade do rádio. O braquial se origina na face anterior da metade distal do úmero e se insere na tuberosidade da ulna.\n• No banco Scott, o braço fica apoiado à frente do corpo, com o ombro flexionado.\n• Sato e colaboradores: no banco Scott, só descida, ET25 (25° → 0°) teve +5,3% de espessura dos flexores do cotovelo e ET50 (50° → 0°), +10,8%.\n• Larsen e colaboradores (rosca no cabo, cotovelo de 0° a 90°): com o ombro estendido cerca de 43° (bíceps mais alongado), a espessura distal subiu 7,2%, contra 6,3% com o ombro neutro; diferença sem importância prática.\nQual análise está correta?",
+   "alternativas": [
+    "No banco Scott, a flexão do ombro deixa a porção proximal do bíceps mais curta, e o braquial, monoarticular, é o que fica mais alongado com o cotovelo estendido; e, nos dois estudos, alongar mais não bastou para crescer mais.",
+    "No banco Scott, a flexão do ombro alonga ainda mais o bíceps, que cruza o ombro por trás; por isso o ET25, que ficava só no trecho final, deveria ter crescido mais, e o resultado de Sato se explica por erro de medida.",
+    "O braquial também cruza o ombro e se comporta como o bíceps; a posição do ombro muda igualmente o comprimento dos dois, e a vantagem do ET50 em Sato vem de mais insuficiência passiva do braquial no fim da descida.",
+    "Como o bíceps é biarticular, no banco Scott ele entra em insuficiência ativa perto da extensão do cotovelo; o ET25 treinou com o bíceps desligado, e é por isso que Larsen encontrou mais hipertrofia com o ombro estendido.",
+    "O comprimento do bíceps depende só do ângulo do cotovelo, pois a cabeça longa não tem ação no ombro; logo, ET25 e ET50 diferem apenas no tempo de alongamento, e Larsen mostra que o ombro não interfere na rosca."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. A cabeça longa do bíceps cruza o ombro pela frente; com o ombro flexionado (banco Scott), sua origem e sua inserção ficam mais próximas, e o bíceps fica relativamente mais curto do que ficaria com o ombro neutro ou estendido. O braquial é monoarticular (úmero → ulna): seu comprimento depende só do cotovelo, e ele fica no máximo com o cotovelo estendido, em qualquer posição do ombro. Logo, no banco Scott, a parcial no alongamento alonga mais o braquial do que o bíceps. E os dois estudos convergem: em Larsen, alongar mais o bíceps pelo ombro não aumentou a hipertrofia; em Sato, o ET25, que passava mais tempo na parte mais alongada, cresceu menos. B inverte a anatomia (a cabeça longa passa pela frente do ombro, e a flexão a encurta) e descarta o resultado sem base. C está errada porque o braquial não cruza o ombro, e insuficiência passiva não é estímulo de crescimento. D aplica a insuficiência ativa ao lugar errado: ela ocorre com o músculo encurtado nas duas articulações (ombro e cotovelo flexionados ao máximo), não com o cotovelo estendido; e Larsen não encontrou mais hipertrofia. E nega a ação da cabeça longa no ombro e ignora que, em Sato, os grupos diferiam em amplitude, trabalho e ângulo de maior torque, não só em tempo.",
+   "releia": "Amplitude excêntrica (Sato): “Como fizeram” e “Conclusão”. Rosca de ombro estendido (Larsen): “Como fizeram” e “O que encontraram”."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Afirmativas I–IV · Integração de três estudos sobre amplitude e excêntrico",
+   "banca": "ENADE · Leitura crítica de estudos (afirmativas)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2026-12-28-menno-amplitude-excentrica-alongada",
+    "2026-11-27-parciais-alongamento",
+    "2026-12-13-menno-rosca-excentrica"
+   ],
+   "enunciado": "Leia os resumos de três estudos com os flexores do cotovelo:\n• Havers e colaboradores: 13 pessoas treinadas; um braço fez rosca Scott na máquina de 0° a 70° de flexão (parcial no alongamento) e o outro, a amplitude completa (0° a cerca de 140°); 5 séries de 10 a 15 repetições até a falha concêntrica, por 8 semanas. Espessura a 70% do braço: +7,6% (parcial) × +4,4% (completa), diferença trivial a pequena.\n• Shibata e colaboradores: 34 iniciantes, 6 semanas de rosca com halteres. Só descida com carga baseada no 1RM concêntrico (a mesma da rosca normal): força excêntrica e isométrica subiram, mas a espessura não aumentou. Só descida com carga baseada no 1RM excêntrico (maior): espessura +5,4%, parecida com a da rosca completa (+3,9%).\n• Sato e colaboradores: 24 iniciantes, 5 semanas de rosca Scott só na descida, mesmo halter e 3 × 10 descidas: 50° → 0° deu +10,8% de espessura; 25° → 0°, +5,3% (p < 0,05).\nAfirmativas:\nI. Havers e Sato não se contradizem necessariamente: a parcial de Havers tinha 70° e séries até a falha com carga ajustada, enquanto o ET25 de Sato tinha só 25°, número fixo de repetições e a mesma carga do ET50.\nII. Sato mostra que treinar com o músculo alongado não traz benefício para a hipertrofia, e que a moda das parciais no alongamento deve ser abandonada.\nIII. Em Shibata e em Sato, a condição excêntrica com menos estímulo (menos carga relativa em um, menos amplitude com a mesma carga no outro) teve ganho de espessura menor ou nulo.\nIV. Como a diferença em Sato teve p < 0,05, a chance de ela ser um falso positivo é de 5%, e o tamanho real do efeito é o observado (cerca do dobro).\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e IV, apenas.",
+    "III e IV, apenas.",
+    "I, III e IV, apenas."
+   ],
+   "correta": 1,
+   "resposta": "B está correta (I e III). I: os estudos testaram coisas diferentes. Em Havers, a parcial cobria 70° (quase o triplo dos 25°), cada série ia até a falha e a carga era ajustada, então a dose de esforço era alta nas duas condições; em Sato, o ET25 fez as mesmas 10 descidas com o mesmo halter, mas por um ângulo bem menor, com menos trabalho e, provavelmente, menos esforço. Os resultados são compatíveis: parcial no alongamento “de verdade” funciona; parcial curtíssima com dose menor rende menos. III: em Shibata, a descida com carga relativa baixa não aumentou a espessura; em Sato, a descida de 25° cresceu cerca de metade da de 50°. Nos dois, só descer ou só ficar alongado não garantiu crescimento: a dose importou. II está errada: os dois grupos de Sato treinaram em comprimento longo e os dois cresceram (+5,3% e +10,8%); o estudo compara amplitudes dentro da faixa alongada, não alongado × encurtado. IV interpreta mal o valor de p: p < 0,05 não é a probabilidade de o resultado ser falso, e, em estudos pequenos, os efeitos que passam na significância tendem a vir superestimados (com 12 por grupo, só diferenças grandes, como d ≈ 1,3, aparecem). O próprio Menno lembrou a possibilidade de erro tipo I.",
+   "releia": "Sato: ficha (protocolo, estatística e esforço) e “Limitações”. Parciais no alongamento (Havers): “Como fizeram” e “O que encontraram”. Rosca excêntrica (Shibata): “O que encontraram”."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Cadeia fisiológica · Força × hipertrofia nas primeiras semanas",
+   "banca": "Medicina · Fisiologia muscular e neural (Guyton)",
+   "nivel": "analisar",
+   "artigos": [
+    "2026-12-28-menno-amplitude-excentrica-alongada",
+    "2026-11-28-ultrassom-ressonancia"
+   ],
+   "enunciado": "Em 5 semanas de treino só excêntrico, em iniciantes, Sato e colaboradores encontraram no grupo de 50°: força isométrica +12,8%, concêntrica +19,0%, excêntrica +16,9% e espessura dos flexores do cotovelo +10,8%. No grupo de 25°: +5,4%, +6,8%, +6,3% e +5,3%. Nenhum grupo treinou a fase concêntrica.\nDados de apoio:\n• Histologia: a força de um músculo depende do número de miofibrilas em paralelo (área de secção transversa fisiológica); sarcômeros em série aumentam o comprimento e a velocidade de encurtamento, não a força máxima.\n• A força voluntária também depende do sistema nervoso: recrutamento de unidades motoras, frequência de disparo e menor ativação do antagonista (tríceps braquial).\n• Balshaw e colaboradores: após 15 semanas, a espessura do quadríceps no ultrassom subiu 4,3%, enquanto o volume na ressonância subiu 12,4%.\nQual interpretação é a mais bem apoiada?",
+   "alternativas": [
+    "No ET50, a força subiu mais que a espessura, o que é coerente com adaptação neural somada à hipertrofia nas primeiras semanas; o ganho concêntrico mostra transferência entre tipos de contração; e a espessura num ponto do ultrassom pode subestimar o crescimento.",
+    "Como a força concêntrica subiu 19% sem treino concêntrico, o treino excêntrico converteu fibras do tipo I em tipo II; essa conversão, e não o sistema nervoso, explica por que a força cresceu mais que a espessura no ET50.",
+    "A força subiu mais que a espessura porque o treino excêntrico acrescentou sarcômeros em série, e sarcômeros em série são o principal determinante da força máxima isométrica; o ultrassom mede exatamente esse comprimento.",
+    "Se a espessura subiu 10,8% e a força 12,8% a 19%, a diferença só pode vir de hiperplasia, isto é, de novas fibras musculares formadas pela divisão das fibras danificadas no treino excêntrico das primeiras sessões.",
+    "Como o ET25 teve ganhos de força e de espessura parecidos (cerca de 5% a 7%), ele teve apenas hipertrofia e nenhuma adaptação neural; logo, a amplitude menor estimula o músculo, mas não o sistema nervoso."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Cadeia: treino novo → mais recrutamento e frequência de disparo, menos coativação do tríceps → força sobe mais rápido do que o músculo cresce. No ET50, a força subiu 12,8% a 19,0% e a espessura, 10,8%: parte da força veio de adaptação neural. A força concêntrica subiu sem treino concêntrico porque as mesmas fibras, a mesma área de secção e boa parte das adaptações neurais servem às três formas de contração. E a espessura num ponto do ultrassom é um índice imperfeito: em Balshaw, ela mostrou cerca de um terço do crescimento visto na ressonância, então a “sobra” de força não é toda neural. B: conversão de fibra tipo I em tipo II não é a resposta típica ao treino de força (o mais comum é a passagem de fibras IIx para IIa), e não explicaria o ganho em poucas semanas. C inverte a histologia dada: sarcômeros em série não determinam a força máxima; as miofibrilas em paralelo, sim. D: não há evidência de hiperplasia relevante em humanos, e a diferença entre força e espessura tem explicações mais simples (neural e de medida). E: ganhos parecidos de força e espessura não provam ausência de adaptação neural; o estudo não mediu a ativação, e o ET25 teve dose menor em tudo.",
+   "releia": "Sato: “O que encontraram” e “Limitações”. Ultrassom × ressonância (Balshaw): “O que encontraram” e “Conclusão”."
+  },
+  {
+   "id": "q5",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Crítica de estudo, desenho experimental e prescrição",
+   "banca": "ENADE · Discursiva com padrão de resposta",
+   "nivel": "criar",
+   "artigos": [
+    "2026-12-28-menno-amplitude-excentrica-alongada",
+    "2026-11-27-parciais-alongamento"
+   ],
+   "enunciado": "Caso: Lucas, 24 anos, treina musculação há 3 anos e viu nas redes que “o que faz crescer é o alongamento”. Agora quer fazer todas as roscas só nos últimos 20° a 30° antes da extensão do cotovelo. Você mostra a ele o estudo de Sato e colaboradores (24 iniciantes, rosca Scott só na descida, mesmo halter, 3 × 10 descidas, 5 semanas: 50° → 0° deu +10,8% de espessura e 25° → 0°, +5,3%) e a dúvida levantada pelo Menno: “o esforço foi igual nos dois grupos?”.\nResponda:\na) Explique, com os números, o que o estudo de Sato testou e o que encontrou, e por que ele não prova que treinar alongado é ruim.\nb) Explique por que a diferença de esforço entre os grupos poderia explicar o resultado, usando o desenho do estudo (carga, repetições, falha, amplitude, trabalho mecânico).\nc) Proponha um estudo que separe o efeito da amplitude do efeito do esforço. Diga a população, os grupos ou condições, como o esforço seria igualado e as medidas principais.\nd) Com base em Sato e em Havers (parcial de 0° a 70° até a falha, em treinados, com hipertrofia parecida com a da amplitude completa), monte uma recomendação prática de rosca para o Lucas.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\na) Dois grupos de 12 iniciantes fizeram rosca Scott só na descida, 2 vezes por semana por 5 semanas, com o mesmo halter (30% a 100% da força isométrica inicial) e 3 × 10 descidas: um de 25° até 0°, outro de 50° até 0°. Os dois treinaram com o músculo comprido e os dois melhoraram; o de 50° ganhou cerca do dobro (espessura +10,8% × +5,3%; força concêntrica +19,0% × +6,8%; isométrica +12,8% × +5,4%; excêntrica +16,9% × +6,3%). Ele não compara alongado × encurtado: compara duas amplitudes dentro da faixa alongada. Mostra que uma parcial curta demais rende menos, não que o alongamento seja inútil.\nb) Com o mesmo halter e o mesmo número de repetições, descer 50° significa cerca do dobro do ângulo e mais que o dobro do trabalho (a faixa de 25° a 50° tem maior braço de momento na rosca Scott), passando pela parte mais pesada da descida. As séries não iam até a falha, e o resumo não informa esforço percebido. Se o ET50 treinou mais perto da falha, a diferença pode vir do esforço (estímulo por série), e não da amplitude em si. Citar também amostra pequena, iniciantes e risco de efeito superestimado.\nc) Exemplo coerente: pessoas treinadas (ou iniciantes, se a pergunta for sobre eles), desenho intra-sujeito (um braço em cada condição, sorteado) para reduzir a variação entre pessoas; condições de 25° e 50° (e talvez amplitude completa); séries até a falha ou com o mesmo número de repetições na reserva (RIR), mesma cadência; uma alternativa é igualar o trabalho mecânico total (mais repetições ou mais carga na condição curta). Medidas: área de secção ou volume por ressonância (ou ultrassom em vários pontos, com avaliador cego), força em vários ângulos e esforço percebido em cada série; cálculo amostral, registro prévio e pelo menos 8 semanas.\nd) Exemplo: manter a amplitude completa, ou uma parcial larga que passe pela parte mais pesada (como 0° a 70° em Havers), com séries até a falha ou perto dela, 10 a 15 repetições e descida controlada de cerca de 2 a 3 s. Parciais curtas de 20° a 30° podem entrar no fim da série, depois da falha na amplitude completa, para somar trabalho, mas não substituir a série inteira. Variar a posição do ombro e o perfil de resistência sem esperar milagres, e acompanhar carga e repetições para ajustar.",
+   "releia": "Sato: ficha (protocolo, esforço), “O que os autores discutem” e “Limitações”. Parciais no alongamento (Havers): “Como fizeram” e “O que encontraram”."
+  }
+ ]
+}

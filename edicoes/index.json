@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "edicoes": [
   {
    "id": "2026-12-26",
@@ -353,6 +353,31 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-28-menno",
+   "numero": null,
+   "data": "2026-12-28",
+   "titulo": "Indicados pelo Menno · 28 dez 2026",
+   "chamada": "Parcial no alongamento curta demais? Descer só 25° × 50° na rosca Scott excêntrica",
+   "dica": "",
+   "questoes": 5,
+   "artigos": [
+    {
+     "id": "2026-12-28-menno-amplitude-excentrica-alongada",
+     "area": "biomecanica",
+     "titulo": "Efeitos da amplitude de movimento no treino excêntrico dos flexores do cotovelo em comprimento muscular longo sobre a força e a espessura do músculo",
+     "umaLinha": "Em 24 jovens sem treino, 5 semanas de rosca Scott só na descida, com o mesmo halter e o mesmo número de repetições, deram cerca do dobro de ganho de espessura muscular e de força quando a descida percorria os últimos 50° antes da extensão completa do cotovelo, em vez de só os últimos 25°. Ficar só no trecho mais alongado não bastou: a amplitude maior, dentro da região de músculo comprido, rendeu mais.",
+     "nota": "Baixa a moderada (randomizado, mas pequeno, curto e em iniciantes; só li o resumo, então não deu para conferir cegamento, cálculo amostral, registro, esforço das séries, financiamento e conflitos)",
+     "nivel": 2,
+     "minutos": 9,
+     "revista": "Journal of Strength and Conditioning Research",
+     "ano": 2026,
+     "doi": "10.1519/JSC.0000000000005783",
+     "tipo": "Ensaio randomizado com dois grupos paralelos (5 semanas), em jovens sem treino",
+     "post": "https://www.instagram.com/p/Dhfy7XZJWRu/"
+    }
+   ]
+  },
   {
    "id": "2026-12-27-menno",
    "numero": null,

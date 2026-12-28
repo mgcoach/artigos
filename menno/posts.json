@@ -2,8 +2,17 @@
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
  "ultimoLoteAntigos": "2026-12-27",
- "ultimaVerificacao": "2026-12-27T19:42",
+ "ultimaVerificacao": "2026-12-28T19:31",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/Dhfy7XZJWRu/",
+   "data": "2026-12-28",
+   "tema": "Parcial no alongamento curta demais: rosca Scott só excêntrica de 25° rendeu cerca de metade da de 50° (ensaio em iniciantes)",
+   "status": "publicado",
+   "doi": "10.1519/JSC.0000000000005783",
+   "pmid": "43237337",
+   "lote": "2026-12-28-menno"
+  },
   {
    "post": "https://www.instagram.com/p/DhdNwTvIL5F/",
    "data": "2026-12-27",
@@ -81,7 +90,7 @@
    "status": "fila",
    "doi": "10.1016/j.jsams.2026.12.011",
    "conferido": true,
-   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026, 22/12/2026, 23/12/2026, 24/12/2026, 26/12/2026 e 27/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
+   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026, 22/12/2026, 23/12/2026, 24/12/2026, 26/12/2026, 27/12/2026 e 28/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
   },
   {
    "post": "https://www.instagram.com/p/DhLMNZoCLAS/",
