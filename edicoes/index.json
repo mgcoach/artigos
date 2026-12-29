@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "edicoes": [
   {
    "id": "2026-12-26",
@@ -353,6 +353,31 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-29-menno",
+   "numero": null,
+   "data": "2026-12-29",
+   "titulo": "Indicados pelo Menno · 29 dez 2026",
+   "chamada": "Treino “funcional” × máquinas no futebol sub-19: imitar o jogo não rendeu mais",
+   "dica": "",
+   "questoes": 5,
+   "artigos": [
+    {
+     "id": "2026-12-29-menno-treino-funcional-futebol",
+     "area": "cinesiologia",
+     "titulo": "Comparação entre o treino de força e potência funcional e o tradicional em jogadores de futebol sub-19 fora de temporada na Noruega: ensaio controlado randomizado",
+     "umaLinha": "Em 33 jogadores noruegueses sub-19, 8 semanas de treino de força “funcional” (uma perna de cada vez, vários planos, peso livre) melhoraram o teste de chute tanto quanto 8 semanas de treino tradicional em máquinas (−0,43 × −0,50 s em relação ao controle). Fazer a academia parecer com o jogo não rendeu nada a mais; o grupo das máquinas ainda ganhou 2,2 kg de massa corporal.",
+     "nota": "Baixa a moderada (randomizado, com alocação oculta e registro prévio, mas pequeno, aberto, com um controle que parou de treinar no meio do estudo; só li o resumo, então não deu para conferir exercícios, volume, esforço, cálculo amostral, financiamento e conflitos)",
+     "nivel": 2,
+     "minutos": 9,
+     "revista": "Journal of Strength and Conditioning Research",
+     "ano": 2027,
+     "doi": "10.1519/JSC.0000000000005676",
+     "tipo": "Ensaio randomizado com 3 grupos paralelos (8 semanas fora de temporada), em jogadores de futebol sub-19 com experiência em musculação",
+     "post": "https://www.instagram.com/p/DhiXsLcmlFl/"
+    }
+   ]
+  },
   {
    "id": "2026-12-28-menno",
    "numero": null,

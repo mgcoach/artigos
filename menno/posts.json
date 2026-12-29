@@ -2,8 +2,25 @@
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
  "ultimoLoteAntigos": "2026-12-27",
- "ultimaVerificacao": "2026-12-28T19:31",
+ "ultimaVerificacao": "2026-12-29T19:26",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/Dhiyzy6idvT/",
+   "data": "2026-12-29",
+   "tema": "Cadeira extensora × leg press: a extensora fez crescer mais o reto femoral e o leg press treinou glúteos e adutor magno (ressonância, 12 semanas)",
+   "status": "ja-no-app",
+   "doi": "10.1249/MSS.0000000000003957",
+   "pmid": "41630124"
+  },
+  {
+   "post": "https://www.instagram.com/p/DhiXsLcmlFl/",
+   "data": "2026-12-29",
+   "tema": "Treino funcional (unilateral, multiplanar) não superou o treino em máquinas em nenhum teste de desempenho de jogadores de futebol sub-19",
+   "status": "publicado",
+   "doi": "10.1519/JSC.0000000000005676",
+   "pmid": "42899830",
+   "lote": "2026-12-29-menno"
+  },
   {
    "post": "https://www.instagram.com/p/Dhfy7XZJWRu/",
    "data": "2026-12-28",
