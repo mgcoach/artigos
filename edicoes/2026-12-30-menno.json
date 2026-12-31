@@ -1,0 +1,446 @@
+{
+ "id": "2026-12-30-menno",
+ "tipo": "menno",
+ "data": "2026-12-30",
+ "titulo": "Indicados pelo Menno · 30 dez 2026",
+ "chamada": "Iogurte e queijo integrais e o colesterol, proteína vegetal × whey e a posição do tornozelo na flexora",
+ "artigos": [
+  {
+   "id": "2026-12-30-menno-laticinios-integrais",
+   "area": "bioquimica",
+   "titulo": "Ensaio controlado randomizado para avaliar os efeitos de laticínios fermentados integrais e com pouca gordura em marcadores de saúde cardiometabólica de adultos com sobrepeso ou obesidade e triglicerídeos de jejum elevados",
+   "original": "A Randomized Controlled Trial to Evaluate the Effects of Full-Fat and Low-Fat Fermented Dairy Foods on Markers of Cardiometabolic Health in Adults with Overweight or Obesity and Elevated Fasting Triglycerides",
+   "autores": "Maki KC, Gletsu-Miller N, Edirisinghe I, Wilcox ML, Adams CG, Palacios OM, Spence LA, Sprague KL, James E, Friedman AN, Guzman E, Burton-Freeman B",
+   "revista": "Current Developments in Nutrition",
+   "ano": 2026,
+   "ref": "Curr Dev Nutr 10(9): 109516, set 2026 (publicação on-line em 14 ago 2026)",
+   "doi": "10.1016/j.cdnut.2026.109516",
+   "pmid": "42733680",
+   "pmc": "PMC13571445",
+   "acesso": "Texto completo aberto no PubMed Central (PMC13571445), lido por inteiro, incluindo as declarações de financiamento e de conflitos de interesse. Os materiais suplementares (cálculo dos índices e tabelas extras) não foram lidos.",
+   "tipo": "Ensaio controlado randomizado com 3 grupos paralelos (12 semanas), aberto, em 6 centros dos Estados Unidos",
+   "minutos": 10,
+   "nota": "Moderada (randomizado, registrado, com cálculo amostral, análise por intenção de tratar e texto completo aberto; mas aberto, interrompido antes da amostra planejada (poder de 73%), com o grupo integral recebendo mais calorias e financiado pelo Conselho Nacional de Laticínios dos EUA)",
+   "nivel": 2,
+   "umaLinha": "Em 110 adultos com sobrepeso ou obesidade e triglicerídeos altos, trocar alimentos comuns por 2 porções diárias de iogurte e queijo integrais por 12 semanas levou a gordura saturada da dieta de cerca de 10% para 14% das calorias sem piorar de forma significativa o LDL, a apoB, a sensibilidade à insulina, a pressão ou a inflamação. Mas o estudo era pequeno para diferenças de 4 a 6% no LDL, e o grupo integral ficou com o LDL numericamente acima.",
+   "porque": "No post, o Menno explicou que a gordura saturada costuma aumentar o LDL, mas que a “matriz” dos laticínios (a estrutura do alimento: proteínas, cálcio, membranas da gordura do leite, fermentação) parece deixar a gordura do iogurte e do queijo menos arriscada, e citou este ensaio e um segundo, canadense. Ele mesmo lembrou que os dois foram financiados pela indústria de laticínios e são pequenos demais para derrubar o efeito bem estabelecido da gordura saturada no colesterol, embora combinem com outros estudos em que o laticínio inteiro é menos arriscado que a manteiga. Para você, é bioquímica e fisiologia aplicadas (lipoproteínas, LDL e apoB, sensibilidade à insulina num teste de refeição, fórmula de Friedewald) e um ótimo exercício de leitura crítica: poder estatístico, desfecho secundário isolado e conflito de interesses. Conversa direto com a revisão sobre gordura saturada do lote de 10/12 (Mansfeldt) e com os óleos de sementes de 27/12.",
+   "post": "https://www.instagram.com/p/Dhk9kCtjTFs/",
+   "ficha": [
+    ["Tipo de estudo", "Ensaio controlado randomizado, paralelo, com 3 grupos e 12 semanas, em 6 centros dos EUA (Midwest Biomedical Research, Universidade de Indiana e Illinois Institute of Technology). Sorteio gerado por computador em blocos de 3, com envelopes lacrados abertos em sequência."],
+    ["Participantes", "110 adultos de 18 a 74 anos (média de 45,7 anos; 46% mulheres), IMC de 25 a 39,9 (média de 31,3) e triglicerídeos de jejum altos (≥135 mg/dL até setembro de 2023 e ≥120 mg/dL depois), sem diabetes nem doença cardiovascular. 37 no grupo integral, 37 no com pouca gordura e 36 no controle. ⚠ O grupo integral era mais jovem (41,4 × 47,9 anos) e tinha mais homens."],
+    ["Protocolo", "2 porções por dia, no lugar de outros alimentos: iogurte (cerca de 240 mL) e queijo (cerca de 42 g) integrais; as mesmas versões com pouca gordura; ou alimentos de controle sem laticínio (2 minibarras de proteína, ou atum temperado com biscoitos e barra de cereal). O com pouca gordura e o controle tinham calorias e macronutrientes iguais (cerca de 230 a 300 kcal e 4 a 6,5 g de gordura saturada por dia); o integral não (340 a 380 kcal e 12 a 14 g de gordura saturada), de propósito. Fora isso, manter a dieta e a atividade física de sempre e evitar outros laticínios (até 1 copo de leite semidesnatado por dia)."],
+    ["Medidas", "Desfecho principal: variação do índice de Matsuda (sensibilidade à insulina calculada pela glicose e pela insulina num teste de refeição líquida). Secundários: glicose e insulina de jejum, HOMA-IR, HOMA-B, perfil lipídico (LDL calculado pela fórmula de Friedewald), apoB, LDL oxidada, LDL pequena e densa, PCR ultrassensível, ácidos graxos típicos do leite nas hemácias, circunferência da cintura, peso, pressão e frequência cardíaca. Dieta por registro de 3 dias."],
+    ["Estatística", "Cálculo amostral prévio: 42 por grupo para 80% de poder para uma diferença de 15% no índice de Matsuda (cerca de 0,68 desvio-padrão). O recrutamento parou no fim de 2024 por falta de tempo e de dinheiro depois da pandemia: com 110, o poder caiu para 73%. Análise por intenção de tratar (todos os sorteados, com imputação múltipla dos dados faltantes) e por protocolo (98). Correção de Hochberg só nas comparações entre pares; os muitos desfechos secundários não foram corrigidos entre si."],
+    ["Cegamento e registro", "Aberto: participantes e pesquisadores sabiam o grupo (não dá para disfarçar iogurte de barra de proteína). Registrado no ClinicalTrials.gov (NCT04999462). ⚠ Não conferi a data do registro em relação ao início do estudo."],
+    ["Financiamento e conflitos", "Financiado pelo National Dairy Council (Conselho Nacional de Laticínios dos EUA), que comentou o desenho do estudo no início; os autores dizem que as decisões finais foram só deles. O primeiro autor declara bolsas e consultorias para o próprio National Dairy Council e para várias empresas de alimentos; outros autores declaram bolsas de associações de produtores (abacate, manga, nozes) e vínculos com indústrias farmacêuticas."],
+    ["Revista e grupo", "Current Developments in Nutrition, revista de acesso aberto da Sociedade Americana de Nutrição. Grupo com longa experiência em ensaios de nutrição e lipídios (Kevin Maki)."]
+   ],
+   "numeros": [
+    {"v": "+4,0% (−6,0 a +15,1)", "l": "diferença na variação do LDL, integral × controle (não significativa); contra o com pouca gordura, +5,8% (−4,5 a +17,2)"},
+    {"v": "−3,1% (−26,3 a +27,3)", "l": "diferença na variação do índice de Matsuda (desfecho principal), integral × controle; nenhuma diferença entre os 3 grupos (p = 0,83)"},
+    {"v": "≈10% → 13,8%", "l": "gordura saturada da dieta, em % das calorias, no grupo integral (medianas no início e na semana 12); os outros grupos ficaram perto de 10%"},
+    {"v": "−4,1% (−7,3 a −0,8)", "l": "diferença na circunferência da cintura, integral × controle (p ajustado = 0,047); sumiu na análise por protocolo (p = 0,25), e o peso não mudou"}
+   ],
+   "secoes": [
+    {"t": "A pergunta", "p": [
+     "Estudos de observação mostram que quem come mais iogurte e queijo tende a ter menos diabetes tipo 2 e doença cardiovascular, e as diretrizes alimentares mais recentes dos EUA passaram a aceitar laticínios integrais. Ao mesmo tempo, a versão integral tem bem mais <b>gordura saturada</b>, que costuma elevar o LDL.",
+     "Faltam ensaios que separem o efeito da <b>fermentação</b> (iogurte e queijo) do efeito da <b>gordura</b> do laticínio. Os autores perguntaram: em adultos com sobrepeso ou obesidade e triglicerídeos altos, 2 porções diárias de laticínios fermentados integrais ou com pouca gordura, no lugar de outros alimentos, mudam em 12 semanas a sensibilidade à insulina e outros marcadores cardiometabólicos? A hipótese era que o integral melhoraria a sensibilidade à insulina por causa das gorduras próprias do leite."
+    ]},
+    {"t": "Como fizeram (métodos)", "p": [
+     "Cento e dez adultos (média de 45,7 anos e IMC de 31,3), com triglicerídeos de jejum altos e sem diabetes, foram sorteados em três grupos: iogurte e queijo <b>integrais</b>, iogurte e queijo <b>com pouca gordura</b> ou <b>controle</b> sem laticínio (barrinhas de proteína, ou atum com biscoitos). Os alimentos eram fornecidos pelos pesquisadores, e cada pessoa escolhia a hora de comer.",
+     "O grupo com pouca gordura e o controle recebiam a mesma quantidade de calorias e de macronutrientes. O integral, de propósito, recebia mais: cerca de 100 kcal e 7 a 8 g de gordura saturada a mais por dia, para testar se esse excedente faria mal. A orientação era encaixar os alimentos na dieta de sempre sem aumentar o total de calorias.",
+     "O desfecho principal foi o <b>índice de Matsuda</b>, calculado pela glicose e pela insulina medidas antes e 30, 60 e 120 minutos depois de uma bebida nutricional de cerca de 470 mL: quanto maior, mais sensível à insulina. Também mediram o perfil lipídico, a <b>apoB</b> (a proteína presente em cada partícula de LDL e de VLDL), a PCR ultrassensível, a cintura, o peso e a pressão. O LDL foi <b>calculado</b> pela fórmula de Friedewald, e não medido diretamente.",
+     "O estudo previa 42 pessoas por grupo para ter 80% de chance de detectar uma diferença de 15% no índice de Matsuda, mas o recrutamento parou no fim de 2024 com 110 pessoas (poder de 73%). A análise principal incluiu todos os sorteados (intenção de tratar)."
+    ]},
+    {"t": "O que encontraram (resultados)", "p": [
+     "A adesão foi alta (97 a 99% das porções consumidas). Nos registros alimentares, a gordura saturada do grupo integral subiu de cerca de 10% para 13,8% das calorias, contra cerca de 10% nos outros dois grupos. O integral também relatou comer mais calorias (mediana de 1.916 × 1.506 kcal/dia no com pouca gordura), mas o peso não mudou em nenhum grupo.",
+     "O <b>índice de Matsuda</b> não mudou de forma diferente entre os grupos (integral × controle: −3,1%, com intervalo de confiança de −26,3 a +27,3%; p = 0,83). Glicose, insulina, HOMA-IR e HOMA-B também não.",
+     "Nenhum marcador de lipídios teve diferença significativa. O LDL do grupo integral variou +4,0% em relação ao controle (intervalo de −6,0 a +15,1%) e +5,8% em relação ao com pouca gordura (−4,5 a +17,2%); a apoB, +0,6% em relação ao controle e +5,6% em relação ao com pouca gordura (−3,5 a +15,6%). Os triglicerídeos caíram 9% no integral, sem diferença significativa em relação ao controle. PCR ultrassensível, pressão e frequência cardíaca não mudaram.",
+     "A única diferença significativa foi na <b>circunferência da cintura</b>: −1,6% no integral e +2,2% no controle (diferença de −4,1%; d = −0,58; p ajustado = 0,047). Na análise por protocolo, ela deixou de ser significativa (p = 0,25)."
+    ]},
+    {"t": "O que os autores discutem", "p": [
+     "Para os autores, 2 porções diárias de laticínio fermentado, integral ou não, não pioraram nem melhoraram a saúde cardiometabólica em 12 semanas, o que apoia as diretrizes que aceitam laticínios integrais numa dieta saudável. Eles lembram ensaios anteriores com resultado parecido para os lipídios.",
+     "Eles reconhecem que a diferença de 4 a 6% no LDL, no colesterol não HDL e na apoB entre o integral e o com pouca gordura pode ter importância clínica ao longo de anos, e que o estudo não tinha poder para detectá-la. Também alertam que a cintura foi um entre muitos desfechos secundários, com risco de falso positivo (erro tipo I).",
+     "Entre as limitações, citam o fim antecipado do recrutamento, o estudo aberto, o controle sem as mesmas calorias do grupo integral e a mistura de alimentos no controle. Na leitura crítica, vale somar o financiamento da indústria e o fato de o LDL ter sido calculado: na fórmula de Friedewald, uma queda dos triglicerídeos aumenta o LDL calculado mesmo sem mudança real nas partículas, por isso a apoB, medida diretamente, é o árbitro mais confiável aqui."
+    ]},
+    {"t": "Conclusão", "p": [
+     "Em adultos com sobrepeso ou obesidade e triglicerídeos altos, trocar alimentos comuns por iogurte e queijo integrais, com cerca de 4 pontos percentuais a mais de gordura saturada na dieta, não piorou de forma significativa o LDL, a apoB, a sensibilidade à insulina, a pressão nem a inflamação em 12 semanas. Isso combina com a ideia de que a gordura dentro da matriz do laticínio é menos prejudicial do que a da manteiga, mas o estudo é pequeno, aberto, financiado pela indústria e deixou o LDL do grupo integral numericamente acima. Ele não derruba o efeito da gordura saturada sobre o colesterol: mostra que, nessa dose, o efeito do iogurte e do queijo integrais foi pequeno demais para aparecer."
+    ]}
+   ],
+   "limitacoes": [
+    "Interrompido com 110 em vez de 126 participantes: poder de 73% para o desfecho principal e bem menos para diferenças de 4 a 6% no LDL, que os próprios autores consideram potencialmente relevantes.",
+    "“Sem diferença significativa” não quer dizer “igual”: o intervalo do LDL (integral × controle) vai de −6% a +15%.",
+    "Aberto, sem cegamento; o controle não tinha as mesmas calorias do grupo integral e era uma mistura de alimentos escolhidos por cada participante.",
+    "Muitos desfechos secundários sem correção entre si: a redução da cintura pode ser falso positivo e não se manteve na análise por protocolo.",
+    "LDL calculado pela fórmula de Friedewald, que depende dos triglicerídeos; a apoB e a LDL pequena e densa, medidas diretamente, também não mudaram, o que reforça o resultado.",
+    "Financiado pelo Conselho Nacional de Laticínios dos EUA, com conflitos de interesse do primeiro autor com a indústria de alimentos.",
+    "Só 12 semanas e só adultos com sobrepeso e triglicerídeos altos; não mede eventos (infarto, AVC) e não vale automaticamente para manteiga ou creme de leite, que têm outra matriz.",
+    "Registros alimentares têm sub-relato: o excesso de calorias relatado no grupo integral não apareceu no peso."
+   ],
+   "aplicacao": [
+    "Iogurte e queijo integrais em porções normais (cerca de 2 por dia) cabem numa dieta saudável; por este estudo, não há motivo para trocá-los obrigatoriamente pelas versões magras.",
+    "Isso não é licença para gordura saturada em geral: manteiga, creme de leite e carnes gordas não têm a mesma matriz, e o efeito da gordura saturada sobre o LDL continua bem estabelecido.",
+    "Em clientes com LDL ou apoB altos, o melhor é medir: se o perfil piorar depois de aumentar os laticínios integrais, a versão magra é uma troca simples (e a conduta clínica é do médico).",
+    "Para quem quer proteína com menos calorias (fase de déficit), as versões magras dão a mesma proteína com menos energia (no estudo, cerca de 100 kcal a menos por dia nas 2 porções).",
+    "Ao ler exames, lembre que o LDL do laudo costuma ser calculado: se os triglicerídeos mudaram muito entre uma coleta e outra, compare também o colesterol não HDL ou a apoB.",
+    "Ao ver “X não piorou o colesterol”, procure o intervalo de confiança, o poder do estudo e quem financiou."
+   ],
+   "glossario": [
+    ["Matriz alimentar", "A estrutura física e química do alimento (proteínas, minerais, membranas, fermentação), que pode mudar como o corpo absorve e usa um nutriente, como a gordura."],
+    ["Gordura saturada", "Ácidos graxos sem duplas ligações (por exemplo, o palmítico). Em excesso na dieta, tendem a reduzir a atividade dos receptores de LDL no fígado e a elevar o LDL no sangue."],
+    ["LDL", "Lipoproteína de baixa densidade, que leva colesterol do fígado aos tecidos; quando sobra no sangue, entra na parede das artérias e participa da aterosclerose."],
+    ["ApoB", "Apolipoproteína B: há uma molécula em cada partícula de LDL, VLDL e IDL, por isso a dosagem dela estima o número de partículas aterogênicas."],
+    ["Fórmula de Friedewald", "Cálculo do LDL a partir do colesterol total, do HDL e dos triglicerídeos (em mg/dL): LDL = CT − HDL − TG/5. Fica imprecisa com triglicerídeos altos."],
+    ["Índice de Matsuda", "Índice de sensibilidade à insulina do corpo inteiro, calculado pela glicose e pela insulina em jejum e depois de uma carga de glicose ou de uma refeição; quanto maior, mais sensível."],
+    ["HOMA-IR", "Índice de resistência à insulina calculado só com a glicose e a insulina de jejum."],
+    ["PCR ultrassensível", "Proteína C reativa medida em concentrações baixas; marcador de inflamação crônica de baixo grau."],
+    ["Intenção de tratar", "Análise que inclui todos os sorteados no grupo para o qual foram sorteados, mesmo quem desistiu ou não seguiu o protocolo."],
+    ["Erro tipo I", "Concluir que há efeito quando ele não existe (falso positivo); o risco cresce quando se testam muitos desfechos."],
+    ["Poder estatístico", "Chance de um estudo detectar uma diferença que realmente existe; amostras pequenas só têm poder para diferenças grandes."]
+   ],
+   "perguntas": [
+    "Por que os autores não igualaram as calorias do grupo integral às dos outros dois grupos, e que problema isso cria na interpretação?",
+    "Se o LDL do grupo integral subiu 4% em relação ao controle sem significância, o que seria preciso para saber se esse aumento é real?",
+    "Por que a apoB é uma medida mais confiável do que o LDL calculado neste estudo?"
+   ]
+  },
+  {
+   "id": "2026-12-30-menno-proteina-vegetal-whey",
+   "area": "bioquimica",
+   "titulo": "A suplementação de proteína vegetal é tão eficaz quanto a proteína do soro do leite? Revisão sistemática e meta-análise em adultos não treinados que fazem treino de força",
+   "original": "Is plant-based protein supplementation as effective as whey protein? A systematic review and meta-analysis in untrained adults undergoing resistance training",
+   "autores": "Callegari IOM, Silva GM, Oliveira AG",
+   "revista": "Journal of the International Society of Sports Nutrition",
+   "ano": 2026,
+   "ref": "J Int Soc Sports Nutr 23(1): 2752317, 2026 (publicação on-line em 29 out 2026)",
+   "doi": "10.1080/15502783.2026.2752317",
+   "pmid": "42954267",
+   "pmc": "PMC13721805",
+   "acesso": "Texto completo aberto no PubMed Central (PMC13721805), lido por inteiro. A tabela de risco de viés é uma imagem que não pude ver, e o texto que consegui abrir não traz as declarações de financiamento e de conflitos de interesse.",
+   "tipo": "Revisão sistemática com meta-análise de 5 ensaios randomizados (adultos não treinados, composição corporal por DXA)",
+   "minutos": 9,
+   "nota": "Baixa a moderada (registro prévio no PROSPERO, ferramenta RoB 2 e só ensaios randomizados com DXA; mas só 5 estudos, busca em 3 bases, fontes e doses de proteína diferentes, intervalos de confiança muito largos e sem análise de equivalência; não consegui ler as declarações de financiamento e de conflitos)",
+   "nivel": 2,
+   "umaLinha": "Juntando 5 ensaios com adultos não treinados (soja, ervilha ou chia × whey, de 8 semanas a 9 meses de musculação), a massa magra no DXA aumentou de forma parecida com proteína vegetal e com whey (diferença de −0,35, intervalo de −2,46 a +1,76), e a gordura também. Mas o intervalo é largo demais para provar que são iguais, e parte dos estudos deu mais proteína ao grupo vegetal para igualar a leucina.",
+   "porque": "No post, o Menno lembrou que a proteína vegetal deveria ser inferior na teoria (digestibilidade menor e aminoácidos menos parecidos com os do músculo humano) e destacou que esta meta-análise não achou diferença na massa magra nem na gordura. Mas criticou o recorte (só não treinados, não idosos e com DXA, sobrando 5 estudos) e o fato de alguns grupos vegetais terem comido mais proteína e mais calorias, porque os estudos igualaram a leucina e não a proteína total. Para ele, a vantagem da proteína animal existe, mas é pequena numa dieta mista com várias fontes ao longo do dia. Para você, é bioquímica (leucina, mTORC1, qualidade proteica), composição corporal (DXA) e leitura de meta-análise (gráfico de floresta, I², equivalência). Conversa direto com a meta-análise em rede de fontes de proteína de 12/12 (Bischof) e com a dieta vegana em idosos de 05/12 (Domić).",
+   "post": "https://www.instagram.com/p/Df2NN5al5BQ/",
+   "ficha": [
+    ["Tipo de estudo", "Revisão sistemática com meta-análise (modelo de efeitos aleatórios), seguindo o PRISMA 2020 e registrada antes no PROSPERO (CRD420251145410). Autores do Departamento de Educação Física da UNESP de Rio Claro (SP)."],
+    ["Busca e seleção", "PubMed (abril de 2025), Web of Science e ScienceDirect (julho de 2025); ensaios randomizados em inglês de 2005 a 2025. De 70 registros, sobraram 5 estudos. Critérios: adultos saudáveis de 18 a 59 anos sem experiência em musculação, suplemento de proteína vegetal × whey (isolado, concentrado ou hidrolisado), pelo menos 6 semanas de treino de força e composição corporal por DXA. ⚠ Foram excluídos 4 estudos por usarem pessoas treinadas e 4 por não usarem DXA."],
+    ["Estudos incluídos", "Zbinden-Foncea (chia × whey; 80 homens; 8 semanas), Mobley (soja × whey; 75 homens; 12 semanas; doses com cerca de 3 g de leucina), Volek (soja × whey; 72 adultos; 9 meses; cerca de 22 g/dia), Singh (ervilha × whey; 84 sedentários de 30 a 59 anos; 12 semanas) e Lynch (26 g de soja × 19 g de whey, ambos com 2 g de leucina; 61 adultos; 12 semanas). 372 participantes no total; na meta-análise da massa magra, 88 no grupo vegetal e 93 no whey."],
+    ["Risco de viés", "Avaliado com a ferramenta RoB 2 da Cochrane por dois autores. Julgamento geral: “algumas preocupações”, por alocação oculta, dados faltantes e relato seletivo em parte dos estudos. ⚠ A tabela é uma imagem que não pude ver estudo por estudo."],
+    ["Estatística", "Diferença média com intervalo de confiança de 95%, modelo de efeitos aleatórios (REML) e heterogeneidade pelo I². Não testaram viés de publicação nem refizeram a análise tirando um estudo por vez, por haver poucos estudos. ⚠ O gráfico não informa a unidade (provavelmente kg), e os intervalos de cada estudo são muito largos (até ±6) para mudanças que costumam ser de 1 a 3 kg em 12 semanas; o método diz que usaram as médias e os desvios-padrão relatados, e não fica claro se eram os desvios da mudança ou dos valores finais (minha leitura, não conferida)."],
+    ["Comparabilidade", "Doses e fontes diferentes: soja isolada, soja concentrada, ervilha e chia (esta com só 20 g de proteína em 50 g de farinha). Pelo menos 2 estudos igualaram a leucina, e não a proteína total: em Lynch, o grupo soja recebeu 26 g de proteína contra 19 g do whey."],
+    ["Financiamento e conflitos", "⚠ Não foi possível avaliar: as declarações não aparecem no texto que consegui abrir."],
+    ["Revista e grupo", "Journal of the International Society of Sports Nutrition, revista de acesso aberto da Sociedade Internacional de Nutrição Esportiva (ISSN). Grupo brasileiro da UNESP."]
+   ],
+   "numeros": [
+    {"v": "−0,35 (−2,46 a +1,76)", "l": "diferença média na massa magra (DXA), vegetal × whey, nos 5 estudos (provavelmente em kg); I² = 0%"},
+    {"v": "−0,21 (−2,31 a +1,90)", "l": "diferença média na massa de gordura, vegetal × whey, nos 4 estudos que a mediram; I² = 0%"},
+    {"v": "5 de 70", "l": "estudos incluídos entre os registros encontrados; 372 participantes, 88 × 93 na análise da massa magra"},
+    {"v": "26 g × 19 g", "l": "proteína por dose de soja × whey no estudo de Lynch, para dar os mesmos 2 g de leucina"}
+   ],
+   "secoes": [
+    {"t": "A pergunta", "p": [
+     "A proteína do soro do leite (<b>whey</b>) é o suplemento mais usado por quem treina: é bem digerida, chega rápido ao sangue e tem muita <b>leucina</b>, o aminoácido que mais ativa o mTORC1, a via que liga a síntese de proteína no músculo. As proteínas vegetais (soja, ervilha, arroz) costumam ter menos leucina e menor digestibilidade.",
+     "Mesmo assim, ensaios recentes sugerem que doses adequadas de proteína vegetal estimulam a síntese de proteína muscular de forma parecida. Os autores perguntaram: em adultos que começam a musculação, suplementar proteína vegetal dá o mesmo ganho de massa magra e a mesma mudança de gordura que suplementar whey?"
+    ]},
+    {"t": "Como fizeram (métodos)", "p": [
+     "Buscaram ensaios randomizados em três bases (PubMed, Web of Science e ScienceDirect) com critérios estreitos: adultos de 18 a 59 anos sem experiência em musculação, um grupo com suplemento de proteína vegetal e outro com whey, pelo menos 6 semanas de treino de força e composição corporal medida por <b>DXA</b>. A ideia era reduzir a heterogeneidade, já que bioimpedância e dobras cutâneas são menos precisas para mudanças pequenas.",
+     "De 70 registros, só 5 estudos passaram: chia (Zbinden-Foncea), soja (Mobley, Volek e Lynch) e ervilha (Singh), sempre contra whey, com 8 semanas a 9 meses de treino. Dois autores selecionaram os estudos e avaliaram o risco de viés com a ferramenta RoB 2.",
+     "Combinaram as mudanças de cada grupo num modelo de efeitos aleatórios e mediram a heterogeneidade pelo I²."
+    ]},
+    {"t": "O que encontraram (resultados)", "p": [
+     "A <b>massa magra</b> aumentou de forma parecida com proteína vegetal e com whey: diferença média combinada de −0,35 (intervalo de confiança de 95%: −2,46 a +1,76), sem heterogeneidade (I² = 0%). Nenhum estudo isolado teve diferença significativa; o que mais pendeu para o whey foi o de Volek, o mais longo (9 meses): −3,20 (−9,54 a +3,14).",
+     "A <b>massa de gordura</b> também mudou de forma parecida nos 4 estudos que a mediram: −0,21 (−2,31 a +1,90), com I² = 0%.",
+     "O risco de viés geral foi julgado como “algumas preocupações”. O estudo com chia não mostrou ganho de massa magra em nenhum dos grupos, e os autores dizem que não dá para tirar conclusão sobre essa fonte."
+    ]},
+    {"t": "O que os autores discutem", "p": [
+     "Para os autores, proteínas de soja e de ervilha, junto com treino estruturado e proteína total adequada, são alternativas práticas ao whey para quem começa a treinar. Eles destacam que, em Lynch, soja e whey com a mesma leucina (2 g) deram ganhos parecidos, mas lembram que só esse estudo igualou a leucina dessa forma.",
+     "Eles mesmos dizem que os intervalos largos e o pequeno número de estudos tiram poder da análise e impedem afirmar <b>equivalência</b> fisiológica, e que a busca em só 3 bases pode ter deixado estudos de fora.",
+     "Na leitura crítica, pesa o que o Menno apontou: quando um estudo iguala a leucina, o grupo vegetal precisa comer mais proteína (26 × 19 g em Lynch), então a comparação testa “doses que dão a mesma leucina”, e não “a mesma quantidade de proteína”. E o I² de 0% aqui não quer dizer que os estudos concordam com precisão: com intervalos tão largos, nenhum consegue se mostrar diferente dos outros."
+    ]},
+    {"t": "Conclusão", "p": [
+     "Em adultos não treinados, suplementar proteína de soja ou de ervilha junto com a musculação deu ganhos de massa magra e mudanças de gordura parecidos com os do whey, em 5 estudos. Isso apoia a proteína vegetal como alternativa prática, sobretudo quando a dose é ajustada para dar leucina suficiente. Mas a meta-análise é pequena, o intervalo de confiança cabe tanto uma vantagem de mais de 2 para o whey quanto de quase 2 para a vegetal, e ela não testou equivalência: não prova que as fontes sejam iguais, e não vale para treinados nem para idosos."
+    ]}
+   ],
+   "limitacoes": [
+    "Só 5 estudos e 181 participantes na comparação da massa magra: intervalos largos, sem poder para diferenças pequenas e sem teste de equivalência.",
+    "Fontes e doses diferentes (soja isolada e concentrada, ervilha, chia) e durações de 8 semanas a 9 meses: juntar tudo num número só esconde diferenças entre as proteínas.",
+    "Parte dos estudos igualou a leucina e não a proteína total, dando mais proteína (e mais calorias) ao grupo vegetal.",
+    "Busca em só 3 bases (sem Embase, Scopus, SPORTDiscus e CENTRAL) e restrita ao inglês.",
+    "Só não treinados e não idosos: em quem já treina e em idosos, a qualidade da proteína pode pesar mais.",
+    "O DXA mede massa magra, que inclui água e glicogênio, e não só músculo.",
+    "Unidade não informada no gráfico e possível uso dos desvios-padrão dos valores finais em vez dos da mudança (minha leitura), o que alargaria os intervalos.",
+    "Não consegui ler as declarações de financiamento e de conflitos de interesse."
+   ],
+   "aplicacao": [
+    "Para alunos vegetarianos ou veganos, proteína de soja ou de ervilha é uma alternativa razoável ao whey para ganhar massa magra.",
+    "Ajuste a dose: para dar a mesma leucina, a proteína vegetal precisa de doses um pouco maiores (no estudo de Lynch, 26 g de soja para 19 g de whey; na meta-análise de 12/12, a ervilha só ficou entre as melhores a 25 g).",
+    "Mais importante que a fonte do suplemento é a proteína total do dia (cerca de 1,6 g/kg/dia para quem treina) e a combinação de fontes ao longo do dia.",
+    "Cuidado com dietas veganas sem planejamento: os idosos do estudo de 05/12 caíram para cerca de 0,7 g/kg/dia de proteína e perderam músculo.",
+    "Em idosos e em pessoas treinadas, dê mais peso à qualidade da proteína e à leucina por refeição: a evidência desta meta-análise não chega a eles.",
+    "Ao ler meta-análises: I² de 0% com intervalos largos não é concordância precisa, é falta de poder para ver diferenças."
+   ],
+   "glossario": [
+    ["Whey", "Proteína do soro do leite, rica em leucina e de digestão rápida."],
+    ["Leucina", "Aminoácido essencial de cadeia ramificada que sinaliza ao músculo para começar a síntese de proteína, ativando o mTORC1."],
+    ["mTORC1", "Complexo de proteínas dentro da célula que integra sinais de aminoácidos, de insulina e de carga mecânica e liga a síntese de proteína."],
+    ["Qualidade proteica", "Quanto uma proteína atende às necessidades de aminoácidos essenciais, considerando a composição e a digestibilidade (medida por índices como o PDCAAS e o DIAAS)."],
+    ["DXA (DEXA)", "Absorciometria por raios X de dupla energia: separa o corpo em massa óssea, massa de gordura e massa magra (que inclui músculo, água, glicogênio e órgãos)."],
+    ["Meta-análise", "Combinação estatística dos resultados de vários estudos numa estimativa única."],
+    ["Gráfico de floresta", "Figura que mostra o resultado e o intervalo de confiança de cada estudo e o resultado combinado (o losango)."],
+    ["I²", "Porcentagem da variação entre os estudos que não se explica pelo acaso; 0% indica que as diferenças cabem no acaso, o que acontece com facilidade quando os intervalos são largos."],
+    ["Efeitos aleatórios", "Modelo de meta-análise que admite que cada estudo estima um efeito um pouco diferente e equilibra mais os pesos entre eles."],
+    ["Equivalência", "Mostrar que a diferença entre dois tratamentos fica dentro de uma margem pequena combinada antes; exige que todo o intervalo de confiança caiba nessa margem."],
+    ["PROSPERO", "Registro internacional de revisões sistemáticas, feito antes de começar, para evitar que os critérios mudem depois de ver os dados."]
+   ],
+   "perguntas": [
+    "Se os estudos tivessem dado a mesma quantidade de proteína (e não de leucina), você esperaria o mesmo resultado? Por quê?",
+    "O que o intervalo de −2,46 a +1,76 permite e o que não permite concluir?",
+    "Por que os resultados em não treinados podem não valer para quem já treina há anos?"
+   ]
+  },
+  {
+   "id": "2026-12-30-menno-flexora-tornozelo",
+   "area": "cinesiologia",
+   "titulo": "O inchaço muscular na flexora sentada depende da posição do tornozelo: ultrassom dos isquiotibiais e dos gastrocnêmios medial e lateral",
+   "original": "Ankle Position-Dependent Muscle Swelling During Seated Leg Curl: Ultrasonographic Insights Into the Hamstrings and Medial and Lateral Gastrocnemius",
+   "autores": "Lisboa F, Gomes F, Kunevaliki G, Manske I, Santos-Melo V, Prado A, Miguel A, Tricoli I, Costa B, Kassiano W, Stavinski N, Francsuel J, Cyrino ES",
+   "revista": "Journal of Strength and Conditioning Research",
+   "ano": 2026,
+   "ref": "J Strength Cond Res 40(4): 400–405, abr 2026 (publicação on-line em 30 jan 2026)",
+   "doi": "10.1519/JSC.0000000000005344",
+   "pmid": "41609763",
+   "pmc": null,
+   "acesso": "Só o resumo no PubMed. O texto completo é pago e não encontrei versão aberta. Este resumo foi escrito a partir do resumo do artigo; a imagem do post do Menno serviu só para identificar o título e os autores.",
+   "tipo": "Estudo agudo cruzado (crossover), com ordem balanceada: 3 condições (tornozelo neutro, tornozelo em flexão plantar e controle em repouso) nas mesmas 17 mulheres",
+   "minutos": 8,
+   "nota": "Baixa (desenho cruzado e ordem balanceada, mas amostra pequena, só mulheres jovens, desfecho agudo e indireto (inchaço) e só li o resumo: não deu para conferir ângulos, cargas, repetições, cegamento do avaliador, cálculo amostral, registro, financiamento e conflitos)",
+   "nivel": 1,
+   "umaLinha": "Em 17 mulheres jovens, 3 séries até a falha na flexora sentada com o tornozelo em posição neutra incharam o gastrocnêmio lateral e os isquiotibiais; com o tornozelo em flexão plantar (ponta do pé esticada), só os isquiotibiais incharam. E tirar a panturrilha do movimento não aumentou o inchaço dos isquiotibiais (diferença de 0,03 cm, não significativa).",
+   "porque": "No post, o Menno destacou que manter o tornozelo dobrado para cima durante a flexora alonga os gastrocnêmios, que então trabalham e incham mais, dando “panturrilha de graça”, e que esticar a ponta do pé tira a panturrilha do exercício sem fazer os isquiotibiais trabalharem mais, contra o mito de que isolar um músculo faz ele trabalhar mais. Para você, é o tema que mais te interessa: músculo biarticular, relação comprimento–tensão e insuficiência ativa do gastrocnêmio, no joelho e no tornozelo ao mesmo tempo. Conversa com a flexora × nórdico de 28/11 (Maeo), com o ultrassom × ressonância de 28/11 (Balshaw) e com o tríceps sural de 19/12 (Križaj).",
+   "post": "https://www.instagram.com/p/DfxDzwWl9QO/",
+   "ficha": [
+    ["Tipo de estudo", "Estudo agudo, cruzado e com ordem das condições balanceada: cada participante fez as 3 condições, em dias diferentes, uma por semana. Laboratório de Metabolismo, Nutrição e Exercício da Universidade Estadual de Londrina (UEL)."],
+    ["Participantes", "17 mulheres jovens (18 a 37 anos). ⚠ O resumo não informa a experiência com musculação, o peso nem a altura."],
+    ["Protocolo", "Flexora sentada. Aquecimento específico com 12 repetições a 50% da carga inicial e depois 3 séries até a falha concêntrica, com 2 minutos de intervalo, em duas condições: tornozelo em posição neutra e tornozelo em flexão plantar. Na condição controle, as participantes ficaram em repouso pelo mesmo tempo. ⚠ O artigo fala em posição neutra do tornozelo, e não em dorsiflexão máxima, como no post. O resumo não informa a carga, as repetições feitas em cada condição nem a amplitude."],
+    ["Medidas", "Inchaço muscular: aumento da espessura muscular no ultrassom logo depois do exercício (ou no mesmo momento, no controle), no gastrocnêmio lateral, no gastrocnêmio medial e nos isquiotibiais. ⚠ O resumo não diz em que ponto da coxa e da perna mediram nem dá os resultados do gastrocnêmio medial."],
+    ["Estatística", "Diferenças médias com intervalo de confiança de 95% e tamanho de efeito. ⚠ Alguns intervalos do resumo não ficam centrados na diferença (por exemplo, 0,18 cm com intervalo de 0,08 a 0,20 cm; 0,03 cm com intervalo de −0,16 a 0,24 cm), o que pode ser erro de digitação ou outro método de cálculo; não deu para conferir. O resumo não informa cálculo amostral."],
+    ["Cegamento e registro", "⚠ Não sei se quem fez o ultrassom sabia a condição (é difícil esconder) nem se o estudo foi registrado: o resumo não diz."],
+    ["Financiamento e conflitos", "⚠ Não foi possível avaliar: estão no texto completo, que não consegui abrir."],
+    ["Revista e grupo", "Journal of Strength and Conditioning Research, revista da NSCA. Grupo do professor Edilson Cyrino, da UEL, com vários estudos sobre seleção de exercícios e inchaço muscular agudo."]
+   ],
+   "numeros": [
+    {"v": "+0,07 cm (0,009 a 0,14)", "l": "inchaço do gastrocnêmio lateral com o tornozelo neutro × em flexão plantar (efeito 0,6); contra o controle, +0,05 cm"},
+    {"v": "+0,18 × +0,14 cm", "l": "inchaço dos isquiotibiais em relação ao controle: tornozelo neutro (efeito 1,1) × flexão plantar (efeito 0,9)"},
+    {"v": "0,03 cm (−0,16 a 0,24)", "l": "diferença no inchaço dos isquiotibiais entre neutro e flexão plantar: não significativa (efeito 0,2)"},
+    {"v": "17 × 3", "l": "mulheres jovens × condições (neutro, flexão plantar e repouso), uma por semana; 3 séries até a falha"}
+   ],
+   "secoes": [
+    {"t": "A pergunta", "p": [
+     "A flexora sentada é um dos exercícios mais usados para os isquiotibiais. Para a máquina, ela é monoarticular (só o joelho se move), mas não para todos os músculos: o <b>gastrocnêmio</b> (a parte superficial da panturrilha) cruza o joelho e o tornozelo. Ele ajuda a flexionar o joelho e faz a flexão plantar do tornozelo.",
+     "Por isso, a posição do tornozelo muda o comprimento do gastrocnêmio durante a flexora. Com a ponta do pé esticada (<b>flexão plantar</b>), ele fica encurtado no tornozelo e ainda mais encurtado quando o joelho flexiona, e perde capacidade de gerar força (<b>insuficiência ativa</b>). Com o tornozelo neutro, fica mais comprido e pode contribuir mais.",
+     "Os autores perguntaram: a posição do tornozelo na flexora sentada muda quanto incham os gastrocnêmios e os isquiotibiais logo depois do exercício?"
+    ]},
+    {"t": "Como fizeram (métodos)", "p": [
+     "Dezessete mulheres jovens fizeram três condições, em dias diferentes, uma por semana, em ordem balanceada: flexora sentada com o tornozelo em <b>posição neutra</b>, flexora com o tornozelo em <b>flexão plantar</b> e um <b>controle</b> em que ficaram em repouso pelo mesmo tempo.",
+     "Em cada condição de exercício, fizeram um aquecimento de 12 repetições com 50% da carga e depois 3 séries até a falha concêntrica, com 2 minutos de intervalo.",
+     "Logo depois, mediram com ultrassom a espessura do gastrocnêmio lateral, do gastrocnêmio medial e dos isquiotibiais. O aumento da espessura logo após o treino é o <b>inchaço muscular</b> agudo (acúmulo de líquido no músculo), usado como indicador indireto de quanto o músculo foi exigido."
+    ]},
+    {"t": "O que encontraram (resultados)", "p": [
+     "No <b>gastrocnêmio lateral</b>, o tornozelo neutro deu mais inchaço que o controle (0,05 cm; intervalo de 0,004 a 0,11; efeito 0,6) e que a flexão plantar (0,07 cm; 0,009 a 0,14; efeito 0,6). Com a flexão plantar, só os isquiotibiais incharam, segundo os autores.",
+     "Os <b>isquiotibiais</b> incharam nas duas posições em relação ao controle: 0,18 cm com o tornozelo neutro (efeito 1,1) e 0,14 cm com a flexão plantar (efeito 0,9). Entre as duas posições, a diferença foi pequena e não significativa (0,03 cm; intervalo de −0,16 a 0,24; efeito 0,2).",
+     "O resumo não traz os resultados do gastrocnêmio medial."
+    ]},
+    {"t": "O que os autores discutem", "p": [
+     "Para os autores, com o tornozelo neutro a flexora exige tanto os isquiotibiais quanto o gastrocnêmio lateral; com a flexão plantar, só os isquiotibiais. A posição do tornozelo muda quais músculos participam, mesmo num exercício em que só o joelho se move.",
+     "Na leitura do resultado, chama atenção o que não aconteceu: tirar o gastrocnêmio do movimento não aumentou o inchaço dos isquiotibiais. Isolar um músculo não faz ele trabalhar necessariamente mais; como a série vai até a falha, os isquiotibiais chegam perto do limite nas duas posições.",
+     "O inchaço agudo é um marcador indireto. Segundo o Menno, ele prevê o crescimento a longo prazo em estudos de seleção de exercícios, mas não é hipertrofia, e a espessura no ultrassom tem limitações (no estudo de Balshaw, de 28/11, o ultrassom mostrou menos da metade do crescimento visto na ressonância)."
+    ]},
+    {"t": "Conclusão", "p": [
+     "Na flexora sentada, deixar o tornozelo em posição neutra fez o gastrocnêmio lateral participar e inchar; esticar a ponta do pé tirou o gastrocnêmio do exercício. Os isquiotibiais incharam de forma parecida nas duas posições. Para quem quer treinar a panturrilha junto, o tornozelo neutro (ou dobrado para cima) dá um estímulo extra; para quem quer poupar a panturrilha, a flexão plantar serve, sem ganho extra para os isquiotibiais. É um estudo agudo, pequeno e só com mulheres, e só li o resumo; falta um estudo de longo prazo que meça hipertrofia."
+    ]}
+   ],
+   "limitacoes": [
+    "Só tive acesso ao resumo: ângulos exatos, carga, repetições por série, local da medida, resultados do gastrocnêmio medial, cálculo amostral, cegamento, registro, financiamento e conflitos não puderam ser conferidos.",
+    "Desfecho agudo e indireto: inchaço logo após o treino não é hipertrofia.",
+    "Amostra pequena (17) e só mulheres jovens.",
+    "Diferenças de centésimos de centímetro ficam perto do erro de medida do ultrassom; o intervalo do gastrocnêmio lateral contra o controle começa quase no zero (0,004 a 0,11 cm).",
+    "Alguns intervalos de confiança do resumo não são simétricos em torno da diferença, o que sugere erro de digitação ou método não descrito.",
+    "Posição neutra, não dorsiflexão máxima: o efeito de dobrar mais o tornozelo, como sugere o post, é uma extrapolação.",
+    "Não mede força nem crescimento a longo prazo; “sem diferença” nos isquiotibiais não prova que as duas posições sejam iguais para eles."
+   ],
+   "aplicacao": [
+    "Na flexora, deixar o tornozelo neutro ou dobrado para cima (dorsiflexão) coloca o gastrocnêmio para trabalhar junto: útil para quem quer mais estímulo na panturrilha.",
+    "Esticar a ponta do pé (flexão plantar) tira o gastrocnêmio do exercício, mas não faz os isquiotibiais trabalharem mais: use quando quiser poupar a panturrilha (por exemplo, panturrilha muito cansada ou com cãibra).",
+    "Para os isquiotibiais, o que mais pesa é o comprimento em que eles trabalham: a flexora sentada, com o quadril bem flexionado, deu mais crescimento da cabeça longa do bíceps femoral que o nórdico (edição de 28/11).",
+    "Explique ao aluno que “isolar” um músculo não garante que ele trabalhe mais: numa série até a falha, o músculo-alvo chega perto do limite de qualquer jeito.",
+    "Para a panturrilha, a flexora não substitui a elevação de calcanhar com o joelho estendido; é um bônus."
+   ],
+   "glossario": [
+    ["Músculo biarticular", "Músculo que cruza duas articulações e age nas duas, como o gastrocnêmio (joelho e tornozelo) e o reto femoral (quadril e joelho)."],
+    ["Gastrocnêmio", "Músculo superficial da panturrilha, com cabeças medial e lateral, que se origina no fêmur, acima do joelho, e se insere no calcâneo pelo tendão do calcâneo; flexiona o joelho e faz a flexão plantar."],
+    ["Isquiotibiais", "Bíceps femoral (cabeças longa e curta), semitendíneo e semimembranáceo, na parte de trás da coxa; flexionam o joelho e, exceto a cabeça curta, estendem o quadril."],
+    ["Flexão plantar × dorsiflexão", "Flexão plantar: apontar o pé para baixo (ponta esticada). Dorsiflexão: trazer o dorso do pé em direção à perna."],
+    ["Insuficiência ativa", "Perda de força de um músculo biarticular quando ele está encurtado nas duas articulações ao mesmo tempo, porque os filamentos de actina e miosina ficam sobrepostos demais."],
+    ["Relação comprimento–tensão", "A força ativa que um sarcômero produz depende do seu comprimento: é máxima num comprimento intermediário e cai quando ele está muito encurtado ou muito alongado."],
+    ["Inchaço muscular agudo", "Aumento da espessura do músculo logo após o exercício, por acúmulo de líquido; usado como indicador indireto de quanto o músculo foi exigido."],
+    ["Estudo cruzado (crossover)", "Desenho em que cada participante passa por todas as condições, em momentos diferentes, e serve de controle para si mesmo."],
+    ["Falha concêntrica", "Ponto em que não se consegue completar a fase de subida (encurtamento) de mais uma repetição."],
+    ["Tamanho de efeito", "Diferença entre as médias dividida pelo desvio-padrão; por convenção, 0,2 é pequeno, 0,5 médio e 0,8 grande."]
+   ],
+   "perguntas": [
+    "Por que o gastrocnêmio perde força na flexora quando o tornozelo está em flexão plantar?",
+    "Se os isquiotibiais incharam de forma parecida nas duas posições, o que isso diz sobre a ideia de “isolar” um músculo?",
+    "Que estudo você desenharia para saber se a dorsiflexão na flexora realmente faz a panturrilha crescer em 10 semanas?"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Raciocínio clínico · Receptor de LDL, matriz alimentar e intervalo de confiança",
+   "banca": "Medicina · Fisiologia e bioquímica dos lipídios (caso clínico)",
+   "nivel": "analisar",
+   "artigos": ["2026-12-30-menno-laticinios-integrais", "2026-12-10-menno-gordura-saturada"],
+   "enunciado": "Um homem de 44 anos, IMC 31, triglicerídeos de jejum de 170 mg/dL e LDL de 110 mg/dL, leu que “laticínio integral não aumenta o colesterol” e quer comer iogurte e queijo integrais todos os dias. Considere:\n• Mecanismo clássico: dietas ricas em ácidos graxos saturados reduzem a atividade dos receptores de LDL nos hepatócitos; com menos captação pelo fígado, as partículas de LDL ficam mais tempo no plasma.\n• Maki e colaboradores (12 semanas; 110 adultos com sobrepeso e triglicerídeos altos): 2 porções diárias de iogurte e queijo integrais levaram a gordura saturada da dieta de cerca de 10% para 13,8% das calorias. Diferença na variação do LDL, integral × controle: +4,0% (IC 95%: −6,0 a +15,1%); apoB, integral × com pouca gordura: +5,6% (IC 95%: −3,5 a +15,6%). O estudo tinha 73% de poder para o desfecho principal (sensibilidade à insulina).\n• Mansfeldt e colaboradores (revisão de 32 análises): o achado mais consistente foi que trocar gordura saturada por poli-insaturada se associou a menos risco (RR de morte de 0,85 para 5% das calorias trocadas).\nQual análise está correta?",
+   "alternativas": [
+    "O mecanismo prevê alta do LDL, e o ensaio não a excluiu: o intervalo admite de −6% a +15%; o achado é compatível com um efeito pequeno da gordura dentro da matriz do laticínio, e não com ausência comprovada de efeito.",
+    "Como a gordura saturada aumenta a atividade dos receptores de LDL no fígado, o LDL cai com a dieta integral; por isso o ensaio de Maki encontrou LDL menor no grupo integral do que no controle.",
+    "Como a diferença no LDL não foi significativa, o ensaio provou que iogurte e queijo integrais não alteram o colesterol, o que derruba o mecanismo dos receptores de LDL e a revisão de Mansfeldt.",
+    "O resultado do ensaio vale para qualquer fonte de gordura saturada, porque o efeito sobre o LDL depende só da quantidade de ácidos graxos saturados, e não do alimento que os contém.",
+    "O LDL não mudou porque a gordura do laticínio é absorvida em quilomícrons que vão direto para o tecido adiposo, sem que nenhum remanescente chegue ao fígado ou afete as lipoproteínas."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. O mecanismo (menos atividade dos receptores de LDL no hepatócito → menos captação → LDL mais alto no plasma) prevê aumento do LDL com mais gordura saturada. O ensaio de Maki não mostrou aumento significativo, mas o intervalo da diferença integral × controle (−6,0 a +15,1%) cabe um aumento de até 15%, e os próprios autores dizem que não tinham poder para diferenças de 4 a 6% no LDL, no não HDL e na apoB. O resultado é compatível com um efeito pequeno (talvez atenuado pela matriz do laticínio), não com efeito zero comprovado. B inverte o mecanismo (a gordura saturada reduz, e não aumenta, a atividade dos receptores) e o dado (o LDL do integral ficou numericamente acima, +4,0%). C confunde “sem diferença significativa” com “provado que é igual” e ignora que um ensaio pequeno de 12 semanas não derruba um mecanismo bem estabelecido nem uma revisão de 32 análises. D contradiz a própria hipótese da matriz: o estudo testou iogurte e queijo, e o resultado não vale automaticamente para manteiga ou carnes gordas. E erra a fisiologia: os quilomícrons entregam ácidos graxos aos tecidos pela lipase lipoproteica, e os remanescentes são captados pelo fígado; a gordura da dieta influencia sim o metabolismo das lipoproteínas.",
+   "releia": "Laticínios integrais (Maki): “O que encontraram”, “O que os autores discutem” e glossário (gordura saturada, LDL, apoB). Gordura saturada (Mansfeldt): “O que encontraram” e “Conclusão”."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Bioquímica clínica · LDL calculado pela fórmula de Friedewald",
+   "banca": "Biomedicina · Interpretação de laudo e método de medida",
+   "nivel": "analisar",
+   "artigos": ["2026-12-30-menno-laticinios-integrais"],
+   "enunciado": "No ensaio de Maki e colaboradores, o LDL foi <b>calculado</b> pela fórmula de Friedewald, e o VLDL, pela diferença CT − LDL − HDL. Use os valores (mg/dL) de um participante hipotético do grupo integral, próximos das médias do grupo:\n• Início: colesterol total (CT) 186; HDL 46,8; triglicerídeos (TG) 153.\n• Semana 12: CT 185; HDL 45,7; TG 142.\nFórmula de Friedewald: LDL = CT − HDL − TG/5.\nQual análise está correta?",
+   "alternativas": [
+    "O LDL calculado sobe de 108,6 para 110,9 mg/dL, embora o CT tenha caído e o não HDL fique quase igual (139,2 → 139,3); parte da alta vem da queda dos TG e do HDL, e o VLDL desse método é sempre TG/5, por isso a apoB medida é o melhor árbitro.",
+    "O LDL calculado cai de 108,6 para 106,4 mg/dL, porque na fórmula de Friedewald a queda dos TG reduz o LDL; isso mostra um efeito favorável do laticínio integral sobre as partículas aterogênicas.",
+    "O LDL calculado sobe cerca de 2%, e esse aumento prova que há mais partículas de LDL circulando, porque a fórmula de Friedewald mede diretamente o colesterol dentro das partículas de LDL.",
+    "O VLDL caiu de 30,6 para 28,4 mg/dL de forma independente do LDL, o que mostra que o laticínio integral reduziu a produção de VLDL pelo fígado, efeito confirmado por esse cálculo.",
+    "Como o HDL caiu 1,1 mg/dL, o LDL calculado deveria cair na mesma medida, porque na fórmula de Friedewald o HDL e o LDL variam sempre no mesmo sentido."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Início: LDL = 186 − 46,8 − 153/5 = 186 − 46,8 − 30,6 = 108,6 mg/dL. Semana 12: LDL = 185 − 45,7 − 142/5 = 185 − 45,7 − 28,4 = 110,9 mg/dL (+2,3 mg/dL, cerca de +2%). O não HDL (CT − HDL) quase não muda: 139,2 → 139,3. Ou seja, o “aumento” do LDL vem de o termo TG/5 ter diminuído (e de o HDL ter caído), e não de mais colesterol total. E, como o VLDL foi calculado por diferença, ele é exatamente TG/5 (30,6 → 28,4): não é uma medida independente. Por isso a apoB, medida diretamente, é a melhor referência; no estudo, ela variou só +0,6% no integral em relação ao controle, sem diferença significativa. B erra o sinal: com TG menores, subtrai-se menos, e o LDL calculado sobe. C confunde cálculo com medida direta: Friedewald estima o colesterol do LDL e não conta partículas. D trata o VLDL calculado como se fosse medido; nesse método ele é só TG/5, e a queda dos triglicerídeos nem foi significativa em relação ao controle. E inverte a relação: o HDL entra com sinal negativo, então HDL menor dá LDL calculado maior.",
+   "releia": "Laticínios integrais (Maki): “Como fizeram” (o LDL calculado), “O que encontraram” e glossário (fórmula de Friedewald, apoB)."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Leitura crítica de estudo · Afirmativas (é correto o que se afirma em)",
+   "banca": "ENADE · Leitura crítica de estudos (afirmativas)",
+   "nivel": "avaliar",
+   "artigos": ["2026-12-30-menno-laticinios-integrais"],
+   "enunciado": "Leia sobre o ensaio de Maki e colaboradores:\n• 110 adultos com sobrepeso ou obesidade e triglicerídeos altos sorteados para 2 porções diárias de iogurte e queijo integrais, com pouca gordura ou alimentos de controle, por 12 semanas; estudo aberto.\n• O grupo integral recebeu cerca de 100 kcal e 7 a 8 g de gordura saturada a mais por dia, de propósito; o peso não mudou em nenhum grupo.\n• O cálculo amostral previa 126 participantes; o recrutamento parou com 110 (poder de 73% para o desfecho principal).\n• A cintura caiu 4,1% no integral em relação ao controle (p ajustado = 0,047); na análise por protocolo, p = 0,25. Nenhum outro desfecho diferiu.\n• Financiamento: Conselho Nacional de Laticínios dos EUA.\nAvalie as afirmativas:\nI. A redução da cintura deve ser lida com cautela: foi um entre muitos desfechos secundários, deixou de ser significativa na análise por protocolo e não veio acompanhada de mudança no peso.\nII. Como o grupo integral recebeu cerca de 100 kcal a mais por dia e não ganhou peso, o estudo demonstra que as calorias do laticínio integral não contam no balanço energético.\nIII. O financiamento da indústria e a interrupção do recrutamento antes da meta são motivos para cautela, mas não invalidam automaticamente os resultados; a pergunta é se o desenho, a análise e o relato protegeram contra viés.\nIV. Como o estudo era aberto, exames de sangue como o LDL e a apoB ficam tão vulneráveis à expectativa dos participantes quanto um questionário de sintomas.\nÉ correto o que se afirma em",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e IV, apenas.",
+    "I, III e IV, apenas.",
+    "II, III e IV, apenas."
+   ],
+   "correta": 1,
+   "resposta": "B está correta. I está certa: com muitos desfechos secundários e correção só entre pares, um p de 0,047 isolado pode ser falso positivo (erro tipo I); a perda de significância na análise por protocolo e o peso estável reforçam a cautela, como os próprios autores reconhecem. II está errada: as calorias do laticínio contam como quaisquer outras. Sem ganho de peso, as explicações prováveis são compensação na dieta (o participante come menos de outra coisa), sub-relato nos registros alimentares ou um excedente pequeno demais para aparecer em 12 semanas (100 kcal/dia por 84 dias são cerca de 8.400 kcal, o que daria no máximo algo perto de 1 kg, dentro da variação do peso). III está certa: conflito de interesses e amostra menor que a planejada pedem leitura mais atenta (registro prévio, desfecho principal mantido, análise por intenção de tratar, resultados negativos relatados), mas não tornam o estudo falso por si só. IV está errada: o estudo aberto pode mudar o comportamento (o que a pessoa come fora do protocolo), mas exames laboratoriais objetivos dosados por analisador são muito menos vulneráveis à expectativa do que questionários subjetivos. A, C, D e E erram porque incluem II ou IV.",
+   "releia": "Laticínios integrais (Maki): ficha (Estatística, Cegamento e registro, Financiamento e conflitos), “O que encontraram” e limitações."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Nutrição esportiva · Leucina, dose de proteína vegetal e proteína total do dia",
+   "banca": "Nutrição · Proteína e suplementação para hipertrofia",
+   "nivel": "aplicar",
+   "artigos": ["2026-12-30-menno-proteina-vegetal-whey", "2026-12-12-fontes-proteina-sintese", "2026-12-05-dieta-vegana-idosos"],
+   "enunciado": "No ensaio de Lynch (incluído na meta-análise de Callegari e colaboradores), 19 g de whey isolado e 26 g de soja isolada davam os mesmos 2 g de leucina. Uma aluna vegana de 60 kg, que treina 4 vezes por semana, come 3 refeições com cerca de 15 g de proteína vegetal cada (feijão, arroz, tofu) e quer acrescentar um shake de proteína de soja depois do treino.\nUse:\n• Teor de leucina pelas doses de Lynch: whey ≈ 2 ÷ 19; soja ≈ 2 ÷ 26.\n• Na meta-análise em rede de Bischof (12/12), as proteínas vegetais só apareceram entre as que mais estimulam a síntese de proteína muscular em doses de cerca de 25 g.\n• Referência para quem treina: cerca de 1,6 g de proteína/kg/dia.\nQual alternativa está correta?",
+   "alternativas": [
+    "A soja tem cerca de 7,7% de leucina, contra 10,5% do whey, e precisa de cerca de 37% mais proteína para dar a mesma leucina (≈ 26 g); mas, mesmo com o shake, ela chega a ≈ 71 g/dia (≈ 1,2 g/kg), abaixo dos ≈ 96 g, e o problema maior é a proteína total.",
+    "Como a meta-análise de Callegari não achou diferença na massa magra, 19 g de soja têm o mesmo efeito que 19 g de whey; com um shake de 19 g, a aluna chega a ≈ 64 g/dia, o que basta para quem treina.",
+    "A soja tem mais leucina que o whey, já que precisa de 26 g para chegar a 2 g; por isso 15 g de soja já ativam o mTORC1 ao máximo, e a aluna pode manter as refeições como estão.",
+    "Com o shake de 26 g, ela chega a ≈ 1,6 g/kg/dia (≈ 96 g), porque cada grama de proteína de soja conta como 1,37 g de proteína de whey no cálculo do total diário.",
+    "A proteína vegetal não ativa o mTORC1, porque não contém leucina; por isso a aluna só ganhará massa magra se trocar a soja por whey, como mostrou a perda de músculo dos idosos veganos de 05/12."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Leucina: whey ≈ 2 ÷ 19 ≈ 10,5%; soja ≈ 2 ÷ 26 ≈ 7,7%. Para a mesma leucina, a soja precisa de 26 ÷ 19 ≈ 1,37 vez a proteína do whey (cerca de 37% a mais), o que bate com os ~25 g em que as vegetais aparecem bem em Bischof. Proteína do dia: 3 × 15 = 45 g (0,75 g/kg); com o shake de 26 g, 71 g (71 ÷ 60 ≈ 1,2 g/kg). A meta é ≈ 1,6 × 60 = 96 g, então ainda faltam ≈ 25 g: além do shake, ela precisa aumentar a proteína das refeições (mais tofu, leguminosas, mistura de fontes). Os idosos veganos de 05/12 caíram para cerca de 0,7 g/kg/dia e perderam músculo: o total do dia pesa mais do que a fonte do suplemento. B ignora que os estudos igualaram a leucina (e não a quantidade de proteína) e erra a conta da meta (64 ÷ 60 ≈ 1,07 g/kg). C inverte a lógica: precisar de mais gramas para a mesma leucina significa ter menos leucina por grama. D inventa um fator de conversão: proteína é contada em gramas reais; 45 + 26 = 71 g, não 96 g. E é falsa: proteínas vegetais contêm leucina (em menor proporção) e ativam o mTORC1; a perda dos idosos veganos veio sobretudo da proteína total baixa.",
+   "releia": "Proteína vegetal × whey (Callegari): ficha (Estudos incluídos, Comparabilidade) e “O que os autores discutem”. Fontes de proteína (Bischof): números. Dieta vegana em idosos (Domić): números."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Metodologia e estatística · Meta-análise, intervalo de confiança e equivalência",
+   "banca": "EF referência · Metodologia científica e estatística",
+   "nivel": "avaliar",
+   "artigos": ["2026-12-30-menno-proteina-vegetal-whey"],
+   "enunciado": "Na meta-análise de Callegari e colaboradores, a diferença combinada de massa magra (proteína vegetal × whey) foi de −0,35 (IC 95%: −2,46 a +1,76), provavelmente em kg, com I² = 0%. Os intervalos de cada estudo foram largos, por exemplo −3,12 a +3,12 (Mobley) e −9,54 a +3,14 (Volek, 9 meses).\nSuponha que pesquisadores considerem irrelevante na prática uma diferença de até 1 kg (margem de equivalência de ±1 kg) e que adultos não treinados ganhem em média cerca de 1,5 a 2 kg de massa magra em 12 semanas de musculação.\nQual conclusão é a mais bem fundamentada?",
+   "alternativas": [
+    "Não há equivalência demonstrada: o intervalo ultrapassa a margem de ±1 kg nos dois lados e cabe uma diferença do tamanho de todo o ganho típico; o I² de 0% reflete intervalos largos, não concordância precisa.",
+    "Está demonstrada a equivalência, porque a diferença média (−0,35 kg) é menor que a margem de 1 kg; a posição do intervalo de confiança não importa quando a média cai dentro da margem.",
+    "O whey é superior, porque a diferença média é negativa e o estudo mais longo (Volek) mostrou −3,20 kg; um intervalo que cruza o zero só indica que faltaram participantes para confirmar a vantagem.",
+    "O I² de 0% prova que os 5 estudos mediram exatamente o mesmo efeito com alta precisão, o que torna desnecessário olhar os intervalos de cada estudo e garante a equivalência das fontes.",
+    "A proteína vegetal é superior para a gordura, porque a diferença combinada na massa de gordura (−0,21 kg) indica menos gordura no grupo vegetal, mesmo com intervalo de −2,31 a +1,90."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Para afirmar equivalência, todo o intervalo de confiança precisa caber na margem (−1 a +1 kg). Aqui ele vai de −2,46 a +1,76: passa da margem dos dois lados. Cabe desde uma vantagem de quase 2,5 kg para o whey (mais que todo o ganho típico de 1,5 a 2 kg em 12 semanas) até uma vantagem de quase 1,8 kg para a vegetal. A conclusão honesta é “sem diferença detectada, com pouca precisão”, como os próprios autores admitem. O I² de 0% aparece porque intervalos tão largos se sobrepõem todos; isso indica falta de poder para ver diferenças entre estudos, não concordância precisa. B usa só a média e ignora o intervalo, que é justamente o que define equivalência. C lê uma média negativa e um estudo isolado não significativo como prova de superioridade; o intervalo inclui vantagens para os dois lados. D confunde ausência de heterogeneidade detectável com precisão. E repete o erro de C na direção oposta: −0,21 com intervalo de −2,31 a +1,90 é compatível com qualquer um dos dois lados.",
+   "releia": "Proteína vegetal × whey (Callegari): “O que encontraram”, “O que os autores discutem”, ficha (Estatística) e glossário (I², equivalência, gráfico de floresta)."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Cinesiologia clínica · Músculos biarticulares, comprimento e insuficiência ativa",
+   "banca": "Fisioterapia · Cinesiologia clínica e escolha de exercício",
+   "nivel": "analisar",
+   "artigos": ["2026-12-30-menno-flexora-tornozelo", "2026-11-28-isquiotibiais-nordico-flexora"],
+   "enunciado": "Na flexora sentada, o quadril fica flexionado a cerca de 90°, e o joelho vai da extensão à flexão. Lisboa e colaboradores compararam 3 séries até a falha com o tornozelo em posição neutra ou em flexão plantar: o gastrocnêmio lateral inchou mais no neutro do que na flexão plantar (+0,07 cm; efeito 0,6), e, com a flexão plantar, só os isquiotibiais incharam; os isquiotibiais incharam de forma parecida nas duas posições (diferença de 0,03 cm; IC 95%: −0,16 a 0,24). Maeo e colaboradores (28/11) mostraram que a flexora sentada, com o quadril flexionado, fez crescer mais a cabeça longa do bíceps femoral (+19%) do que o nórdico, feito com o quadril estendido (+5%).\nQual análise está correta?",
+   "alternativas": [
+    "Com flexão plantar, o gastrocnêmio fica encurtado no tornozelo e mais ainda com a flexão do joelho, em insuficiência ativa; o mesmo princípio de comprimento explica por que o quadril flexionado, que alonga a cabeça longa do bíceps femoral, rende mais para ela que o nórdico.",
+    "Com flexão plantar, o gastrocnêmio fica alongado no tornozelo e entra em insuficiência passiva, o que trava a flexão do joelho e obriga os isquiotibiais a trabalharem mais; por isso eles incharam mais nessa posição.",
+    "Com o tornozelo neutro, o gastrocnêmio deixa de cruzar o joelho e passa a agir só no tornozelo; o inchaço do gastrocnêmio lateral no neutro veio da contração isométrica para manter o pé parado.",
+    "O quadril flexionado encurta a cabeça longa do bíceps femoral, que fica em insuficiência ativa; por isso a flexora sentada deveria render menos para ela que o nórdico, e o resultado de Maeo deve ser erro de medida.",
+    "Como a cabeça curta do bíceps femoral cruza o quadril e o joelho, ela foi a que mais cresceu na flexora sentada, pela mesma lógica de alongamento na origem que explica o resultado do gastrocnêmio."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. O gastrocnêmio nasce nos côndilos do fêmur, passa atrás do joelho e se insere no calcâneo: a flexão do joelho e a flexão plantar o encurtam. Na flexora com a ponta do pé esticada, ele fica curto nas duas articulações, com sobreposição excessiva de actina e miosina (insuficiência ativa), e contribui pouco: por isso o gastrocnêmio lateral só inchou com o tornozelo neutro. A mesma relação comprimento–tensão explica Maeo: a cabeça longa do bíceps femoral nasce no túber isquiático; com o quadril flexionado, ela trabalha mais alongada na origem, o que favoreceu seu crescimento (+19% × +5% no nórdico, feito com o quadril estendido). B troca insuficiência ativa por passiva e inventa um resultado: os isquiotibiais não incharam mais na flexão plantar (0,03 cm, não significativo). C erra a anatomia: o gastrocnêmio cruza o joelho em qualquer posição do tornozelo; a posição só muda o comprimento dele. D inverte o efeito do quadril: a flexão do quadril alonga (e não encurta) a cabeça longa, um extensor do quadril. E erra a anatomia: a cabeça curta nasce no fêmur e é monoarticular; em Maeo, foi ela que cresceu mais com o nórdico (+22% × +6%).",
+   "releia": "Flexora e tornozelo (Lisboa): “A pergunta”, “O que encontraram” e glossário (insuficiência ativa, relação comprimento–tensão). Flexora × nórdico (Maeo): números."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Caso morfofuncional · Inchaço agudo, tecido muscular e ultrassom",
+   "banca": "Bahiana · Morfofuncional (caso tutorial do sistema osteomioarticular)",
+   "nivel": "aplicar",
+   "artigos": ["2026-12-30-menno-flexora-tornozelo", "2026-11-28-ultrassom-ressonancia"],
+   "enunciado": "Caso tutorial: uma estudante de 22 anos faz 3 séries até a falha na flexora com o tornozelo neutro. Logo depois, o ultrassom mostra que a espessura do gastrocnêmio lateral passou de 1,60 para 1,67 cm, valor parecido com a diferença média de Lisboa e colaboradores (+0,07 cm em relação à flexão plantar). Ela comemora: “Meu gastrocnêmio cresceu num treino!”.\nLembre-se:\n• O músculo esquelético tem envoltórios de tecido conjuntivo (endomísio, perimísio e epimísio), com capilares entre as fibras. Em contrações intensas e repetidas, metabólitos acumulados dentro da fibra aumentam a osmolaridade e atraem água, e a filtração capilar aumenta o líquido no espaço intersticial.\n• Balshaw e colaboradores (28/11): depois de 15 semanas de treino, a espessura do quadríceps no ultrassom aumentou 4,3%, contra 12,4% de volume na ressonância, e o ganho de cada pessoa no ultrassom não se relacionou com o da ressonância.\nQual explicação está correta?",
+   "alternativas": [
+    "O aumento de 0,07 cm (≈ 4,4%) é inchaço agudo: água que entrou nas fibras (pela osmolaridade) e no interstício entre os envoltórios conjuntivos, e não síntese de proteína; indica que o músculo foi exigido, mas o ultrassom é um índice fraco do crescimento real.",
+    "O aumento de ≈ 4,4% é hiperplasia: o treino até a falha dividiu as fibras do gastrocnêmio, e o ultrassom é o padrão-ouro para medir esse crescimento, como mostrou o estudo de Balshaw com a ressonância.",
+    "O aumento de ≈ 4,4% é hipertrofia miofibrilar rápida: a síntese de actina e miosina num único treino basta para engrossar o músculo, e o líquido do interstício não altera a espessura no ultrassom.",
+    "O aumento foi de só 0,4%, porque a variação deve ser dividida pela espessura final multiplicada por 10; um valor tão pequeno mostra que o tornozelo neutro não exigiu o gastrocnêmio lateral.",
+    "O aumento de ≈ 4,4% vem do depósito de gordura intramuscular, causado pela maior oferta de ácidos graxos durante o exercício, que se acumula entre o perimísio e o epimísio logo após a série."
+   ],
+   "correta": 0,
+   "resposta": "A está correta. Cálculo: 0,07 ÷ 1,60 ≈ 0,044 (≈ 4,4%). Em minutos, não há tempo para hipertrofia: a síntese de proteína muscular leva horas a dias para somar massa visível. O aumento agudo é líquido: dentro da fibra (metabólitos como lactato e fosfato aumentam a osmolaridade e puxam água) e fora dela (mais filtração capilar para o interstício, entre endomísio e perimísio). Por isso o inchaço serve como sinal indireto de que o músculo foi exigido, e o grupo de Cyrino usa esse marcador para comparar exercícios. Mas Balshaw mostrou que até mudanças de semanas medidas pela espessura no ultrassom subestimam e não acompanham o crescimento real visto na ressonância. B erra duas vezes: hiperplasia não acontece num treino e o ultrassom não é o padrão-ouro (a ressonância é). C atribui a um único treino uma hipertrofia impossível e nega o efeito do líquido, que é justamente o que o ultrassom capta logo após o exercício. D erra a conta (a variação relativa é 0,07 ÷ 1,60) e a conclusão. E inventa o mecanismo: gordura intramuscular não se deposita em minutos; durante o exercício, os ácidos graxos são oxidados, não estocados.",
+   "releia": "Flexora e tornozelo (Lisboa): “Como fizeram”, “O que os autores discutem” e glossário (inchaço muscular agudo). Ultrassom × ressonância (Balshaw): números."
+  },
+  {
+   "id": "q8",
+   "tipo": "discursiva",
+   "estilo": "Caso de prescrição e crítica de estudos",
+   "banca": "ENADE · Discursiva com padrão de resposta",
+   "nivel": "criar",
+   "artigos": ["2026-12-30-menno-laticinios-integrais", "2026-12-30-menno-proteina-vegetal-whey", "2026-12-30-menno-flexora-tornozelo", "2026-12-10-menno-gordura-saturada", "2026-11-28-isquiotibiais-nordico-flexora"],
+   "enunciado": "Você atende um homem de 38 anos, lactovegetariano (come laticínios e ovos, não come carne), 92 kg, IMC 30, que começou a musculação há 1 mês. Exames recentes: LDL 158 mg/dL, triglicerídeos 190 mg/dL, HDL 38 mg/dL. Ele quer ganhar massa muscular e perder gordura e faz três perguntas:\n(1) se pode trocar o whey por proteína de ervilha;\n(2) se pode comer queijo e iogurte integrais à vontade, porque viu que “laticínio integral não sobe o colesterol”;\n(3) como fazer a flexora para “pegar” os isquiotibiais e a panturrilha ao mesmo tempo.\nEscreva:\na) a resposta a cada pergunta, com os números dos artigos do app e o limite de cada evidência;\nb) o que você deixaria para outro profissional e por quê;\nc) um plano simples para acompanhar, nas próximas 12 semanas, se as escolhas estão funcionando.",
+   "resposta": "Padrão de resposta (o que uma resposta completa precisa conter):\na) (1) Ervilha × whey: na meta-análise de Callegari (5 ensaios, adultos não treinados, DXA), a massa magra mudou de forma parecida (−0,35; IC −2,46 a +1,76) e a gordura também (−0,21; IC −2,31 a +1,90); o estudo com ervilha (Singh) não mostrou inferioridade. Pode trocar, ajustando a dose para dar leucina suficiente (cerca de 25 g de ervilha, como em Bischof, ou um pouco mais que a dose de whey). O que mais importa é a proteína total: ≈ 1,6 g/kg/dia ≈ 147 g para 92 kg, somando ovos, laticínios, leguminosas e o suplemento. Limites: só 5 estudos, intervalos largos, sem teste de equivalência, só não treinados; não prova que as fontes sejam iguais.\n(2) Laticínios integrais: no ensaio de Maki (110 adultos com sobrepeso e triglicerídeos altos, perfil parecido com o dele), 2 porções diárias de iogurte e queijo integrais por 12 semanas não mudaram de forma significativa o LDL (+4,0%; IC −6,0 a +15,1% contra o controle) nem a apoB. Mas: “à vontade” não é 2 porções; o estudo é pequeno, aberto, financiado pela indústria e deixou o LDL numericamente acima; as 2 porções integrais tinham cerca de 100 kcal a mais por dia, o que pesa para quem quer perder gordura. Com LDL de 158, a proposta sensata é moderação (cerca de 2 porções), preferir versões magras se o perfil piorar e trocar gordura saturada de outras fontes por poli-insaturada (Mansfeldt: RR de morte 0,85 para 5% das calorias trocadas).\n(3) Flexora: com o tornozelo neutro ou em dorsiflexão, o gastrocnêmio (biarticular) participa e incha mais (+0,07 cm no gastrocnêmio lateral em relação à flexão plantar, em Lisboa); com a ponta do pé esticada, ele fica em insuficiência ativa e sai do exercício, e os isquiotibiais não trabalham mais por isso (0,03 cm, não significativo). Para os isquiotibiais, a flexora sentada com o quadril flexionado favorece a cabeça longa do bíceps femoral (Maeo: +19% × +5% no nórdico). Limites: estudo agudo, 17 mulheres, só o resumo, inchaço não é hipertrofia; para a panturrilha, manter a elevação de calcanhar com o joelho estendido.\nb) Os lipídios alterados (LDL 158, triglicerídeos 190, HDL 38) pedem avaliação médica do risco cardiovascular e da conduta, inclusive se precisa de remédio, o que não é papel do profissional de Educação Física; o plano alimentar detalhado (calorias, distribuição de proteína, escolha de alimentos) é do nutricionista. O profissional de Educação Física prescreve e acompanha o treino e pode dar informação geral baseada em evidência, encaminhando quando sai da sua competência.\nc) Acompanhamento: perfil lipídico com colesterol não HDL ou apoB em cerca de 12 semanas, pedido pelo médico; peso e circunferência da cintura a cada 2 a 4 semanas, nas mesmas condições; evolução das cargas e repetições no treino (força); composição corporal sempre pelo mesmo método e nas mesmas condições (lembrando que a massa magra inclui água e glicogênio); registro simples da proteína total e das porções de laticínio por alguns dias por mês; ajustar a dieta e o treino se a cintura não cair, se a força não subir ou se os lipídios piorarem.",
+   "releia": "Laticínios integrais (Maki): números, “O que os autores discutem” e limitações. Proteína vegetal × whey (Callegari): números e aplicação. Flexora e tornozelo (Lisboa): “O que encontraram” e aplicação. Gordura saturada (Mansfeldt): números. Flexora × nórdico (Maeo): números."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "edicoes": [
   {
    "id": "2026-12-26",
@@ -353,6 +353,59 @@
   }
  ],
  "menno": [
+  {
+   "id": "2026-12-30-menno",
+   "numero": null,
+   "data": "2026-12-30",
+   "titulo": "Indicados pelo Menno · 30 dez 2026",
+   "chamada": "Iogurte e queijo integrais e o colesterol, proteína vegetal × whey e a posição do tornozelo na flexora",
+   "dica": "",
+   "questoes": 8,
+   "artigos": [
+    {
+     "id": "2026-12-30-menno-laticinios-integrais",
+     "area": "bioquimica",
+     "titulo": "Ensaio controlado randomizado para avaliar os efeitos de laticínios fermentados integrais e com pouca gordura em marcadores de saúde cardiometabólica de adultos com sobrepeso ou obesidade e triglicerídeos de jejum elevados",
+     "umaLinha": "Em 110 adultos com sobrepeso ou obesidade e triglicerídeos altos, trocar alimentos comuns por 2 porções diárias de iogurte e queijo integrais por 12 semanas levou a gordura saturada da dieta de cerca de 10% para 14% das calorias sem piorar de forma significativa o LDL, a apoB, a sensibilidade à insulina, a pressão ou a inflamação. Mas o estudo era pequeno para diferenças de 4 a 6% no LDL, e o grupo integral ficou com o LDL numericamente acima.",
+     "nota": "Moderada (randomizado, registrado, com cálculo amostral, análise por intenção de tratar e texto completo aberto; mas aberto, interrompido antes da amostra planejada (poder de 73%), com o grupo integral recebendo mais calorias e financiado pelo Conselho Nacional de Laticínios dos EUA)",
+     "nivel": 2,
+     "minutos": 10,
+     "revista": "Current Developments in Nutrition",
+     "ano": 2026,
+     "doi": "10.1016/j.cdnut.2026.109516",
+     "tipo": "Ensaio controlado randomizado com 3 grupos paralelos (12 semanas), aberto, em 6 centros dos Estados Unidos",
+     "post": "https://www.instagram.com/p/Dhk9kCtjTFs/"
+    },
+    {
+     "id": "2026-12-30-menno-proteina-vegetal-whey",
+     "area": "bioquimica",
+     "titulo": "A suplementação de proteína vegetal é tão eficaz quanto a proteína do soro do leite? Revisão sistemática e meta-análise em adultos não treinados que fazem treino de força",
+     "umaLinha": "Juntando 5 ensaios com adultos não treinados (soja, ervilha ou chia × whey, de 8 semanas a 9 meses de musculação), a massa magra no DXA aumentou de forma parecida com proteína vegetal e com whey (diferença de −0,35, intervalo de −2,46 a +1,76), e a gordura também. Mas o intervalo é largo demais para provar que são iguais, e parte dos estudos deu mais proteína ao grupo vegetal para igualar a leucina.",
+     "nota": "Baixa a moderada (registro prévio no PROSPERO, ferramenta RoB 2 e só ensaios randomizados com DXA; mas só 5 estudos, busca em 3 bases, fontes e doses de proteína diferentes, intervalos de confiança muito largos e sem análise de equivalência; não consegui ler as declarações de financiamento e de conflitos)",
+     "nivel": 2,
+     "minutos": 9,
+     "revista": "Journal of the International Society of Sports Nutrition",
+     "ano": 2026,
+     "doi": "10.1080/15502783.2026.2752317",
+     "tipo": "Revisão sistemática com meta-análise de 5 ensaios randomizados (adultos não treinados, composição corporal por DXA)",
+     "post": "https://www.instagram.com/p/Df2NN5al5BQ/"
+    },
+    {
+     "id": "2026-12-30-menno-flexora-tornozelo",
+     "area": "cinesiologia",
+     "titulo": "O inchaço muscular na flexora sentada depende da posição do tornozelo: ultrassom dos isquiotibiais e dos gastrocnêmios medial e lateral",
+     "umaLinha": "Em 17 mulheres jovens, 3 séries até a falha na flexora sentada com o tornozelo em posição neutra incharam o gastrocnêmio lateral e os isquiotibiais; com o tornozelo em flexão plantar (ponta do pé esticada), só os isquiotibiais incharam. E tirar a panturrilha do movimento não aumentou o inchaço dos isquiotibiais (diferença de 0,03 cm, não significativa).",
+     "nota": "Baixa (desenho cruzado e ordem balanceada, mas amostra pequena, só mulheres jovens, desfecho agudo e indireto (inchaço) e só li o resumo: não deu para conferir ângulos, cargas, repetições, cegamento do avaliador, cálculo amostral, registro, financiamento e conflitos)",
+     "nivel": 1,
+     "minutos": 8,
+     "revista": "Journal of Strength and Conditioning Research",
+     "ano": 2026,
+     "doi": "10.1519/JSC.0000000000005344",
+     "tipo": "Estudo agudo cruzado (crossover), com ordem balanceada: 3 condições (tornozelo neutro, tornozelo em flexão plantar e controle em repouso) nas mesmas 17 mulheres",
+     "post": "https://www.instagram.com/p/DfxDzwWl9QO/"
+    }
+   ]
+  },
   {
    "id": "2026-12-29-menno",
    "numero": null,

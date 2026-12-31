@@ -1,9 +1,18 @@
 {
  "perfil": "https://www.instagram.com/menno.henselmans/",
  "explicacao": "Controle dos posts do Menno Henselmans sobre artigos científicos. Cada post aparece uma vez só. status: fila (ainda não publicado), publicado, ja-no-app (o artigo já estava numa edição), sem-artigo (o post não fala de um estudo), nao-achado (não deu para identificar o estudo no PubMed). Na fila, \"conferido\": false indica post que parece falar de um estudo, mas cujo artigo ainda não foi procurado no PubMed (isso é feito quando chega a vez dele; se não for estudo ou não for achado, o status muda para sem-artigo ou nao-achado).",
- "ultimoLoteAntigos": "2026-12-27",
- "ultimaVerificacao": "2026-12-29T19:26",
+ "ultimoLoteAntigos": "2026-12-30",
+ "ultimaVerificacao": "2026-12-30T21:20",
  "posts": [
+  {
+   "post": "https://www.instagram.com/p/Dhk9kCtjTFs/",
+   "data": "2026-12-30",
+   "tema": "Laticínios integrais e colesterol: iogurte e queijo integrais não pioraram LDL nem outros marcadores em 12 semanas (2 ensaios financiados pela indústria; o app traz o americano, de Maki)",
+   "status": "publicado",
+   "doi": "10.1016/j.cdnut.2026.109516",
+   "pmid": "42733680",
+   "lote": "2026-12-30-menno"
+  },
   {
    "post": "https://www.instagram.com/p/Dhiyzy6idvT/",
    "data": "2026-12-29",
@@ -107,7 +116,7 @@
    "status": "fila",
    "doi": "10.1016/j.jsams.2026.12.011",
    "conferido": true,
-   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026, 22/12/2026, 23/12/2026, 24/12/2026, 26/12/2026, 27/12/2026 e 28/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
+   "motivo": "Estudo identificado pela imagem do post: Schild R, Schoenfeld BJ, Roth C, Behringer M. The more, the better? The effect of high-protein intake on lean mass during energy restriction in resistance-trained individuals. J Sci Med Sport, publicado online em 18/12/2026. Em 21/12/2026, 22/12/2026, 23/12/2026, 24/12/2026, 26/12/2026, 27/12/2026, 28/12/2026 e 30/12/2026 ainda não estava no PubMed e o resumo não abriu; publicar assim que aparecer no PubMed (é o primeiro da fila)."
   },
   {
    "post": "https://www.instagram.com/p/DhLMNZoCLAS/",
@@ -449,10 +458,11 @@
   {
    "post": "https://www.instagram.com/p/Df2NN5al5BQ/",
    "data": "2026-11-17",
-   "tema": "Proteína vegetal × animal",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Proteína vegetal × animal: meta-análise de 5 ensaios (não treinados, DXA) sem diferença na massa magra nem na gordura; o Menno critica o recorte e a leucina igualada",
+   "status": "publicado",
+   "doi": "10.1080/15502783.2026.2752317",
+   "pmid": "42954267",
+   "lote": "2026-12-30-menno"
   },
   {
    "post": "https://www.instagram.com/p/DfzodEUlyXN/",
@@ -463,10 +473,11 @@
   {
    "post": "https://www.instagram.com/p/DfxDzwWl9QO/",
    "data": "2026-11-15",
-   "tema": "Dorsiflexão dos dedos no exercício",
-   "status": "fila",
-   "conferido": false,
-   "motivo": "estudo ainda não identificado no PubMed; conferir quando chegar a vez"
+   "tema": "Tornozelo na flexora sentada: com o pé neutro o gastrocnêmio lateral inchou; com a ponta esticada só os isquiotibiais, que não incharam mais por isso",
+   "status": "publicado",
+   "doi": "10.1519/JSC.0000000000005344",
+   "pmid": "41609763",
+   "lote": "2026-12-30-menno"
   },
   {
    "post": "https://www.instagram.com/p/DfufFnWlyds/",
