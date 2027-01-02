@@ -1,0 +1,857 @@
+{
+ "id": "2027-01-02",
+ "numero": 8,
+ "data": "2027-01-02",
+ "titulo": "Edição nº 8",
+ "chamada": "Dicas de técnica que tiram carga do joelho no corte, o que 137 revisões dizem sobre prescrever treino de força e quanto a imobilização derruba a síntese de proteína do músculo",
+ "dica": {
+  "titulo": "Heterogeneidade: o I² mostra o quanto os estudos discordam, não o tamanho do efeito",
+  "texto": [
+   "Numa meta-análise, cada estudo dá uma estimativa diferente. Parte dessa diferença é <b>acaso</b> (amostras pequenas variam) e parte pode ser <b>diferença real</b> entre os estudos: população, duração, dose, dieta, método de medida. O <b>I²</b> estima que porcentagem da variação entre os resultados vem dessa diferença real, e não do acaso. A regra de bolso de Higgins: cerca de 25% é baixa, 50% moderada e 75% ou mais alta.",
+   "O que o I² <b>não</b> diz: se o efeito é grande ou pequeno, nem para que lado vai. Ele também cresce quando os estudos são muito precisos, porque aí até diferenças pequenas deixam de parecer acaso. Por isso, olhe junto o <b>intervalo de predição</b> (onde deve cair o resultado de um novo estudo parecido), quando a revisão informa, e o gráfico de floresta: os estudos discordam no tamanho ou na direção do efeito?",
+   "Esta semana há um exemplo claro. Na meta-análise da síntese de proteína no desuso, o repouso no leito teve I² = 24%, e a imobilização de uma perna, I² = 94%: os 9 estudos de imobilização discordam muito entre si. Mesmo assim, os autores classificaram a certeza como “alta” no GRADE, escrevendo que não havia inconsistência. Inconsistência é justamente um dos domínios do GRADE em que a heterogeneidade alta tira pontos, então essa nota merece desconfiança.",
+   "Como checar: procure o I² (e o τ², que mede a variação real na unidade do desfecho) em cada análise; veja se os autores tentaram <b>explicar</b> a heterogeneidade com subgrupos ou análises de sensibilidade; e desconfie de uma média única quando os estudos apontam para lados diferentes. Você já viu outro caso na Edição nº 5: na rede das fontes de proteína, o I² foi de 92,7%."
+  ]
+ },
+ "artigos": [
+  {
+   "id": "2027-01-02-feedback-corte-lca",
+   "area": "biomecanica",
+   "titulo": "Dicas individuais de técnica no corte reduzem na hora a carga do joelho ligada à lesão do LCA, com pouco custo para o desempenho",
+   "original": "Individualized Cutting-Technique Feedback Immediately Reduces ACL Injury-Related Knee Loading with Limited Performance Cost",
+   "autores": "Mausehund L, Mai P, Bill K, Krosshaug T",
+   "revista": "Sports Medicine – Open",
+   "ano": 2026,
+   "ref": "12(1) (publicado on-line em 15/12/2026)",
+   "doi": "10.1186/s40798-026-01180-0",
+   "pmid": "43190700",
+   "pmc": "PMC13874145",
+   "acesso": "Texto completo grátis no PubMed Central (acesso aberto). Li o texto completo e as declarações; o material suplementar (tabelas do quadril, do tornozelo e das dicas exploratórias) não foi lido.",
+   "tipo": "Estudo experimental de medidas repetidas no mesmo dia (antes e depois de cada dica): 101 jogadores de handebol, sem grupo controle",
+   "minutos": 12,
+   "nota": "Moderada (amostra grande com cálculo amostral, modelos mistos com IC 95% e tamanho de efeito, análise de respostas individuais e de sensibilidade; mas sem condição controle, sem registro prévio informado, efeito só imediato e medido num marcador substituto do risco de lesão)",
+   "nivel": 2,
+   "umaLinha": "Em 101 jogadores de handebol, uma única dica de técnica escolhida para cada perna reduziu na hora o momento de abdução (valgo) do joelho no corte: −19% com “apoie primeiro a frente do pé”, −28% com “aponte o pé um pouco para fora” e −36% com “empurre o joelho para fora”. As duas dicas do pé quase não custaram desempenho; a do joelho deixou o corte um pouco mais lento (+7% de tempo de contato).",
+   "porque": "É o seu conteúdo de alavancas e torque em ação: o momento no joelho é a força de reação do solo vezes o braço de momento, e a dica do joelho derrubou o braço de momento em 47%. Junta isso com a anatomia do joelho (o LCA resiste ao deslocamento anterior e à rotação interna da tíbia) e com as fases do apoio que você viu na marcha. E é prático para a MG COACH: triagem de técnica e dica individual para atletas de esportes com mudança de direção.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Experimento de medidas repetidas no laboratório da Escola Norueguesa de Ciências do Esporte (Oslo), entre abril e setembro de 2024: cada jogador fez cortes antes e depois de receber dicas de técnica, numa sessão só."
+    ],
+    [
+     "Participantes",
+     "101 jogadores de handebol (51 mulheres e 50 homens; 16 anos ou mais) das quatro principais divisões adultas da Noruega ou da principal divisão júnior; 42 com LCA reconstruído há pelo menos 1 ano e de volta aos jogos."
+    ],
+    [
+     "Cálculo amostral",
+     "✓ Feito antes (G*Power, 90% de poder): 68 jogadores para detectar um efeito pequeno a moderado (dz = 0,40). Cada dica teve 52 a 83 jogadores. ⚠ As dicas exploratórias tiveram só 11 a 30."
+    ],
+    [
+     "Grupo controle",
+     "✗ Não houve condição controle nem dica falsa: parte da mudança pode ser prática ou familiarização. ⚠ Para reduzir isso, a tentativa era repetida se a velocidade de chegada caísse mais de 10%."
+    ],
+    [
+     "Registro prévio",
+     "✗ O texto não menciona registro em base pública. Aprovado pelo comitê de ética da instituição."
+    ],
+    [
+     "Ordem e alocação",
+     "A ordem das pernas na linha de base foi sorteada. As dicas não foram sorteadas: um algoritmo escolhia a dica pela técnica inicial de cada perna, numa ordem fixa. ⚠ Uma dica pode ter influenciado a seguinte; uma análise de sensibilidade da ordem confirmou quase todos os resultados."
+    ],
+    [
+     "Medidas",
+     "✓ 72 marcadores, 23 câmeras (200 Hz) e plataformas de força (1.000 Hz), com dinâmica inversa calculada em segundos. Marcadores colocados sempre pelo mesmo fisioterapeuta. ⚠ Ângulos de joelho no plano frontal sofrem com o movimento da pele sobre o osso."
+    ],
+    [
+     "Cegamento",
+     "Não é possível cegar o jogador para a dica. ⚠ O texto não diz se a análise foi cega, mas o processamento era automático."
+    ],
+    [
+     "Estatística",
+     "✓ Modelos lineares mistos (jogador e perna como efeitos aleatórios), diferença média com IC 95% e tamanho de efeito; respostas individuais classificadas pela menor mudança relevante e pelo erro de medida; ajustes para velocidade e ângulo do corte. Interações por sexo e lesão tratadas como exploratórias."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Centro de pesquisa (Oslo Sports Trauma Research Center) financiado pelo Ministério da Cultura da Noruega, pela autoridade regional de saúde do sudeste do país, pelo Comitê Olímpico Internacional, pelo Comitê Olímpico Norueguês e pela Norsk Tipping. Os autores declaram não ter conflitos de interesse."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "−36%",
+     "l": "momento de abdução do joelho com a dica do joelho: 1,39 → 0,86 Nm/kg (−0,50; IC 95% −0,62 a −0,38; ES 1,39)"
+    },
+    {
+     "v": "−47% × −8%",
+     "l": "queda do braço de momento frontal × da força de reação do solo no pico, com a dica do joelho: o braço explica quase tudo"
+    },
+    {
+     "v": "−19% e −28%",
+     "l": "momento de abdução com as dicas “frente do pé” e “pé para fora”, quase sem custo no desempenho"
+    },
+    {
+     "v": "+7%",
+     "l": "tempo de contato com a dica do joelho (+21,9 ms; IC 11,9 a 31,9), com velocidade mínima 5% menor"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "A maioria das rupturas do ligamento cruzado anterior (LCA) sem contato acontece em cortes, quando o atleta finca o pé e muda de direção. Como não dá para medir a tensão no LCA de uma pessoa viva, os pesquisadores usam um marcador substituto: o <b>pico do momento de abdução do joelho</b> (pKAM), a carga que empurra o joelho para o valgo (para dentro) nos primeiros 100 ms do apoio. Quando ele vem junto com um momento de <b>rotação interna</b> da tíbia, a tensão no LCA sobe ainda mais.",
+      "Mudar a técnica do corte pode baixar essa carga, mas treinador e atleta só aceitam se o corte não ficar mais lento. Os estudos anteriores misturavam várias mudanças ao mesmo tempo e davam resultados desencontrados.",
+      "A pergunta: uma dica simples, escolhida para a técnica de cada perna, reduz na hora o pKAM sem piorar o desempenho? E a resposta muda com o sexo, com ter tido lesão do LCA ou entre a perna operada e a outra?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Os 101 jogadores fizeram um movimento típico do handebol: passam a bola, correm em direção a um defensor parado, recebem de volta e fazem a finta (o corte) para passar por ele, pisando numa plataforma de força escondida no piso. A velocidade e o ângulo do corte eram livres, para parecer jogo.",
+      "Primeiro, 3 cortes válidos com cada perna, sem instrução. Em segundos, um programa calculava ângulos e momentos (<b>dinâmica inversa</b>: a partir do movimento dos segmentos e da força no chão, estima-se o torque em cada articulação) e mostrava os gráficos numa tela.",
+      "Depois, um algoritmo escolhia duas dicas por perna. Primeira dica: se o jogador apoiava o calcanhar ou o pé chapado, recebia “apoie primeiro a parte da frente do pé”; se já apoiava a frente, mas com o pé apontando para dentro, recebia “aponte o pé um pouco mais para fora”. Segunda dica: se o joelho entrava com mais de 3° de abdução no contato, recebia “empurre o joelho um pouco para fora e não deixe ele cair para dentro”; se não, a do pé para fora. Quem não se encaixava em nada recebia uma dica exploratória, como “corte o mais silencioso possível, como um ninja”. Depois de praticar livremente, fazia mais 3 cortes com cada dica.",
+      "Mediram o pKAM, o braço de momento do joelho no plano frontal, a força de reação do solo e o momento de rotação interna, e, como sinais de desempenho, o tempo de contato com o chão, as velocidades e a largura do corte. A análise usou <b>modelos mistos</b>, que consideram que as medidas da mesma pessoa e da mesma perna se parecem. Para cada jogador, a mudança foi comparada com a <b>menor mudança relevante</b> (0,2 × o desvio-padrão entre pessoas) e com o <b>erro de medida</b> entre tentativas."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "<b>As dicas mudaram o que pretendiam:</b> o ângulo de apoio do pé subiu 21° (apoio mais na frente do pé), a abdução do joelho no contato caiu 2° e o pé passou a apontar 13° mais para fora.",
+      "<b>Carga no joelho:</b> o pKAM caiu 19% com a dica da frente do pé (1,31 → 1,07 Nm/kg; −0,25, IC 95% −0,32 a −0,17), 36% com a do joelho (1,39 → 0,86 Nm/kg) e 28% com a do pé para fora (1,23 → 0,88 Nm/kg; −0,34, IC −0,43 a −0,25). O momento de rotação interna caiu de 21% a 33%. Com as dicas do joelho e do pé para fora, quase toda a queda veio do <b>braço de momento</b> (−47% e −40%), enquanto a força de reação mudou pouco (−8% e −2%). Com a da frente do pé, caíram os dois (braço −14%, força −11%).",
+      "<b>Desempenho:</b> com a dica da frente do pé, o tempo de contato até diminuiu 3%; com a do pé para fora, subiu 3%, sem mudar as velocidades. A dica do joelho teve custo: tempo de contato +7% (+21,9 ms), velocidade mínima −5% e corte um pouco mais estreito.",
+      "<b>Individualmente:</b> 50%, 73% e 58% dos jogadores tiveram redução clara do pKAM com as três dicas, e só 0% a 6% tiveram aumento. Cerca de um terço dos que receberam a dica da frente do pé passou a entrar com o joelho mais em valgo, embora o pKAM tenha caído. Quem tinha pKAM mais alto no início foi quem mais reduziu. Sexo, lesão prévia e perna operada quase não mudaram a resposta. Entre as dicas exploratórias, a do “ninja silencioso” (24 jogadores) reduziu o pKAM em 0,27 Nm/kg; “empurre o chão para o lado” e “ponha mais peso na outra perna” não funcionaram."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "Uma mudança pequena, em uma variável só, bastou para baixar bastante a carga, mesmo em jogadores com vários “defeitos” de técnica. Dar muitas instruções ao mesmo tempo tende a funcionar pior. Mas uma dica mexe no corpo todo: melhorar o apoio do pé pode piorar a posição do joelho em alguns, então a resposta de cada atleta precisa ser conferida.",
+      "A dica do pé para fora pareceu a mais promissora: reduziu o pKAM quase tanto quanto a do joelho, com menos custo e, na impressão dos pesquisadores, foi mais fácil de explicar e de aplicar. O pé, o joelho e o quadril funcionam em cadeia: girar o pé para fora diminuiu a abdução do joelho e a rotação interna do quadril.",
+      "Os autores lembram que reduzir o pKAM <b>não prova</b> menos lesão: no estudo prospectivo do próprio grupo, com só 14 novas lesões, o pKAM não previu uma segunda ruptura; outro estudo recente associou ao risco o formato da curva (pico precoce). Também avisam que o apoio na frente do pé pode ser mais natural em cortes com menos frenagem e que pode exigir mais estabilidade do tornozelo.",
+      "O próximo passo seria usar a triagem para escolher a dica de cada atleta e depois incorporá-la a semanas de treino, para ver se a mudança se mantém na quadra."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Dicas simples, escolhidas pela técnica de cada perna, reduziram na hora a carga no joelho ligada à lesão do LCA. Apoiar a frente do pé e apontar o pé um pouco para fora fizeram isso quase sem custo para o corte; empurrar o joelho para fora teve o maior efeito, com um pequeno custo de velocidade. Homens, mulheres e jogadores já operados responderam de forma parecida."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Sem condição controle ou dica falsa: parte da mudança antes–depois pode vir de prática, familiarização ou atenção.",
+    "Efeito imediato, no laboratório: não se sabe se a técnica nova se mantém, se aparece no jogo nem se reduz lesões.",
+    "O pKAM é um marcador substituto da carga no LCA; a ligação com o risco real de lesão ainda é incerta.",
+    "As dicas seguiam uma ordem fixa decidida pelo algoritmo: os grupos de cada dica começaram com técnicas diferentes e uma dica pode ter influenciado a seguinte.",
+    "Ângulos frontais do joelho medidos com marcadores na pele têm erro; o limite de 3° é uma escolha prática, não um corte biomecânico exato.",
+    "Sem registro prévio; dicas exploratórias e comparações entre pernas com amostras pequenas (10 a 30).",
+    "Só jogadores de handebol noruegueses de bom nível; o desempenho foi medido por variáveis do movimento, não pelo sucesso da finta contra o defensor."
+   ],
+   "aplicacao": [
+    "Na triagem de atletas de esportes com mudança de direção, observe (até em vídeo lento do celular) três coisas no apoio do corte: calcanhar primeiro, pé apontando para dentro e joelho caindo para dentro.",
+    "Dê uma dica por vez e curta. Comece pelas do pé (“apoie a frente do pé”, “aponte o pé um pouco para fora”), que pouparam o desempenho; use a do joelho quando o valgo for o problema principal e aceite que o corte pode ficar um pouco mais lento no começo.",
+    "Confira a resposta de cada atleta: depois da dica da frente do pé, veja se o joelho não passou a cair mais para dentro.",
+    "Dicas de foco externo, como “corte silencioso, como um ninja”, parecem promissoras e são fáceis de usar em quadra.",
+    "Use isso como parte de um programa, não no lugar dele: fortalecimento, treino neuromuscular e progressão de carga continuam sendo a base da prevenção e do retorno após a lesão do LCA."
+   ],
+   "glossario": [
+    [
+     "LCA",
+     "Ligamento cruzado anterior: vai da parte posterior do côndilo lateral do fêmur à área intercondilar anterior da tíbia. Resiste ao deslocamento anterior da tíbia e à rotação interna dela."
+    ],
+    [
+     "Momento articular (torque)",
+     "Tendência de uma força girar um segmento em torno da articulação: força × braço de momento (distância perpendicular entre a linha da força e o centro articular)."
+    ],
+    [
+     "pKAM",
+     "Pico do momento de abdução do joelho: a carga externa que empurra o joelho para o valgo. Usado como substituto da carga no LCA."
+    ],
+    [
+     "Braço de momento frontal",
+     "Distância, vista de frente, entre a linha de ação da força de reação do solo e o centro do joelho. Joelho alinhado sobre o pé = braço menor."
+    ],
+    [
+     "Força de reação do solo",
+     "Força que o chão devolve ao pé durante o apoio (terceira lei de Newton), medida pela plataforma de força."
+    ],
+    [
+     "Dinâmica inversa",
+     "Cálculo que parte do movimento medido e da força no chão para estimar as forças e os momentos em cada articulação."
+    ],
+    [
+     "Ângulo de apoio do pé",
+     "Ângulo do pé no contato inicial: negativo = calcanhar primeiro; positivo = frente do pé primeiro."
+    ],
+    [
+     "Ângulo de progressão do pé",
+     "Para onde o pé aponta em relação à direção do movimento: para dentro (rotação interna) ou para fora (rotação externa)."
+    ],
+    [
+     "Menor mudança relevante",
+     "Menor diferença considerada com importância prática; aqui, 0,2 × o desvio-padrão entre pessoas."
+    ],
+    [
+     "Erro padrão de medida",
+     "Quanto a medida varia entre tentativas iguais só por ruído. Mudança menor que ele pode ser acaso."
+    ],
+    [
+     "Modelo linear misto",
+     "Análise que aceita várias medidas da mesma pessoa (e da mesma perna) sem tratá-las como independentes."
+    ],
+    [
+     "Foco de atenção externo",
+     "Instrução sobre o efeito do movimento no ambiente (“corte em silêncio”), e não sobre uma parte do corpo (“gire o pé”)."
+    ]
+   ],
+   "perguntas": [
+    "Se a dica do joelho reduziu mais o pKAM, por que os autores acharam a dica do pé para fora mais promissora para usar na prática?",
+    "Um atleta reduziu o pKAM depois da dica da frente do pé, mas passou a entrar com o joelho mais em valgo. O que você faria?",
+    "Que estudo seria preciso para saber se essas dicas realmente reduzem rupturas do LCA ao longo de uma temporada?"
+   ]
+  },
+  {
+   "id": "2027-01-02-acsm-prescricao-forca",
+   "area": "fisiologia",
+   "titulo": "Posicionamento oficial do ACSM: prescrição do treino de força para a função muscular, a hipertrofia e o desempenho físico em adultos saudáveis — revisão de revisões",
+   "original": "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+   "autores": "Currier BS, D'Souza AC, Singh MAF, Lowisz CV, Rawson ES, Schoenfeld BJ, Smith-Ryan AE, Steen JP, Thomas GA, Triplett NT, Washington TA, Werner TJ, Phillips SM",
+   "revista": "Medicine & Science in Sports & Exercise",
+   "ano": 2026,
+   "ref": "58(4):851–872 (fascículo de abril de 2026; publicado on-line em 05/03/2026)",
+   "doi": "10.1249/MSS.0000000000003897",
+   "pmid": "41843416",
+   "pmc": "PMC12965823",
+   "acesso": "Texto completo grátis no PubMed Central (acesso aberto). Li o texto completo e as declarações; os apêndices suplementares (nota AMSTAR de cada revisão, resultados por desfecho e o método de qualidade da evidência) não foram lidos.",
+   "tipo": "Revisão de revisões (umbrella review) que atualiza o posicionamento de 2009: 137 revisões sistemáticas de ensaios randomizados, mais de 30.000 participantes",
+   "minutos": 14,
+   "nota": "Moderada (protocolo registrado, busca ampla feita por bibliotecários, triagem e extração em dupla, qualidade das revisões avaliada e sobreposição de estudos medida; mas a síntese conta revisões em vez de combinar tamanhos de efeito, as revisões incluídas têm qualidade muito variável e a sobreposição só foi medida para a força)",
+   "nivel": 2,
+   "umaLinha": "Juntando 137 revisões, o ACSM conclui que quase qualquer treino de força com esforço alto, 2 ou mais vezes por semana, melhora força, hipertrofia, potência e função. Poucas variáveis fazem diferença: para a hipertrofia, volume (10 ou mais séries por semana) e ações excêntricas; para a força, cargas de 80% do 1RM ou mais, amplitude completa, 2 a 3 séries e o exercício no começo da sessão. Carga, falha, frequência (com volume igual) e periodização não mudaram a hipertrofia.",
+   "porque": "É a referência oficial mais nova sobre prescrição de treino de força, com Schoenfeld e Phillips entre os autores, e substitui o de 2009, que dava mais peso à periodização e a faixas fixas de séries, repetições e cargas, ideias que você também encontra no Fleck & Kraemer. Serve para defender suas escolhas de prescrição com evidência e é um ótimo exercício para ler uma revisão de revisões com senso crítico.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão de revisões: em vez de juntar ensaios, junta revisões sistemáticas de ensaios randomizados. Atualiza o posicionamento do ACSM de 2009 (“Progression models in resistance training”), criticado por falta de rigor."
+    ],
+    [
+     "Registro e relato",
+     "✓ Protocolo registrado antes (INPLASY202360071) e relato segundo o PRIOR, o guia para revisões de revisões."
+    ],
+    [
+     "Busca",
+     "✓ Seis bases (MEDLINE, Embase, Emcare, Cochrane, SPORTDiscus e Web of Science) até outubro de 2024, com estratégia feita por bibliotecários. ⚠ Nas bases da Ovid, só inglês."
+    ],
+    [
+     "Inclusão",
+     "Revisões de ensaios randomizados com adultos saudáveis (18 anos ou mais) que treinaram força por pelo menos 6 semanas e 12 sessões, contra nenhum exercício ou outra prescrição. Obesidade, sarcopenia e fragilidade contaram como doença e ficaram de fora. ⚠ A maior parte da evidência vem de iniciantes."
+    ],
+    [
+     "Seleção e extração",
+     "✓ Quatro revisores, cada registro visto por dois, de forma independente; divergências resolvidas em consenso."
+    ],
+    [
+     "Qualidade",
+     "✓ AMSTAR (escore de 1 a 11) avaliado por dois revisores: as revisões incluídas foram de 1 a 9. ⚠ A qualidade da evidência de cada conclusão (QoE, de 0% a 100%) usa um método próprio baseado no GRADE, porque não há método padrão para revisões de revisões."
+    ],
+    [
+     "Síntese",
+     "⚠ Sem meta-análise própria e sem análise de sensibilidade: para cada variável, contaram quantas revisões (e quantos participantes) mostraram efeito, nenhum efeito ou resultado indeterminado, e deram a decisão ✔, ✖ ou ?."
+    ],
+    [
+     "Sobreposição",
+     "✓ Medida pela área coberta corrigida (CCA) só para a força: moderada (6% a 10% dos estudos em duas ou mais revisões). ⚠ Nos outros desfechos não foi medida."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Sem financiamento específico. Currier teve bolsa de doutorado do Canadá; Phillips tem apoio do programa Canada Research Chairs, do NSERC e do CIHR. Schoenfeld já fez parte do conselho científico da Tonal (fabricante de equipamentos de treino). Os outros autores não relataram conflitos. É um pronunciamento oficial do ACSM, revisado pelo comitê da entidade."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "137 revisões",
+     "l": "mais de 30.000 participantes; busca até outubro de 2024; qualidade AMSTAR de 1 a 9 (máximo 11)"
+    },
+    {
+     "v": "≥ 10 séries/semana",
+     "l": "volume que aumentou a hipertrofia (5 revisões a favor, n = 2.267), com ganhos que diminuem perto de 18 a 20 séries"
+    },
+    {
+     "v": "≥ 80% do 1RM",
+     "l": "carga que aumentou a força, com dose–resposta (6 revisões a favor, n = 6.574; QoE 79%)"
+    },
+    {
+     "v": "8 × 1",
+     "l": "revisões sem efeito × a favor de cargas mais altas na hipertrofia (n = 5.340 nas sem efeito): de 30% a 100% do 1RM"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "O posicionamento de 2009 do ACSM foi, por muitos anos, a base das recomendações de séries, repetições, cargas e periodização. Desde então saíram mais de 30.000 artigos sobre treino de força, e os métodos de síntese de evidência melhoraram. O próprio texto dá um exemplo do problema antigo: a recomendação de 2 a 3 treinos de corpo inteiro por semana para hipertrofia em iniciantes tinha a nota máxima de evidência, mas se apoiava em só 3 estudos (59 pessoas), dos quais 2 nem testavam a frequência.",
+      "O objetivo desta atualização: resumir, com métodos de revisão sistemática, como cada variável de prescrição (frequência, carga, falha, volume, tempo sob tensão, descanso, ordem, tipo de ação, periodização e outras, organizadas no modelo FITT-VP) influencia força, hipertrofia, potência, resistência muscular, velocidade de contração e testes de função física em adultos saudáveis."
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Fizeram uma <b>revisão de revisões</b>: buscaram revisões sistemáticas (com ou sem meta-análise) de ensaios randomizados em que adultos saudáveis treinaram força por pelo menos 6 semanas, comparando com quem não treinou ou com outra forma de prescrever.",
+      "Dois revisores avaliaram cada revisão com o <b>AMSTAR</b>, um questionário de qualidade metodológica. Para cada desfecho e cada variável, escreveram uma conclusão e deram uma decisão: ✔ “melhora”, ✖ “não muda” ou ? “não dá para saber”, considerando quantas revisões apontavam para cada lado, quantas pessoas elas somavam e a qualidade delas. Cada decisão ganhou uma porcentagem de qualidade da evidência (QoE), calculada a partir de a revisão ter meta-análise ou não e da nota AMSTAR.",
+      "Como a mesma pesquisa pode entrar em várias revisões e ser “contada” mais de uma vez, mediram a <b>sobreposição</b> com a área coberta corrigida (CCA), mas só para a força, o desfecho com mais revisões."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "Dos 5.751 registros, entraram 137 revisões. <b>Treinar contra não treinar:</b> o treino de força melhorou força (26 revisões a favor, n = 23.204), hipertrofia (12 revisões, n = 14.924), potência, resistência muscular, velocidade de contração, velocidade de marcha, equilíbrio, levantar da cadeira e o teste de levantar e andar (TUG). Treino em circuito, com elástico, em casa e baseado em velocidade também funcionaram.",
+      "<b>Força:</b> melhorou mais com 2 ou mais sessões por semana, cargas de 80% do 1RM ou mais (com dose–resposta), amplitude completa, 2 a 3 séries por exercício, o exercício no começo da sessão e o treino excêntrico em flywheel. Não fizeram diferença: ir até a falha, máquina × peso livre, superfície instável, tempo sob tensão, horário do treino, descanso entre séries, tipo de ação, treino de potência e estruturas de série (cluster, complexo).",
+      "<b>Hipertrofia:</b> aumentou com mais volume (10 séries ou mais por grupo muscular por semana, com dose–resposta) e com ações excêntricas (contra só concêntricas). Não mudaram a hipertrofia: a frequência com o volume igualado, a carga (de 30% a 100% do 1RM), ir até a falha, restrição de fluxo sanguíneo, carga variável, a velocidade da repetição (de 0,5 a 8 s), o treino de potência, a periodização e a ordem dos exercícios. Ficaram sem conclusão (?): amplitude de movimento, mono × multiarticular, descanso, máquina × peso livre, entre outras.",
+      "<b>Potência:</b> melhorou com cargas moderadas (30% a 70% do 1RM), volume baixo a moderado (repetições × séries ≤ 24), levantamentos olímpicos, flywheel e treino com a fase concêntrica o mais rápida possível. <b>Função:</b> a bateria SPPB apareceu como “não melhora”, mas com base em uma única revisão."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "A recomendação principal é simples: adultos saudáveis devem treinar força com <b>esforço alto</b>, pelo menos 2 vezes por semana, trabalhando os grandes grupos musculares (eles sugerem empurrar e puxar, parte superior e inferior). Ir até a falha não é necessário; parar a cerca de 2 a 3 repetições da falha (repetições em reserva) é suficiente.",
+      "Sobre volume, citam uma meta-regressão em que os ganhos vão diminuindo depois de cerca de 2 a 3 séries por exercício para a força e de 18 a 20 séries semanais para a hipertrofia; recomendam pelo menos 2 séries por exercício. A periodização perdeu importância: com sobrecarga progressiva adequada, não superou o treino não periodizado. Sobrecarga progressiva é necessária sobretudo para quem quer continuar progredindo a longo prazo.",
+      "Diferente de 2009, dão mais peso a <b>individualizar</b> o programa para a pessoa aderir: só cerca de 30% dos adultos americanos fazem fortalecimento 2 vezes por semana, e até doses mínimas de treino trazem ganhos grandes. Reforçam que o treino de força é seguro para adultos de todas as idades.",
+      "Como limites, reconhecem que a revisão de revisões só enxerga o que as revisões analisaram (o caso do SPPB provavelmente reflete falta de dados, e não ausência de efeito), que a sobreposição só foi medida para a força, que não dá para ranquear intervenções e que muitos ensaios da área são pequenos e mal relatados."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Para adultos saudáveis, fazer algum treino de força progressivo, com esforço alto, importa muito mais do que os detalhes da prescrição. Se o objetivo é hipertrofia, o que mais ajuda é volume suficiente e ações excêntricas; se é força, cargas altas, amplitude completa e séries múltiplas no começo da sessão; se é potência, cargas moderadas levantadas o mais rápido possível."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "A síntese conta revisões (“quantas deram efeito”), em vez de combinar tamanhos de efeito: não diz quanto uma variável muda o resultado, e uma revisão grande e uma pequena pesam de forma parecida na decisão.",
+    "✖ (“não muda”) e ? (“não dá para saber”) dependem de quantas revisões existem: pouca evidência pode parecer ausência de efeito, como no SPPB.",
+    "As revisões incluídas têm qualidade muito variável (AMSTAR de 1 a 9 em 11), e o método de qualidade da evidência (QoE) não é um padrão validado.",
+    "Sobreposição medida só para a força; em outros desfechos, a mesma pesquisa pode ter sido contada mais de uma vez (os autores citam o horário do treino na hipertrofia).",
+    "A maior parte dos ensaios é com iniciantes e de curta duração: para atletas e pessoas muito treinadas, algumas variáveis podem importar mais do que aparece aqui.",
+    "Vários autores do posicionamento publicaram revisões da área; não conferi quantas das 137 incluídas são deles. A busca nas bases da Ovid foi limitada ao inglês."
+   ],
+   "aplicacao": [
+    "Para hipertrofia: comece com cerca de 10 séries semanais por grupo muscular e suba aos poucos se o aluno estiver progredindo e se recuperando; os ganhos extras diminuem perto de 18 a 20 séries.",
+    "A carga pode ir de cerca de 30% a mais de 80% do 1RM para hipertrofia, desde que as séries cheguem perto da falha (2 a 3 repetições em reserva). Falha não é obrigatória.",
+    "Para força: inclua séries pesadas (80% do 1RM ou mais), com amplitude completa, 2 a 3 séries por exercício e o exercício prioritário no começo da sessão.",
+    "Para potência: cargas de 30% a 70% do 1RM, fase concêntrica o mais rápida possível e volume baixo (repetições × séries ≤ 24).",
+    "Frequência e divisão de treino: escolha pela rotina e pela adesão do aluno; com o mesmo volume semanal, a frequência não mudou a hipertrofia.",
+    "Não venda periodização, drop-set ou cluster como “necessários”: eles podem ajudar a organizar e variar o treino, mas não mostraram vantagem sobre o treino tradicional bem progredido."
+   ],
+   "glossario": [
+    [
+     "Revisão de revisões (umbrella review)",
+     "Revisão sistemática cuja unidade é a revisão sistemática, e não o estudo individual."
+    ],
+    [
+     "Posicionamento (position stand)",
+     "Documento oficial de uma entidade científica com recomendações baseadas na evidência."
+    ],
+    [
+     "FITT-VP",
+     "Frequência, intensidade, tempo, tipo, volume e progressão (e padrão): as variáveis com que se monta uma prescrição de exercício."
+    ],
+    [
+     "AMSTAR",
+     "Questionário que avalia a qualidade metodológica de uma revisão sistemática (aqui, escore de 1 a 11)."
+    ],
+    [
+     "Contagem de votos",
+     "Resumir a evidência contando quantos estudos ou revisões deram resultado positivo, negativo ou nulo, sem combinar os tamanhos de efeito."
+    ],
+    [
+     "Área coberta corrigida (CCA)",
+     "Medida de quanto os estudos primários se repetem entre as revisões incluídas; sobreposição alta infla a confiança."
+    ],
+    [
+     "1RM",
+     "Uma repetição máxima: a maior carga levantada uma vez com técnica correta."
+    ],
+    [
+     "Repetições em reserva",
+     "Quantas repetições ainda daria para fazer ao terminar a série; 0 = falha."
+    ],
+    [
+     "Sobrecarga progressiva",
+     "Aumentar aos poucos o estímulo (carga, volume, frequência) à medida que o corpo se adapta."
+    ],
+    [
+     "Periodização",
+     "Variar de forma planejada as variáveis do treino ao longo do tempo (linear, ondulatória, em blocos)."
+    ],
+    [
+     "Treino de potência",
+     "Treino em que a fase concêntrica é feita intencionalmente na maior velocidade possível."
+    ],
+    [
+     "SPPB",
+     "Bateria curta de desempenho físico: equilíbrio, velocidade de marcha e sentar e levantar da cadeira."
+    ]
+   ],
+   "perguntas": [
+    "Se carga e falha não mudaram a hipertrofia, por que ainda faz sentido ter séries pesadas no programa de quem quer ficar maior?",
+    "Por que a frequência “não muda a hipertrofia” só vale quando o volume semanal é igual?",
+    "Que perguntas sobre treino de força um posicionamento como este não consegue responder, pelo próprio desenho?"
+   ]
+  },
+  {
+   "id": "2027-01-02-desuso-sintese-proteica",
+   "area": "bioquimica",
+   "titulo": "Efeito do repouso no leito, da imobilização de uma perna e da inclinação de cabeça para baixo na síntese de proteína muscular: revisão sistemática e meta-análise",
+   "original": "The effect of bed rest, unilateral limb immobilization and head-down tilt on muscle protein synthesis: A systematic review and meta-analysis",
+   "autores": "Prokopidis K, Morgan PT, Deane CS, Witard OC, Church DD",
+   "revista": "Experimental Physiology",
+   "ano": 2027,
+   "ref": "112(1):41–49 (fascículo de janeiro de 2027; publicado on-line em 30/10/2025)",
+   "doi": "10.1113/EP092474",
+   "pmid": "41166041",
+   "pmc": "PMC13394532",
+   "acesso": "Texto completo grátis no PubMed Central (acesso aberto). Li o texto completo e as declarações; as figuras (gráficos de floresta com os valores de cada estudo) e as tabelas suplementares (risco de viés, GRADE e teste de Egger) não foram lidas. O fascículo é de janeiro de 2027, mas a versão on-line saiu há 14 meses, um pouco além da janela de 12 meses preferida.",
+   "tipo": "Revisão sistemática com meta-análise de estudos antes–depois com biópsia muscular e marcadores isotópicos (16 estudos na revisão, 13 na meta-análise)",
+   "minutos": 10,
+   "nota": "Baixa a moderada (protocolo registrado, PRISMA, risco de viés avaliado em dupla e GRADE; mas estudos pequenos, de 5 a 18 pessoas, sem grupo controle, heterogeneidade de 94% na imobilização, certeza “alta” difícil de justificar e incoerências no relato)",
+   "nivel": 2,
+   "umaLinha": "Em 13 estudos com biópsia, ficar de cama (4 estudos) reduziu a síntese de proteína muscular em 0,017%/h, e imobilizar uma perna (9 estudos) reduziu a síntese de proteína miofibrilar em 0,015%/h (cerca de 0,35% por dia). Os modelos de desuso derrubaram a síntese de forma parecida, um pouco mais em pessoas de meia-idade e idosas; mas os estudos de imobilização discordam muito entre si (I² = 94%).",
+   "porque": "É bioquímica aplicada ao que acontece com um atleta lesionado ou um cliente internado: síntese × degradação de proteína, balanço proteico e por que o músculo atrofia em dias. Explica o método de medida mais usado nos estudos de hipertrofia (marcadores isotópicos e biópsia), que você já viu na revisão das fontes de proteína da Edição nº 5, e é o exemplo da dica desta semana sobre heterogeneidade.",
+   "ficha": [
+    [
+     "Tipo de estudo",
+     "Revisão sistemática com meta-análise de estudos que mediram a síntese de proteína muscular antes e depois de um período de desuso em adultos saudáveis."
+    ],
+    [
+     "Registro e relato",
+     "✓ Protocolo registrado no PROSPERO (CRD42024562343) e relato segundo o PRISMA."
+    ],
+    [
+     "Busca e seleção",
+     "✓ PubMed, Cochrane, Scopus e Web of Science até julho de 2025, mais as referências; busca refeita antes da submissão. Dois revisores buscaram e extraíram os dados de forma independente."
+    ],
+    [
+     "Estudos incluídos",
+     "16 estudos: 4 de repouso no leito (5 a 14 dias), 9 de imobilização de uma perna (4 a 21 dias) e 3 de inclinação de cabeça para baixo. Cada um com 5 a 18 pessoas; 11 dos 16 só com homens. Os de inclinação ficaram fora da meta-análise por serem poucos."
+    ],
+    [
+     "Risco de viés",
+     "✓ RoB 2 (randomizados) e ROBINS-I (não randomizados), avaliados por dois autores. ⚠ Muitos estudos sem cegamento ou sem detalhes da randomização; 2 com alto risco de viés."
+    ],
+    [
+     "Grupo controle",
+     "⚠ A comparação é antes × depois na mesma pessoa, sem grupo que não ficou em desuso: outros fatores que mudam com o tempo não são controlados."
+    ],
+    [
+     "Certeza da evidência",
+     "⚠ GRADE classificado como “alto” para os dois desfechos, com a justificativa de não haver inconsistência, embora a imobilização tenha I² = 94%."
+    ],
+    [
+     "Estatística",
+     "✓ Diferença média com IC 95% e I². ⚠ Modelo de efeitos aleatórios, mas troca para efeitos fixos quando o teste de heterogeneidade dá P > 0,10 (escolha guiada pelos dados); desvios-padrão faltantes estimados com correlação imputada de 0,7 (testaram 0,5). ⚠ Há frases que contradizem os próprios números (ver limitações)."
+    ],
+    [
+     "Viés de publicação",
+     "⚠ Teste de Egger e gráfico de funil sem sinal de viés, mas com 4 e 9 estudos esses testes têm pouco poder."
+    ],
+    [
+     "Financiamento e conflitos",
+     "Sem financiamento externo. Um autor (D. D. Church) recebeu financiamento de pesquisa do National Pork Board, do Beef Checkoff e do National Dairy Council, trabalhou como freelancer para a Soy Connection, está no conselho consultivo da Shifted Supplements e teve viagem paga pela Protein PACT; os autores dizem que isso não influenciou o trabalho. Os outros não relatam conflitos."
+    ]
+   ],
+   "numeros": [
+    {
+     "v": "−0,017%/h",
+     "l": "síntese de proteína muscular mista no repouso no leito (IC 95% −0,023 a −0,011; 4 estudos; I² = 24%)"
+    },
+    {
+     "v": "−0,015%/h",
+     "l": "síntese miofibrilar na imobilização de uma perna (IC −0,021 a −0,008; 9 estudos; I² = 94%), cerca de −0,35% por dia"
+    },
+    {
+     "v": "−0,019%/h",
+     "l": "repouso no leito só em adultos de meia-idade e idosos (52 a 67 anos; IC −0,025 a −0,014)"
+    },
+    {
+     "v": "0,074 → 0,040%/h",
+     "l": "síntese miofibrilar antes e depois de 2 semanas de inclinação de cabeça para baixo, num dos estudos da síntese narrativa"
+    }
+   ],
+   "secoes": [
+    {
+     "t": "A pergunta",
+     "p": [
+      "Ficar de cama, engessar uma perna ou passar dias quase parado (doença, internação, cirurgia, lesão) faz o músculo encolher rápido. Um estudo citado pelos autores mostrou que 1 semana de repouso no leito tirou 1,4 kg de massa magra e 3,2% da área do quadríceps em homens jovens.",
+      "A massa muscular depende do <b>balanço</b> entre a síntese de proteína muscular (fazer proteína nova) e a degradação (desmontar proteína velha). Como estudos anteriores não viram a degradação em jejum aumentar com a imobilização, a principal explicação da atrofia por desuso é a queda da <b>síntese</b>.",
+      "Há três modelos de desuso em pesquisa: o <b>repouso no leito</b> (o corpo todo parado), a <b>imobilização de uma perna</b> com gesso ou órtese (a outra perna serve de comparação) e a <b>inclinação de cabeça para baixo a 6°</b> (a cama inclinada simula a microgravidade de astronautas). A pergunta: quanto cada modelo reduz a síntese, e eles diferem?"
+     ]
+    },
+    {
+     "t": "Como fizeram (métodos)",
+     "p": [
+      "Buscaram estudos randomizados ou não randomizados em adultos saudáveis que mediram a síntese antes e depois de um período estrito de desuso, sem nenhum tratamento (remédio, suplemento ou exercício) durante esse período. Excluíram os que só mediram a síntese depois de uma refeição.",
+      "A síntese é medida com <b>marcadores isotópicos estáveis</b>: infunde-se na veia um aminoácido “marcado” com um isótopo pesado, sem radiação (por exemplo, fenilalanina com carbono-13), ou a pessoa bebe água pesada. Biópsias do músculo mostram quanto do marcador entrou nas proteínas ao longo do tempo. O resultado é a <b>taxa de síntese fracional</b>: que fração da proteína do músculo é renovada por hora (%/h). Pode ser a síntese <b>mista</b> (todas as proteínas do músculo) ou a <b>miofibrilar</b> (só as contráteis, como actina e miosina).",
+      "Calcularam a diferença média antes–depois: da síntese mista no repouso no leito e da miofibrilar na imobilização, porque foi o que cada tipo de estudo mediu. Os 3 estudos de inclinação foram descritos em texto. Fizeram análises de sensibilidade por idade, só com homens, só com dieta controlada e sem os estudos de alto risco de viés, e avaliaram a certeza da evidência com o GRADE."
+     ]
+    },
+    {
+     "t": "O que encontraram (resultados)",
+     "p": [
+      "Dos 1.966 registros, 16 estudos entraram na revisão e 13 na meta-análise.",
+      "<b>Repouso no leito</b> (4 estudos, 5 a 14 dias, pessoas de 22 a 67 anos): a síntese mista caiu 0,017%/h (IC 95% −0,023 a −0,011; I² = 24%). Sem o estudo com jovens, a queda foi de 0,019%/h (IC −0,025 a −0,014).",
+      "<b>Imobilização de uma perna</b> (9 estudos, 4 a 21 dias): a síntese miofibrilar caiu 0,015%/h (IC −0,021 a −0,008), o equivalente a cerca de 0,35% por dia, com I² = 94%. O resultado quase não mudou só com homens ou só com jovens. Só com os 5 estudos de dieta controlada, a estimativa foi de −0,014%/h (IC −0,024 a −0,003; I² = 97%), relatada com P = 0,09. Sem o estudo de alto risco de viés, −0,013%/h (IC −0,021 a −0,006).",
+      "<b>Inclinação de cabeça para baixo:</b> 3 dias já reduziram a síntese diária; em 3 semanas, a síntese mista caiu de 0,081 para 0,042%/h num estudo; em 2 semanas, a miofibrilar caiu de 0,074 para 0,040%/h em outro. Não houve sinal de viés de publicação, e a certeza foi classificada como alta."
+     ]
+    },
+    {
+     "t": "O que os autores discutem",
+     "p": [
+      "A queda da síntese foi parecida nos três modelos, então o pesquisador pode escolher o modelo pela pergunta e pela logística. O repouso no leito imita melhor a internação e o voo espacial e permite controlar a dieta e a atividade, mas é caro e difícil. A imobilização de uma perna isola o músculo, usa a outra perna como controle e é mais barata, mas depende de a pessoa cumprir o protocolo, e a perna livre pode compensar.",
+      "Em pessoas mais velhas, a queda foi um pouco maior, o que combina com a <b>resistência anabólica</b>: com a idade, o músculo precisa de mais proteína ou mais carga para responder. Outra possibilidade é que o repouso no leito, por parar o corpo todo, pese mais nelas.",
+      "Sobre a dieta, os autores interpretam a análise com dieta controlada como sinal de que energia e proteína adequadas podem atenuar a queda na imobilização. Lembram que, no hospital, a proteína costuma ficar na recomendação mínima (cerca de 0,8 g/kg/dia), e que idosos internados muitas vezes comem menos de 0,65 g/kg/dia. Em estudos incluídos, 1,0 g/kg/dia não impediu que a resposta a 20 g de proteína do leite ficasse menor na perna imobilizada, e 20 g extras de proteína láctea por dia não evitaram a perda de massa e de função em 14 dias.",
+      "Como limites, citam a falta de grupo controle, o predomínio de homens jovens, a síntese mista e a miofibrilar não terem sido medidas nos mesmos modelos e o risco de viés por falta de controle da dieta em alguns estudos."
+     ]
+    },
+    {
+     "t": "Conclusão",
+     "p": [
+      "Dias de desuso, em qualquer dos modelos estudados, reduzem a síntese de proteína muscular em adultos saudáveis, de forma parecida entre os modelos, e é isso que explica boa parte da atrofia rápida. A magnitude média é de cerca de 0,015 a 0,017%/h, mas os estudos de imobilização variam muito entre si."
+     ]
+    }
+   ],
+   "limitacoes": [
+    "Sem grupo controle: a comparação é antes × depois na mesma pessoa.",
+    "Estudos muito pequenos (5 a 18 pessoas) e, na maioria, só com homens jovens (11 de 16 só com homens).",
+    "I² = 94% na imobilização, e mesmo assim o GRADE foi “alto” com a justificativa de “ausência de inconsistência”: as duas coisas não combinam.",
+    "Incoerências no relato: a análise com dieta controlada tem IC 95% que não cruza o zero (−0,024 a −0,003), mas é descrita com P = 0,09 e como “sem mudança”; e a estimativa (−0,014%/h) é quase igual à geral. Não sustenta que controlar a dieta “elimina” a queda.",
+    "Os modelos não foram comparados com um teste formal, e cada um mediu um tipo de síntese (mista × miofibrilar): a conclusão de que são “parecidos” é indireta.",
+    "A degradação de proteína não foi analisada, e taxa de síntese medida em poucas horas não é o mesmo que massa muscular.",
+    "Teste de Egger com 4 e 9 estudos tem pouco poder; e um autor declara financiamento da indústria de carne, laticínios e suplementos, relevante porque a discussão fala de proteína na dieta."
+   ],
+   "aplicacao": [
+    "Para atletas e alunos lesionados: cada dia de desuso conta. Mantenha treinando tudo o que a equipe de saúde liberar (a outra perna, o tronco, os membros superiores) e volte a dar carga à região lesionada assim que houver liberação.",
+    "Garanta energia e proteína adequadas durante a imobilização, sem prometer que a dieta impede a perda: a evidência para isso é fraca, e proteína sem contração não resolveu nos estudos citados.",
+    "Clientes mais velhos perdem mais e recuperam mais devagar: internações e repouso prolongado neles pedem um plano de retorno mais cuidadoso.",
+    "Na volta, conte com a fase de reconstrução: um quadríceps que atrofiou em 2 semanas de imobilização precisa de semanas de treino progressivo para voltar.",
+    "Ao ler um estudo com “síntese de proteína muscular”, lembre que é uma taxa medida em horas, em condições de laboratório: ela ajuda a entender o mecanismo, mas o desfecho que importa é a massa e a função do músculo."
+   ],
+   "glossario": [
+    [
+     "Síntese de proteína muscular",
+     "Formação de proteínas novas no músculo a partir de aminoácidos; é o lado “construção” do balanço proteico."
+    ],
+    [
+     "Degradação de proteína muscular",
+     "Quebra de proteínas do músculo em aminoácidos (por exemplo, pelo sistema ubiquitina–proteassoma)."
+    ],
+    [
+     "Balanço proteico líquido",
+     "Síntese menos degradação. Negativo por dias = perda de proteína e atrofia."
+    ],
+    [
+     "Síntese mista × miofibrilar",
+     "Mista: todas as proteínas do músculo. Miofibrilar: só as das miofibrilas (actina, miosina), as que geram força."
+    ],
+    [
+     "Taxa de síntese fracional",
+     "Porcentagem do conjunto de proteínas do músculo renovada por unidade de tempo (%/h ou %/dia)."
+    ],
+    [
+     "Marcador isotópico estável",
+     "Átomo pesado sem radiação (carbono-13, deutério) colocado num aminoácido ou na água, que permite seguir a entrada do aminoácido nas proteínas."
+    ],
+    [
+     "Repouso no leito",
+     "Modelo em que a pessoa fica deitada o tempo todo por dias: desuso do corpo inteiro."
+    ],
+    [
+     "Imobilização unilateral",
+     "Gesso ou órtese numa perna só; a outra perna segue ativa e serve de comparação."
+    ],
+    [
+     "Inclinação de cabeça para baixo (6°)",
+     "Repouso numa cama inclinada com a cabeça mais baixa, que simula os efeitos da microgravidade."
+    ],
+    [
+     "Resistência anabólica",
+     "Resposta menor da síntese de proteína muscular à proteína e à carga, típica do envelhecimento e do desuso."
+    ],
+    [
+     "I²",
+     "Porcentagem da variação entre os resultados dos estudos que vem de diferenças reais, e não do acaso."
+    ],
+    [
+     "GRADE",
+     "Sistema que classifica a certeza da evidência (alta, moderada, baixa, muito baixa) por risco de viés, inconsistência, evidência indireta, imprecisão e viés de publicação."
+    ]
+   ],
+   "perguntas": [
+    "Se a degradação em jejum não muda no desuso, por que o músculo ainda assim atrofia em poucos dias?",
+    "Por que seria esperado que a síntese caísse mais no repouso no leito do que na imobilização de uma perna, e por que isso não apareceu claramente?",
+    "O que você pediria para ver num estudo antes de acreditar que uma suplementação “impede a perda de massa muscular na imobilização”?"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q1",
+   "tipo": "multipla",
+   "estilo": "Biomecânica com cálculo · Torque no joelho",
+   "banca": "EF referência · Biomecânica (cinética articular)",
+   "nivel": "aplicar",
+   "artigos": [
+    "2027-01-02-feedback-corte-lca"
+   ],
+   "enunciado": "No plano frontal, o momento de abdução do joelho no apoio do corte pode ser aproximado por: <b>momento = força de reação do solo resultante × braço de momento frontal</b> (distância perpendicular entre a linha de ação da força e o centro do joelho).\nUma jogadora de 70 kg tem, no pico, força resultante de 1.750 N e braço de momento de 5,6 cm. Depois da dica “empurre o joelho um pouco para fora”, a força passa a 1.610 N e o braço a 3,0 cm.\nQual alternativa está correta?",
+   "alternativas": [
+    "O momento cai de cerca de 98 para 48 N·m (cerca de −51%); a força caiu só 8%, então a queda vem principalmente do braço de momento menor.",
+    "O momento cai de cerca de 98 para 48 N·m (cerca de −51%); como a força é muito maior que o braço, é a queda da força que explica a maior parte.",
+    "O momento cai de cerca de 9.800 para 4.830 N·m (cerca de −51%), valores que mostram uma carga acima da resistência de qualquer ligamento.",
+    "O momento cai de cerca de 1,40 para 1,29 N·m/kg (cerca de −8%), porque só a força de reação do solo muda o momento; o braço muda apenas o ângulo.",
+    "O momento sobe de cerca de 98 para 537 N·m, porque um braço de momento menor exige mais força muscular para equilibrar a mesma carga."
+   ],
+   "correta": 0,
+   "resposta": "Antes: 1.750 N × 0,056 m = 98 N·m (1,40 N·m/kg). Depois: 1.610 N × 0,030 m ≈ 48,3 N·m (0,69 N·m/kg). A redução é 1 − 48,3/98 ≈ 51%. A força caiu 8% (1.610/1.750 = 0,92), e o braço caiu 46% (3,0/5,6 = 0,54): quem derrubou o momento foi o braço. É o mesmo padrão do artigo: com a dica do joelho, o braço de momento frontal caiu 47% e a força de reação só 8%, e o pKAM caiu 36%. Alinhar o joelho sobre o pé aproxima o centro do joelho da linha de ação da força.\nB erra a lógica: num produto, o que importa é quanto cada fator muda em proporção, não qual número é maior. C esquece de converter centímetros em metros (1.750 × 5,6 dá N·cm). D ignora que o braço de momento entra no cálculo (1.610 × 0,056/70 ≈ 1,29). E inventa uma relação: quem usa o braço menor é a força externa; se ele diminui, o momento externo cai; e 537 vem de dividir força por braço (1.610/3,0), o que não é torque.",
+   "releia": "Corte e LCA: “O que encontraram” (Carga no joelho) e o glossário (momento articular, braço de momento frontal)."
+  },
+  {
+   "id": "q2",
+   "tipo": "multipla",
+   "estilo": "Anatomia aplicada à lesão · Cadeia de causas",
+   "banca": "Ortopedia · Mecanismo de lesão do LCA",
+   "nivel": "analisar",
+   "artigos": [
+    "2027-01-02-feedback-corte-lca"
+   ],
+   "enunciado": "No estudo do corte, a dica “aponte o pé um pouco mais para fora” reduziu o ângulo de abdução do joelho no contato e a rotação interna do quadril, diminuiu o braço de momento frontal do joelho em 40% (a força de reação do solo quase não mudou) e reduziu o momento de abdução em 28% e o de rotação interna do joelho em 21%. A velocidade de chegada não mudou.\nQual cadeia explica melhor por que essa dica pode proteger o LCA?",
+   "alternativas": [
+    "O pé para fora aumenta a flexão do joelho no contato; com o joelho mais flexionado, o quadríceps puxa menos a tíbia para a frente e o LCA fica protegido, mesmo sem mudar os momentos no plano frontal.",
+    "O pé para fora reduz a rotação interna do quadril e o valgo; com o joelho alinhado sobre o pé, a força passa mais perto do centro do joelho e caem os momentos de abdução e de rotação interna, que tensionam o LCA.",
+    "O LCA resiste sobretudo à rotação externa da tíbia e ao varo do joelho; ao girar o pé para fora, a tíbia roda externamente e o ligamento relaxa, o que explica a queda do momento de abdução.",
+    "O pé para fora faz o jogador chegar mais devagar ao corte; com menos velocidade, a força de reação do solo diminui e, por isso, o momento de abdução e o de rotação interna caem.",
+    "O pé para fora aumenta o braço de momento do joelho, mas ativa mais os isquiotibiais, que puxam a tíbia para trás; a coativação compensa o braço maior e reduz a carga no LCA."
+   ],
+   "correta": 1,
+   "resposta": "O LCA (do côndilo lateral do fêmur, por trás, até a frente da área intercondilar da tíbia) resiste ao deslocamento anterior e à rotação interna da tíbia, e a carga nele sobe quando abdução (valgo) e rotação interna do joelho aparecem juntas. Pé, joelho e quadril funcionam em cadeia: com o pé para fora, a rotação interna do quadril e o valgo diminuíram, o joelho ficou mais alinhado, a linha da força de reação passou mais perto do centro do joelho e o braço de momento caiu 40%. Como a força quase não mudou (−2%, sem significância), a queda dos momentos veio do braço.\nA está errada nos dados e no mecanismo: com essa dica, a flexão do joelho no contato até diminuiu um pouco (−1,6°), e o efeito aconteceu no plano frontal. C inverte a função do ligamento: ele resiste à rotação interna, não à externa. D contradiz o enunciado: a velocidade de chegada não mudou e o resultado se manteve ajustado para ela. E inverte o dado: o braço de momento diminuiu; e o estudo não mediu a ativação dos isquiotibiais.",
+   "releia": "Corte e LCA: “A pergunta”, “O que encontraram” (Carga no joelho) e o segundo parágrafo de “O que os autores discutem”."
+  },
+  {
+   "id": "q3",
+   "tipo": "multipla",
+   "estilo": "Cinesiologia clínica · Escolha de intervenção a partir da avaliação",
+   "banca": "Fisioterapia · Prevenção de lesão e técnica de movimento",
+   "nivel": "aplicar",
+   "artigos": [
+    "2027-01-02-feedback-corte-lca"
+   ],
+   "enunciado": "Um armador de handebol de 21 anos, sem lesões, é avaliado no corte com a perna direita: apoia primeiro o calcanhar (ângulo de apoio do pé de −15°), o joelho entra com 5° de abdução e o pé aponta 6° para dentro. O treinador quer baixar a carga no joelho, mas a competição é daqui a 2 semanas e ele não aceita que o corte fique mais lento.\nCom base no estudo, qual conduta é a mais coerente?",
+   "alternativas": [
+    "Usar só a dica “empurre o joelho para fora”, porque ela teve a maior queda do momento de abdução (36%) e nenhum efeito sobre o tempo de contato nem sobre as velocidades do corte.",
+    "Usar a dica “ponha mais peso na perna que não faz o corte”, que dividiu a força de reação entre as pernas e reduziu o momento de abdução sem custo de desempenho.",
+    "Começar pelas dicas do pé (“apoie a frente do pé”, “aponte o pé um pouco para fora”), que reduziram o momento de abdução em 19% e 28% quase sem custo, conferindo se o joelho não cai mais para dentro.",
+    "Usar a dica “empurre o chão mais para o lado”, porque ela muda a direção da força de reação do solo e, com isso, reduz o braço de momento mais do que as outras dicas.",
+    "Não dar dica nenhuma, porque no estudo prospectivo dos autores o momento de abdução não previu novas lesões e, portanto, mudar a técnica não tem nenhuma base biomecânica."
+   ],
+   "correta": 2,
+   "resposta": "O atleta se encaixa nas três dicas principais do algoritmo (calcanhar primeiro, joelho com mais de 3° de abdução e pé para dentro). Com a restrição de não perder velocidade, as dicas do pé são a melhor escolha: a da frente do pé reduziu o pKAM em 19% e até encurtou o tempo de contato (−3%); a do pé para fora reduziu 28% sem mudar as velocidades (tempo de contato +3%). Mas cerca de um terço dos jogadores passou a entrar com o joelho mais em valgo depois da dica da frente do pé, então vale conferir.\nA erra o custo: a dica do joelho aumentou o tempo de contato em 7% e reduziu a velocidade mínima em 5%. B e D citam dicas exploratórias que não funcionaram: “mais peso na outra perna” não mudou a força de reação nem o pKAM, e “empurre o chão para o lado” não mudou o ângulo da força nem o pKAM. E exagera: o pKAM é um marcador incerto do risco (com só 14 lesões no estudo prospectivo, faltou poder), mas a carga no LCA com valgo e rotação interna tem base biomecânica.",
+   "releia": "Corte e LCA: “Como fizeram” (terceiro parágrafo, o algoritmo), “O que encontraram” (Desempenho e Individualmente) e “O que os autores discutem”."
+  },
+  {
+   "id": "q4",
+   "tipo": "multipla",
+   "estilo": "Metodologia científica · Afirmativas sobre desenho e respostas individuais",
+   "banca": "EF referência · Metodologia e estatística",
+   "nivel": "avaliar",
+   "artigos": [
+    "2027-01-02-feedback-corte-lca"
+   ],
+   "enunciado": "No estudo do corte, cada jogador foi medido antes e depois da dica, sem condição controle. Para o pKAM, a menor mudança relevante foi 0,10 N·m/kg (0,2 × o desvio-padrão entre pessoas) e o erro padrão de medida entre tentativas, 0,27 N·m/kg. Com a dica do joelho, a diferença média foi de −0,50 N·m/kg (IC 95% −0,62 a −0,38). Os jogadores com pKAM inicial mais alto foram os que mais reduziram.\nI. Sem condição controle, parte da mudança pode vir de prática, familiarização ou atenção; exigir a mesma velocidade de chegada e ver cada dica mudar a sua variável-alvo reduz, mas não elimina, essa dúvida.\nII. Um jogador que reduziu o pKAM em 0,18 N·m/kg teve uma resposta “incerta”: passou da menor mudança relevante, mas não do erro de medida, então pode ser só ruído.\nIII. A maior redução nos jogadores com pKAM inicial alto prova que a dica funciona melhor neles, porque a regressão à média não acontece em medidas repetidas no mesmo dia.\nIV. O IC 95% de −0,62 a −0,38 N·m/kg indica que cada jogador que recebeu a dica do joelho reduziu o pKAM entre 0,38 e 0,62 N·m/kg.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e IV, apenas.",
+    "I, II e III, apenas.",
+    "II, III e IV, apenas."
+   ],
+   "correta": 0,
+   "resposta": "I está certa: é a limitação que os próprios autores apontam, e os dois cuidados citados (repetir a tentativa se a velocidade caísse mais de 10% e mudanças específicas de cada dica) apoiam um efeito real, sem provar. II está certa: 0,18 é maior que a menor mudança relevante (0,10) e menor que o erro de medida (0,27); foi exatamente assim que o estudo classificou as respostas “incertas”. III está errada: a regressão à média acontece sempre que a linha de base tem erro (aqui, 0,27 N·m/kg entre tentativas do mesmo dia); quem teve um valor inicial alto por acaso tende a cair na medida seguinte mesmo sem dica. O achado pode ser real, mas não está “provado”, e sem grupo controle não dá para separar os dois efeitos. IV está errada: o intervalo de confiança é da <b>média</b>, não da faixa de respostas individuais; no próprio estudo, alguns jogadores não mudaram e poucos até aumentaram.",
+   "releia": "Corte e LCA: a ficha (Grupo controle, Estatística), o último parágrafo de “Como fizeram” e as limitações. Releia também a dica da Edição nº 1 (tamanho de efeito e intervalo)."
+  },
+  {
+   "id": "q5",
+   "tipo": "multipla",
+   "estilo": "Situação-problema · Prescrição do treinamento de força",
+   "banca": "ENADE · Prescrição do treinamento resistido",
+   "nivel": "aplicar",
+   "artigos": [
+    "2027-01-02-acsm-prescricao-forca"
+   ],
+   "enunciado": "Um aluno saudável de 24 anos treina há 4 meses e quer, principalmente, aumentar o quadríceps; também gostaria de ficar mais forte no agachamento. Tem 3 dias por semana. Hoje faz 6 séries semanais para o quadríceps, todas até a falha, com 12 a 15 repetições.\nSegundo o posicionamento do ACSM de 2026, qual mudança é a mais bem apoiada pela evidência?",
+   "alternativas": [
+    "Manter as 6 séries e passar a usar só cargas de 80% do 1RM ou mais, porque a carga é a variável que mais aumenta a hipertrofia no posicionamento.",
+    "Distribuir as mesmas 6 séries em 5 dias por semana, porque frequências maiores aumentaram a hipertrofia mesmo quando o volume semanal foi igualado.",
+    "Subir para pelo menos 10 séries semanais de quadríceps nos 3 dias, parando a cerca de 2 a 3 repetições da falha, e pôr séries pesadas de agachamento no começo da sessão.",
+    "Manter o volume e trocar as séries por drop-sets até a falha, porque as estruturas de série avançadas foram superiores ao treino tradicional na hipertrofia.",
+    "Manter o volume e adotar a periodização ondulatória, que no posicionamento superou o treino não periodizado tanto na força quanto na hipertrofia."
+   ],
+   "correta": 2,
+   "resposta": "Para hipertrofia, as variáveis que fizeram diferença foram o volume (10 séries ou mais por grupo muscular por semana, com dose–resposta) e as ações excêntricas. A falha não é necessária: o texto sugere parar a cerca de 2 a 3 repetições dela. Para a força do agachamento, ajudam cargas de 80% do 1RM ou mais, amplitude completa, 2 a 3 séries e o exercício no começo da sessão. Seis séries semanais ficam abaixo do volume associado a mais hipertrofia.\nA erra: a carga não mudou a hipertrofia (8 revisões sem efeito, de 30% a 100% do 1RM); ela importa para a força. B erra: com o volume igualado, a frequência não mudou a hipertrofia. D erra: drop-set, cluster e afins não mostraram vantagem (o mesmo que a meta-análise de métodos avançados da Edição nº 1). E erra: a periodização não mudou a hipertrofia e, para a força, ficou como “não dá para saber”.",
+   "releia": "ACSM: “O que encontraram” (Força e Hipertrofia) e os dois primeiros parágrafos de “O que os autores discutem”."
+  },
+  {
+   "id": "q6",
+   "tipo": "multipla",
+   "estilo": "Leitura crítica · Interpretação de revisão de revisões",
+   "banca": "EF referência · Metodologia (síntese de evidência)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2027-01-02-acsm-prescricao-forca"
+   ],
+   "enunciado": "Na tabela de resumo do posicionamento do ACSM, o treino de força aparece como <b>melhorando</b> a velocidade de marcha (8 revisões a favor), o equilíbrio e o teste de sentar e levantar, mas como <b>não melhorando</b> a bateria SPPB, que é formada justamente por equilíbrio, velocidade de marcha e sentar e levantar. A conclusão sobre o SPPB vem de uma única revisão.\nQual é a leitura mais adequada?",
+   "alternativas": [
+    "O treino de força não melhora o SPPB em adultos saudáveis: como a bateria soma três testes, a melhora de cada componente se anula quando as notas são somadas.",
+    "A conclusão é sólida, porque vem de uma revisão de revisões, que fica no topo da pirâmide de evidência e dispensa olhar quantas revisões sustentam cada célula da tabela.",
+    "O resultado mostra que os componentes foram medidos de forma errada nas outras revisões, já que seus resultados contradizem o da bateria completa.",
+    "Provavelmente é falta de evidência, e não ausência de efeito: a revisão de revisões só vê o que as revisões incluídas analisaram, e uma única revisão sem efeito gerou o “não melhora”.",
+    "O SPPB não melhorou porque a sobreposição de estudos entre as revisões foi alta nesse desfecho, e a sobreposição zera o efeito estimado."
+   ],
+   "correta": 3,
+   "resposta": "Os próprios autores dizem que a conclusão sobre o SPPB “provavelmente reflete a escassez de evidência, e não um efeito nulo verdadeiro”, e lembram que os componentes melhoraram. É uma fraqueza da síntese por contagem de revisões: a decisão de cada célula depende de quantas revisões existem, e não de um tamanho de efeito combinado com intervalo. Ausência de evidência não é evidência de ausência (dica da Edição nº 3). Vale notar que, no ensaio com idosos frágeis da Edição nº 4, o SPPB subiu 0,4 ponto, mas aquela população ficaria fora deste posicionamento.\nA inventa um mecanismo: se cada componente melhora, a soma tende a melhorar. B confunde o desenho com a força da evidência: uma revisão de revisões é tão boa quanto as revisões que reúne, e aqui a célula se apoia em uma só. C não tem base: nada indica erro de medida nas outras revisões. E erra duas vezes: a sobreposição só foi medida para a força, e ela infla a confiança (conta o mesmo estudo duas vezes), não zera o efeito.",
+   "releia": "ACSM: a ficha (Síntese, Sobreposição), o último parágrafo de “O que encontraram” e o último de “O que os autores discutem”; as limitações."
+  },
+  {
+   "id": "q7",
+   "tipo": "multipla",
+   "estilo": "Integração de estudos · Conciliar evidências aparentemente opostas",
+   "banca": "Medicina · Fisiologia do exercício e envelhecimento",
+   "nivel": "avaliar",
+   "artigos": [
+    "2027-01-02-acsm-prescricao-forca",
+    "2026-12-05-falha-intensidade-idosos"
+   ],
+   "enunciado": "O posicionamento do ACSM conclui que, para a força, cargas de 80% do 1RM ou mais funcionam melhor (6 revisões a favor, com dose–resposta). Já o ensaio randomizado da Edição nº 4 sorteou idosos frágeis para treinar com cargas de 25% a 80% do 1RM (12 níveis analisados), todas as séries até a falha, por 12 semanas: o 1RM no leg press subiu em média 24,8 kg, e a faixa de 25% a 35% ganhou 27,6 kg contra 19,9 kg na de 70% a 80%. O cálculo amostral foi feito para outra comparação (com e sem proteína).\nQual interpretação concilia melhor as duas fontes?",
+   "alternativas": [
+    "O ensaio invalida o posicionamento, porque um ensaio randomizado bem feito é sempre uma evidência mais forte do que uma revisão de revisões, em qualquer população.",
+    "O posicionamento está certo e o ensaio, errado: cargas de 25% do 1RM não recrutam as unidades motoras de alto limiar, mesmo que a série seja levada até a falha.",
+    "A diferença se explica pela medida: no ensaio a força foi avaliada pelo 1RM, enquanto as revisões do posicionamento usaram só força isométrica.",
+    "As fontes concordam: no ensaio, a faixa de 70% a 80% foi a que mais ganhou força, exatamente como prevê a dose–resposta do posicionamento.",
+    "Não se contradizem: o posicionamento é para adultos saudáveis (excluiu a fragilidade) e dá um efeito médio; no idoso frágil, qualquer carga até a falha rendeu muito, num ensaio dimensionado para outra pergunta."
+   ],
+   "correta": 4,
+   "resposta": "As duas fontes respondem a perguntas parecidas em populações diferentes. O posicionamento incluiu só adultos saudáveis e tratou obesidade, sarcopenia e fragilidade como doença; a evidência vem sobretudo de iniciantes saudáveis. No idoso frágil, que parte de uma força muito baixa, ganhos neurais e musculares grandes aparecem com qualquer carga levada até a falha. Além disso, o ensaio não foi dimensionado para comparar intensidades (o cálculo amostral era para a proteína), as cargas leves acumularam muito mais volume e repetições (cerca de 80 por série a 25%), e os próprios autores pedem cautela nessas comparações. Um único ensaio, numa população excluída do posicionamento, não derruba a média de várias revisões, mas mostra que ela não vale para todo mundo.\nA erra: o que pesa é a qualidade e a aplicabilidade, não uma regra fixa de hierarquia; e o ensaio estudou outra população. B repete um erro comum: numa série até a falha com carga leve, as unidades de alto limiar vão sendo recrutadas à medida que as menores entram em fadiga (princípio do tamanho de Henneman). C erra o dado: no posicionamento, força era o 1RM no mesmo exercício treinado, salvo indicação. D inverte o resultado: a faixa de 70% a 80% foi a que menos ganhou no ensaio (a de 25% a 35% ganhou 7,2 kg a mais, p = 0,045).",
+   "releia": "ACSM: a ficha (Inclusão) e “O que encontraram” (Força). Idosos frágeis (Edição nº 4): a umaLinha e os números."
+  },
+  {
+   "id": "q8",
+   "tipo": "multipla",
+   "estilo": "Bioquímica com cálculo · Interpretação de método de medida",
+   "banca": "Biomedicina · Métodos em bioquímica do músculo",
+   "nivel": "aplicar",
+   "artigos": [
+    "2027-01-02-desuso-sintese-proteica"
+   ],
+   "enunciado": "A taxa de síntese fracional (FSR) é calculada como: <b>FSR (%/h) = [Δ enriquecimento da proteína ÷ (enriquecimento do precursor × tempo em horas)] × 100</b>.\nNum estudo de imobilização de uma perna, com infusão de fenilalanina marcada, o enriquecimento do precursor foi de 8,0 (porcentagem molar em excesso) nas duas medidas. Antes da imobilização, a proteína miofibrilar ganhou 0,0192 de enriquecimento em 4 h; depois de 7 dias, ganhou 0,0144 nas mesmas 4 h.\nSupondo que a degradação não mude, qual alternativa está correta?",
+   "alternativas": [
+    "A FSR foi de 0,060 para 0,045%/h, queda de 0,015 ponto percentual (1,5%); o impacto na massa muscular em 7 dias seria desprezível.",
+    "A FSR foi de 0,96 para 0,72%/h (−25%), o que daria uma perda de cerca de 40% da proteína miofibrilar em 7 dias.",
+    "A FSR foi de 0,060 para 0,045%/h (−25%), o que equivale a 0,36% a menos por semana, um efeito pequeno demais para explicar a atrofia.",
+    "A FSR foi de 0,060 para 0,045%/h (−25%), cerca de 0,36% a menos por dia, o que daria uma perda líquida da ordem de 2,5% da proteína miofibrilar em 7 dias.",
+    "A FSR foi de 0,060 para 0,045%/h (−25%); como no desuso a degradação dobra, a perda real seria de mais de 10% da proteína em 7 dias."
+   ],
+   "correta": 3,
+   "resposta": "Antes: 0,0192 ÷ (8,0 × 4) × 100 = 0,060%/h. Depois: 0,0144 ÷ (8,0 × 4) × 100 = 0,045%/h. A queda absoluta é 0,015%/h (o mesmo valor médio da meta-análise na imobilização), que é 25% da taxa inicial. Em um dia: 0,015 × 24 = 0,36% (o artigo fala em cerca de 0,35% por dia). Com a degradação constante, o balanço fica negativo nesse valor: 0,36% × 7 ≈ 2,5% em 7 dias. É uma aproximação (a taxa muda com as refeições e ao longo dos dias), mas mostra por que poucos dias de desuso já reduzem a área do músculo (o artigo cita −3,2% do quadríceps em 1 semana de repouso no leito).\nA confunde ponto percentual com porcentagem: 0,015 ponto sobre 0,060 é 25%, não 1,5%. B multiplica pelo tempo em vez de dividir (0,0192 ÷ 8 × 4 × 100). C erra a conversão de tempo: 0,015%/h × 24 h dá o valor por dia, não por semana. E contradiz o artigo: estudos anteriores não viram a degradação em jejum aumentar na imobilização.",
+   "releia": "Síntese no desuso: o segundo parágrafo de “Como fizeram” (marcadores e taxa fracional), “O que encontraram” (Imobilização) e o primeiro parágrafo de “A pergunta”."
+  },
+  {
+   "id": "q9",
+   "tipo": "multipla",
+   "estilo": "Raciocínio bioquímico em cadeia · Atrofia por desuso",
+   "banca": "Medicina · Bioquímica (metabolismo de proteínas)",
+   "nivel": "analisar",
+   "artigos": [
+    "2027-01-02-desuso-sintese-proteica"
+   ],
+   "enunciado": "Um homem de 62 anos fica 14 dias com a perna direita imobilizada após uma fratura do tornozelo. Come cerca de 1,0 g/kg/dia de proteína. Ao tirar a órtese, o quadríceps direito está visivelmente menor.\nQual cadeia de eventos é a mais coerente com a meta-análise e com a bioquímica do músculo?",
+   "alternativas": [
+    "Sem carga, a degradação de proteínas pelo sistema ubiquitina–proteassoma dobra e é a causa principal, enquanto a síntese não muda; por isso, a proteína da dieta não tem papel.",
+    "A imobilização reduz a síntese porque faltam aminoácidos no sangue; com 1,0 g/kg/dia de proteína, a síntese voltaria ao normal mesmo sem contração muscular.",
+    "A perda visível é só de água e glicogênio, que saem do músculo parado; a síntese cai, mas as proteínas miofibrilares ficam praticamente intactas em 14 dias.",
+    "Nas primeiras semanas, as fibras morrem e diminuem em número (hipoplasia); por isso, o volume perdido só se recupera com a formação de fibras novas.",
+    "Sem contração, cai o sinal mecânico que ativa a síntese; ela diminui em jejum e após as refeições, a degradação em jejum pouco muda, o balanço fica negativo e as fibras afinam, mais nos mais velhos."
+   ],
+   "correta": 4,
+   "resposta": "A meta-análise e os estudos que ela cita apontam a queda da síntese como a principal causa da atrofia por desuso, com a degradação em jejum praticamente igual. A contração é um sinal mecânico que, pela via do mTORC1 (conhecimento consolidado da bioquímica do músculo, não testado nesta revisão), estimula a tradução de proteínas; sem ela, a síntese cai, e o balanço síntese − degradação fica negativo por dias, reduzindo a área das fibras. Em pessoas mais velhas, a queda foi maior (−0,019 × −0,017%/h no repouso no leito), o que combina com a resistência anabólica.\nA inverte a causa principal. B erra duas vezes: o problema não é falta de aminoácidos, e num estudo incluído 1,0 g/kg/dia não evitou que a resposta a 20 g de proteína do leite ficasse menor na perna imobilizada. C repete o erro de confundir massa magra com músculo: a área do quadríceps medida por imagem cai, e a síntese miofibrilar é justamente a das proteínas contráteis. D descreve um mecanismo que não é o da atrofia por desuso de curto prazo: as fibras ficam mais finas, não somem.",
+   "releia": "Síntese no desuso: “A pergunta” (segundo parágrafo), “O que encontraram” e o segundo e terceiro parágrafos de “O que os autores discutem”."
+  },
+  {
+   "id": "q10",
+   "tipo": "multipla",
+   "estilo": "Estilo ENADE · Afirmativas sobre heterogeneidade e certeza da evidência",
+   "banca": "ENADE · Leitura crítica de estudos",
+   "nivel": "avaliar",
+   "artigos": [
+    "2027-01-02-desuso-sintese-proteica"
+   ],
+   "enunciado": "Na meta-análise do desuso, a imobilização de uma perna (9 estudos) teve diferença média de −0,015%/h (IC 95% −0,021 a −0,008) e I² = 94%. Só com os 5 estudos de dieta controlada: −0,014%/h (IC 95% −0,024 a −0,003), I² = 97%, relatado com P = 0,09. Os autores classificaram a certeza como alta no GRADE, citando ausência de inconsistência. O teste de Egger não mostrou viés de publicação no repouso no leito (4 estudos).\nI. Um I² de 94% indica que a maior parte da variação entre os estudos vem de diferenças reais entre eles (protocolo, duração, dieta, idade), e não do acaso; a média sozinha descreve mal o que cada estudo encontrou.\nII. Classificar a certeza como alta alegando ausência de inconsistência é difícil de conciliar com I² de 94%, com estudos pequenos e com alto risco de viés em alguns domínios.\nIII. Um IC 95% que não cruza o zero costuma corresponder a P < 0,05; o par “IC de −0,024 a −0,003” e “P = 0,09” indica uma incoerência no relato, que precisa ser conferida antes de concluir algo sobre a dieta.\nIV. Como o teste de Egger não detectou viés com 4 estudos, pode-se afirmar que não há estudos negativos não publicados sobre o repouso no leito.\nÉ correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e IV, apenas.",
+    "II e III, apenas.",
+    "I, II e III, apenas.",
+    "I, III e IV, apenas."
+   ],
+   "correta": 3,
+   "resposta": "I está certa: é a definição do I² (dica da semana); com 94%, os estudos discordam muito, e a média combinada esconde essa variação. II está certa: inconsistência é um dos domínios do GRADE, e heterogeneidade alta sem explicação costuma baixar a certeza; somam-se estudos de 5 a 18 pessoas, sem grupo controle e com problemas de cegamento e randomização. III está certa: um IC 95% que exclui o zero e um P acima de 0,05 não combinam no mesmo teste; além disso, a estimativa com dieta controlada (−0,014) é quase igual à geral (−0,015), então ela não sustenta que controlar a dieta elimina a queda. IV está errada: com poucos estudos (em geral, menos de 10), o teste de Egger tem pouco poder; não achar assimetria não prova que não haja estudos engavetados.",
+   "releia": "Síntese no desuso: a ficha (Certeza da evidência, Estatística, Viés de publicação), “O que encontraram” (Imobilização) e as limitações. E a dica da semana."
+  },
+  {
+   "id": "q11",
+   "tipo": "multipla",
+   "estilo": "Caso integrador · Da cirurgia ao retorno ao esporte",
+   "banca": "Ortopedia · Reconstrução do LCA e retorno ao esporte",
+   "nivel": "analisar",
+   "artigos": [
+    "2027-01-02-feedback-corte-lca",
+    "2027-01-02-desuso-sintese-proteica",
+    "2027-01-02-acsm-prescricao-forca"
+   ],
+   "enunciado": "Uma jogadora de handebol de 23 anos faz a reconstrução do LCA do joelho esquerdo. Nas primeiras semanas, usa órtese, anda pouco e quase não contrai o quadríceps esquerdo; meses depois, prepara o retorno aos jogos.\nQual afirmação integra corretamente os três artigos desta edição?",
+   "alternativas": [
+    "Como o estudo do corte mostrou que jogadores com LCA reconstruído respondem pior às dicas de técnica, o retorno deve se apoiar só no fortalecimento, deixando a técnica do corte para depois.",
+    "Como a síntese de proteína cai de forma parecida em todos os modelos de desuso, a perna operada e a perna livre perdem a mesma quantidade de massa nas primeiras semanas.",
+    "Como o posicionamento do ACSM mostrou que a carga não influencia a força, cargas baixas são suficientes para recuperar a força máxima do quadríceps antes do retorno.",
+    "Como o pKAM previu novas lesões no estudo do próprio grupo, reduzir o pKAM em 36% com uma dica reduz na mesma proporção o risco de uma nova ruptura.",
+    "O desuso derruba a síntese miofibrilar e o quadríceps atrofia; na volta, volume suficiente e séries pesadas reconstroem massa e força; no fim, dicas de corte baixam a carga no joelho, sem provar menos lesão."
+   ],
+   "correta": 4,
+   "resposta": "A sequência junta os três artigos sem extrapolar: (1) o desuso reduz a síntese de proteína miofibrilar (cerca de −0,015%/h na imobilização de uma perna) e explica a atrofia rápida; (2) na reconstrução, volume de 10 séries semanais ou mais favorece a hipertrofia, e cargas de 80% do 1RM ou mais favorecem a força, quando a equipe liberar; (3) no retorno, dicas individuais de corte reduziram o pKAM em 19% a 36%, mas é um efeito imediato num marcador substituto.\nA inverte o resultado: sexo, lesão prévia e perna operada quase não mudaram a resposta às dicas. B esquece o desenho da imobilização de uma perna: só a perna imobilizada entra em desuso, e a outra serve de controle (e pode até compensar). C erra: a carga não mudou a hipertrofia, mas para a força cargas mais altas foram melhores, com dose–resposta. D inverte: no estudo prospectivo do grupo (14 novas lesões), o pKAM não previu a segunda ruptura, e reduzir um marcador não reduz o risco na mesma proporção.",
+   "releia": "Síntese no desuso: “O que encontraram” e “O que os autores discutem”. ACSM: “O que encontraram” (Força e Hipertrofia). Corte e LCA: “O que encontraram” (Individualmente) e o terceiro parágrafo de “O que os autores discutem”."
+  },
+  {
+   "id": "q12",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Prescrição e triagem de técnica",
+   "banca": "Fisioterapia · Discursiva (prevenção de lesão e prescrição)",
+   "nivel": "criar",
+   "artigos": [
+    "2027-01-02-feedback-corte-lca",
+    "2027-01-02-acsm-prescricao-forca"
+   ],
+   "enunciado": "Você é consultor de performance de uma equipe feminina de handebol adulto (16 atletas, 3 com LCA reconstruído há mais de 1 ano) e tem 8 semanas de pré-temporada, com 2 sessões semanais de sala de musculação de 60 min e acesso a quadra e a celular para filmar.\na) Monte a parte de treino de força dessas 8 semanas (grupos musculares, exemplos de exercícios, séries semanais, cargas, proximidade da falha, ordem na sessão e progressão), justificando com o posicionamento do ACSM.\nb) Descreva como fará a triagem da técnica do corte e como escolherá e aplicará as dicas, com base no estudo do corte.\nc) Diga o que vai medir para acompanhar o efeito e o que o estudo do corte <b>não</b> permite prometer à comissão técnica.",
+   "resposta": "Padrão de resposta (a resposta completa contém):\na) Grandes grupos dos membros inferiores e superiores, empurrar e puxar: agachamento ou leg press, levantamento terra romeno ou flexora, avanço ou step-up, elevação de quadril, panturrilha, supino, remada, desenvolvimento. Para hipertrofia, cerca de 10 séries semanais por grupo muscular, subindo aos poucos; para força, séries com 80% do 1RM ou mais no exercício principal, no começo da sessão, 2 a 3 séries, amplitude completa; para potência (saltos, arremesso), cargas de 30% a 70% do 1RM com a fase concêntrica o mais rápida possível e volume baixo. Esforço alto, cerca de 2 a 3 repetições em reserva, sem falha obrigatória. Progressão de carga a cada 1 a 2 semanas; atenção às 3 atletas operadas (liberação e carga individualizada).\nb) Filmar o apoio do corte (de frente e de lado, em câmera lenta) numa tarefa parecida com o jogo; observar calcanhar primeiro, pé apontando para dentro e joelho caindo para dentro, em cada perna. Uma dica por vez e curta, priorizando as do pé (“apoie a frente do pé”, “aponte o pé um pouco para fora”), que pouparam o desempenho; a do joelho se o valgo for o problema principal; foco externo (“corte silencioso”) como alternativa. Praticar a dica e refilmar; conferir se a dica do pé não piorou o joelho; incluir a dica no aquecimento e nos exercícios de quadra ao longo das semanas.\nc) Medir: força (1RM estimado ou repetições), salto, velocidade no corte, e a técnica no vídeo (ângulos aproximados, % de apoios com joelho para dentro) antes, no meio e no fim. Não dá para prometer: que a técnica se mantém no jogo (o efeito foi imediato, no laboratório), que o pKAM medido na plataforma cai no vídeo 2D, nem que haverá menos lesões do LCA (o pKAM é um marcador substituto, sem prova de redução de risco, e o estudo não teve grupo controle).",
+   "releia": "Corte e LCA: “Como fizeram”, “O que encontraram” e a aplicação prática. ACSM: “O que encontraram” e a aplicação prática."
+  },
+  {
+   "id": "q13",
+   "tipo": "discursiva",
+   "estilo": "Questão discursiva · Crítica de afirmação sobre dieta e desuso",
+   "banca": "Nutrição · Discursiva (leitura crítica de evidência)",
+   "nivel": "avaliar",
+   "artigos": [
+    "2027-01-02-desuso-sintese-proteica",
+    "2026-12-12-fontes-proteina-sintese"
+   ],
+   "enunciado": "Um colega posta: “A meta-análise da Experimental Physiology provou que, se a dieta estiver controlada, a imobilização não reduz a síntese de proteína. E a meta-análise das fontes de proteína mostrou que o whey aumenta a síntese em 0,02%/h, mais que os 0,015%/h que a imobilização tira. Então basta tomar whey que o atleta lesionado não perde músculo.”\nAvalie o raciocínio, apontando pelo menos quatro problemas, e diga o que é razoável recomendar sobre nutrição para um atleta com uma perna imobilizada.",
+   "resposta": "Padrão de resposta (a resposta completa contém):\n1. A análise com dieta controlada não “provou” nada: tem só 5 estudos, I² = 97%, e a estimativa (−0,014%/h, IC −0,024 a −0,003) é quase igual à geral; o IC não cruza o zero, o que não combina com o P = 0,09 relatado. Não sustenta que a dieta elimine a queda.\n2. As duas medidas não são comparáveis: os +0,02%/h do whey (IC 0,01 a 0,04) são um efeito agudo nas horas depois de uma sessão de treino, contra controle, em músculo que contraiu; os −0,015%/h do desuso são a queda da taxa basal ao longo de dias sem contração. Somar ou subtrair as duas coisas não faz sentido.\n3. No desuso, falta o estímulo mecânico: num estudo incluído, a resposta a 20 g de proteína do leite ficou menor na perna imobilizada, e 20 g extras de proteína láctea por dia não evitaram a perda de massa e de função em 14 dias.\n4. Heterogeneidade e qualidade: as duas meta-análises têm I² acima de 90%, os estudos do desuso são pequenos, sem grupo controle, e a certeza “alta” declarada é questionável; um autor declara financiamento da indústria de carne e laticínios.\n5. Taxa de síntese medida em horas não é massa muscular; a afirmação “não perde músculo” exigiria medir a massa (imagem) num ensaio randomizado.\nRecomendação razoável: energia suficiente (evitar déficit), proteína adequada e distribuída nas refeições (sem ficar no mínimo de 0,8 g/kg/dia), whey como forma prática de atingir a meta, sem prometer que impede a atrofia; o que mais protege é manter contração e carga assim que a equipe de saúde liberar, e treinar o resto do corpo.",
+   "releia": "Síntese no desuso: “O que encontraram”, o terceiro parágrafo de “O que os autores discutem” e as limitações. Fontes de proteína (Edição nº 5): a umaLinha e os números. E a dica da semana."
+  }
+ ]
+}

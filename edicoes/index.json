@@ -1,6 +1,56 @@
 {
- "atualizado": "2026-12-30",
+ "atualizado": "2027-01-02",
  "edicoes": [
+  {
+   "id": "2027-01-02",
+   "numero": 8,
+   "data": "2027-01-02",
+   "titulo": "Edição nº 8",
+   "chamada": "Dicas de técnica que tiram carga do joelho no corte, o que 137 revisões dizem sobre prescrever treino de força e quanto a imobilização derruba a síntese de proteína do músculo",
+   "dica": "Heterogeneidade: o I² mostra o quanto os estudos discordam, não o tamanho do efeito",
+   "questoes": 13,
+   "artigos": [
+    {
+     "id": "2027-01-02-feedback-corte-lca",
+     "area": "biomecanica",
+     "titulo": "Dicas individuais de técnica no corte reduzem na hora a carga do joelho ligada à lesão do LCA, com pouco custo para o desempenho",
+     "umaLinha": "Em 101 jogadores de handebol, uma única dica de técnica escolhida para cada perna reduziu na hora o momento de abdução (valgo) do joelho no corte: −19% com “apoie primeiro a frente do pé”, −28% com “aponte o pé um pouco para fora” e −36% com “empurre o joelho para fora”. As duas dicas do pé quase não custaram desempenho; a do joelho deixou o corte um pouco mais lento (+7% de tempo de contato).",
+     "nota": "Moderada (amostra grande com cálculo amostral, modelos mistos com IC 95% e tamanho de efeito, análise de respostas individuais e de sensibilidade; mas sem condição controle, sem registro prévio informado, efeito só imediato e medido num marcador substituto do risco de lesão)",
+     "nivel": 2,
+     "minutos": 12,
+     "revista": "Sports Medicine – Open",
+     "ano": 2026,
+     "doi": "10.1186/s40798-026-01180-0",
+     "tipo": "Estudo experimental de medidas repetidas no mesmo dia (antes e depois de cada dica): 101 jogadores de handebol, sem grupo controle"
+    },
+    {
+     "id": "2027-01-02-acsm-prescricao-forca",
+     "area": "fisiologia",
+     "titulo": "Posicionamento oficial do ACSM: prescrição do treino de força para a função muscular, a hipertrofia e o desempenho físico em adultos saudáveis — revisão de revisões",
+     "umaLinha": "Juntando 137 revisões, o ACSM conclui que quase qualquer treino de força com esforço alto, 2 ou mais vezes por semana, melhora força, hipertrofia, potência e função. Poucas variáveis fazem diferença: para a hipertrofia, volume (10 ou mais séries por semana) e ações excêntricas; para a força, cargas de 80% do 1RM ou mais, amplitude completa, 2 a 3 séries e o exercício no começo da sessão. Carga, falha, frequência (com volume igual) e periodização não mudaram a hipertrofia.",
+     "nota": "Moderada (protocolo registrado, busca ampla feita por bibliotecários, triagem e extração em dupla, qualidade das revisões avaliada e sobreposição de estudos medida; mas a síntese conta revisões em vez de combinar tamanhos de efeito, as revisões incluídas têm qualidade muito variável e a sobreposição só foi medida para a força)",
+     "nivel": 2,
+     "minutos": 14,
+     "revista": "Medicine & Science in Sports & Exercise",
+     "ano": 2026,
+     "doi": "10.1249/MSS.0000000000003897",
+     "tipo": "Revisão de revisões (umbrella review) que atualiza o posicionamento de 2009: 137 revisões sistemáticas de ensaios randomizados, mais de 30.000 participantes"
+    },
+    {
+     "id": "2027-01-02-desuso-sintese-proteica",
+     "area": "bioquimica",
+     "titulo": "Efeito do repouso no leito, da imobilização de uma perna e da inclinação de cabeça para baixo na síntese de proteína muscular: revisão sistemática e meta-análise",
+     "umaLinha": "Em 13 estudos com biópsia, ficar de cama (4 estudos) reduziu a síntese de proteína muscular em 0,017%/h, e imobilizar uma perna (9 estudos) reduziu a síntese de proteína miofibrilar em 0,015%/h (cerca de 0,35% por dia). Os modelos de desuso derrubaram a síntese de forma parecida, um pouco mais em pessoas de meia-idade e idosas; mas os estudos de imobilização discordam muito entre si (I² = 94%).",
+     "nota": "Baixa a moderada (protocolo registrado, PRISMA, risco de viés avaliado em dupla e GRADE; mas estudos pequenos, de 5 a 18 pessoas, sem grupo controle, heterogeneidade de 94% na imobilização, certeza “alta” difícil de justificar e incoerências no relato)",
+     "nivel": 2,
+     "minutos": 10,
+     "revista": "Experimental Physiology",
+     "ano": 2027,
+     "doi": "10.1113/EP092474",
+     "tipo": "Revisão sistemática com meta-análise de estudos antes–depois com biópsia muscular e marcadores isotópicos (16 estudos na revisão, 13 na meta-análise)"
+    }
+   ]
+  },
   {
    "id": "2026-12-26",
    "numero": 7,
